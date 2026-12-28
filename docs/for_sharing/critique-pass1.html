@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Impeccable Critique — Al Salam Hospital (Pass 1)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background:#0b1220; color:#e6edf7; line-height:1.55; padding:28px; margin:0; }
+    .wrap { max-width:1040px; margin:0 auto; }
+    h1 { margin:0 0 6px; font-size:25px; }
+    h2 { margin:26px 0 10px; font-size:18px; color:#5eead4; border-bottom:1px solid #23314f; padding-bottom:6px; }
+    .meta { color:#93a4c3; font-size:13px; margin-bottom:20px; }
+    .card { background:#111a2e; border:1px solid #23314f; border-radius:10px; overflow:hidden; margin-bottom:16px; }
+    table { width:100%; border-collapse:collapse; font-size:13px; }
+    th, td { padding:9px 12px; border-bottom:1px solid #23314f; text-align:left; vertical-align:top; }
+    th { background:#16223b; }
+    tr:last-child td { border-bottom:none; }
+    .p0 { color:#fca5a5; font-weight:700; }
+    .p1 { color:#fcd34d; font-weight:700; }
+    .p2 { color:#93c5fd; font-weight:700; }
+    .p3 { color:#94a3b8; font-weight:700; }
+    code { background:#0a101d; padding:1px 5px; border-radius:4px; color:#7dd3fc; font-size:12px; }
+    ul, ol { margin:8px 0 0 20px; }
+    li { margin-bottom:6px; font-size:13.5px; }
+  </style>
+</head>
+<body><div class="wrap">
+  <h1>Impeccable Critique — Al Salam Hospital (Pass 1)</h1>
+  <div class="meta">2026-12-29 00:43 EET &nbsp;|&nbsp; Score: <strong>21/40 (Acceptable)</strong> &nbsp;|&nbsp; Target: <code>hex-alsalam-ws.pages.dev</code> / <code>alsalam.getvintel.com</code></div>
+
+  <h2>Key Answers Resolved</h2>
+  <div class="card" style="padding:14px 18px;"><ul>
+    <li><strong>Cloudflare Invoice <code>IN-93466738</code> ($5.70 USD):</strong> <code>$5.00</code> = <strong>Workers Paid</strong> (Dec 9, 2026 – Jan 8, 2027) + <code>$0.70</code> = <strong>Egypt VAT (14%)</strong>. All other line items (R2, Queues, Vectorize, D1, KV, Durable Objects, Observability, 10M reqs, 6,000 build min/mo, 3,000 emails) are <code>$0.00</code>.</li>
+    <li><strong>Instant Search Engine:</strong> Pure client-side React <code>useMemo</code> + <code>.toLowerCase().includes()</code> over pre-bundled JSON arrays (51 depts, 200 doctors, 78 insurers) — zero network round-trips, zero extra library.</li>
+    <li><strong>Ophthalmology Spelling:</strong> Verified correct (<code>Ophthalmology</code>, O-P-H-T-H).</li>
+    <li><strong>Official Hospital Assets (<code>HTTP 200</code>):</strong> <code>favicon-32x32.png</code>, <code>apple-touch-icon-180x180.png</code>, <code>Alsalam_Logo.png</code>.</li>
+    <li><strong>Live Department Discovery:</strong> <code>Depart_One?Lang=en&amp;Dep_Cd=3</code> includes full descriptions AND linked <code>Doc_Cd</code> IDs (<code>169, 177, 322</code>).</li>
+    <li><strong>Dr. Sherif Sobhy Fam:</strong> Consultant of Pediatrics &amp; Infectious Diseases (Al Salam Mohandessin + Zamalek 27 Ismail Mohamed St. + former director at Imbaba Fever Hospital).</li>
+  </ul></div>
+
+  <h2>Nielsen Heuristics (21 / 40 — Acceptable)</h2>
+  <div class="card"><table>
+    <thead><tr><th>#</th><th>Heuristic</th><th>Score</th><th>Key Finding</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Visibility of System Status</td><td>3/4</td><td>Instant filter response; booking dialog leaks "Phase 1 preview" copy.</td></tr>
+      <tr><td>2</td><td>Match System / Real World</td><td>1/4</td><td>Internal jargon exposed (<code>Cloudflare Pages</code>, <code>Phase 1</code>, <code>Doc_Cd=</code>, <code>Dep_Cd=</code>, <code>replica</code>, <code>founder input</code>).</td></tr>
+      <tr><td>3</td><td>User Control &amp; Freedom</td><td>2/4</td><td>Departments and insurers are dead ends; 164/200 doctors have no profile page.</td></tr>
+      <tr><td>4</td><td>Consistency &amp; Standards</td><td>2/4</td><td>Tailwind v4 clashes with Astryx padding &amp; blue accent; rounded pills clip text.</td></tr>
+      <tr><td>5</td><td>Error Prevention</td><td>2/4</td><td>No Contact form; minimal inline validation on booking modal.</td></tr>
+      <tr><td>6</td><td>Recognition Over Recall</td><td>2/4</td><td>FR mode leaves 0/51 departments and 0/200 doctor records in English.</td></tr>
+      <tr><td>7</td><td>Flexibility &amp; Efficiency</td><td>3/4</td><td>Fast first-letter search; lacks clear-filters control &amp; dept↔doctor cross-links.</td></tr>
+      <tr><td>8</td><td>Aesthetic &amp; Minimalist</td><td>3/4</td><td>Strong EN/AR RTL hero; Astryx button/badge styling &amp; bio noise hurt inner pages.</td></tr>
+      <tr><td>9</td><td>Error Recovery</td><td>2/4</td><td><code>FAQ Two–Six</code> contain legacy Lorem Ipsum text.</td></tr>
+      <tr><td>10</td><td>Help &amp; Documentation</td><td>1/4</td><td>Placeholder Lorem Ipsum FAQs undermine clinical trust.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Priority Issues</h2>
+  <div class="card" style="padding:14px 18px;"><ol>
+    <li><span class="p0">[P0]</span> <strong>Internal/hosting copy leaked on client pages:</strong> Strip all mentions of Cloudflare Pages, Phase 1/2, replica, preview, founder input, extraction, <code>Doc_Cd</code>, <code>Dep_Cd</code>.</li>
+    <li><span class="p0">[P0]</span> <strong>Lorem Ipsum FAQs:</strong> Replace with verified EN/AR/FR hospital FAQs (15745 emergency, 24/7 hours, Mohandessin address, insurance, booking, labs/radiology).</li>
+    <li><span class="p0">[P0]</span> <strong>Missing French (FR) data translations:</strong> Translate all 51 departments, 200 doctor titles/specialties, org roles, FAQs, and history timeline into French.</li>
+    <li><span class="p1">[P1]</span> <strong>Dead-end cards + missing Contact Form + History Timeline:</strong> Scrape all 51 <code>Depart_One</code> pages (descriptions + linked doctors!), build <code>/[locale]/departments/[depCd]</code>, clickable Insurance drawer, real Contact Us form, and 1982–2026 Hospital History section (Dr. Fathi Iskander).</li>
+    <li><span class="p1">[P1]</span> <strong>Astryx Button/Badge collision &amp; pill clipping:</strong> Fix CSS <code>@layer</code> order, unify accent to deep teal, convert rounded pills to crisp slightly-rounded rectangles (<code>rounded-md px-2.5 py-1</code>).</li>
+    <li><span class="p2">[P2]</span> <strong>Favicon/logo, 404 console error, bio noise, <code>.wrangler/</code>:</strong> Bundle official hospital favicon + logo locally; strip <code>DOCTOR APPOINTMENTS</code> / <code>Book An Appointment</code> from <code>bioLines</code>; untrack <code>.wrangler/</code>.</li>
+    <li><span class="p2">[P2]</span> <strong>Medical degree &amp; rank schema + repeatable 6-part bio recipe:</strong> Track <code>academicDegree</code>, <code>academicRank</code>, <code>university</code>, <code>displayPrefix</code>, and standardized compact bios across all physicians.</li>
+    <li><span class="p3">[P3]</span> <strong>Detector contrast warning:</strong> <code>HospitalPortal.tsx:270</code> — replace <code>text-slate-950</code> on <code>bg-teal-500</code> with <code>text-teal-950</code> or white on darker teal.</li>
+  </ol></div>
+
+  <h2>Recommended Next Pass (On Approval)</h2>
+  <div class="card" style="padding:14px 18px;"><ol>
+    <li>Zero-leak copy scrub + real EN/AR/FR FAQs + official favicon/logo + CSS <code>@layer</code> &amp; rectangular badge fix + untrack <code>.wrangler/</code>.</li>
+    <li>Scrape all 51 <code>Depart_One</code> pages + build clickable department pages, Insurance drawer, Contact form, and 1982–2026 History timeline.</li>
+    <li>Full FR translation pass for all 51 departments &amp; 200 doctor specialties/titles.</li>
+    <li>Structured degree/rank schema + standardized 6-part physician bio recipe (starting with Dr. Sherif Sobhy Fam <code>233</code> &amp; leadership).</li>
+    <li>Re-run <code>detect.mjs</code> + Playwright EN/AR/FR mobile/desktop + redeploy to <code>alsalam.getvintel.com</code>.</li>
+  </ol></div>
+</div></body>
+</html>

@@ -1,0 +1,2323 @@
+[
+  {
+    "docCd": 46,
+    "depCd": 1,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 66,
+    "depCd": 1,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 247,
+    "depCd": 1,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 279,
+    "depCd": 1,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 383,
+    "depCd": 1,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 549,
+    "depCd": 1,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 586,
+    "depCd": 1,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 744,
+    "depCd": 1,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 775,
+    "depCd": 1,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 155,
+    "depCd": 2,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 264,
+    "depCd": 2,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 417,
+    "depCd": 2,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 659,
+    "depCd": 2,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 693,
+    "depCd": 2,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 786,
+    "depCd": 2,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 169,
+    "depCd": 3,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 177,
+    "depCd": 3,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 322,
+    "depCd": 3,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 80,
+    "depCd": 5,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 200,
+    "depCd": 5,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 201,
+    "depCd": 5,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 210,
+    "depCd": 5,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 302,
+    "depCd": 5,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 407,
+    "depCd": 5,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 451,
+    "depCd": 5,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 456,
+    "depCd": 5,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 558,
+    "depCd": 5,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 664,
+    "depCd": 5,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 666,
+    "depCd": 5,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 685,
+    "depCd": 5,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 797,
+    "depCd": 5,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 160,
+    "depCd": 6,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 161,
+    "depCd": 6,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 215,
+    "depCd": 6,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 319,
+    "depCd": 6,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 328,
+    "depCd": 6,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 398,
+    "depCd": 6,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 505,
+    "depCd": 6,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 512,
+    "depCd": 6,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 513,
+    "depCd": 6,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 546,
+    "depCd": 6,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 522,
+    "depCd": 7,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 790,
+    "depCd": 7,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 318,
+    "depCd": 8,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 406,
+    "depCd": 8,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 553,
+    "depCd": 8,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 565,
+    "depCd": 8,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 734,
+    "depCd": 8,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 27,
+    "depCd": 9,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 323,
+    "depCd": 9,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 526,
+    "depCd": 9,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 577,
+    "depCd": 9,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 63,
+    "depCd": 10,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 64,
+    "depCd": 10,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 359,
+    "depCd": 10,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 683,
+    "depCd": 10,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 233,
+    "depCd": 11,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 234,
+    "depCd": 11,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 275,
+    "depCd": 11,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 289,
+    "depCd": 11,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 363,
+    "depCd": 11,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 511,
+    "depCd": 11,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 514,
+    "depCd": 11,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 529,
+    "depCd": 11,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 710,
+    "depCd": 11,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 714,
+    "depCd": 11,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 85,
+    "depCd": 12,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 316,
+    "depCd": 12,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 688,
+    "depCd": 12,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 690,
+    "depCd": 12,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 701,
+    "depCd": 12,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 109,
+    "depCd": 14,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 358,
+    "depCd": 14,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 384,
+    "depCd": 14,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 437,
+    "depCd": 14,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 530,
+    "depCd": 14,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 576,
+    "depCd": 14,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 663,
+    "depCd": 14,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 674,
+    "depCd": 14,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 676,
+    "depCd": 14,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 680,
+    "depCd": 14,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 205,
+    "depCd": 15,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 284,
+    "depCd": 15,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 300,
+    "depCd": 15,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 585,
+    "depCd": 15,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 712,
+    "depCd": 15,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 150,
+    "depCd": 16,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 182,
+    "depCd": 16,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 226,
+    "depCd": 16,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 251,
+    "depCd": 16,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 272,
+    "depCd": 16,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 274,
+    "depCd": 16,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 400,
+    "depCd": 16,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 434,
+    "depCd": 16,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 509,
+    "depCd": 16,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 527,
+    "depCd": 16,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 547,
+    "depCd": 16,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 777,
+    "depCd": 16,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 508,
+    "depCd": 18,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 579,
+    "depCd": 18,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 213,
+    "depCd": 19,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 795,
+    "depCd": 19,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 197,
+    "depCd": 21,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 326,
+    "depCd": 21,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 364,
+    "depCd": 21,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 430,
+    "depCd": 21,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 583,
+    "depCd": 21,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 655,
+    "depCd": 21,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 670,
+    "depCd": 21,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 687,
+    "depCd": 21,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 694,
+    "depCd": 21,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 722,
+    "depCd": 21,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 727,
+    "depCd": 21,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 728,
+    "depCd": 21,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 760,
+    "depCd": 21,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 798,
+    "depCd": 21,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 152,
+    "depCd": 23,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 203,
+    "depCd": 23,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 196,
+    "depCd": 24,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 555,
+    "depCd": 24,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 780,
+    "depCd": 24,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 367,
+    "depCd": 25,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 730,
+    "depCd": 25,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 765,
+    "depCd": 25,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 28,
+    "depCd": 36,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 295,
+    "depCd": 36,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 296,
+    "depCd": 36,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 439,
+    "depCd": 36,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 587,
+    "depCd": 36,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 691,
+    "depCd": 36,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 788,
+    "depCd": 36,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 794,
+    "depCd": 36,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 178,
+    "depCd": 38,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 179,
+    "depCd": 38,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 506,
+    "depCd": 38,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 557,
+    "depCd": 38,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 705,
+    "depCd": 38,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 736,
+    "depCd": 38,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 737,
+    "depCd": 38,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 738,
+    "depCd": 38,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 739,
+    "depCd": 38,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 740,
+    "depCd": 38,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 741,
+    "depCd": 38,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 742,
+    "depCd": 38,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 743,
+    "depCd": 38,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 757,
+    "depCd": 38,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 778,
+    "depCd": 38,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 304,
+    "depCd": 49,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 224,
+    "depCd": 56,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 510,
+    "depCd": 56,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 519,
+    "depCd": 56,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 656,
+    "depCd": 56,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 658,
+    "depCd": 56,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 700,
+    "depCd": 63,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 503,
+    "depCd": 76,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 575,
+    "depCd": 76,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 776,
+    "depCd": 76,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 785,
+    "depCd": 76,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 709,
+    "depCd": 84,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 124,
+    "depCd": 92,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 353,
+    "depCd": 92,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 504,
+    "depCd": 92,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 539,
+    "depCd": 92,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 540,
+    "depCd": 92,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 667,
+    "depCd": 92,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 697,
+    "depCd": 100,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 696,
+    "depCd": 101,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 695,
+    "depCd": 102,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 708,
+    "depCd": 106,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 702,
+    "depCd": 108,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 341,
+    "depCd": 109,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 716,
+    "depCd": 109,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 723,
+    "depCd": 110,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 717,
+    "depCd": 111,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 774,
+    "depCd": 111,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 720,
+    "depCd": 112,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 264,
+    "depCd": 118,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 458,
+    "depCd": 119,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 573,
+    "depCd": 119,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 284,
+    "depCd": 121,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 0,
+    "depCd": 20,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 70,
+    "depCd": 20,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 143,
+    "depCd": 20,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 235,
+    "depCd": 20,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 689,
+    "depCd": 20,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 731,
+    "depCd": 20,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 745,
+    "depCd": 20,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 148,
+    "depCd": 28,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 746,
+    "depCd": 29,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 747,
+    "depCd": 29,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 748,
+    "depCd": 29,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 749,
+    "depCd": 29,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 750,
+    "depCd": 29,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 751,
+    "depCd": 29,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 752,
+    "depCd": 29,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 753,
+    "depCd": 29,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 754,
+    "depCd": 29,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 755,
+    "depCd": 34,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 756,
+    "depCd": 34,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 147,
+    "depCd": 41,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 272,
+    "depCd": 41,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 400,
+    "depCd": 41,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 434,
+    "depCd": 41,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 527,
+    "depCd": 41,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 572,
+    "depCd": 41,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 717,
+    "depCd": 41,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 774,
+    "depCd": 41,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 235,
+    "depCd": 68,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 654,
+    "depCd": 68,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 731,
+    "depCd": 68,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  },
+  {
+    "docCd": 745,
+    "depCd": 68,
+    "roleInDepartment": {
+      "en": "Attending Physician",
+      "ar": "طبيب بالقسم",
+      "fr": "Médecin du service"
+    },
+    "isPrimary": false,
+    "provenance": "live_site_extracted"
+  }
+]

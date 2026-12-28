@@ -16,7 +16,6 @@ from __future__ import annotations
 import datetime as dt
 import html as html_lib
 import json
-import math
 import pathlib
 import posixpath
 import re

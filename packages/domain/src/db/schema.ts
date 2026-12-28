@@ -12,11 +12,10 @@ import {
 
 /**
  * Neon Postgres + Drizzle schema (Phase 2 persistence target).
- * Designed upfront to guarantee twofold doctor placement:
+ * Guarantees twofold doctor placement + academic degree/rank tracking:
  *   1. Many-to-many Departments/Clinics/Services (doctor_departments)
  *   2. Self-referencing Org Structure tree (org_positions.parent_position_id)
- *
- * JSON files in src/infrastructure/data/ mirror this exact model during Phase 1.
+ *   3. Structured academicRank, academicDegree, university, displayPrefix
  */
 
 export const departmentTypeEnum = pgEnum("department_type", ["clinic", "service"]);
@@ -25,6 +24,25 @@ export const provenanceEnum = pgEnum("data_provenance", [
   "live_site_extracted",
   "founder_provided",
   "inferred_pending_confirmation",
+]);
+
+export const academicRankEnum = pgEnum("academic_rank", [
+  "professor_emeritus",
+  "professor",
+  "assistant_professor",
+  "lecturer",
+  "consultant",
+  "specialist",
+  "therapist",
+  "physician",
+]);
+
+export const academicDegreeEnum = pgEnum("academic_degree", [
+  "MD_PhD",
+  "Fellowship",
+  "Board",
+  "MSc",
+  "Unspecified",
 ]);
 
 export const departments = pgTable("departments", {
@@ -36,6 +54,9 @@ export const departments = pgTable("departments", {
   summaryEn: text("summary_en").notNull().default(""),
   summaryAr: text("summary_ar").notNull().default(""),
   summaryFr: text("summary_fr"),
+  descriptionEn: jsonb("description_en").$type<string[]>().notNull().default([]),
+  descriptionAr: jsonb("description_ar").$type<string[]>().notNull().default([]),
+  descriptionFr: jsonb("description_fr").$type<string[]>(),
   imageUrl: text("image_url").notNull().default(""),
   sourceUrlEn: text("source_url_en").notNull(),
   sourceUrlAr: text("source_url_ar").notNull().default(""),
@@ -50,6 +71,9 @@ export const doctors = pgTable("doctors", {
   titleEn: text("title_en").notNull().default(""),
   titleAr: text("title_ar").notNull().default(""),
   titleFr: text("title_fr"),
+  academicRank: academicRankEnum("academic_rank").notNull().default("physician"),
+  academicDegree: academicDegreeEnum("academic_degree").notNull().default("Unspecified"),
+  university: text("university").notNull().default(""),
   imageUrl: text("image_url").notNull().default(""),
   hasRealPhoto: boolean("has_real_photo").notNull().default(false),
   depGrp: jsonb("dep_grp").$type<number[]>().notNull().default([]),
@@ -58,6 +82,7 @@ export const doctors = pgTable("doctors", {
   bioLinesFr: jsonb("bio_lines_fr").$type<string[]>(),
   scheduleRowsEn: jsonb("schedule_rows_en").$type<string[][]>().notNull().default([]),
   scheduleRowsAr: jsonb("schedule_rows_ar").$type<string[][]>().notNull().default([]),
+  scheduleRowsFr: jsonb("schedule_rows_fr").$type<string[][]>(),
   isDeepScraped: boolean("is_deep_scraped").notNull().default(false),
   sourceUrlEn: text("source_url_en").notNull(),
   sourceUrlAr: text("source_url_ar").notNull().default(""),
@@ -74,8 +99,8 @@ export const doctorDepartments = pgTable(
     depCd: integer("dep_cd")
       .notNull()
       .references(() => departments.depCd, { onDelete: "cascade" }),
-    roleEn: text("role_en").notNull().default("Consultant"),
-    roleAr: text("role_ar").notNull().default("استشاري"),
+    roleEn: text("role_en").notNull().default("Attending Physician"),
+    roleAr: text("role_ar").notNull().default("طبيب بالقسم"),
     roleFr: text("role_fr"),
     isPrimary: boolean("is_primary").notNull().default(false),
     provenance: provenanceEnum("provenance").notNull().default("live_site_extracted"),
@@ -83,10 +108,7 @@ export const doctorDepartments = pgTable(
   (t) => [primaryKey({ columns: [t.docCd, t.depCd] })]
 );
 
-/**
- * Placement 2: Hospital Org Structure tree (supports recursive CTE queries via parent_position_id).
- * Example: Dr. Sherif Fam (doc_cd = 233) -> Medical Director (provenance = 'founder_provided').
- */
+/** Placement 2: Hospital Org Structure tree (supports recursive CTE queries). */
 export const orgPositions = pgTable(
   "org_positions",
   {

@@ -19,12 +19,52 @@ export type DataProvenance =
 
 export type DepartmentType = "clinic" | "service";
 
+export type AcademicRank =
+  | "professor_emeritus"
+  | "professor"
+  | "assistant_professor"
+  | "lecturer"
+  | "consultant"
+  | "specialist"
+  | "therapist"
+  | "physician";
+
+export type AcademicDegree =
+  | "MD_PhD"
+  | "Fellowship"
+  | "Board"
+  | "MSc"
+  | "Unspecified";
+
+export interface DoctorCredentials {
+  academicRank: AcademicRank;
+  academicDegree: AcademicDegree;
+  rankLabel: LocalizedText;
+  degreeLabel: LocalizedText;
+  displayPrefix: LocalizedText;
+  university: string;
+}
+
+export interface ExternalClinicLocation {
+  label: LocalizedText;
+  address: LocalizedText;
+  phone: string;
+}
+
+export interface StructuredBio {
+  summary: LocalizedText;
+  externalClinics: ExternalClinicLocation[];
+  languages: string[];
+}
+
 export interface Department {
   depCd: number;
   type: DepartmentType;
   imageUrl: string;
   title: LocalizedText;
   summary: LocalizedText;
+  description?: LocalizedList;
+  linkedDocCds?: number[];
   sourceUrl: { en: string; ar: string };
 }
 
@@ -35,6 +75,7 @@ export interface DoctorIndexEntry {
   imageUrl: string;
   hasRealPhoto: boolean;
   depGrp: number[];
+  credentials?: DoctorCredentials;
   sourceUrl: { en: string; ar: string };
 }
 
@@ -44,8 +85,10 @@ export interface DoctorDeepProfile {
   hasRealPhoto: boolean;
   imageUrl: string;
   heading: LocalizedText;
+  credentials?: DoctorCredentials;
   bioLines: LocalizedList;
-  scheduleRows: { en: string[][]; ar: string[][] };
+  structuredBio?: StructuredBio;
+  scheduleRows: { en: string[][]; ar: string[][]; fr?: string[][] };
   sourceUrl: { en: string; ar: string };
 }
 
@@ -53,7 +96,8 @@ export interface Doctor extends DoctorIndexEntry {
   isDeepScraped: boolean;
   pinned: boolean;
   bioLines: LocalizedList;
-  scheduleRows: { en: string[][]; ar: string[][] };
+  structuredBio?: StructuredBio;
+  scheduleRows: { en: string[][]; ar: string[][]; fr?: string[][] };
 }
 
 export interface DoctorDepartmentMembership {
@@ -88,12 +132,34 @@ export interface Contractor {
   logoUrl: string;
 }
 
+export interface HistoryMilestone {
+  year: string;
+  title: LocalizedText;
+  detail: LocalizedText;
+}
+
+export interface LocalizedFaq {
+  q: LocalizedText;
+  a: LocalizedText;
+}
+
+export interface LabPrepGuide {
+  id: string;
+  category: LocalizedText;
+  title: LocalizedText;
+  duration: LocalizedText;
+  steps: LocalizedList;
+}
+
 export interface SiteStats {
   clinics: number;
   services: number;
   contractors: number;
   doctorsIndex: number;
   doctorsDeepSample: number;
+  departmentDoctorLinks?: number;
+  frDepartments?: number;
+  frDoctors?: number;
   sampleBinCounts: Record<string, number>;
   sampleRealPhotos: number;
   samplePinnedDocCds: number[];
@@ -107,6 +173,9 @@ export interface SiteContent {
   email: string;
   facebook: string;
   about: LocalizedList;
+  history?: HistoryMilestone[];
   faqs: Array<{ question: string; answer: string }>;
+  faqsLocalized?: LocalizedFaq[];
+  labPrepGuides?: LabPrepGuide[];
   stats: SiteStats;
 }

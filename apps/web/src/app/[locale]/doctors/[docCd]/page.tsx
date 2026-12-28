@@ -6,9 +6,9 @@ import { routing } from "@/i18n/routing";
 import { DoctorProfileView } from "@/components/DoctorProfileView";
 
 export function generateStaticParams() {
-  const deepDoctors = jsonHospitalRepository.listDoctors({ deepOnly: true });
+  const doctors = jsonHospitalRepository.listDoctors();
   return routing.locales.flatMap((locale) =>
-    deepDoctors.map((doc) => ({ locale, docCd: String(doc.docCd) }))
+    doctors.map((doc) => ({ locale, docCd: String(doc.docCd) }))
   );
 }
 
@@ -22,20 +22,25 @@ export default async function DoctorProfilePage({
   setRequestLocale(locale);
 
   const docCd = Number(rawDocCd);
-  const doctor = Number.isFinite(docCd) ? jsonHospitalRepository.getDoctor(docCd) : null;
+  const doctor = Number.isFinite(docCd)
+    ? jsonHospitalRepository.getDoctor(docCd)
+    : null;
   if (!doctor) {
     notFound();
   }
 
   const t = await getTranslations({ locale });
   const site = jsonHospitalRepository.getSiteContent();
+  const departments = jsonHospitalRepository.listDoctorDepartmentEntities(doctor.docCd);
   const orgPositions = jsonHospitalRepository.getDoctorOrgPositions(doctor.docCd);
 
   return (
     <DoctorProfileView
       doctor={doctor}
+      departments={departments}
       orgPositions={orgPositions}
       hotline={site.hotline}
+      brandName={t("brand.name")}
       locale={locale}
       labels={{
         backToDirectory: t("profile.backToDirectory"),
@@ -43,8 +48,15 @@ export default async function DoctorProfilePage({
         scheduleSubtitle: t("profile.scheduleSubtitle"),
         noSchedule: t("profile.noSchedule"),
         credentialsTitle: t("profile.credentialsTitle"),
+        summaryTitle: t("profile.summaryTitle"),
+        focusTitle: t("profile.focusTitle"),
+        affiliationsTitle: t("profile.affiliationsTitle"),
+        privateClinicsTitle: t("profile.privateClinicsTitle"),
         orgRoleTitle: t("profile.orgRoleTitle"),
-        sourceLabel: t("profile.sourceLabel"),
+        languagesLabel: t("profile.languagesLabel"),
+        degreeLabel: t("profile.degreeLabel"),
+        rankLabel: t("profile.rankLabel"),
+        universityLabel: t("profile.universityLabel"),
         bookingTitle: t("profile.bookingTitle"),
         selectedSlot: t("profile.selectedSlot"),
         patientName: t("profile.patientName"),
@@ -54,8 +66,6 @@ export default async function DoctorProfilePage({
         confirmTitle: t("profile.confirmTitle"),
         confirmBody: t("profile.confirmBody"),
         callNow: t("profile.callNow"),
-        badgeDeep: t("doctors.badgeDeep"),
-        badgeIndex: t("doctors.badgeIndex"),
         badgeMedicalDirector: t("doctors.badgeMedicalDirector"),
       }}
     />

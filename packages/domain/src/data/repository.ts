@@ -13,6 +13,7 @@ import type {
 } from "../types";
 import contractorsRaw from "./contractors.json";
 import departmentsRaw from "./departments.json";
+import doctorDeptsRaw from "./doctor-departments.json";
 import doctorsDeepRaw from "./doctors-deep.json";
 import doctorsIndexRaw from "./doctors-index.json";
 import orgSeedRaw from "./org-structure.seed.json";
@@ -23,6 +24,7 @@ const departments = departmentsRaw as Department[];
 const contractors = contractorsRaw as Contractor[];
 const doctorsIndex = doctorsIndexRaw as DoctorIndexEntry[];
 const doctorsDeep = doctorsDeepRaw as DoctorDeepProfile[];
+const doctorDeptEdges = doctorDeptsRaw as DoctorDepartmentMembership[];
 const orgPositions = orgSeedRaw as OrgPosition[];
 
 const deepById = new Map<number, DoctorDeepProfile>(
@@ -31,22 +33,23 @@ const deepById = new Map<number, DoctorDeepProfile>(
 const indexById = new Map<number, DoctorIndexEntry>(
   doctorsIndex.map((entry) => [entry.docCd, entry])
 );
+const deptById = new Map<number, Department>(
+  departments.map((entry) => [entry.depCd, entry])
+);
 
 function hydrateDoctor(entry: DoctorIndexEntry): Doctor {
   const deep = deepById.get(entry.docCd);
   return {
     ...entry,
+    credentials: deep?.credentials ?? entry.credentials,
     isDeepScraped: Boolean(deep),
     pinned: Boolean(deep?.pinned),
     bioLines: deep?.bioLines ?? { en: [], ar: [] },
+    structuredBio: deep?.structuredBio,
     scheduleRows: deep?.scheduleRows ?? { en: [], ar: [] },
   };
 }
 
-/**
- * Phase 1 JSON repository adapter implementing HospitalRepository.
- * Phase 2 replaces this with a Neon Postgres + Drizzle adapter with zero UI changes.
- */
 export const jsonHospitalRepository: HospitalRepository = {
   getSiteContent(): SiteContent {
     return site;
@@ -57,7 +60,16 @@ export const jsonHospitalRepository: HospitalRepository = {
   },
 
   getDepartment(depCd: number): Department | null {
-    return departments.find((d) => d.depCd === depCd) ?? null;
+    return deptById.get(depCd) ?? null;
+  },
+
+  listDepartmentDoctors(depCd: number): Doctor[] {
+    const ids = new Set(
+      doctorDeptEdges.filter((e) => e.depCd === depCd).map((e) => e.docCd)
+    );
+    return doctorsIndex
+      .filter((d) => ids.has(d.docCd))
+      .map(hydrateDoctor);
   },
 
   listDoctors(options): Doctor[] {
@@ -67,6 +79,9 @@ export const jsonHospitalRepository: HospitalRepository = {
         if (options?.depGrp !== undefined && !d.depGrp.includes(options.depGrp)) {
           return false;
         }
+        if (options?.rank && d.credentials?.academicRank !== options.rank) {
+          return false;
+        }
         if (options?.deepOnly && !deepById.has(d.docCd)) {
           return false;
         }
@@ -74,8 +89,11 @@ export const jsonHospitalRepository: HospitalRepository = {
         return (
           d.name.en.toLowerCase().includes(q) ||
           d.name.ar.toLowerCase().includes(q) ||
+          (d.name.fr?.toLowerCase().includes(q) ?? false) ||
           d.title.en.toLowerCase().includes(q) ||
-          d.title.ar.toLowerCase().includes(q)
+          d.title.ar.toLowerCase().includes(q) ||
+          (d.title.fr?.toLowerCase().includes(q) ?? false) ||
+          (d.credentials?.university.toLowerCase().includes(q) ?? false)
         );
       })
       .map(hydrateDoctor);
@@ -86,10 +104,23 @@ export const jsonHospitalRepository: HospitalRepository = {
     return entry ? hydrateDoctor(entry) : null;
   },
 
-  listDoctorDepartments(_docCd: number): DoctorDepartmentMembership[] {
-    // Live Doctor_One HTML does not carry Dep_Cd links; populated in Phase 2 / second scrape.
-    void _docCd;
-    return [];
+  listDoctorDepartments(docCd: number): DoctorDepartmentMembership[] {
+    return doctorDeptEdges.filter((e) => e.docCd === docCd);
+  },
+
+  listDoctorDepartmentEntities(docCd: number): Department[] {
+    const seen = new Set<number>();
+    const out: Department[] = [];
+    for (const e of doctorDeptEdges) {
+      if (e.docCd === docCd && !seen.has(e.depCd)) {
+        const dept = deptById.get(e.depCd);
+        if (dept) {
+          seen.add(e.depCd);
+          out.push(dept);
+        }
+      }
+    }
+    return out;
   },
 
   listOrgPositions(): OrgPosition[] {
@@ -124,7 +155,10 @@ export const jsonHospitalRepository: HospitalRepository = {
     const q = query?.trim().toLowerCase() ?? "";
     if (!q) return contractors;
     return contractors.filter(
-      (c) => c.name.en.toLowerCase().includes(q) || c.name.ar.toLowerCase().includes(q)
+      (c) =>
+        c.name.en.toLowerCase().includes(q) ||
+        c.name.ar.toLowerCase().includes(q) ||
+        (c.name.fr?.toLowerCase().includes(q) ?? false)
     );
   },
 };

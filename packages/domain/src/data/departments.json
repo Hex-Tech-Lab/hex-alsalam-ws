@@ -5,16 +5,46 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/1_1.webp",
     "title": {
       "en": "Dental Clinics",
-      "ar": "الأسنان"
+      "ar": "الأسنان",
+      "fr": "Cliniques dentaires"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Consultant of Oral Surgeon & Dental Implantologist Professor of Orthodonist - Faculty of Dentistry - Misr University for Science and Technology Assistant Professor of Endodontics - Faculty of Dentistry - Cairo University Oral & Dental Surgeon",
+      "ar": "أستاذ تقويم الأسنان - كليه طب الأسنان - جامعة مصر للعلوم والتكنولوجيا أخصائي جراحة الفم والأسنان أستاذ مساعد بقسم علاج الجذور - كليه طب الأسنان - جامعة القاهرة استشاري جراحة الفم وزراعة الأسنان",
+      "fr": "Cliniques dentaires"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=1",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=1"
-    }
+    },
+    "description": {
+      "en": [
+        "Consultant of Oral Surgeon & Dental Implantologist",
+        "Professor of Orthodonist - Faculty of Dentistry - Misr University for Science and Technology",
+        "Assistant Professor of Endodontics - Faculty of Dentistry - Cairo University",
+        "Oral & Dental Surgeon"
+      ],
+      "ar": [
+        "أستاذ تقويم الأسنان - كليه طب الأسنان - جامعة مصر للعلوم والتكنولوجيا",
+        "أخصائي جراحة الفم والأسنان",
+        "أستاذ مساعد بقسم علاج الجذور - كليه طب الأسنان - جامعة القاهرة",
+        "استشاري جراحة الفم وزراعة الأسنان"
+      ],
+      "fr": [
+        "Consultant en Chirurgien buccal et implantologue"
+      ]
+    },
+    "linkedDocCds": [
+      46,
+      66,
+      247,
+      279,
+      383,
+      549,
+      586,
+      744,
+      775
+    ]
   },
   {
     "depCd": 2,
@@ -22,16 +52,51 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/2_1.webp",
     "title": {
       "en": "ENT",
-      "ar": "الأنف والأذن والحنجرة"
+      "ar": "الأنف والأذن والحنجرة",
+      "fr": "ORL (Oto-rhino-laryngologie)"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "The ENT department in Alsalam Hospital provides the latest diagnostics and management of Ear, Nose and Throat diseases under the supervision of highly qualified University professors and senior Consultants. The ENT clinic provides the following services: In addition to our clinic",
+      "ar": "تقدم عيادة الأذن والأنف والحنجرة كافة الخدمات التالية: - كما يقوم فريق العمل بإجراء العمليات الجراحية التالية: مدرس جراحة الأنف والأذن والحنجرة - كليه الطب - جامعة القاهرة أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كليه الطب - جامعة القاهرة",
+      "fr": "ORL (Oto-rhino-laryngologie)"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=2",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=2"
-    }
+    },
+    "description": {
+      "en": [
+        "The ENT department in Alsalam Hospital provides the latest diagnostics and management of Ear, Nose and Throat diseases under the supervision of highly qualified University professors and senior Consultants.",
+        "The ENT clinic provides the following services:",
+        "In addition to our clinic services, our ENT team perform all the required surgeries for the management of the different Ear, nose and throat diseases as well as the related head & neck surgeries.",
+        "Our department works hand in hand with Phoniatric department to handle any speech or laryngeal medical problems.",
+        "All hearing examinations and ear drum disorders are done in the Audiology Clinic.",
+        "Assistant Professor of Otolaryngology - Faculty of Medicine - Cairo University",
+        "Consultant of Otolaryngology",
+        "Professor of Otolaryngology, Head & Neck Surgery - Faculty of Medicine - Cairo University",
+        "Lecturer of Otolaryngology - Faculty of Medicine - Cairo University"
+      ],
+      "ar": [
+        "تقدم عيادة الأذن والأنف والحنجرة كافة الخدمات التالية: -",
+        "كما يقوم فريق العمل بإجراء العمليات الجراحية التالية:",
+        "مدرس جراحة الأنف والأذن والحنجرة - كليه الطب - جامعة القاهرة",
+        "أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كليه الطب - جامعة القاهرة",
+        "استشاري جراحة الأنف والأذن والحنجرة",
+        "أستاذ مساعد جراحة الأنف والأذن والحنجرة - كليه الطب - جامعة القاهرة",
+        "أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كلية الطب - جامعة القاهرة"
+      ],
+      "fr": [
+        "The ORL (Oto-rhino-laryngologie) Service en Alsalam Hospital provides the latest Diagnostics et Prise en charge de ORL (Oreille, Nez et Gorge) Maladies under the supervision de highly qualified University professors et senior Consultants."
+      ]
+    },
+    "linkedDocCds": [
+      155,
+      264,
+      417,
+      659,
+      693,
+      786
+    ]
   },
   {
     "depCd": 3,
@@ -39,16 +104,38 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/3_1.webp",
     "title": {
       "en": "Ophthalmology",
-      "ar": "الرمد"
+      "ar": "الرمد",
+      "fr": "Ophtalmologie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "The Ophthalmology Department in Alsalam hospital is run under the supervision of University Professors and Ophthalmology consultants of the armed forces The Ophthalmology clinic provides the following services: Consultant of Ophthalmology Professor of Ophthalmology - Faculty of M",
+      "ar": "استشاري الرمد وجراحة العيون أستاذ الرمد وجراحة العيون - كليه الطب - جامعة القاهرة",
+      "fr": "Ophtalmologie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=3",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=3"
-    }
+    },
+    "description": {
+      "en": [
+        "The Ophthalmology Department in Alsalam hospital is run under the supervision of University Professors and Ophthalmology consultants of the armed forces",
+        "The Ophthalmology clinic provides the following services:",
+        "Consultant of Ophthalmology",
+        "Professor of Ophthalmology - Faculty of Medicine - Cairo university"
+      ],
+      "ar": [
+        "استشاري الرمد وجراحة العيون",
+        "أستاذ الرمد وجراحة العيون - كليه الطب - جامعة القاهرة"
+      ],
+      "fr": [
+        "The Ophtalmologie Service en Alsalam hospital is run under the supervision de University Professors et Ophtalmologie Consultants de the Forces armées"
+      ]
+    },
+    "linkedDocCds": [
+      169,
+      177,
+      322
+    ]
   },
   {
     "depCd": 5,
@@ -56,16 +143,62 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/5_1.webp",
     "title": {
       "en": "General Surgery & Oncosurgery",
-      "ar": "الجراحة العامة وجراحة الأورام"
+      "ar": "الجراحة العامة وجراحة الأورام",
+      "fr": "Chirurgie générale et Oncosurgery"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Alsalam hospital General Surgery & Oncosurgery Departments are dedicated to provide comprehensive and compassionate care to patients with a wide range of surgical needs. Our team of highly skilled surgeons is committed to delivering the highest quality of care to our patients in ",
+      "ar": "يقدم قسم الجراحة العامة مجموعة واسعة من الخدمات الجراحية، بما في ذلك العمليات الجراحية المفتوحة والعمليات الجراحية بالمنظار لحالات مثل الفتق وأمراض المرارة والتهاب الزائدة الدودية وانسداد الأمعاء. كما نقدم أيضًا العلاج الجراحي لسرطان الثدي وسرطان الغدة الدرقية والأورام الخبيثة ال",
+      "fr": "Chirurgie générale et Oncosurgery"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=5",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=5"
-    }
+    },
+    "description": {
+      "en": [
+        "Alsalam hospital General Surgery & Oncosurgery Departments are dedicated to provide comprehensive and compassionate care to patients with a wide range of surgical needs. Our team of highly skilled surgeons is committed to delivering the highest quality of care to our patients in a safe and comfortable environment.",
+        "The general Surgery department offers a wide range of surgical services, including open and laparoscopic surgeries for conditions such as hernias, gallbladder disease, appendicitis, and bowel obstructions. We also provide surgical treatment for all kinds of malignancies",
+        "Our surgical department offers successful Bariatric surgery as sleeve gastrectomy, gastric by-pass as well as revisional bariatric surgery.",
+        "Our Oncosurgery department specializes in the surgical management of cancer and works closely with medical and radiation oncologists to provide comprehensive cancer care, from diagnosis to treatment and follow-up care.",
+        "Our team is dedicated to ensuring that our patients feel informed, comfortable, and confident throughout their surgical journey.",
+        "Lecturer of general surgery - Faculty of Medicine - New Giza University",
+        "Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University",
+        "General, Laparoscopic & Oncosurgeon",
+        "Consultant of General, Laparoscopic & Oncosurgery",
+        "Lecturer of general surgery - Faculty of Medicine - Cairo University"
+      ],
+      "ar": [
+        "يقدم قسم الجراحة العامة مجموعة واسعة من الخدمات الجراحية، بما في ذلك العمليات الجراحية المفتوحة والعمليات الجراحية بالمنظار لحالات مثل الفتق وأمراض المرارة والتهاب الزائدة الدودية وانسداد الأمعاء. كما نقدم أيضًا العلاج الجراحي لسرطان الثدي وسرطان الغدة الدرقية والأورام الخبيثة الأخرى.",
+        "كما يتميز قسم الجراحة العامة بالنتائج الناجح لجراحات السمنة المفرطة مثل جراحات تكميم المعدة وتحويل المسار بأنواعها ومراجعه عمليات جراحه السمنة الغير ناجحة.",
+        "في أقسام الجراحة العامة وجراحة الأورام بمستشفى السلام، نحن ملتزمون بتوفير رعاية جراحية استثنائية وتحسين نوعية الحياة لمرضانا.",
+        "جراح عام وجراح المناظير والأورام",
+        "مدرس جراحة عامة - كلية الطب - جامعة الجيزة الجديدة",
+        "أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة",
+        "أستاذ جراحة الأورام - المعهد القومي للاورام - جامعة القاهرة",
+        "استشاري الجراحة العامة، جراحة المناظير والأورام",
+        "مدرس جراحة عامة - كلية الطب - جامعة القاهرة",
+        "استشاري الجراحة العامة و جراحة الأورام"
+      ],
+      "fr": [
+        "Alsalam hospital Chirurgie générale et Oncosurgery Departments are dedicated to provide comprehensive et compassionate Soins to patients avec a wide range de Chirurgical needs. Our team de highly skilled Chirurgiens is committed to delivering the highest quality de Soins to our patients en a safe et comfortable environment."
+      ]
+    },
+    "linkedDocCds": [
+      80,
+      200,
+      201,
+      210,
+      302,
+      407,
+      451,
+      456,
+      558,
+      664,
+      666,
+      685,
+      797
+    ]
   },
   {
     "depCd": 6,
@@ -73,16 +206,57 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/6_1.webp",
     "title": {
       "en": "Orthopaedic Surgery",
-      "ar": "جراحة العظام"
+      "ar": "جراحة العظام",
+      "fr": "Orthopaedic Chirurgie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "The Orthopedic department in Alsalam hospital provides an excellent service in diagnosis and management of Orthopedic problems under the guidance of highly qualified University Professors and Consultants equipped with vast experience in the domain of the locomotor system multidis",
+      "ar": "يوفر قسم العظام بمستشفى السلام أحدث الاساليب في تشخيص وعلاج امراض واصابات العظام المختلفة تحت اشراف فريق مؤهل مكون من أساتذة جامعيين وكبار الاستشاريين ذوي الخبرات يمكنهم تحديد أفضل إجراء لتوفير رعاية متكاملة لأمراض واصابات الجهاز الحركي. الخدمات العلاجية والجراحية المقدمة من خلال",
+      "fr": "Orthopaedic Chirurgie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=6",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=6"
-    }
+    },
+    "description": {
+      "en": [
+        "The Orthopedic department in Alsalam hospital provides an excellent service in diagnosis and management of Orthopedic problems under the guidance of highly qualified University Professors and Consultants equipped with vast experience in the domain of the locomotor system multidisciplinary approach.",
+        "The specialized and subspecialized clinics include:",
+        "Through the emergency department of Alsalam hospital (24hrs/day) the orthopedic department deals with all types of fractures",
+        "Also, management of orthopedic problems are dealt with through a multidisciplinary team in the inpatient and outpatient facilities backed by the presence a physiotherapy department in order to ensure comprehensive updated treatment",
+        "Professor of Orthopedic, Trauma & Consultant of Pediatric Orthopedic surgery - Faculty of Medicine - Cairo university",
+        "Consultant of Orthopedic & Trauma Surgery",
+        "Consultant of Orthopedic & Trauma Surgery and chairman of the Orthopaedic Advisiory Committee - Teaching Hospitals and Instituttes",
+        "Orthopedic & Trauma Surgeon",
+        "Consultant of Orthopedic, Trauma & Sport injury"
+      ],
+      "ar": [
+        "يوفر قسم العظام بمستشفى السلام أحدث الاساليب في تشخيص وعلاج امراض واصابات العظام المختلفة تحت اشراف فريق مؤهل مكون من أساتذة جامعيين وكبار الاستشاريين ذوي الخبرات يمكنهم تحديد أفضل إجراء لتوفير رعاية متكاملة لأمراض واصابات الجهاز الحركي.",
+        "الخدمات العلاجية والجراحية المقدمة من خلال عيادات العظام تشمل التخصصات الفرعية الآتية:",
+        "يتعامل قسم العظام في مستشفى السلام من خلال قسم الطواري بالمستشفى طوال ال 24 ساعة مع جميع أنواع الكسور.",
+        "كما يقدم القسم العلاج المنهجي المتكامل مع قسم الأشعة وقسم العلاج الطبيعي من اجل ضمان أحدث طرق العلاج لمرضي الجهاز الحركي.",
+        "استشاري جراحة العظام والكسور",
+        "جراح العظام والكسور",
+        "استشاري جراحة العظام والكسور واصابات الملاعب",
+        "أستاذ جراحة العظام والكسور - استشاري جراحة عظام الأطفال - كليه الطب - جامعة القاهرة",
+        "استشاري جراحة العظام والمفاصل ورئيس اللجنة الاستشارية لجراحة العظام - المستشفيات والمعاهد التعليمية"
+      ],
+      "fr": [
+        "The Orthopedic Service en Alsalam hospital provides an excellent service en diagnosis et Prise en charge de Orthopedic problems under the guidance de highly qualified University Professors et Consultants equipped avec vast experience en the domain de the locomotor Système multidisciplinary approach."
+      ]
+    },
+    "linkedDocCds": [
+      160,
+      161,
+      215,
+      319,
+      328,
+      398,
+      505,
+      512,
+      513,
+      546
+    ]
   },
   {
     "depCd": 7,
@@ -90,16 +264,38 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/7_1.webp",
     "title": {
       "en": "Endocrinology",
-      "ar": "طب الغدد الصماء"
+      "ar": "طب الغدد الصماء",
+      "fr": "Endocrinologie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Alsalam Hospital Endocrinology Department consists of a specialized team dedicated to provide comprehensive and compassionate care for patients with endocrinal disorders. Our team of endocrinologists are highly trained and experienced in diagnosing and treating a wide range of ho",
+      "ar": "يقدم قسم الغدد الصماء مجموعة من الخدمات، بما في ذلك تشخيص وعلاج مرض السكري، واضطرابات الغدة الدرقية، واضطرابات الغدة الكظرية، واضطرابات الغدة النخامية، واضطرابات الهرمونات التناسلية فريقنا ملتزم باطلاع على أحدث التطورات في مجال الغدد الصماء لتوفير الرعاية القائمة على الأدلة، ودمج",
+      "fr": "Endocrinologie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=7",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=7"
-    }
+    },
+    "description": {
+      "en": [
+        "Alsalam Hospital Endocrinology Department consists of a specialized team dedicated to provide comprehensive and compassionate care for patients with endocrinal disorders.",
+        "Our team of endocrinologists are highly trained and experienced in diagnosing and treating a wide range of hormonal disorder conditions including diabetes, thyroid disorders, adrenal disorders, pituitary disorders, and reproductive hormonal disorders. We utilize state-of-the-art diagnostic tools and technologies to accurately assess hormone levels and identify the underlying causes of endocrinal disorders.",
+        "Our team continuously strives to implement evidence-based medicine, incorporating the most effective treatment options and therapies into our practice. We also work closely with other specialists, such as nutritionists and psychologists in order to provide comprehensive care that addresses all aspects of our patients' well-being.",
+        "Professor of Diabetology & Endocrinology - Faculty of Medicine - Cairo University"
+      ],
+      "ar": [
+        "يقدم قسم الغدد الصماء مجموعة من الخدمات، بما في ذلك تشخيص وعلاج مرض السكري، واضطرابات الغدة الدرقية، واضطرابات الغدة الكظرية، واضطرابات الغدة النخامية، واضطرابات الهرمونات التناسلية",
+        "فريقنا ملتزم باطلاع على أحدث التطورات في مجال الغدد الصماء لتوفير الرعاية القائمة على الأدلة، ودمج خيارات العلاج الأكثر فعالية في ممارستنا. كما نعمل أيضًا بشكل وثيق مع متخصصين آخرين، مثل أخصائيين التغذية وعلماء النفس، لتوفير رعاية شاملة تتناول جميع جوانب صحة مرضانا..",
+        "أستاذ أمراض السكر والغدد الصماء - كليه الطب - جامعة القاهرة"
+      ],
+      "fr": [
+        "Alsalam Hospital Endocrinologie Service consists de a specialized team dedicated to provide comprehensive et compassionate Soins pour patients avec endocrinal disorders."
+      ]
+    },
+    "linkedDocCds": [
+      522,
+      790
+    ]
   },
   {
     "depCd": 8,
@@ -107,16 +303,48 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/8_1.webp",
     "title": {
       "en": "Neurology",
-      "ar": "المخ والأعصاب"
+      "ar": "المخ والأعصاب",
+      "fr": "Neurologie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Alsalam hospital Neurology Department is under the supervision of specialized team of Professors and Consultants dedicated to provide comprehensive and compassionate care for patients with neurological disorders. At Alsalam hospital we are backed by the latest diagnostic tools an",
+      "ar": "نحن نستخدم أحدث الادوات والتقنيات التشخيصية لتقييم الوظيفة العصبية بدقة وتحديد الاسباب الكامنة وراء الحالات العصبية مثل الاشعة المقطعية وفحص تخطيط ورسم للأعصاب والعضلات الكهربائي. كما يتوافر لدينا فريق متخصص في الاشعة التداخلية يستخدم القسطرة الشريانية لتشخيص وعلاج حالات امراض ال",
+      "fr": "Neurologie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=8",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=8"
-    }
+    },
+    "description": {
+      "en": [
+        "Alsalam hospital Neurology Department is under the supervision of specialized team of Professors and Consultants dedicated to provide comprehensive and compassionate care for patients with neurological disorders.",
+        "At Alsalam hospital we are backed by the latest diagnostic tools and technologies in order to reach the correct diagnosis. We also provide electrophysiological studies including electromyography and nerve conduction velocity",
+        "Our department also has a specialized Interventional Radiology team that masters the management of acute cerebral vascular stokes through thrombolectomy (clot removal), vascular dilation and stent insertion",
+        "If there is any suspicion of a cerebral stroke; please move to the hospital as soon as possible. The emergency room is available 24 hours a day, 7 days a week.",
+        "Consultant of Neurology",
+        "Lecturer of Neurology - Faculty of Medicine - Cairo University",
+        "Lecturer of Neurology - Faculty of Medicine - Ain Shams University"
+      ],
+      "ar": [
+        "نحن نستخدم أحدث الادوات والتقنيات التشخيصية لتقييم الوظيفة العصبية بدقة وتحديد الاسباب الكامنة وراء الحالات العصبية مثل الاشعة المقطعية وفحص تخطيط ورسم للأعصاب والعضلات الكهربائي.",
+        "كما يتوافر لدينا فريق متخصص في الاشعة التداخلية يستخدم القسطرة الشريانية لتشخيص وعلاج حالات امراض الشرايين الدماغية الحادة والمزمنة عن طريق ازاله الجلطات وتوسيع الشرايين وتثبيت الدعامات وكذلك علاج حالات تمدد الشرايين الدماغية (الانيوريزم ).",
+        "في حالة وجود أي اشتباه في سكتة دماغية؛ ننصح بسرعة التوجه لقسم الطوارئ بالمستشفى في أسرع وقت حيث تتوافر الرعاية لمدة 24 ساعة طوال أيام الأسبوع.",
+        "مدرس أمراض المخ والأعصاب - كليه الطب – جامعة عين شمس",
+        "أخصائي أمراض المخ والأعصاب",
+        "مدرس أمراض المخ والأعصاب - كليه الطب - جامعة القاهرة",
+        "استشاري أمراض المخ والأعصاب"
+      ],
+      "fr": [
+        "Alsalam hospital Neurologie Service is under the supervision de specialized team de Professors et Consultants dedicated to provide comprehensive et compassionate Soins pour patients avec neurological disorders."
+      ]
+    },
+    "linkedDocCds": [
+      318,
+      406,
+      553,
+      565,
+      734
+    ]
   },
   {
     "depCd": 9,
@@ -124,16 +352,44 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/9_1.webp",
     "title": {
       "en": "Oncology",
-      "ar": "علاج الأورام"
+      "ar": "علاج الأورام",
+      "fr": "Oncologie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Alsalam hospital Oncology Department is dedicated to provide comprehensive and compassionate care for cancer patients. Our team of consultant oncologists are highly trained and experienced in diagnosing and treating a wide range of cancer types. We utilize state-of-the-art diagno",
+      "ar": "يقدم قسم الأورام خدمات طبيه متنوعة، بما في ذلك التشخيص المبكر باستخدام أحدث الأدوات والتقنيات التشخيصية، لتقييم المرض وتصميم خطط العلاج بما يتناسب مع الاحتياجات الخاصة لكل مريض. نحن نقدم مجموعة شاملة من خيارات العلاج، بما في ذلك الجراحة والعلاج الكيميائي والعلاج المناعي والعلاج ا",
+      "fr": "Oncologie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=9",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=9"
-    }
+    },
+    "description": {
+      "en": [
+        "Alsalam hospital Oncology Department is dedicated to provide comprehensive and compassionate care for cancer patients. Our team of consultant oncologists are highly trained and experienced in diagnosing and treating a wide range of cancer types.",
+        "We utilize state-of-the-art diagnostic tools and technologies to accurately assess cancer and tailor treatment plans to each patient's specific needs.",
+        "We offer a comprehensive range of treatment options, including surgery, chemotherapy, immunotherapy, targeted therapy, and hormonal therapy. Our multidisciplinary team including nutritionists, rehabilitation specialists, psychiatrists and pain management consultants, collaborates to ensure that our patients receive the most effective and appropriate treatments, while considering their overall well-being and quality of life.",
+        "Professor of Oncology & Radiotherapy - National Cancer Institute - Cairo University",
+        "Consultant of Oncology",
+        "Professor of Oncology & Radiatherapy - National Canser Institute - Cairo University"
+      ],
+      "ar": [
+        "يقدم قسم الأورام خدمات طبيه متنوعة، بما في ذلك التشخيص المبكر باستخدام أحدث الأدوات والتقنيات التشخيصية، لتقييم المرض وتصميم خطط العلاج بما يتناسب مع الاحتياجات الخاصة لكل مريض.",
+        "نحن نقدم مجموعة شاملة من خيارات العلاج، بما في ذلك الجراحة والعلاج الكيميائي والعلاج المناعي والعلاج الموجه والعلاج الهرموني. يتعاون فريقنا مع التخصصات الأخرى من استشاري الامراض النفسية وعلاج الالام المزمنة والعلاج الطبيعي واخصائي التغذية وذلك لضمان حصول مرضانا على العلاجات الأكثر فعالية والملاءمة لظروفهم الحياتية.",
+        "أستاذ الأورام والأشعة العلاجية - المعهد القومي للأورام - جامعة القاهرة",
+        "استشاري علاج الأورام",
+        "أستاذ علاج الآورام والأشعة العلاجية - المعهد القومي للأورام - جامعة القاهرة"
+      ],
+      "fr": [
+        "Alsalam hospital Oncologie Service is dedicated to provide comprehensive et compassionate Soins pour cancer patients. Our team de Consultant oncologists are highly trained et experienced en diagnosing et treating a wide range de cancer types."
+      ]
+    },
+    "linkedDocCds": [
+      27,
+      323,
+      526,
+      577
+    ]
   },
   {
     "depCd": 10,
@@ -141,16 +397,41 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/10_1.webp",
     "title": {
       "en": "Urology",
-      "ar": "جراحة المسالك البولية"
+      "ar": "جراحة المسالك البولية",
+      "fr": "Urologie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "The urology department at Alsalam hospital presents the latest techniques in diagnosis and management of renal problems such as urinary tract infections, kidney stones, prostate disorders, bladder pathology and urinary incontinence for all age groups. This is done under the super",
+      "ar": "أستاذ جراحة المسالك البولية - كليه الطب - جامعة القاهرة أستاذ جراحة المسالك البولية - كليه الطب - جامعة الزقازيق مدرس جراحة المسالك البولية - كليه الطب - جامعة مصر للعلوم والتكنولوجيا",
+      "fr": "Urologie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=10",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=10"
-    }
+    },
+    "description": {
+      "en": [
+        "The urology department at Alsalam hospital presents the latest techniques in diagnosis and management of renal problems such as urinary tract infections, kidney stones, prostate disorders, bladder pathology and urinary incontinence for all age groups. This is done under the supervision of highly qualified University Professors and Consultants who utilize state-of-the-art diagnostic tools and technologies to accurately assess urinary tract problems.",
+        "We also work closely with other consultants, such as nephrologists, oncologists and the radiology and the laboratory departments in order to provide comprehensive care to achieve our patients' well-being.",
+        "Professor of Urology - Faculty of Medicine - Cairo University",
+        "Professor of Urology - Faculty of Medicine - Zagazig University",
+        "Lecturer of Urology - Faculty of Medicine - Misr University for Science and Technology"
+      ],
+      "ar": [
+        "أستاذ جراحة المسالك البولية - كليه الطب - جامعة القاهرة",
+        "أستاذ جراحة المسالك البولية - كليه الطب - جامعة الزقازيق",
+        "مدرس جراحة المسالك البولية - كليه الطب - جامعة مصر للعلوم والتكنولوجيا"
+      ],
+      "fr": [
+        "The Urologie Service at Alsalam hospital presents the latest techniques en diagnosis et Prise en charge de Rénal problems such as urinary tract infections, Rein stones, prostate disorders, bladder Anatomopathologie et urinary incontinence pour all age groups. This is done under the supervision de highly qualified University Professors et Consultants who utilize state-de-the-art Diagnostique tools et technologies to accurately assess urinary tract problems."
+      ]
+    },
+    "linkedDocCds": [
+      63,
+      64,
+      359,
+      683
+    ]
   },
   {
     "depCd": 11,
@@ -158,16 +439,59 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/11_1.webp",
     "title": {
       "en": "Pediatrics",
-      "ar": "طب الأطفال"
+      "ar": "طب الأطفال",
+      "fr": "Pédiatriques"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "The Pediatric department cooperates with the department of Obstetrics and Gynecology in order to provide all postnatal facilities especially for premature babies. The Neonatal Intensive care unit is under the care of qualified Professors and Consultants and skilled nurses and is ",
+      "ar": "يقوم القسم بالتعاون مع قسم امراض النساء والتوليد بتقديم كافه خدمات ما بعد الولادة في قسم الحضانات والاطفال المبتسرين يقوده فريق من اكفأ الاطباء والتمريض مجهز بكافه الاجهزة الحديثة (اجهزه تنفس صناعي ـ علاج ضوئي قياس ومتابعه الصفراء). كما يوجد عيادات تخصصيه للأطفال حتي سن 18 سنه تق",
+      "fr": "Pédiatriques"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=11",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=11"
-    }
+    },
+    "description": {
+      "en": [
+        "The Pediatric department cooperates with the department of Obstetrics and Gynecology in order to provide all postnatal facilities especially for premature babies. The Neonatal Intensive care unit is under the care of qualified Professors and Consultants and skilled nurses and is fully equipped to handle critical neonatal cases",
+        "In the outpatient clinics, we provide all services with qualified University Professors and Consultants in different pediatric sub-specialties, where we examine and follow all children under 18 years old and provide the needed vaccinations. The pediatric subspecialties include",
+        "The hospital inpatient pediatric facilities including the NICU promote medical management of pediatric patients who needs hospitalization and provides them with the best care",
+        "Consultant of Pediatrics - National Research Centre",
+        "Professor of Pediatric and Pediatric Nephrology - Faculty of Medicine - Cairo University",
+        "Professor of Pediatrics - Faculty of Medicine - Cairo University",
+        "Professor of Pediatrics & Neonatology - Faculty of Medicine - Cairo University",
+        "Professor of Pediatrics & Pediatric Pneumonology - Faculty of Medicine - Cairo University",
+        "Consultant of Pediatrics",
+        "Assistant Professor of Pediatrics & Pediatric Pulmonology - Faculty of Medicine - Cairo University"
+      ],
+      "ar": [
+        "يقوم القسم بالتعاون مع قسم امراض النساء والتوليد بتقديم كافه خدمات ما بعد الولادة في قسم الحضانات والاطفال المبتسرين يقوده فريق من اكفأ الاطباء والتمريض مجهز بكافه الاجهزة الحديثة (اجهزه تنفس صناعي ـ علاج ضوئي قياس ومتابعه الصفراء).",
+        "كما يوجد عيادات تخصصيه للأطفال حتي سن 18 سنه تقدم فيها جميع التطعيمات تحت رعاية اساتذة واستشاريين في كافه مجالات التخصص الدقيق و منها:",
+        "كما يقدم القسم الداخلي بالمستشفي كافه الخدمات الطبيه من تشخيض و علاج للاطفال التي تستدعي حالتهم دخول المستشفي ويراعي فيها ايضا الجانب النفسي في التعامل معهم.",
+        "أستاذ طب الأطفال و حديثي الولادة - كليه الطب - جامعة القاهرة",
+        "مدرس طب الأطفال وأمراض الكبد للأطفال - كليه الطب - جامعة القاهرة",
+        "استشاري الأطفال والأمراض المعدية",
+        "استشاري طب الأطفال - المعهد القومي للبحوث",
+        "أستاذ طب الأطفال وأمراض كلي الأطفال - كليه الطب - جامعة القاهرة",
+        "أستاذ طب الأطفال وأمراض صدر الأطفال - كليه الطب - جامعة القاهرة",
+        "أستاذ مساعد طب الأطفال وأمراض صدر الأطفال - كليه الطب - جامعة القاهرة"
+      ],
+      "fr": [
+        "The Pédiatrique Service cooperates avec the Service de Gynécologie-Obstétrique en order to provide all postnatal facilities especially pour premature babies. The Neonatal Soins intensifs Unité is under the Soins de qualified Professors et Consultants et skilled nurses et is fully equipped to handle Critique neonatal cases"
+      ]
+    },
+    "linkedDocCds": [
+      233,
+      234,
+      275,
+      289,
+      363,
+      511,
+      514,
+      529,
+      710,
+      714
+    ]
   },
   {
     "depCd": 12,
@@ -175,16 +499,43 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/12_1.webp",
     "title": {
       "en": "Pain Clinic",
-      "ar": "علاج الآلام المزمنة"
+      "ar": "علاج الآلام المزمنة",
+      "fr": "Clinique la douleur"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Our Pain Consultants at Alsalam hospital will help alleviate and relieve your pain. They are highly skilled in utilizing the latest advancements in pain management techniques and technologies. They manage chronic pain secondary to various causes whether due to benign or malignant",
+      "ar": "وتشمل طرق علاج الألم العلاجات الدوائية والعلاجات التداخلية مثل الحقن وأيضا العلاجات السيكولوجية لمساعدة المريض علي تحمل الالام المزمنة أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة أستاذ مساعد التخدير وعلاج الالام المزمنة - المعهد القومي للأورام - جام",
+      "fr": "Clinique la douleur"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=12",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=12"
-    }
+    },
+    "description": {
+      "en": [
+        "Our Pain Consultants at Alsalam hospital will help alleviate and relieve your pain. They are highly skilled in utilizing the latest advancements in pain management techniques and technologies. They manage chronic pain secondary to various causes whether due to benign or malignant disease.",
+        "We offer a wide range of services including, pharmacologic management and interventional procedures combined with psychological counselling.",
+        "Professor of Anesthesiology and Pain Relief - National cancer Institute - Cairo University",
+        "Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University",
+        "Assistant Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University"
+      ],
+      "ar": [
+        "وتشمل طرق علاج الألم العلاجات الدوائية والعلاجات التداخلية مثل الحقن وأيضا العلاجات السيكولوجية لمساعدة المريض علي تحمل الالام المزمنة",
+        "أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة",
+        "أستاذ مساعد التخدير وعلاج الالام المزمنة - المعهد القومي للأورام - جامعة القاهرة",
+        "أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للأورام - جامعة القاهرة"
+      ],
+      "fr": [
+        "Our Douleur Consultants at Alsalam hospital will help alleviate et relieve your Douleur. They are highly skilled en utilizing the latest advancements en Gestion la douleur techniques et technologies. They manage chronic Douleur secondary to various causes whether due to benign or malignant disease."
+      ]
+    },
+    "linkedDocCds": [
+      85,
+      316,
+      688,
+      690,
+      701
+    ]
   },
   {
     "depCd": 14,
@@ -192,16 +543,54 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/14_1.webp",
     "title": {
       "en": "Gynecology & Obstetrics",
-      "ar": "أمراض النساء والتوليد"
+      "ar": "أمراض النساء والتوليد",
+      "fr": "Gynécologie-Obstétrique"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Al Salam hospital Gynecology & Obstetrics Departments is committed to providing comprehensive and personalized care for women at all stages of their reproductive health journey. We offer a wide range of services to address the unique healthcare needs of women. Our team of special",
+      "ar": "في أقسام أمراض النساء والتوليد بمستشفى السلام، نقدم مجموعة واسعة من الخدمات الخاصة بالنساء بما في ذلك اضطرابات الدورة الشهرية، وآلام الحوض، والعقم، وانقطاع الطمث، والسرطانات النسائية. كما نقدم أيضًا رعاية شاملة خلال فترة الحمل، و الولادة و متابعة الحمل الخطر بما في ذلك الفحوصات ا",
+      "fr": "Gynécologie-Obstétrique"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=14",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=14"
-    }
+    },
+    "description": {
+      "en": [
+        "Al Salam hospital Gynecology & Obstetrics Departments is committed to providing comprehensive and personalized care for women at all stages of their reproductive health journey.",
+        "We offer a wide range of services to address the unique healthcare needs of women. Our team of specialized Obgyn consultants are trained to provide the best service in the management of the following conditions:",
+        "Obstetrician & Gynecologist",
+        "Professor of Obstetrics & Gynecology - Faculty of Medicine - Cairo university",
+        "Consultant of Obstetrics & Gynecology",
+        "Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University",
+        "Consultant of Obstetrics, Gynecosurgery & Gynecological Oncology"
+      ],
+      "ar": [
+        "في أقسام أمراض النساء والتوليد بمستشفى السلام، نقدم مجموعة واسعة من الخدمات الخاصة بالنساء بما في ذلك اضطرابات الدورة الشهرية، وآلام الحوض، والعقم، وانقطاع الطمث، والسرطانات النسائية. كما نقدم أيضًا رعاية شاملة خلال فترة الحمل، و الولادة و متابعة الحمل الخطر بما في ذلك الفحوصات المنتظمة والموجات فوق الصوتية وفحوصات ما قبل الولادة، لضمان الحمل والولادة الصحيين.",
+        "الإضافة إلى التشخيص والعلاج، تركز أقسام أمراض النساء والتوليد أيضًا على الرعاية الوقائية وتعزيز الصحة. ونحن نؤكد على أهمية إجراء فحوصات منتظمة، مثل مسحة عنق الرحم وتصوير الثدي بالأشعة السينية، للكشف عن المشكلات الصحية المحتملة والوقاية منها قبل أن تصبح أكثر خطورة. كما نقدم أيضًا إرشادات حول وسائل منع الحمل وتنظيم الأسرة وصحة المرأة وعافيتها بشكل عام.",
+        "أخصائي أمراض النساء والتوليد",
+        "استشاري أمراض النساء والتوليد",
+        "مدرس أمراض النساء والتوليد - كليه الطب - جامعة القاهرة",
+        "استشاري أمراض النساء والتوليد، وأمراض الأورام النسائية",
+        "مدرس أمراض النساء والتوليد - كليه الطب - جامعه القاهرة",
+        "أستاذ أمراض النساء والتوليد - كليه الطب - جامعة القاهرة"
+      ],
+      "fr": [
+        "Al Salam hospital Gynécologie-Obstétrique Departments is committed to providing comprehensive et personalized Soins pour Femmes at all stages de their reproductive Santé journey."
+      ]
+    },
+    "linkedDocCds": [
+      109,
+      358,
+      384,
+      437,
+      530,
+      576,
+      663,
+      674,
+      676,
+      680
+    ]
   },
   {
     "depCd": 15,
@@ -209,16 +598,43 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/15_1.webp",
     "title": {
       "en": "Chest",
-      "ar": "الأمراض الصدرية"
+      "ar": "الأمراض الصدرية",
+      "fr": "Chest"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "At Alsalam hospital Chest Departments, we offer a wide range of services to address various respiratory and chest-related conditions. Our specialists are trained in diagnosing and treating conditions such as asthma, chronic obstructive pulmonary disease (COPD), pneumonia, bronchi",
+      "ar": "في أقسام الصدر بمستشفى السلام، نقدم مجموعة واسعة من الخدمات لمعالجة مختلف أمراض الجهاز التنفسي والصدر. تم تدريب المتخصصين لدينا على تشخيص وعلاج حالات مثل الربو ومرض الانسداد الرئوي المزمن (COPD) والالتهاب الرئوي والتهاب الشعب الهوائية وسرطان الرئة وانقطاع التنفس أثناء النوم. نحن ",
+      "fr": "Chest"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=15",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=15"
-    }
+    },
+    "description": {
+      "en": [
+        "At Alsalam hospital Chest Departments, we offer a wide range of services to address various respiratory and chest-related conditions. Our specialists are trained in diagnosing and treating conditions such as asthma, chronic obstructive pulmonary disease (COPD), pneumonia, bronchitis, lung cancer, and sleep apnea. We utilize state-of-the-art diagnostic tools and advanced treatment modalities to ensure accurate diagnoses and effective management of these conditions.",
+        "Our team consists of highly skilled and experienced pulmonologists and respiratory therapists who are committed to delivering the highest standard of medical care in a compassionate and patient-centered environment.",
+        "In addition to diagnosis and treatment, our Chest Departments also focuses on preventive care and health promotion. We emphasize the importance of respiratory health education, smoking cessation programs, and vaccinations to prevent respiratory infections and other chest-related diseases. Let us be your partner in achieving and maintaining optimal lung health.",
+        "Consultant of Pulmonology"
+      ],
+      "ar": [
+        "في أقسام الصدر بمستشفى السلام، نقدم مجموعة واسعة من الخدمات لمعالجة مختلف أمراض الجهاز التنفسي والصدر. تم تدريب المتخصصين لدينا على تشخيص وعلاج حالات مثل الربو ومرض الانسداد الرئوي المزمن (COPD) والالتهاب الرئوي والتهاب الشعب الهوائية وسرطان الرئة وانقطاع التنفس أثناء النوم. نحن نستخدم أحدث أدوات التشخيص وطرق العلاج المتقدمة لضمان التشخيص الدقيق والإدارة الفعالة لهذه الحالات.",
+        "يتكون فريقنا من أطباء أمراض الرئة ومعالجي الجهاز التنفسي والممرضات وموظفي الدعم ذوي المهارات العالية والخبرة الملتزمين بتقديم أعلى مستوى من الرعاية الطبية في بيئة رحيمة تتمحور حول المريض.",
+        "بالإضافة إلى التشخيص والعلاج، تركز أقسام الصدر لدينا أيضًا على الرعاية الوقائية وتعزيز الصحة. ونؤكد على أهمية التثقيف الصحي التنفسي، وبرامج الإقلاع عن التدخين، والتطعيمات للوقاية من التهابات الجهاز التنفسي وغيرها من أمراض الصدر. كما نقدم أيضًا إرشادات حول تعديلات نمط الحياة، بما في ذلك التمارين الرياضية والتغذية السليمة، لمساعدة مرضانا في الحفاظ على صحة الرئة المثالية. دعنا نكون شريكك في تحقيق والحفاظ على صحة الرئة المثلى.",
+        "استشاري الأمراض الصدرية",
+        "أخصائي الأمراض الصدرية"
+      ],
+      "fr": [
+        "At Alsalam hospital Chest Departments, we offer a wide range de services to address various Respiratoire et chest-related conditions. Our Spécialistes are trained en diagnosing et treating conditions such as asthma, chronic obstructive Pulmonaire disease (COPD), pneumonia, bronchitis, lung cancer, et Sommeil apnea. We utilize state-de-the-art Diagnostique tools et advanced Traitement modalities to ensure accurate diagnoses et effective Prise en charge de these conditions."
+      ]
+    },
+    "linkedDocCds": [
+      205,
+      284,
+      300,
+      585,
+      712
+    ]
   },
   {
     "depCd": 16,
@@ -226,16 +642,60 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/16_1.webp",
     "title": {
       "en": "Cardiology",
-      "ar": "أمراض القلب"
+      "ar": "أمراض القلب",
+      "fr": "Cardiologie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "The cardiology and cardiac electrophysiology department in Al Salam hospital provides a vast number of services to diagnose and treat patients with different cardiovascular diseases. These include coronary artery disease, heart failure, valvular and congenital heart disease as we",
+      "ar": "بالإضافة إلى العلاج المتميز، يتوافر لدينا المجموعه التالية من وسائل التشخيص لامراض القلب: الوسائل الغير التداخليه: وحدة الرعاية الحرجة للقلب استشاري أمراض القلب - معهد القلب القومي",
+      "fr": "Cardiologie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=16",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=16"
-    }
+    },
+    "description": {
+      "en": [
+        "The cardiology and cardiac electrophysiology department in Al Salam hospital provides a vast number of services to diagnose and treat patients with different cardiovascular diseases. These include coronary artery disease, heart failure, valvular and congenital heart disease as well as heart rhythm problems.",
+        "We use the latest most advanced tools of diagnosis as well as the most recent guidelines directed medical therapy to manage the different cardiovascular diseases.",
+        "We offer the following diagnostic and theurapeutic services:",
+        "Non invasive techniques:",
+        "Invasive techniques:",
+        "Critical Coronary Care Unit",
+        "Professor of Cardiology - Faculty of Medicine - Cairo University",
+        "Consultant of Cardiology - National Heart Institute",
+        "Consultant of Cardiovascular Medicine",
+        "Professor of Cardiology & Cardio Physiology - Faculty of Medicine - Cairo University"
+      ],
+      "ar": [
+        "بالإضافة إلى العلاج المتميز، يتوافر لدينا المجموعه التالية من وسائل التشخيص لامراض القلب:",
+        "الوسائل الغير التداخليه:",
+        "وحدة الرعاية الحرجة للقلب",
+        "استشاري أمراض القلب - معهد القلب القومي",
+        "أستاذ أمراض القلب وعلم وظائف القلب - كليه الطب - جامعة القاهرة",
+        "استشاري أمراض القلب والأوعية الدمويه",
+        "استشاري أمراض القلب",
+        "أستاذ أمراض القلب - كليه الطب - جامعة القاهرة",
+        "استشاري أمراض القلب - كليه الطب - جامعة باريس"
+      ],
+      "fr": [
+        "The Cardiologie et Cardiaque electrophysiology Service en Al Salam hospital provides a vast number de services to diagnose et treat patients avec different cardiovascular Maladies. These include coronary artery disease, Cœur failure, valvular et congenital Cœur disease as well as Cœur rhythm problems."
+      ]
+    },
+    "linkedDocCds": [
+      150,
+      182,
+      226,
+      251,
+      272,
+      274,
+      400,
+      434,
+      509,
+      527,
+      547,
+      777
+    ]
   },
   {
     "depCd": 18,
@@ -243,16 +703,36 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/18_1.webp",
     "title": {
       "en": "Psychiatry",
-      "ar": "الأمراض النفسية"
+      "ar": "الأمراض النفسية",
+      "fr": "Psychiatrie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "At Alsalam Hospital Psychiatry Department, we offer a wide range of services to address various mental health conditions. Our specialists are trained in diagnosing and treating conditions such as depression, anxiety disorders, bipolar disorder, schizophrenia, substance abuse, and",
+      "ar": "يتكون فريقنا من أطباء نفسيين ذوي مهارات عالية وخبرة عالية، ملتزمون بتقديم أعلى مستوى من الرعاية النفسية في بيئة تتمحور حول المريض. استشاري الأمراض النفسية",
+      "fr": "Psychiatrie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=18",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=18"
-    }
+    },
+    "description": {
+      "en": [
+        "At Alsalam Hospital Psychiatry Department, we offer a wide range of services to address various mental health conditions. Our specialists are trained in diagnosing and treating conditions such as depression, anxiety disorders, bipolar disorder, schizophrenia, substance abuse, and eating disorders. We utilize evidence-based therapies and medications to ensure accurate diagnoses and effective management of these conditions.",
+        "Our team consists of highly skilled and experienced psychiatrists and therapists who are committed to delivering the highest standard of psychiatric care in a patient-centered environment.",
+        "Consultant of Psychiatry"
+      ],
+      "ar": [
+        "يتكون فريقنا من أطباء نفسيين ذوي مهارات عالية وخبرة عالية، ملتزمون بتقديم أعلى مستوى من الرعاية النفسية في بيئة تتمحور حول المريض.",
+        "استشاري الأمراض النفسية"
+      ],
+      "fr": [
+        "At Alsalam Hospital Psychiatrie Service, we offer a wide range de services to address various Santé mentale conditions. Our Spécialistes are trained en diagnosing et treating conditions such as depression, anxiety disorders, bipolar disorder, schizophrenia, substance abuse, et eating disorders. We utilize evidence-based therapies et medications to ensure accurate diagnoses et effective Prise en charge de these conditions."
+      ]
+    },
+    "linkedDocCds": [
+      508,
+      579
+    ]
   },
   {
     "depCd": 19,
@@ -260,16 +740,42 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/19_1.webp",
     "title": {
       "en": "Rheumatology and Rehabilitation",
-      "ar": "الروماتيزم والتأهيل"
+      "ar": "الروماتيزم والتأهيل",
+      "fr": "Rhumatologie et Rééducation"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "At Alsalam Hospital Physical Medicine Department, we offer a wide range of services to address various physical conditions and improve functional abilities. Our specialists are trained in treating conditions such as musculoskeletal injuries, spinal cord injuries, stroke, traumati",
+      "ar": "في قسم الطب الطبيعي بمستشفى السلام، نقدم مجموعة واسعة من الخدمات لمعالجة الحالات البدنية المختلفة وتحسين القدرات الوظيفية. يقوم المتخصصين لدينا بتشخيص وعلاج حالات مثل إصابات العضلات والعظام، وإصابات النخاع الشوكي، والسكتة الدماغية، وإصابات الدماغ المؤلمة، وبتر الأطراف، والألم الم",
+      "fr": "Rhumatologie et Rééducation"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=19",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=19"
-    }
+    },
+    "description": {
+      "en": [
+        "At Alsalam Hospital Physical Medicine Department, we offer a wide range of services to address various physical conditions and improve functional abilities. Our specialists are trained in treating conditions such as musculoskeletal injuries, spinal cord injuries, stroke, traumatic brain injuries, amputations, and chronic pain. We utilize evidence-based therapies, assistive devices, and rehabilitation techniques to help individuals regain independence, mobility, and overall quality of life.",
+        "Our team consists of highly skilled and experienced physical therapists and occupational therapists who deliver the highest standard of care in a compassionate and patient-centered environment.",
+        "Our goal is to optimize physical function, reduce pain, and enhance overall well-being.",
+        "In addition to diagnosis and treatment, our Physical Medicine Department also focuses on health promotion. We provide education on injury prevention, ergonomic techniques, and lifestyle modifications to prevent further disability and improve overall physical health",
+        "Assistant Professor of Rheumatology & Immunology Medicine - Faculty of Medicine - Cairo University",
+        "Consultant of Rheumatology & Rehabilitation Medicine"
+      ],
+      "ar": [
+        "في قسم الطب الطبيعي بمستشفى السلام، نقدم مجموعة واسعة من الخدمات لمعالجة الحالات البدنية المختلفة وتحسين القدرات الوظيفية. يقوم المتخصصين لدينا بتشخيص وعلاج حالات مثل إصابات العضلات والعظام، وإصابات النخاع الشوكي، والسكتة الدماغية، وإصابات الدماغ المؤلمة، وبتر الأطراف، والألم المزمن. نحن نستخدم العلاجات القائمة تقنيات إعادة التأهيل لمساعدة الأفراد على استعادة الاستقلال والتنقل وتحسين نوعية الحياة بشكل عام.",
+        "يتكون فريقنا من اخصائيين علاج طبيعي ذوي مهارات عالية، ومعالجين مهنيين، ملتزمين بتقديم أعلى مستوى من الرعاية الطبية تتمحور حول احتياجات كل لمريض..",
+        "بالإضافة إلى التشخيص والعلاج، يقدم قسم الطب الطبيعي لدينا أيضًا الرعاية الوقائية. نحن نقدم التعليم حول الوقاية من الإصابات، والتقنيات المريحة، وتعديلات نمط الحياة لمنع المزيد من الإعاقة وتحسين الصحة البدنية العامة و نوعية الحياة.",
+        "أستاذ مساعد الأمراض الروماتيزمية - كلية الطب - جامعة القاهرة",
+        "استشاري الأمراض الروماتيزمية والتأهيل"
+      ],
+      "fr": [
+        "At Alsalam Hospital Physique Médecine Service, we offer a wide range de services to address various Physique conditions et improve functional abilities. Our Spécialistes are trained en treating conditions such as musculoskeletal Traumatismes, spinal cord Traumatismes, stroke, traumatic Cerveau Traumatismes, amputations, et chronic Douleur. We utilize evidence-based therapies, assistive devices, et Rééducation techniques to help individuals regain independence, mobility, et overall quality de life."
+      ]
+    },
+    "linkedDocCds": [
+      213,
+      795
+    ]
   },
   {
     "depCd": 21,
@@ -277,16 +783,63 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/21_1.webp",
     "title": {
       "en": "Gastroenterology, Hepatology & Endoscopy",
-      "ar": "الجهاز الهضمي والكبد والمناظير"
+      "ar": "الجهاز الهضمي والكبد والمناظير",
+      "fr": "Gastro-entérologie, Hépatologie et Endoscopie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "At Alsalam Hospital Gastroenterology, Hepatology & Endoscopy Departments, we offer a wide range of services to diagnose, treat, and manage various gastrointestinal and liver conditions. Our specialists are trained in the diagnosis and treatment of disorders such as gastro esophag",
+      "ar": "في أقسام أمراض الجهاز الهضمي والكبد والمناظير بمستشفى السلام، نقدم مجموعة واسعة من الخدمات لتشخيص وعلاج وإدارة أمراض الجهاز الهضمي والكبد المختلفة. يضم الفريق نخبة من أساتذة واستشاريين الجهاز الهضمي القادرين على تشخيص وعلاج الاضطرابات المختلفة مثل مرض الجزر المعدي المريئي (GERD)،",
+      "fr": "Gastro-entérologie, Hépatologie et Endoscopie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=21",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=21"
-    }
+    },
+    "description": {
+      "en": [
+        "At Alsalam Hospital Gastroenterology, Hepatology & Endoscopy Departments, we offer a wide range of services to diagnose, treat, and manage various gastrointestinal and liver conditions. Our specialists are trained in the diagnosis and treatment of disorders such as gastro esophageal reflux disease (GERD), peptic ulcers, inflammatory bowel disease (IBD), liver diseases, pancreatic disorders, and gastrointestinal cancers. We utilize state-of-the-art diagnostic tools, including endoscopy, colonoscopy, and advanced imaging techniques, to accurately assess and monitor these conditions.",
+        "Our team consists of highly skilled and experienced gastroenterologists, hepatologists and endoscopists who are committed to delivering the highest standard of medical care in a patient-centered environment. We also provide education on lifestyle modifications, dietary changes, and screening recommendations to prevent the development or progression of gastrointestinal and liver diseases",
+        "Let us be your partner in your journey towards improved gastrointestinal and liver function.",
+        "Professor of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine - Cairo University",
+        "Consultant of Gastroenterology, Hepatology & Endoscopy - Hepatology and Tropical Medicine Institute",
+        "Lecturer of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine –Beni Suef University",
+        "Consultant of Gastroenterology, Hepatology & Endoscopy",
+        "Professor of Gastroenterology, Hepatology & Endoscopy, Cairo University",
+        "Consultant of Gastroenterology, Hepatology & Endoscopy - Police Hospitals",
+        "Consultant of Gastroenterology"
+      ],
+      "ar": [
+        "في أقسام أمراض الجهاز الهضمي والكبد والمناظير بمستشفى السلام، نقدم مجموعة واسعة من الخدمات لتشخيص وعلاج وإدارة أمراض الجهاز الهضمي والكبد المختلفة. يضم الفريق نخبة من أساتذة واستشاريين الجهاز الهضمي القادرين على تشخيص وعلاج الاضطرابات المختلفة مثل مرض الجزر المعدي المريئي (GERD)، والقرحة الهضمية، ومرض التهاب الأمعاء (IBD)، وأمراض الكبد، واضطرابات البنكرياس، وسرطانات الجهاز الهضمي. نحن نستخدم أحدث أدوات التشخيص، بما في ذلك التنظير الداخلي، وتنظير القولون، وتقنيات التصوير المتقدمة، لتقييم ومراقبة هذه الحالات بدقة.",
+        "بالإضافة إلى التشخيص والعلاج، تركز أقسام أمراض الجهاز الهضمي والكبد والتنظير لدينا أيضًا على الرعاية الوقائية وتعزيز الصحة. نحن نقدم التعليم حول تعديلات نمط الحياة، والتغييرات الغذائية، وتوصيات الفحص لمنع تطور أو تطور أمراض الجهاز الهضمي والكبد. كما نقدم أيضًا خدمات الاستشارة والدعم لمساعدة المرضى على إدارة حالاتهم وتحسين صحتهم بشكل عام",
+        "دعنا نكون شريكك في خطواتك لتحسين وظائف الجهاز الهضمي والكبد.",
+        "استشاري الجهاز الهضمى والكبد والمناظير - المعهد القومي للكبد والأمراض المتوطنه",
+        "استشاري الجهاز الهضمى والكبد والمناظير",
+        "استشاري الجهاز الهضمي",
+        "أستاذ الجهاز الهضمى والكبد والمناظير - كليه الطب - جامعة القاهرة",
+        "مدرس الجهاز الهضمى والكبد والمناطير - كليه الطب – جامعة بني سويف",
+        "استاد الجهاز الهضمى والكبد والمناظير القصر العيني",
+        "استشاري الجهاز الهضمى والكبد والمناظير بمستشفيات هيئه الشرطة"
+      ],
+      "fr": [
+        "At Alsalam Hospital Gastro-entérologie, Hépatologie et Endoscopie Departments, we offer a wide range de services to diagnose, treat, et manage various gastrointestinal et Foie conditions. Our Spécialistes are trained en the diagnosis et Traitement de disorders such as gastro esophageal reflux disease (GERD), peptic ulcers, inflammatory bowel disease (IBD), Foie Maladies, pancreatic disorders, et gastrointestinal cancers. We utilize state-de-the-art Diagnostique tools, including Endoscopie, colonoscopy, et advanced Imagerie techniques, to accurately assess et monitor these conditions."
+      ]
+    },
+    "linkedDocCds": [
+      197,
+      326,
+      364,
+      430,
+      583,
+      655,
+      670,
+      687,
+      694,
+      722,
+      727,
+      728,
+      760,
+      798
+    ]
   },
   {
     "depCd": 23,
@@ -294,16 +847,36 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/23_1.webp",
     "title": {
       "en": "Nephrology",
-      "ar": "أمراض الكلى"
+      "ar": "أمراض الكلى",
+      "fr": "Néphrologie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "The approach of the nephrology department in Alsalam hospital is centered on patient care in a personalized and compassionate manner. Our Nephrology specialists strive to reach accurate diagnoses using the best diagnostic tools including laboratory investigations, imaging and ren",
+      "ar": "يركز قسم أمراض الكلى لدينا على الرعاية الوقائية وتعزيز الصحة. نحن نقدم التعليم حول تعديلات نمط الحياة، والتغييرات الغذائية، والعلاج الدوائي لمنع تطور أمراض الكلى وتحسين صحة الكلى بشكل عام. كما نقدم أيضًا خدمات الغسيل الكلوي بأحدث الأجهزة والخبرات لمساعدة المرضى الذين يعانون من فش",
+      "fr": "Néphrologie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=23",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=23"
-    }
+    },
+    "description": {
+      "en": [
+        "The approach of the nephrology department in Alsalam hospital is centered on patient care in a personalized and compassionate manner. Our Nephrology specialists strive to reach accurate diagnoses using the best diagnostic tools including laboratory investigations, imaging and renal biopsy diagnosis, in order to plan the most appropriate management protocol.",
+        "In addition to diagnosis and treatment, we provide education on lifestyle modifications, dietary changes and medication management to prevent the progression of kidney diseases. We also offer an up-to-date kidney dialysis unit in the main building of the hospital in order to help patients with advanced renal problems.",
+        "Consultant of Internal Medicine & Nephrology"
+      ],
+      "ar": [
+        "يركز قسم أمراض الكلى لدينا على الرعاية الوقائية وتعزيز الصحة. نحن نقدم التعليم حول تعديلات نمط الحياة، والتغييرات الغذائية، والعلاج الدوائي لمنع تطور أمراض الكلى وتحسين صحة الكلى بشكل عام. كما نقدم أيضًا خدمات الغسيل الكلوي بأحدث الأجهزة والخبرات لمساعدة المرضى الذين يعانون من فشل كلوي متقدم علي تحسين صحتهم بشكل عام.",
+        "استشاري أمراض الباطنة و الكلى"
+      ],
+      "fr": [
+        "The approach de the Néphrologie Service en Alsalam hospital is centered on patient Soins en a personalized et compassionate manner. Our Néphrologie Spécialistes strive to reach accurate diagnoses using the best Diagnostique tools including Laboratoire d'analyses médicales investigations, Imagerie et Rénal biopsy diagnosis, en order to plan the most appropriate Prise en charge protocol."
+      ]
+    },
+    "linkedDocCds": [
+      152,
+      203
+    ]
   },
   {
     "depCd": 24,
@@ -311,16 +884,40 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/24_1.webp",
     "title": {
       "en": "Cardiothoracic Surgery",
-      "ar": "جراحة القلب والصدر"
+      "ar": "جراحة القلب والصدر",
+      "fr": "Cardiothoracique Chirurgie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "At Alsalam Hospital Cardio-Thoracic Surgery Department, we offer a wide range of services to diagnose, treat, and manage various cardiovascular and thoracic conditions. Our team of expert surgeons is trained in performing complex procedures such as coronary artery bypass grafting",
+      "ar": "في قسم جراحة القلب والصدر بمستشفى السلام، نقدم مجموعة واسعة من الخدمات لتشخيص وعلاج مختلف حالات القلب والأوعية الدموية والصدر. تم تدريب فريقنا من الجراحين الخبراء على إجراء جراحات معقدة مثل تطعيم مجازة الشريان التاجي، وإصلاح الصمامات أو استبدالها، وإصلاح عيوب القلب الخلقية، واستئ",
+      "fr": "Cardiothoracique Chirurgie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=24",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=24"
-    }
+    },
+    "description": {
+      "en": [
+        "At Alsalam Hospital Cardio-Thoracic Surgery Department, we offer a wide range of services to diagnose, treat, and manage various cardiovascular and thoracic conditions. Our team of expert surgeons is trained in performing complex procedures such as coronary artery bypass grafting, valve repair or replacement, congenital heart defect repair, lung resection, and thoracic aortic surgery. We utilize state-of-the-art surgical techniques and technologies to ensure the best possible outcomes for our patients.",
+        "Lecture of Cardiothoracic Surgery - Faculty of Medicine - Cairo University",
+        "Professor of Cardiothoracic Surgery - Faculty of Medicine - Cairo University",
+        "Professor of Cardiothoracic Surgery - Faculty of Medicine - Al-Monoufia University"
+      ],
+      "ar": [
+        "في قسم جراحة القلب والصدر بمستشفى السلام، نقدم مجموعة واسعة من الخدمات لتشخيص وعلاج مختلف حالات القلب والأوعية الدموية والصدر. تم تدريب فريقنا من الجراحين الخبراء على إجراء جراحات معقدة مثل تطعيم مجازة الشريان التاجي، وإصلاح الصمامات أو استبدالها، وإصلاح عيوب القلب الخلقية، واستئصال الرئة، وجراحة الأبهر الصدري. نحن نستخدم أحدث التقنيات والتقنيات الجراحية لضمان أفضل النتائج الممكنة لمرضانا.",
+        "مدرس جراحة الصدر والقلب - كلية الطب - جامعة القاهرة",
+        "أستاذ جراحة القلب والصدر - كليه الطب - جامعة المنوفية",
+        "أستاذ جراحة القلب والصدر - كليه الطب - جامعة القاهرة"
+      ],
+      "fr": [
+        "At Alsalam Hospital Cardio-Thoracique Chirurgie Service, we offer a wide range de services to diagnose, treat, et manage various cardiovascular et Thoracique conditions. Our team de expert Chirurgiens is trained en performing complex procedures such as coronary artery bypass grafting, valve repair or replacement, congenital Cœur defect repair, lung resection, et Thoracique aortic Chirurgie. We utilize state-de-the-art Chirurgical techniques et technologies to ensure the best possible outcomes pour our patients."
+      ]
+    },
+    "linkedDocCds": [
+      196,
+      555,
+      780
+    ]
   },
   {
     "depCd": 25,
@@ -328,16 +925,46 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/25_1.webp",
     "title": {
       "en": "Plastic Surgery",
-      "ar": "جراحة التجميل"
+      "ar": "جراحة التجميل",
+      "fr": "Chirurgie plastique et reconstructrice"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Alsalam Hospital Plastic Surgery Department is a leading center for aesthetic and reconstructive surgery. Our team of highly skilled and experienced Professors of Plastic surgery are dedicated to provide comprehensive and advanced care in a patient-centered environment. We offer ",
+      "ar": "عد قسم الجراحة التجميلية بمستشفى السلام مركزًا رائدًا في الجراحة التجميلية والترميمية. فريقنا من أساتذة جراحة التجميل ذوي المهارات العالية والخبرة ملتزمون بتوفير رعاية شاملة ومتقدمة في بيئة تتمحور حول المريض. في قسم جراحة التجميل بمستشفى السلام، نقدم مجموعة واسعة من الإجراءات الج",
+      "fr": "Chirurgie plastique et reconstructrice"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=25",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=25"
-    }
+    },
+    "description": {
+      "en": [
+        "Alsalam Hospital Plastic Surgery Department is a leading center for aesthetic and reconstructive surgery. Our team of highly skilled and experienced Professors of Plastic surgery are dedicated to provide comprehensive and advanced care in a patient-centered environment.",
+        "We offer a wide range of surgical and non-surgical procedures to enhance appearance, correct deformities, and restore function. We provide reconstructive surgeries for patients who have undergone trauma, cancer treatment, or have congenital abnormalities as well as the different cosmetic procedures whether major or minor that are performed in a highly skillful manner to deliver the best natural looking desired results.",
+        "At Alsalam Hospital Plastic Surgery Department, we prioritize patient safety and satisfaction. We utilize state-of-the-art surgical techniques and technologies to ensure optimal outcomes and minimize risks.",
+        "Trust Alsalam Hospital Plastic Surgery Department with your aesthetic and reconstructive needs. Our team of dedicated professionals is here to provide exceptional surgical and non-surgical care, support your well-being, and help you achieve your desired aesthetic goals.",
+        "Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Ain Shams University",
+        "Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Cairo University"
+      ],
+      "ar": [
+        "عد قسم الجراحة التجميلية بمستشفى السلام مركزًا رائدًا في الجراحة التجميلية والترميمية. فريقنا من أساتذة جراحة التجميل ذوي المهارات العالية والخبرة ملتزمون بتوفير رعاية شاملة ومتقدمة في بيئة تتمحور حول المريض.",
+        "في قسم جراحة التجميل بمستشفى السلام، نقدم مجموعة واسعة من الإجراءات الجراحية وغير الجراحية لتحسين المظهر وتصحيح التشوهات واستعادة الوظيفة. فريقنا متخصص في الإجراءات التجميلية بجميع أنواعها كما نقدم أيضًا العمليات الجراحية الترميمية للمرضى الذين خضعوا لصدمات أو علاج للسرطان أو لديهم تشوهات خلقية.",
+        "يلتزم فريقنا بتوفير أعلى مستوى من الرعاية، وضمان سلامة المرضى، وتقديم نتائج طبيعية المظهر.",
+        "بالإضافة إلى التدخلات الجراحية لدينا أيضًا مجموعة من الإجراءات غير الجراحية تحت إشراف جراحي التجميل لدينا، مما يسمح للمرضى بتحقيق النتائج المرجوة.",
+        "في قسم الجراحة التجميلية بمستشفى السلام، نعطي الأولوية لسلامة المرضى ورضاهم. نحن نستخدم أحدث التقنيات والتقنيات الجراحية لضمان النتائج المثلى",
+        "ثق بقسم الجراحة التجميلية بمستشفى السلام. فريقنا من المحترفين المتفانين موجود لتقديم رعاية جراحية وغير جراحية استثنائية، ودعم رفاهيتك، ومساعدتك على تحقيق أهدافك الجمالية المرغوبة",
+        "أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كليه الطب جامعه عين شمس",
+        "أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كليه الطب جامعة القاهرة"
+      ],
+      "fr": [
+        "Alsalam Hospital Chirurgie plastique et reconstructrice Service is a leading Centre pour aesthetic et reconstructive Chirurgie. Our team de highly skilled et experienced Professors de Chirurgie plastique et reconstructrice are dedicated to provide comprehensive et advanced Soins en a patient-centered environment."
+      ]
+    },
+    "linkedDocCds": [
+      367,
+      730,
+      765
+    ]
   },
   {
     "depCd": 36,
@@ -345,16 +972,57 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/36_1.webp",
     "title": {
       "en": "Dermatology",
-      "ar": "الجلدية"
+      "ar": "الجلدية",
+      "fr": "Dermatologie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Alsalam Hospital Dermatology Department is dedicated to providing comprehensive and specialized care for all dermatological conditions with its highly skilled and experienced dermatologists who are committed to delivering exceptional care to our patients. We offer a wide range of",
+      "ar": "في قسم الأمراض الجلدية بمستشفى السلام، نقدم مجموعة واسعة من الخدمات لتشخيص وعلاج وإدارة مختلف حالات الجلد والشعر والأظافر. يتمتع فريقنا من أطباء الجلد بالخبرة في تشخيص وعلاج الحالات الشائعة مثل حب الشباب والأكزيما والصدفية والتهاب الجلد، بالإضافة إلى الحالات الأكثر تعقيدًا بما في",
+      "fr": "Dermatologie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=36",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=36"
-    }
+    },
+    "description": {
+      "en": [
+        "Alsalam Hospital Dermatology Department is dedicated to providing comprehensive and specialized care for all dermatological conditions with its highly skilled and experienced dermatologists who are committed to delivering exceptional care to our patients.",
+        "We offer a wide range of services to diagnose, treat, and manage various skin, hair, and nail conditions. Our team of dermatologists has expertise in diagnosing and treating common conditions such as acne, eczema, psoriasis, and dermatitis, as well as more complex conditions including skin cancer, autoimmune disorders, and genetic skin diseases.",
+        "Our Dermatology Department is equipped with state-of-the-art technology and advanced treatment modalities including Phototherapy with Narrow Band UVB, Cryotherapy, Electrocoagulation and Wood’s light examination.",
+        "The Andrology Unit deals with male problems like sexual dysfunction, male infertility and sexually transmitted diseases.",
+        "Consultant of Dermatology - Andrology",
+        "Consultant of Dermatology",
+        "Consultant of Dermatology & Andrology",
+        "Lecturer & Consultant of Dermatology - Faculty of Medicine - Zagazig University",
+        "Lecturer & Consultant of Dermatology - Faculty of Medicine - Al-Monoufia University",
+        "Professor of Dermatology - Faculty of Medicine - Cairo University"
+      ],
+      "ar": [
+        "في قسم الأمراض الجلدية بمستشفى السلام، نقدم مجموعة واسعة من الخدمات لتشخيص وعلاج وإدارة مختلف حالات الجلد والشعر والأظافر. يتمتع فريقنا من أطباء الجلد بالخبرة في تشخيص وعلاج الحالات الشائعة مثل حب الشباب والأكزيما والصدفية والتهاب الجلد، بالإضافة إلى الحالات الأكثر تعقيدًا بما في ذلك سرطان الجلد واضطرابات المناعة الذاتية والأمراض الجلدية الوراثية.",
+        "تم تجهيز قسم الأمراض الجلدية لدينا بأحدث التقنيات وطرق العلاج المتقدمة وهذا يشمل العلاج الضوئي باستخدام الأشعة فوق البنفسجية ضيقه النطاق والعلاج بالتبريد والتخثير الكهربائي وفحص الوود الضوئي.",
+        "عند الحاجه يتم تحويل الحالات التي تحتاج للفحص بالمنظار الجلدي (الدرموسكوب) أو أخذ عينه من الجلد والفحص النسيجي (الهيستوباثولجي) أو الإحالة الي استشاري جراحه التجميل عند اللزوم.",
+        "تعالج وحده امراض الذكورة مشاكل مثل العجز الجنسي والعقم عند الرجال والامراض المنقولة جنسيا. نحن نسعى جاهدين لتوفير أعلى مستوى من الرعاية في بيئة آمنة ومريحة.",
+        "استشاري الأمراض الجلدية، التناسلية",
+        "أستاذ مساعد طب وجراحة أمراض الذكورة - القصر العيني - جامعة القاهرة",
+        "استشاري الأمراض الجلدية، التناسلية و أمراض الذكورة",
+        "أستاذ أمراض الجلدية - كليه الطب - جامعة القاهرة",
+        "مدرس واستشاري الأمراض الجلدية - كليه الطب - جامعة الزقازيق",
+        "مدرس واستشاري الأمراض الجلدية - كليه الطب - جامعة المنوفية"
+      ],
+      "fr": [
+        "Alsalam Hospital Dermatologie Service is dedicated to providing comprehensive et specialized Soins pour all dermatological conditions avec its highly skilled et experienced Dermatologues who are committed to delivering exceptional Soins to our patients."
+      ]
+    },
+    "linkedDocCds": [
+      28,
+      295,
+      296,
+      439,
+      587,
+      691,
+      788,
+      794
+    ]
   },
   {
     "depCd": 38,
@@ -362,16 +1030,62 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/38_1.webp",
     "title": {
       "en": "Internal Medicine",
-      "ar": "أمراض باطنة"
+      "ar": "أمراض باطنة",
+      "fr": "Médecine interne"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Al Salam Hospital Internal Medicine Department is staffed with highly skilled and experienced internists who are committed to delivering exceptional care and promoting overall health and well-being. We offer a wide range of services to diagnose, treat, and manage various medical ",
+      "ar": "نقدم بقسم أمراض الباطنة مجموعة واسعة من الخدمات لتشخيص وعلاج وإدارة الحالات الطبية المختلفة. مثل مرض السكري وارتفاع ضغط الدم وأمراض القلب واضطرابات الجهاز التنفسي وأمراض الجهاز الهضمي والمزيد. كما نقدم أيضًا الرعاية الوقائية والفحوصات الصحية والتطعيمات لمساعدة مرضانا في الحفاظ عل",
+      "fr": "Médecine interne"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=38",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=38"
-    }
+    },
+    "description": {
+      "en": [
+        "Al Salam Hospital Internal Medicine Department is staffed with highly skilled and experienced internists who are committed to delivering exceptional care and promoting overall health and well-being.",
+        "We offer a wide range of services to diagnose, treat, and manage various medical conditions with expertise in managing chronic diseases such as diabetes, hypertension, heart disease, respiratory disorders, gastrointestinal conditions, and more. Our team includes University Professors and Consultants with different subspecialties including Nephrology, Hematology, Rheumatology, Chest disease and Endocrinology. We also provide preventive care, health screenings, and vaccinations to help our patients maintain optimal health.",
+        "The Internal Medicine Department at Alsalam Hospital is equipped with state-of-the-art technology and advanced diagnostic tools to ensure accurate diagnoses and effective treatments. We collaborate closely with other specialties within the hospital to provide coordinated and comprehensive care for our patients.",
+        "General Medicine Specialist",
+        "Assistant Professor of Internal Medicine - Faculty of Medicine - Ain Shams University",
+        "Professor of Internal Medicine & Rheumatology - Faculty of Medicine - Cairo University",
+        "Lecturer of Internal Medicine - Faculty of Medicine - Cairo university",
+        "Consultant of Internal Medicine",
+        "Professor of Internal Medicine - Faculty of Medicine - Banha University",
+        "General Medicine & Fever Specialist"
+      ],
+      "ar": [
+        "نقدم بقسم أمراض الباطنة مجموعة واسعة من الخدمات لتشخيص وعلاج وإدارة الحالات الطبية المختلفة. مثل مرض السكري وارتفاع ضغط الدم وأمراض القلب واضطرابات الجهاز التنفسي وأمراض الجهاز الهضمي والمزيد. كما نقدم أيضًا الرعاية الوقائية والفحوصات الصحية والتطعيمات لمساعدة مرضانا في الحفاظ على الصحة المثالي",
+        "يضم فريقنا أستاذة أمراض باطنة جامعيين واستشاريين ذوي تخصصات دقيقة مختلفة، بما في ذلك أمراض الكلى، وامراض الدم والامراض الروماتيزمية، وامراض الصدر، وامراض الغدد الصماء.كما تم تجهيز قسم الطب الباطني في مستشفى السلام بأحدث التقنيات وأدوات التشخيص المتقدمة لضمان التشخيص الدقيق والعلاجات الفعالة.",
+        "أستاذ أمراض الباطنة و الروماتيزم - كليه الطب - جامعة القاهرة",
+        "أستاذ أمراض الباطنة و الكبد - كليه الطب - جامعة بنها",
+        "أخصائي باطنة عامة وحميات",
+        "أستاذ مساعد أمراض الباطنة - كليه الطب - جامعة عين شمس",
+        "مدرس أمراض الباطنة - كليه الطب - جامعة القاهرة",
+        "استشاري أمراض الباطنة"
+      ],
+      "fr": [
+        "Al Salam Hospital Médecine interne Service is staffed avec highly skilled et experienced internists who are committed to delivering exceptional Soins et promoting overall Santé et well-being."
+      ]
+    },
+    "linkedDocCds": [
+      178,
+      179,
+      506,
+      557,
+      705,
+      736,
+      737,
+      738,
+      739,
+      740,
+      741,
+      742,
+      743,
+      757,
+      778
+    ]
   },
   {
     "depCd": 49,
@@ -379,16 +1093,39 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/49_1.webp",
     "title": {
       "en": "Phoniatrics",
-      "ar": "التخاطب وأمراض الصوت واللغة والنطق"
+      "ar": "التخاطب وأمراض الصوت واللغة والنطق",
+      "fr": "Phoniatrics"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "The Alsalam Hospital Phoniatrics Department is a specialized unit dedicated to provide comprehensive care for individuals with communication (language, speech and voice disorders) and swallowing disorders. Our department is staffed with highly skilled and experienced Phoneticians",
+      "ar": "قسم التخاطب بمستشفى السلام هو وحدة متخصصة في تقديم الرعاية الشاملة للأفراد الذين يعانون من اضطرابات التواصل والبلع عن طريق أستشارين تخاطب من ذوي المهارات العالية والخبرة المتخصصين في تشخيص وعلاج مثل هذه الامراض لدى المرضى من جميع الأعمار. تم تجهيز قسمنا بأحدث أدوات التشخيص ومعدات",
+      "fr": "Phoniatrics"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=49",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=49"
-    }
+    },
+    "description": {
+      "en": [
+        "The Alsalam Hospital Phoniatrics Department is a specialized unit dedicated to provide comprehensive care for individuals with communication (language, speech and voice disorders) and swallowing disorders. Our department is staffed with highly skilled and experienced Phoneticians skilled in diagnosing and treating a wide range of communication and swallowing disorders in patients of all age group.",
+        "Our team provides comprehensive evaluations and assessments to identify the underlying causes of these disorders. We then develop personalized treatment plans that may include language, speech, voice and swallowing therapy, and we offer assistive communication device in addition to treatment of different learning disabilities.",
+        "We utilize advanced techniques, such as fiberoptic endoscopic evaluation of swallowing (FEES), to assess and diagnose voice and swallowing disorders in children and adults. We also offer audiological evaluations and hearing aid fittings to address hearing-related communication difficulties.",
+        "We provide assessment and management in the Outpatient clinics of:",
+        "Professor of Phoniatrics - Faculty of Medicine - Cairo University"
+      ],
+      "ar": [
+        "قسم التخاطب بمستشفى السلام هو وحدة متخصصة في تقديم الرعاية الشاملة للأفراد الذين يعانون من اضطرابات التواصل والبلع عن طريق أستشارين تخاطب من ذوي المهارات العالية والخبرة المتخصصين في تشخيص وعلاج مثل هذه الامراض لدى المرضى من جميع الأعمار.",
+        "تم تجهيز قسمنا بأحدث أدوات التشخيص ومعدات العلاج لضمان رعاية دقيقة وفعالة. نحن نستخدم تقنيات متقدمة، حيث يتم عمل اختبارات الذكاء، التوحد، اللغة، فرط الحركة وصعوبات التعلم وتقييم البلع بالمنظار الليفي البصري (FEES)، لتقييم وتشخيص اضطرابات الخنف والصوت والبلع. كما نقدم أيضًا تقييمات سمعية وتركيبات أدوات مساعدة للسمع لمعالجة صعوبات التواصل المتعلقة بالسمع.",
+        "الخدمات المقدمة بالعيادة الخارجية تشمل تقييم وعلاج:",
+        "أستاذ أمراض الصوت واللغة والنطق - كليه الطب - جامعة القاهرة"
+      ],
+      "fr": [
+        "The Alsalam Hospital Phoniatrics Service is a specialized Unité dedicated to provide comprehensive Soins pour individuals avec communication (language, speech et voice disorders) et swallowing disorders. Our Service is staffed avec highly skilled et experienced Phoneticians skilled en diagnosing et treating a wide range de communication et swallowing disorders en patients de all age group."
+      ]
+    },
+    "linkedDocCds": [
+      304
+    ]
   },
   {
     "depCd": 56,
@@ -396,16 +1133,49 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/56_1.webp",
     "title": {
       "en": "Vascular Surgery",
-      "ar": "جراحة الأوعية الدموية"
+      "ar": "جراحة الأوعية الدموية",
+      "fr": "Chirurgie vasculaire"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Our vascular department at Alsalam hospital includes certified vascular consultants with great experience in vascular surgery and mini-invasive techniques in order to improve blood circulation and manage various vascular conditions including varicose veins without open surgeries.",
+      "ar": "وتمتد خدامات جراحي الأوعية الدموية لعلاج الدوالي والقرح الوريدية المزمنة والجلطات الوريدية بدون جراحه وبالأساليب التداخلية بأحد الأساليب التالية: تتوافر عيادات جراحه الأوعية علي مدار الأسبوع لضمان التواجد والمتابعة للمرضي بشكل يومي ولما كان طبيعة القدم السكري تحتاج العديد من تضاف",
+      "fr": "Chirurgie vasculaire"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=56",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=56"
-    }
+    },
+    "description": {
+      "en": [
+        "Our vascular department at Alsalam hospital includes certified vascular consultants with great experience in vascular surgery and mini-invasive techniques in order to improve blood circulation and manage various vascular conditions including varicose veins without open surgeries.",
+        "The hospital facility provides a very advanced catheter lab for correction of vascular lesion whether arterial or venous using stents to dilate them and reopen them thus ensuring safe adequate blood flow and hence assuring prevention of amputation.",
+        "Alsalam hospital provides specialized clinics under the supervision of elite medical professional working hand in hand with the vascular surgeons in order to get the proper medical care for the vascular medical disease especially in presence of diabetes mellitus such as:",
+        "Lecturer of Vasscular & Endovascular Surgery - Faculty of Medicine - Cairo University",
+        "Consultant of Vascular & Endovascular Surgery - Dean of the Institute of Diabetes & Endocrinology",
+        "Consultant of Vascular & Endovascular Surgery",
+        "Lecturer of Vascular & Endovascular Surgery - Faculty of medicine - Ain Shams University",
+        "Professor of Vascular & Endovascular Surgery - Faculty of Medicine - Cairo University"
+      ],
+      "ar": [
+        "وتمتد خدامات جراحي الأوعية الدموية لعلاج الدوالي والقرح الوريدية المزمنة والجلطات الوريدية بدون جراحه وبالأساليب التداخلية بأحد الأساليب التالية:",
+        "تتوافر عيادات جراحه الأوعية علي مدار الأسبوع لضمان التواجد والمتابعة للمرضي بشكل يومي ولما كان طبيعة القدم السكري تحتاج العديد من تضافر مختلف التخصصات الطبية لعلاج القدم السكري وجميع مضاعفاته وهنا تكمن قوه مستشفى السلام في توفير:",
+        "مدرس جراحة الاوعية الدموية وجراحة الأوعية الدموية التداخلية - كليه الطب - جامعة القاهرة",
+        "استشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية - عميد معهد السكر والغدد الصماء",
+        "استشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية",
+        "أستاذ جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية - كليه الطب - جامعة القاهرة",
+        "مدرس جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخليه - كليه الطب - جامعة عين شمس"
+      ],
+      "fr": [
+        "Our Vasculaire Service at Alsalam hospital includes certified Vasculaire Consultants avec great experience en Chirurgie vasculaire et mini-invasive techniques en order to improve blood circulation et manage various Vasculaire conditions including varicose veins without open surgeries."
+      ]
+    },
+    "linkedDocCds": [
+      224,
+      510,
+      519,
+      656,
+      658
+    ]
   },
   {
     "depCd": 63,
@@ -413,16 +1183,42 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/63_1.webp",
     "title": {
       "en": "Spinal Surgery",
-      "ar": "جراحة العمود الفقري"
+      "ar": "جراحة العمود الفقري",
+      "fr": "Spinal Chirurgie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "The Alsalam Hospital Spinal Surgery Department is a specialized unit dedicated to providing comprehensive care for patients with spinal disorders. Our department is staffed with highly skilled and experienced spinal surgeons who specialize in the diagnosis and treatment of a wide",
+      "ar": "قسم جراحة العمود الفقري بمستشفى السلام هو وحدة متخصصة مخصصة لتقديم رعاية شاملة للمرضى الذين يعانون من اضطرابات العمود الفقري. يضم قسمنا استشاريين جراحة العمود الفقري ذوي المهارات العالية والخبرة والمتخصصين في تشخيص وعلاج مجموعة واسعة من حالات العمود الفقري. جراحة العمود الفقري تق",
+      "fr": "Spinal Chirurgie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=63",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=63"
-    }
+    },
+    "description": {
+      "en": [
+        "The Alsalam Hospital Spinal Surgery Department is a specialized unit dedicated to providing comprehensive care for patients with spinal disorders. Our department is staffed with highly skilled and experienced spinal surgeons who specialize in the diagnosis and treatment of a wide range of spinal conditions.",
+        "Spinal surgery is a branch of medicine that focuses on the treatment of diseases and conditions affecting the spine, including degenerative disc disease, spinal stenosis, herniated discs, spinal deformities, and spinal tumors. Our team of spinal surgeons utilizes advanced surgical techniques and minimally invasive procedures to address spinal disorders and improve spinal function.",
+        "Patient care and satisfaction are our top priorities. We strive to create a supportive and compassionate environment for our patients and their families",
+        "Alsalam Hospital Spinal Surgery Department works collaboratively with other healthcare professionals, including neurologists and physical therapists, to provide comprehensive care for our patients.",
+        "Our team of spinal surgeons is dedicated to providing exceptional care, precise diagnoses, and evidence-based treatments to support optimal patient outcomes",
+        "Lecturer of Orthopaedic Surgery & Consultant of Spinal Surgery - Faculty of Medicine - Ain Shams University"
+      ],
+      "ar": [
+        "قسم جراحة العمود الفقري بمستشفى السلام هو وحدة متخصصة مخصصة لتقديم رعاية شاملة للمرضى الذين يعانون من اضطرابات العمود الفقري. يضم قسمنا استشاريين جراحة العمود الفقري ذوي المهارات العالية والخبرة والمتخصصين في تشخيص وعلاج مجموعة واسعة من حالات العمود الفقري.",
+        "جراحة العمود الفقري تقوم بعلاج الأمراض والحالات التي تؤثر على العمود الفقري، بما في ذلك أمراض القرص التنكسية، وتضيق العمود الفقري، والأقراص المنفتقة، وتشوهات العمود الفقري، وأورام العمود الفقري. يستخدم فريقنا من جراحي العمود الفقري تقنيات جراحية متقدمة وإجراءات طفيفة التوغل لمعالجة اضطرابات العمود الفقري وتحسين وظيفة العمود الفقري.",
+        "في قسم جراحة العمود الفقري بمستشفى السلام، نقدم مجموعة واسعة من الخدمات لمعالجة حالات العمود الفقري المختلفة. يقدم فريقنا تقييمات وتقديرات شاملة لتشخيص وتحديد الأسباب الكامنة وراء هذه الاضطرابات. نقوم بعد ذلك بتطوير خطط علاجية مخصصة قد تشمل التدخلات الجراحية، ودمج العمود الفقري، واستبدال القرص، وتخفيف الضغط على العمود الفقري.",
+        "يعمل قسم جراحة العمود الفقري بمستشفى السلام بشكل تعاوني مع متخصصي الرعاية الصحية الآخرين، بما في ذلك أطباء الأعصاب وقسم العلاج الطبيعي، لتوفير رعاية شاملة لمرضانا. نحن نعطي الأولوية للتواصل الفعال والتعاون متعدد التخصصات لضمان أفضل النتائج الممكنة لمرضانا.",
+        "فريقنا من جراحي العمود الفقري مكرس لتقديم رعاية استثنائية وتشخيصات دقيقة وعلاجات قائمة على الأدلة لدعم النتائج المثلى للمرضى.",
+        "مدرس جراحة العظام - استشاري جراحة العمود الفقري - كليه الطب - جامعة عين شمس"
+      ],
+      "fr": [
+        "The Alsalam Hospital Spinal Chirurgie Service is a specialized Unité dedicated to providing comprehensive Soins pour patients avec spinal disorders. Our Service is staffed avec highly skilled et experienced spinal Chirurgiens who specialize en the diagnosis et Traitement de a wide range de spinal conditions."
+      ]
+    },
+    "linkedDocCds": [
+      700
+    ]
   },
   {
     "depCd": 76,
@@ -430,16 +1226,47 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/76_1.webp",
     "title": {
       "en": "Haematology",
-      "ar": "أمراض الدم"
+      "ar": "أمراض الدم",
+      "fr": "Haematology"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "The Alsalam Hospital Hematology Department is a specialized unit dedicated to providing comprehensive care for patients with blood disorders. Our department is staffed with skilled and experienced hematologists who are highly specialized in the diagnosis and treatment of a wide r",
+      "ar": "يضم قسمنا استشاريين أمراض الدم من ذوي المهارات العالية والخبرة والمتخصصين في تشخيص وعلاج مجموعة واسعة من حالات أمراض الدم بما في ذلك أمراض خلايا الدم ونخاع العظام والجهاز اللمفاوي مثل فقر الدم، واضطرابات النزيف، وسرطانات الدم واضطرابات التخثر، واضطرابات الجهاز المناعي. تم تجهيز ق",
+      "fr": "Haematology"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=76",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=76"
-    }
+    },
+    "description": {
+      "en": [
+        "The Alsalam Hospital Hematology Department is a specialized unit dedicated to providing comprehensive care for patients with blood disorders.",
+        "Our department is staffed with skilled and experienced hematologists who are highly specialized in the diagnosis and treatment of a wide range of hematologic conditions, including anemia, bleeding disorders, blood cancers (such as leukemia and lymphoma), clotting disorders, and disorders of the immune system.",
+        "Our department is equipped with specialized hematology facilities and state-of-the-art diagnostic tools to ensure accurate and effective care. We utilize techniques such as blood tests, bone marrow biopsies, and genetic testing to diagnose and monitor hematologic conditions. Our team stays up-to-date with the latest advancements in hematology to provide the best possible outcomes for our patients.",
+        "At the department, we work collaboratively with other healthcare professionals, including oncologists, radiologists, and pathologists, to provide comprehensive care for our patients.",
+        "Our team of hematologists is dedicated to providing exceptional care, precise diagnoses, and evidence-based treatments to support optimal patient outcomes.",
+        "Assistant Professor of Internal Medicine & Clinical Hematology - Faculty of Medicine - Cairo University",
+        "Lecturer of Internal Medicine & Clinical Hematology - Faculty of Medicine - Tanta University",
+        "Lecturer of Internal Medicine & Clinical Hematology - Faculty of Medicine - Cairo University"
+      ],
+      "ar": [
+        "يضم قسمنا استشاريين أمراض الدم من ذوي المهارات العالية والخبرة والمتخصصين في تشخيص وعلاج مجموعة واسعة من حالات أمراض الدم بما في ذلك أمراض خلايا الدم ونخاع العظام والجهاز اللمفاوي مثل فقر الدم، واضطرابات النزيف، وسرطانات الدم واضطرابات التخثر، واضطرابات الجهاز المناعي.",
+        "تم تجهيز قسمنا بأدوات التشخيص الحديثة لضمان رعاية دقيقة وفعالة. نحن نستخدم تقنيات مثل اختبارات الدم، وخزعات نخاع العظم، والاختبارات الجينية لتشخيص حالات أمراض الدم.",
+        "رعاية المرضى ورضاهم هي أهم أولوياتنا. نحن نسعى جاهدين لخلق بيئة داعمة لمرضانا وعائلاتهم.",
+        "دكتوراه أمراض الباطنه وأمراض الدم - كليه الطب - جامعة القاهرة",
+        "دكتوراه أمراض الباطنه وأمراض الدم - كليه الطب - جامعة طنطا",
+        "أستاذ مساعد الأمراض الباطنة وأمراض الدم - كليه الطب - جامعة القاهرة"
+      ],
+      "fr": [
+        "The Alsalam Hospital Hématologie Service is a specialized Unité dedicated to providing comprehensive Soins pour patients avec blood disorders."
+      ]
+    },
+    "linkedDocCds": [
+      503,
+      575,
+      776,
+      785
+    ]
   },
   {
     "depCd": 84,
@@ -447,16 +1274,32 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/84_1.webp",
     "title": {
       "en": "Hand & Microsurgery",
-      "ar": "جراحة اليد والجراحات الميكروسكوبية"
+      "ar": "جراحة اليد والجراحات الميكروسكوبية",
+      "fr": "Main et Microsurgery"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Lecturer of Orthopaedic & Consultant of Hand and Microsurgery - Faculty of Medicine - Cairo University",
+      "ar": "مدرس جراحة العظام - استشاري جراحة اليد والجراحات الميكروسكوبية - كليه الطب - جامعة القاهرة",
+      "fr": "Main et Microsurgery"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=84",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=84"
-    }
+    },
+    "description": {
+      "en": [
+        "Lecturer of Orthopaedic & Consultant of Hand and Microsurgery - Faculty of Medicine - Cairo University"
+      ],
+      "ar": [
+        "مدرس جراحة العظام - استشاري جراحة اليد والجراحات الميكروسكوبية - كليه الطب - جامعة القاهرة"
+      ],
+      "fr": [
+        "Maître de conférences en Orthopaedic et Consultant en Main et Microsurgery - Faculté de médecine — Université du Caire"
+      ]
+    },
+    "linkedDocCds": [
+      709
+    ]
   },
   {
     "depCd": 92,
@@ -464,16 +1307,45 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/92_1.webp",
     "title": {
       "en": "Neurosurgery & Spinal Surgery",
-      "ar": "جراحة المخ والأعصاب والعمود الفقري"
+      "ar": "جراحة المخ والأعصاب والعمود الفقري",
+      "fr": "NeChirurgie urologique et Spinal Chirurgie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Consultant of Neurosurgery Lecturer of Neurosugery & Spinal Surgery - Faculty of Medicine - Ain Shams University Professor of Neurosugery & Spinal Surgery - Faculty of Medicine - Cairo University Professor of Neurosurgery &Spinal Surgery - Faculty of Medicine - Cairo University",
+      "ar": "استشاري المخ والاعصاب أستاذ جراحة المخ و الأعصاب والعمود الفقري - كليه الطب - جامعة القاهرة استشاري جراح المخ والاعصاب - دكتوراه بجامعه القاهره مدرس جراحة المخ والاعصاب والعمود الفقري - كليه الطب - جامعة عين شمس",
+      "fr": "NeChirurgie urologique et Spinal Chirurgie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=92",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=92"
-    }
+    },
+    "description": {
+      "en": [
+        "Consultant of Neurosurgery",
+        "Lecturer of Neurosugery & Spinal Surgery - Faculty of Medicine - Ain Shams University",
+        "Professor of Neurosugery & Spinal Surgery - Faculty of Medicine - Cairo University",
+        "Professor of Neurosurgery &Spinal Surgery - Faculty of Medicine - Cairo University",
+        "Consultant of Neurosurgery &Spinal Surgery"
+      ],
+      "ar": [
+        "استشاري المخ والاعصاب",
+        "أستاذ جراحة المخ و الأعصاب والعمود الفقري - كليه الطب - جامعة القاهرة",
+        "استشاري جراح المخ والاعصاب - دكتوراه بجامعه القاهره",
+        "مدرس جراحة المخ والاعصاب والعمود الفقري - كليه الطب - جامعة عين شمس",
+        "استشاري جراحة المخ و الأعصاب والعمود الفقري"
+      ],
+      "fr": [
+        "Consultant en NeChirurgie urologique"
+      ]
+    },
+    "linkedDocCds": [
+      124,
+      353,
+      504,
+      539,
+      540,
+      667
+    ]
   },
   {
     "depCd": 100,
@@ -481,16 +1353,36 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/100_1.webp",
     "title": {
       "en": "Child & Adolescent Psychiatry",
-      "ar": "الطب النفسي للأطفال والمراهقين"
+      "ar": "الطب النفسي للأطفال والمراهقين",
+      "fr": "Enfant et Adolescent Psychiatrie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "The Alsalam Hospital Child & Adolescent Psychiatry Department is a specialized unit dedicated to providing comprehensive mental health care for children and adolescents. Our department is staffed with highly trained and experienced child and adolescent psychiatrists who specializ",
+      "ar": "قسم الطب النفسي للأطفال والمراهقين بمستشفى السلام هو وحدة متخصصة متخصصة في تقديم رعاية صحية نفسية شاملة للأطفال والمراهقين. يضم قسمنا أطباء نفسيين متخصصين مدربين تدريبًا عاليًا وذوي خبرة في تشخيص وعلاج الامراض النفسية المختصة بهذا السن وهي تشمل حالات اضطراب نقص الانتباه/فرط النشا",
+      "fr": "Enfant et Adolescent Psychiatrie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=100",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=100"
-    }
+    },
+    "description": {
+      "en": [
+        "The Alsalam Hospital Child & Adolescent Psychiatry Department is a specialized unit dedicated to providing comprehensive mental health care for children and adolescents. Our department is staffed with highly trained and experienced child and adolescent psychiatrists who specialize in the diagnosis and treatment of a wide range of mental health conditions in young individuals.",
+        "Assessment and diagnosis of various mental health disorders such as attention deficit/ hyperactivity disorder (ADHD), anxiety disorders, depression, autism spectrum disorder (ASD), eating disorders, and various behavioral and emotional disorders is performed at our hospital. This is followed by formulation of personalized treatment plans and support for both the patients and their families by our specialists",
+        "Consultant of Child Psychiatry & Behavioral Psychiotherapy"
+      ],
+      "ar": [
+        "قسم الطب النفسي للأطفال والمراهقين بمستشفى السلام هو وحدة متخصصة متخصصة في تقديم رعاية صحية نفسية شاملة للأطفال والمراهقين. يضم قسمنا أطباء نفسيين متخصصين مدربين تدريبًا عاليًا وذوي خبرة في تشخيص وعلاج الامراض النفسية المختصة بهذا السن وهي تشمل حالات اضطراب نقص الانتباه/فرط النشاط (ADHD)، واضطرابات القلق، والاكتئاب، واضطراب طيف التوحد (ASD)، واضطرابات الأكل، واضطرابات سلوكية وعاطفية مختلفة.",
+        "يقوم بعد ذلك الفريق الطبي المختص بتطوير خطط علاجية محددة للمريض مع الدعم المستمر لأسرته",
+        "استشاري النفسيه وتعديل سلوك استشاري الطب النفسي وتعديل سلوك الأطفال"
+      ],
+      "fr": [
+        "The Alsalam Hospital Enfant et Adolescent Psychiatrie Service is a specialized Unité dedicated to providing comprehensive Santé mentale Soins pour Enfants et adolescents. Our Service is staffed avec highly trained et experienced Enfant et adolescent Psychiatres who specialize en the diagnosis et Traitement de a wide range de Santé mentale conditions en young individuals."
+      ]
+    },
+    "linkedDocCds": [
+      697
+    ]
   },
   {
     "depCd": 101,
@@ -498,16 +1390,32 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/101_1.webp",
     "title": {
       "en": "Pediatric Gastroenterology & Endoscopy",
-      "ar": "الجهاز الهضمي ومناظير الأطفال"
+      "ar": "الجهاز الهضمي ومناظير الأطفال",
+      "fr": "Pédiatrique Gastro-entérologie et Endoscopie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Professor of Pediatrics - Consultant of Pediatric Gastroenterology & Pediatric Endoscopy - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ طب الأطفال واستشاري الجهاز الهضمي و مناظير أطفال - كليه الطب - جامعة القاهرة",
+      "fr": "Pédiatrique Gastro-entérologie et Endoscopie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=101",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=101"
-    }
+    },
+    "description": {
+      "en": [
+        "Professor of Pediatrics - Consultant of Pediatric Gastroenterology & Pediatric Endoscopy - Faculty of Medicine - Cairo University"
+      ],
+      "ar": [
+        "أستاذ طب الأطفال واستشاري الجهاز الهضمي و مناظير أطفال - كليه الطب - جامعة القاهرة"
+      ],
+      "fr": [
+        "Professeur en Pédiatriques - Consultant en Pédiatrique Gastro-entérologie et Pédiatrique Endoscopie - Faculté de médecine — Université du Caire"
+      ]
+    },
+    "linkedDocCds": [
+      696
+    ]
   },
   {
     "depCd": 102,
@@ -515,16 +1423,32 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/102_1.webp",
     "title": {
       "en": "Pediatric Dentist",
-      "ar": "أسنان الأطفال"
+      "ar": "أسنان الأطفال",
+      "fr": "Pédiatrique Dentiste"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Pediatric Dentist Specialist",
+      "ar": "أخصائي أسنان الأطفال",
+      "fr": "Pédiatrique Dentiste"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=102",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=102"
-    }
+    },
+    "description": {
+      "en": [
+        "Pediatric Dentist Specialist"
+      ],
+      "ar": [
+        "أخصائي أسنان الأطفال"
+      ],
+      "fr": [
+        "Pédiatrique Dentiste Spécialiste"
+      ]
+    },
+    "linkedDocCds": [
+      695
+    ]
   },
   {
     "depCd": 106,
@@ -532,16 +1456,38 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/106_1.webp",
     "title": {
       "en": "Pediatric Surgery",
-      "ar": "جراحة الأطفال"
+      "ar": "جراحة الأطفال",
+      "fr": "Pédiatrique Chirurgie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "The Alsalam Hospital Pediatric Surgery Department is a specialized unit dedicated to providing comprehensive surgical care for infants and children. Our department is staffed with highly trained and experienced pediatric surgery consultants. Our team of pediatric surgeons is skil",
+      "ar": "قسم جراحة الأطفال بمستشفى السلام هو وحدة متخصصة مخصصة لتقديم الرعاية الجراحية الشاملة للرضع والأطفال والمراهقين. يضم قسمنا جراحي أطفال مدربين تدريباً عالياً وذوي خبرة ومتخصصين في العلاج الجراحي لمختلف حالات وأمراض الأطفال. جراحة الأطفال هي تخصص فرعي من الجراحة العامة يركز على الع",
+      "fr": "Pédiatrique Chirurgie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=106",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=106"
-    }
+    },
+    "description": {
+      "en": [
+        "The Alsalam Hospital Pediatric Surgery Department is a specialized unit dedicated to providing comprehensive surgical care for infants and children. Our department is staffed with highly trained and experienced pediatric surgery consultants.",
+        "Our team of pediatric surgeons is skilled in performing a wide range of surgeries, including congenital anomalies correction, pediatric oncology surgeries, gastrointestinal or urological surgeries as well as minimally invasive procedures. Our pediatric surgeons are also ready to receive any pediatric surgical emergencies at any time",
+        "We provide a child-friendly and nurturing environment to ensure the best possible surgical experience for our young patients. Our team works closely with pediatric anesthesiologists and pediatric nurses to provide comprehensive and compassionate care.",
+        "Lecturer of Pediatric Surgery -Faculty of Medicine - Cairo University"
+      ],
+      "ar": [
+        "قسم جراحة الأطفال بمستشفى السلام هو وحدة متخصصة مخصصة لتقديم الرعاية الجراحية الشاملة للرضع والأطفال والمراهقين. يضم قسمنا جراحي أطفال مدربين تدريباً عالياً وذوي خبرة ومتخصصين في العلاج الجراحي لمختلف حالات وأمراض الأطفال.",
+        "جراحة الأطفال هي تخصص فرعي من الجراحة العامة يركز على العمليات الجراحية للأطفال، بدءًا من حديثي الولادة. يتمتع فريقنا من جراحي الأطفال بالمهارة في إجراء مجموعة واسعة من العمليات الجراحية، بما في ذلك تصحيح التشوهات الخلقية، وجراحات أورام الأطفال، وجراحات الجهاز الهضمي، وجراحات المسالك البولية، والإجراءات الجراحية البسيطة.",
+        "في قسم جراحة الأطفال بمستشفى السلام، نتفهم الاحتياجات الفريدة للمرضى من الأطفال وأسرهم. نحن نقدم بيئة صديقة للأطفال ورعاية لضمان أفضل تجربة جراحية ممكنة لمرضانا الصغار. يعمل فريقنا بشكل وثيق مع أطباء تخدير الأطفال، وممرضات الأطفال وغيرهم من المتخصصين في الرعاية الصحية لتوفير رعاية شاملة ورحيمة.",
+        "مدرس جراحة أطفال - كليه الطب - جامعة القاهرة"
+      ],
+      "fr": [
+        "The Alsalam Hospital Pédiatrique Chirurgie Service is a specialized Unité dedicated to providing comprehensive Chirurgical Soins pour infants et Enfants. Our Service is staffed avec highly trained et experienced Pédiatrique Chirurgie Consultants."
+      ]
+    },
+    "linkedDocCds": [
+      708
+    ]
   },
   {
     "depCd": 108,
@@ -549,16 +1495,32 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/108_1.webp",
     "title": {
       "en": "Neurophysiology",
-      "ar": "رسم الأعصاب"
+      "ar": "رسم الأعصاب",
+      "fr": "Neurophysiology"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "EMG & Nerve Conduction Consultant",
+      "ar": "استشاري رسم العضلات والاعصاب",
+      "fr": "Neurophysiology"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=108",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=108"
-    }
+    },
+    "description": {
+      "en": [
+        "EMG & Nerve Conduction Consultant"
+      ],
+      "ar": [
+        "استشاري رسم العضلات والاعصاب"
+      ],
+      "fr": [
+        "EMG et Nerve Conduction Consultant"
+      ]
+    },
+    "linkedDocCds": [
+      702
+    ]
   },
   {
     "depCd": 109,
@@ -566,16 +1528,41 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/109_1.webp",
     "title": {
       "en": "Audiology",
-      "ar": "السمعيات"
+      "ar": "السمعيات",
+      "fr": "Audiologie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Alsalam Hospital Audiology department is a specialized unit dedicated to providing comprehensive hearing and balance healthcare services. Our department is staffed with highly trained and experienced university professors and consultant audiologists who are committed to help indi",
+      "ar": "قسم السمعيات بمستشفى السلام هو وحدة متخصصة في تقديم خدمات رعاية صحية شاملة للسمع والاتزان. يضم قسمنا استشاري سمعيات من الأساتذة والاستشاريين والأخصائيين مدربين تدريبًا عاليًا وذوي خبرة وملتزمين بمساعدة المرضي من جميع الأعمار. يركز علم السمعيات على الوقاية من اضطرابات السمع والتوا",
+      "fr": "Audiologie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=109",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=109"
-    }
+    },
+    "description": {
+      "en": [
+        "Alsalam Hospital Audiology department is a specialized unit dedicated to providing comprehensive hearing and balance healthcare services. Our department is staffed with highly trained and experienced university professors and consultant audiologists who are committed to help individuals of all group ages.",
+        "The audiology department is a branch of healthcare that focuses on the prevention, assessment, and management of hearing and balance disorders including hearing loss, tinnitus, vertigo, and balance problems",
+        "Our services also include comprehensive hearing evaluations, hearing aid fittings and adjustments",
+        "Consultant of Audiology & vestibular Medicine - Hearing and Speech Institute",
+        "Professor of Audiology & Vestibular Medicine - Faculty of Medicine - Cairo University"
+      ],
+      "ar": [
+        "قسم السمعيات بمستشفى السلام هو وحدة متخصصة في تقديم خدمات رعاية صحية شاملة للسمع والاتزان. يضم قسمنا استشاري سمعيات من الأساتذة والاستشاريين والأخصائيين مدربين تدريبًا عاليًا وذوي خبرة وملتزمين بمساعدة المرضي من جميع الأعمار.",
+        "يركز علم السمعيات على الوقاية من اضطرابات السمع والتوازن وتقييمها وإدارتها ومنها حالات السمع ضعف وفقدان السمع والطنين والدوار واضطرابات التوازن",
+        "كما تشمل وتركيبات وتعديلات أجهزة السمع",
+        "أستاذ السمعيات والطب الدهليزي - كليه الطب - جامعة القاهرة",
+        "استشاري السمعيات والطب الدهليزي - المعهد القومي للسمع والكلام"
+      ],
+      "fr": [
+        "Alsalam Hospital Audiologie Service is a specialized Unité dedicated to providing comprehensive hearing et balance healthcare services. Our Service is staffed avec highly trained et experienced university professors et Consultant audiologists who are committed to help individuals de all group ages."
+      ]
+    },
+    "linkedDocCds": [
+      341,
+      716
+    ]
   },
   {
     "depCd": 110,
@@ -583,16 +1570,32 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/110_1.webp",
     "title": {
       "en": "Nutrition",
-      "ar": "التغذية"
+      "ar": "التغذية",
+      "fr": "Nutrition et diététique"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Assistant Professor & Consultant of Nutrition at National Research Center",
+      "ar": "أستاذ مساعد واستشاري تغذية - المعهد القومي للبحوث",
+      "fr": "Nutrition et diététique"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=110",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=110"
-    }
+    },
+    "description": {
+      "en": [
+        "Assistant Professor & Consultant of Nutrition at National Research Center"
+      ],
+      "ar": [
+        "أستاذ مساعد واستشاري تغذية - المعهد القومي للبحوث"
+      ],
+      "fr": [
+        "Assistant Professor et Consultant en Nutrition et diététique at Centre national de recherche"
+      ]
+    },
+    "linkedDocCds": [
+      723
+    ]
   },
   {
     "depCd": 111,
@@ -600,16 +1603,35 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/111_1.webp",
     "title": {
       "en": "Pediatric Cardiology & Echocardiography",
-      "ar": "أمراض قلب الأطفال وفحص موجات صوتية على قلب الأطفال"
+      "ar": "أمراض قلب الأطفال وفحص موجات صوتية على قلب الأطفال",
+      "fr": "Pédiatrique Cardiologie et Echocardiography"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Pediatric Cardiology Consultant in National Heart Institute ECAVI board member Professor of Pediatric Cardiology & Consultant of Pediatric - Faculty of Medicine - Cairo University",
+      "ar": "البورد الاوروبي للموجات الصوتية لعيوب القلب الخلقية زميل قلب الأطفال في معهد القلب أستاذ طب أطفال واستشاري قلب الأطفال - كليه الطب - جامعة القاهرة",
+      "fr": "Pédiatrique Cardiologie et Echocardiography"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=111",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=111"
-    }
+    },
+    "description": {
+      "en": [
+        "Pediatric Cardiology Consultant in National Heart Institute ECAVI board member",
+        "Professor of Pediatric Cardiology & Consultant of Pediatric - Faculty of Medicine - Cairo University"
+      ],
+      "ar": [
+        "البورد الاوروبي للموجات الصوتية لعيوب القلب الخلقية زميل قلب الأطفال في معهد القلب",
+        "أستاذ طب أطفال واستشاري قلب الأطفال - كليه الطب - جامعة القاهرة"
+      ],
+      "fr": [
+        "Pédiatrique Cardiologie Consultant en Institut national du cœur ECAVI board member"
+      ]
+    },
+    "linkedDocCds": [
+      717,
+      774
+    ]
   },
   {
     "depCd": 112,
@@ -617,16 +1639,32 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/112_1.webp",
     "title": {
       "en": "Pediatric Orthopaedics",
-      "ar": "جراحة عظام الأطفال"
+      "ar": "جراحة عظام الأطفال",
+      "fr": "Pédiatrique Orthopaedics"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Lecturer of Orthopaedic & Consultant of Pediatric Orthopedic - Faculty of Medicine - Ain Shams University",
+      "ar": "مدرس جراحة العظام - استشاري جراحة عظام الأطفال - كليه الطب - جامعة عين شمس",
+      "fr": "Pédiatrique Orthopaedics"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=112",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=112"
-    }
+    },
+    "description": {
+      "en": [
+        "Lecturer of Orthopaedic & Consultant of Pediatric Orthopedic - Faculty of Medicine - Ain Shams University"
+      ],
+      "ar": [
+        "مدرس جراحة العظام - استشاري جراحة عظام الأطفال - كليه الطب - جامعة عين شمس"
+      ],
+      "fr": [
+        "Maître de conférences en Orthopaedic et Consultant en Pédiatrique Orthopedic - Faculté de médecine — Université Ain Shams"
+      ]
+    },
+    "linkedDocCds": [
+      720
+    ]
   },
   {
     "depCd": 118,
@@ -634,16 +1672,32 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/118_1.webp",
     "title": {
       "en": "Laryngeal Diseases and Laryngoscopy Clinic",
-      "ar": "أمراض الحنجرة والتصوير الحنجري"
+      "ar": "أمراض الحنجرة والتصوير الحنجري",
+      "fr": "Laryngeal Maladies et Laryngoscopy Clinique"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Consultant of Otolaryngology",
+      "ar": "استشاري جراحة الأنف والأذن والحنجرة",
+      "fr": "Laryngeal Maladies et Laryngoscopy Clinique"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=118",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=118"
-    }
+    },
+    "description": {
+      "en": [
+        "Consultant of Otolaryngology"
+      ],
+      "ar": [
+        "استشاري جراحة الأنف والأذن والحنجرة"
+      ],
+      "fr": [
+        "Consultant en ORL (Oto-rhino-laryngologie)"
+      ]
+    },
+    "linkedDocCds": [
+      264
+    ]
   },
   {
     "depCd": 119,
@@ -651,16 +1705,35 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/119_1.webp",
     "title": {
       "en": "Rheumatology and Immunology",
-      "ar": "أمراض الباطنة والروماتيزم والمناعة"
+      "ar": "أمراض الباطنة والروماتيزم والمناعة",
+      "fr": "Rhumatologie et Immunologie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Consultant of Rheumatology & Immunology Professor of Rheumatology & Immunology - Cairo University",
+      "ar": "استشاري الأمراض الروماتيزميه والمناعة أستاذ الأمراض الروماتيزميه والمناعة - بجامعة القاهره",
+      "fr": "Rhumatologie et Immunologie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=119",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=119"
-    }
+    },
+    "description": {
+      "en": [
+        "Consultant of Rheumatology & Immunology",
+        "Professor of Rheumatology & Immunology - Cairo University"
+      ],
+      "ar": [
+        "استشاري الأمراض الروماتيزميه والمناعة",
+        "أستاذ الأمراض الروماتيزميه والمناعة - بجامعة القاهره"
+      ],
+      "fr": [
+        "Consultant en Rhumatologie et Immunologie"
+      ]
+    },
+    "linkedDocCds": [
+      458,
+      573
+    ]
   },
   {
     "depCd": 121,
@@ -668,16 +1741,28 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/121_1.webp",
     "title": {
       "en": "Pulmonary Function",
-      "ar": "وظائف التنفس"
+      "ar": "وظائف التنفس",
+      "fr": "Pulmonaire Function"
     },
     "summary": {
       "en": "",
-      "ar": ""
+      "ar": "أخصائي الأمراض الصدرية",
+      "fr": "Pulmonaire Function"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=121",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=121"
-    }
+    },
+    "description": {
+      "en": [],
+      "ar": [
+        "أخصائي الأمراض الصدرية"
+      ],
+      "fr": []
+    },
+    "linkedDocCds": [
+      284
+    ]
   },
   {
     "depCd": 122,
@@ -685,16 +1770,24 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/122_1.webp",
     "title": {
       "en": "Fever and Infectious Diseases",
-      "ar": "الحميات والامراض المعديه"
+      "ar": "الحميات والامراض المعديه",
+      "fr": "Fever et Maladies infectieuses"
     },
     "summary": {
       "en": "",
-      "ar": ""
+      "ar": "",
+      "fr": "Fever et Maladies infectieuses"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=122",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=122"
-    }
+    },
+    "description": {
+      "en": [],
+      "ar": [],
+      "fr": []
+    },
+    "linkedDocCds": []
   },
   {
     "depCd": 20,
@@ -702,16 +1795,48 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/20_1.webp",
     "title": {
       "en": "Ultrasonography",
-      "ar": "موجات فوق الصوتية"
+      "ar": "موجات فوق الصوتية",
+      "fr": "Échographie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Ultrasound Department: Interventional Ultrasound: Consultant of Ultrasound, Doppler and Interventional Sonography Ultrasound and Doppler Specialist",
+      "ar": "قسم الموجات فوق الصوتية: الموجات فوق الصوتية التداخلية: استشاري الموجات فوق صوتية استشاري الموجات فوق صوتية والدوبلر والأشعة التداخليه",
+      "fr": "Échographie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=20",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=20"
-    }
+    },
+    "description": {
+      "en": [
+        "Ultrasound Department:",
+        "Interventional Ultrasound:",
+        "Consultant of Ultrasound, Doppler and Interventional Sonography",
+        "Ultrasound and Doppler Specialist",
+        "Consultant of Ultrasound",
+        "Assistant Professor of Neuro- and Body Interventional Radiology"
+      ],
+      "ar": [
+        "قسم الموجات فوق الصوتية:",
+        "الموجات فوق الصوتية التداخلية:",
+        "استشاري الموجات فوق صوتية",
+        "استشاري الموجات فوق صوتية والدوبلر والأشعة التداخليه",
+        "أخصائي أشعة و الموجات فوق صوتية والدوبلر",
+        "استاد مساعد الأشعة التداخليه و قسطره المخ"
+      ],
+      "fr": [
+        "Échographie Service:"
+      ]
+    },
+    "linkedDocCds": [
+      0,
+      70,
+      143,
+      235,
+      689,
+      731,
+      745
+    ]
   },
   {
     "depCd": 21,
@@ -719,16 +1844,63 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/21_1.webp",
     "title": {
       "en": "Gastroenterology, Hepatology & Endoscopy",
-      "ar": "الجهاز الهضمي والكبد والمناظير"
+      "ar": "الجهاز الهضمي والكبد والمناظير",
+      "fr": "Gastro-entérologie, Hépatologie et Endoscopie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "At Alsalam Hospital Gastroenterology, Hepatology & Endoscopy Departments, we offer a wide range of services to diagnose, treat, and manage various gastrointestinal and liver conditions. Our specialists are trained in the diagnosis and treatment of disorders such as gastro esophag",
+      "ar": "في أقسام أمراض الجهاز الهضمي والكبد والمناظير بمستشفى السلام، نقدم مجموعة واسعة من الخدمات لتشخيص وعلاج وإدارة أمراض الجهاز الهضمي والكبد المختلفة. يضم الفريق نخبة من أساتذة واستشاريين الجهاز الهضمي القادرين على تشخيص وعلاج الاضطرابات المختلفة مثل مرض الجزر المعدي المريئي (GERD)،",
+      "fr": "Gastro-entérologie, Hépatologie et Endoscopie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=21",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=21"
-    }
+    },
+    "description": {
+      "en": [
+        "At Alsalam Hospital Gastroenterology, Hepatology & Endoscopy Departments, we offer a wide range of services to diagnose, treat, and manage various gastrointestinal and liver conditions. Our specialists are trained in the diagnosis and treatment of disorders such as gastro esophageal reflux disease (GERD), peptic ulcers, inflammatory bowel disease (IBD), liver diseases, pancreatic disorders, and gastrointestinal cancers. We utilize state-of-the-art diagnostic tools, including endoscopy, colonoscopy, and advanced imaging techniques, to accurately assess and monitor these conditions.",
+        "Our team consists of highly skilled and experienced gastroenterologists, hepatologists and endoscopists who are committed to delivering the highest standard of medical care in a patient-centered environment. We also provide education on lifestyle modifications, dietary changes, and screening recommendations to prevent the development or progression of gastrointestinal and liver diseases",
+        "Let us be your partner in your journey towards improved gastrointestinal and liver function.",
+        "Professor of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine - Cairo University",
+        "Consultant of Gastroenterology, Hepatology & Endoscopy - Hepatology and Tropical Medicine Institute",
+        "Lecturer of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine –Beni Suef University",
+        "Consultant of Gastroenterology, Hepatology & Endoscopy",
+        "Professor of Gastroenterology, Hepatology & Endoscopy, Cairo University",
+        "Consultant of Gastroenterology, Hepatology & Endoscopy - Police Hospitals",
+        "Consultant of Gastroenterology"
+      ],
+      "ar": [
+        "في أقسام أمراض الجهاز الهضمي والكبد والمناظير بمستشفى السلام، نقدم مجموعة واسعة من الخدمات لتشخيص وعلاج وإدارة أمراض الجهاز الهضمي والكبد المختلفة. يضم الفريق نخبة من أساتذة واستشاريين الجهاز الهضمي القادرين على تشخيص وعلاج الاضطرابات المختلفة مثل مرض الجزر المعدي المريئي (GERD)، والقرحة الهضمية، ومرض التهاب الأمعاء (IBD)، وأمراض الكبد، واضطرابات البنكرياس، وسرطانات الجهاز الهضمي. نحن نستخدم أحدث أدوات التشخيص، بما في ذلك التنظير الداخلي، وتنظير القولون، وتقنيات التصوير المتقدمة، لتقييم ومراقبة هذه الحالات بدقة.",
+        "بالإضافة إلى التشخيص والعلاج، تركز أقسام أمراض الجهاز الهضمي والكبد والتنظير لدينا أيضًا على الرعاية الوقائية وتعزيز الصحة. نحن نقدم التعليم حول تعديلات نمط الحياة، والتغييرات الغذائية، وتوصيات الفحص لمنع تطور أو تطور أمراض الجهاز الهضمي والكبد. كما نقدم أيضًا خدمات الاستشارة والدعم لمساعدة المرضى على إدارة حالاتهم وتحسين صحتهم بشكل عام",
+        "دعنا نكون شريكك في خطواتك لتحسين وظائف الجهاز الهضمي والكبد.",
+        "استشاري الجهاز الهضمى والكبد والمناظير - المعهد القومي للكبد والأمراض المتوطنه",
+        "استشاري الجهاز الهضمى والكبد والمناظير",
+        "استشاري الجهاز الهضمي",
+        "أستاذ الجهاز الهضمى والكبد والمناظير - كليه الطب - جامعة القاهرة",
+        "مدرس الجهاز الهضمى والكبد والمناطير - كليه الطب – جامعة بني سويف",
+        "استاد الجهاز الهضمى والكبد والمناظير القصر العيني",
+        "استشاري الجهاز الهضمى والكبد والمناظير بمستشفيات هيئه الشرطة"
+      ],
+      "fr": [
+        "At Alsalam Hospital Gastro-entérologie, Hépatologie et Endoscopie Departments, we offer a wide range de services to diagnose, treat, et manage various gastrointestinal et Foie conditions. Our Spécialistes are trained en the diagnosis et Traitement de disorders such as gastro esophageal reflux disease (GERD), peptic ulcers, inflammatory bowel disease (IBD), Foie Maladies, pancreatic disorders, et gastrointestinal cancers. We utilize state-de-the-art Diagnostique tools, including Endoscopie, colonoscopy, et advanced Imagerie techniques, to accurately assess et monitor these conditions."
+      ]
+    },
+    "linkedDocCds": [
+      197,
+      326,
+      364,
+      430,
+      583,
+      655,
+      670,
+      687,
+      694,
+      722,
+      727,
+      728,
+      760,
+      798
+    ]
   },
   {
     "depCd": 28,
@@ -736,16 +1908,44 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/28_1.webp",
     "title": {
       "en": "Radiology",
-      "ar": "الأشعة التشخيصية"
+      "ar": "الأشعة التشخيصية",
+      "fr": "Radiologie et imagerie médicale"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Alsalam Hospital Radiology Department is a leading center for diagnostic imaging services. Our department is equipped with state-of-the-art imaging technology and staffed by a team of highly skilled radiologists, technologists, and support staff. We are committed to providing acc",
+      "ar": "يعد قسم الأشعة بمستشفى السلام مركزًا رائدًا لخدمات التصوير التشخيصي. تم تجهيز قسمنا بأحدث تقنيات التصوير ويعمل به فريق من أخصائيي الأشعة والتقنيين وموظفي الدعم ذوي المهارات العالية. نحن ملتزمون بتقديم خدمات تصوير دقيقة وفي الوقت المناسب لدعم تشخيص وعلاج الحالات الطبية المختلفة. ف",
+      "fr": "Radiologie et imagerie médicale"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=28",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=28"
-    }
+    },
+    "description": {
+      "en": [
+        "Alsalam Hospital Radiology Department is a leading center for diagnostic imaging services. Our department is equipped with state-of-the-art imaging technology and staffed by a team of highly skilled radiologists, technologists, and support staff. We are committed to providing accurate and timely imaging services to support the diagnosis and treatment of various medical conditions.",
+        "We offer a comprehensive range of imaging modalities, including X-ray, ultrasound and multi-slice computed tomography (CT). Our advanced imaging equipment allows us to capture detailed images of the body's internal structures, aiding in the detection and evaluation of diseases, injuries, and abnormalities.",
+        "Our team of radiologists is experienced in interpreting a wide range of imaging studies, providing accurate and timely reports to referring physicians. We work closely with other medical specialists to ensure that imaging findings are integrated into the overall patient care plan. Our commitment to excellence in radiology is reflected in our adherence to strict quality and safety standards, ensuring patient comfort and safety during imaging procedures.",
+        "In addition to diagnostic imaging, Alsalam Hospital Radiology Department also offers interventional radiology services. Our interventional radiologists perform minimally invasive procedures using image guidance, such as angiography, biopsies, and drainages. These procedures provide patients with less pain, faster recovery, and reduced complications compared to traditional surgical approaches.",
+        "Patient-centered care is at the core of our Radiology Department. We prioritize patient comfort, safety, and satisfaction throughout the imaging process. Our team takes the time to explain procedures, address patient concerns, and ensure that each patient receives personalized care. We understand the importance of clear communication and collaboration with referring physicians, allowing for optimal patient management and treatment planning.",
+        "Choose Alsalam Hospital Radiology Department for your imaging needs. Our dedicated team of professionals is here to provide exceptional diagnostic and interventional imaging services, support your health and well-being, and contribute to the overall quality of patient care. Let us be your trusted partner in your healthcare journey.",
+        "Consultant Radiologist - Head of Rediology Department"
+      ],
+      "ar": [
+        "يعد قسم الأشعة بمستشفى السلام مركزًا رائدًا لخدمات التصوير التشخيصي. تم تجهيز قسمنا بأحدث تقنيات التصوير ويعمل به فريق من أخصائيي الأشعة والتقنيين وموظفي الدعم ذوي المهارات العالية. نحن ملتزمون بتقديم خدمات تصوير دقيقة وفي الوقت المناسب لدعم تشخيص وعلاج الحالات الطبية المختلفة.",
+        "في قسم الأشعة بمستشفى السلام، نقدم مجموعة شاملة من طرق التصوير، بما في ذلك الأشعة السينية والموجات فوق الصوتية والتصوير المقطعي المحوسب (CT) . تسمح لنا معدات التصوير المتقدمة لدينا بالتقاط صور تفصيلية للهياكل الداخلية للجسم، مما يساعد في اكتشاف وتقييم الأمراض والإصابات والتشوهات.",
+        "يتمتع فريقنا من أخصائيي و إستشاريي الأشعة بالخبرة في تفسير مجموعة واسعة من دراسات التصوير، وتقديم تقارير دقيقة وفي الوقت المناسب للأطباء المحولين. نحن نعمل بشكل وثيق مع المتخصصين الطبيين الآخرين لضمان دمج نتائج التصوير في الخطة الشاملة لرعاية المرضى. وينعكس التزامنا بالتميز في مجال الأشعة في التزامنا بمعايير الجودة والسلامة الصارمة، مما يضمن راحة المريض وسلامته أثناء إجراءات التصوير.",
+        "بالإضافة إلى التصوير التشخيصي، يقدم قسم الأشعة بمستشفى السلام أيضًا خدمات الأشعة التداخلية. يقوم أخصائيو الأشعة التداخلية لدينا بإجراء إجراءات طفيفة التوغل باستخدام التوجيه بالصور، مثل تصوير الأوعية، والخزعات، والتصريف. توفر هذه الإجراءات للمرضى ألمًا أقل وشفاء أسرع ومضاعفات أقل مقارنة بالطرق الجراحية التقليدية.",
+        "تقع الرعاية التي تركز على المريض في قلب قسم الأشعة لدينا. نحن نعطي الأولوية لراحة المريض وسلامته ورضاه طوال عملية التصوير. يأخذ فريقنا الوقت الكافي لشرح الإجراءات ومعالجة مخاوف المرضى والتأكد من حصول كل مريض على رعاية شخصية. نحن ندرك أهمية التواصل الواضح والتعاون مع الأطباء المحولين، مما يسمح بالإدارة المثلى للمرضى وتخطيط العلاج.",
+        "اختر قسم الأشعة بمستشفى السلام لتلبية احتياجاتك التصويرية. فريقنا المتخصص من المحترفين موجود هنا لتقديم خدمات تصوير تشخيصية وتداخلية استثنائية، ودعم صحتك ورفاهيتك، والمساهمة في الجودة الشاملة لرعاية المرضى. دعونا نكون شريكك الموثوق به في رحلة الرعاية الصحية الخاصة بك.",
+        "استشاري الأشعة - رئيش قسم الأشعة"
+      ],
+      "fr": [
+        "Alsalam Hospital Radiologie et imagerie médicale Service is a leading Centre pour Diagnostique Imagerie services. Our Service is equipped avec state-de-the-art Imagerie technology et staffed by a team de highly skilled Radiologues, technologists, et support staff. We are committed to providing accurate et timely Imagerie services to support the diagnosis et Traitement de various Médical conditions."
+      ]
+    },
+    "linkedDocCds": [
+      148
+    ]
   },
   {
     "depCd": 29,
@@ -753,16 +1953,41 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/29_1.webp",
     "title": {
       "en": "Physiotherapy",
-      "ar": "العلاج الطبيعي"
+      "ar": "العلاج الطبيعي",
+      "fr": "Physiothérapie et rééducation"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Consultant of Physical Therapy",
+      "ar": "استشاري العلاج الطبيعي أخصائي العلاج الطبيعي",
+      "fr": "Physiothérapie et rééducation"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=29",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=29"
-    }
+    },
+    "description": {
+      "en": [
+        "Consultant of Physical Therapy"
+      ],
+      "ar": [
+        "استشاري العلاج الطبيعي",
+        "أخصائي العلاج الطبيعي"
+      ],
+      "fr": [
+        "Consultant en Physiothérapie"
+      ]
+    },
+    "linkedDocCds": [
+      746,
+      747,
+      748,
+      749,
+      750,
+      751,
+      752,
+      753,
+      754
+    ]
   },
   {
     "depCd": 30,
@@ -770,16 +1995,39 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/30_1.webp",
     "title": {
       "en": "Laboratory",
-      "ar": "المعمل"
+      "ar": "المعمل",
+      "fr": "Laboratoire d'analyses médicales"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Alsalam Hospital lab provides 24 Hours service with accurate rapid results. Quality you can trust. Experience of more than 40 years. The lab covers different specialties:",
+      "ar": "يقدم مختبر مستشفى السلام خدمة 24 ساعة مع نتائج دقيقة وسريعة. بالإضافة إلى الزيارات المنزلية. جودة يمكنك الوثوق بها. خبرة أكثر من 40 عاما.",
+      "fr": "Laboratoire d'analyses médicales"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=30",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=30"
-    }
+    },
+    "description": {
+      "en": [
+        "Alsalam Hospital lab provides 24 Hours service with accurate rapid results.",
+        "Quality you can trust.",
+        "Experience of more than 40 years.",
+        "The lab covers different specialties:",
+        "Our Staff is an integrated team of professional physicians, chemists & phlebotomists"
+      ],
+      "ar": [
+        "يقدم مختبر مستشفى السلام خدمة 24 ساعة مع نتائج دقيقة وسريعة.",
+        "بالإضافة إلى الزيارات المنزلية.",
+        "جودة يمكنك الوثوق بها.",
+        "خبرة أكثر من 40 عاما.",
+        "يغطي المختبر تخصصات مختلفة:",
+        "طاقمنا عبارة عن فريق متكامل من الأطباء والكيميائيين وأخصائي سحب الدم المحترفين"
+      ],
+      "fr": [
+        "Alsalam Hospital Laboratoire médical provides 24 Hours service avec accurate rapid results."
+      ]
+    },
+    "linkedDocCds": []
   },
   {
     "depCd": 34,
@@ -787,16 +2035,35 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/34_1.webp",
     "title": {
       "en": "Cardiac Lab.",
-      "ar": "معمل القلب"
+      "ar": "معمل القلب",
+      "fr": "Cardiaque Laboratoire médical."
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Holter ECG Monitoring (24 hours or 48 hours) Ambulatory Blood Pressure monitoring (24 hours)",
+      "ar": "تركيب جهاز هولتر لنابضات القلب 24 ساعه او 48 ساعه تركيب جهاز لقياس الضغط 24 ساعه",
+      "fr": "Cardiaque Laboratoire médical."
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=34",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=34"
-    }
+    },
+    "description": {
+      "en": [
+        "Holter ECG Monitoring (24 hours or 48 hours)",
+        "Ambulatory Blood Pressure monitoring (24 hours)"
+      ],
+      "ar": [
+        "تركيب جهاز هولتر لنابضات القلب 24 ساعه او 48 ساعه",
+        "تركيب جهاز لقياس الضغط 24 ساعه"
+      ],
+      "fr": [
+        "Holter ECG Monitoring (24 hours or 48 hours)"
+      ]
+    },
+    "linkedDocCds": [
+      755,
+      756
+    ]
   },
   {
     "depCd": 39,
@@ -804,16 +2071,42 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/39_1.webp",
     "title": {
       "en": "Pathology",
-      "ar": "باثولوجي"
+      "ar": "باثولوجي",
+      "fr": "Anatomopathologie"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Alsalam Hospital Clinical Pathology Department is dedicated to providing accurate and timely diagnostic services to support patient care and treatment decisions. Our department is staffed with highly skilled and experienced pathologists who specialize in the analysis of laborator",
+      "ar": "قسم علم الأمراض السريرية بمستشفى السلام مخصص لتقديم خدمات تشخيصية دقيقة وفي الوقت المناسب لدعم قرارات رعاية المرضى وعلاجهم. يضم قسمنا أطباء علم الأمراض من ذوي المهارات العالية والخبرة المتخصصين في تحليل العينات المخبرية لتحديد الأمراض ومراقبة تقدم العلاج. في قسم علم الأمراض السري",
+      "fr": "Anatomopathologie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=39",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=39"
-    }
+    },
+    "description": {
+      "en": [
+        "Alsalam Hospital Clinical Pathology Department is dedicated to providing accurate and timely diagnostic services to support patient care and treatment decisions. Our department is staffed with highly skilled and experienced pathologists who specialize in the analysis of laboratory samples to identify diseases and monitor treatment progress.",
+        "At Alsalam Hospital Clinical Pathology Department, we offer a wide range of laboratory testing services, including hematology, clinical chemistry, microbiology, immunology, molecular diagnostics, and cytology. We utilize advanced laboratory equipment and techniques to ensure precise and reliable results.",
+        "Our pathologists work closely with other healthcare professionals, including physicians, surgeons, and oncologists, to provide comprehensive diagnostic evaluations. They analyze laboratory samples, interpret test results, and provide accurate diagnoses to aid in the management of various medical conditions.",
+        "We understand the importance of timely and accurate results in patient care. Our Clinical Pathology Department is committed to delivering fast turnaround times while maintaining the highest quality standards. We prioritize efficiency without compromising accuracy, ensuring that healthcare providers can make informed decisions for their patients.",
+        "In addition to diagnostic testing, our department also plays a crucial role in monitoring treatment progress and disease management. We provide follow-up testing and interpret results to assess the effectiveness of therapies and make necessary adjustments to treatment plans.",
+        "Patient care and safety are at the forefront of our practice. We adhere to strict quality control measures and participate in external quality assurance programs to ensure the accuracy and reliability of our laboratory results. We also prioritize patient confidentiality and maintain strict privacy protocols to protect patient information.",
+        "Choose Alsalam Hospital Clinical Pathology Department for accurate and reliable diagnostic services. Our team of pathologists and laboratory professionals is dedicated to providing exceptional care, precise diagnoses, and timely results to support optimal patient care. Let us be your trusted partner in diagnostic testing and disease management."
+      ],
+      "ar": [
+        "قسم علم الأمراض السريرية بمستشفى السلام مخصص لتقديم خدمات تشخيصية دقيقة وفي الوقت المناسب لدعم قرارات رعاية المرضى وعلاجهم. يضم قسمنا أطباء علم الأمراض من ذوي المهارات العالية والخبرة المتخصصين في تحليل العينات المخبرية لتحديد الأمراض ومراقبة تقدم العلاج.",
+        "في قسم علم الأمراض السريرية بمستشفى السلام، نقدم مجموعة واسعة من خدمات الاختبارات المعملية، بما في ذلك أمراض الدم، والكيمياء السريرية، وعلم الأحياء الدقيقة، وعلم المناعة، والتشخيص الجزيئي، وعلم الخلايا. نحن نستخدم معدات وتقنيات مخبرية متقدمة لضمان نتائج دقيقة وموثوقة.",
+        "يعمل أخصائيو علم الأمراض لدينا بشكل وثيق مع متخصصي الرعاية الصحية الآخرين، بما في ذلك الأطباء والجراحين وأطباء الأورام، لتقديم تقييمات تشخيصية شاملة. يقومون بتحليل العينات المخبرية، وتفسير نتائج الاختبار، وتقديم تشخيصات دقيقة للمساعدة في إدارة الحالات الطبية المختلفة.",
+        "نحن ندرك أهمية الحصول على نتائج دقيقة وفي الوقت المناسب في رعاية المرضى. يلتزم قسم علم الأمراض السريري لدينا بتقديم أوقات تسليم سريعة مع الحفاظ على أعلى معايير الجودة. نحن نعطي الأولوية للكفاءة دون المساس بالدقة، مما يضمن أن مقدمي الرعاية الصحية يمكنهم اتخاذ قرارات مستنيرة لمرضاهم.",
+        "بالإضافة إلى الاختبارات التشخيصية، يلعب قسمنا أيضًا دورًا حاسمًا في مراقبة تقدم العلاج وإدارة المرض. نحن نقدم اختبارات المتابعة وتفسير النتائج لتقييم فعالية العلاجات وإجراء التعديلات اللازمة على خطط العلاج.",
+        "رعاية المرضى وسلامتهم هي في مقدمة ممارستنا. نحن نلتزم بإجراءات مراقبة الجودة الصارمة ونشارك في برامج ضمان الجودة الخارجية لضمان دقة وموثوقية نتائج المختبر لدينا. نحن أيضًا نعطي الأولوية لسرية المريض ونحافظ على بروتوكولات خصوصية صارمة لحماية معلومات المريض.",
+        "اختر قسم علم الأمراض السريري بمستشفى السلام للحصول على خدمات تشخيصية دقيقة وموثوقة. يكرس فريقنا من علماء الأمراض والمتخصصين في المختبرات جهودهم لتوفير رعاية استثنائية وتشخيصات دقيقة ونتائج في الوقت المناسب لدعم الرعاية المثلى للمرضى. دعونا نكون شريكك الموثوق به في الاختبارات التشخيصية وإدارة الأمراض."
+      ],
+      "fr": [
+        "Alsalam Hospital Biologie clinique Service is dedicated to providing accurate et timely Diagnostique services to support patient Soins et Traitement decisions. Our Service is staffed avec highly skilled et experienced pathologists who specialize en the analysis Laboratoire d'analyses médicales samples to identify Maladies et monitor Traitement progress."
+      ]
+    },
+    "linkedDocCds": []
   },
   {
     "depCd": 41,
@@ -821,16 +2114,55 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/41_1.webp",
     "title": {
       "en": "Echocardiography",
-      "ar": "موجات فوق صوتية على القلب"
+      "ar": "موجات فوق صوتية على القلب",
+      "fr": "Echocardiography"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "Echogradiography (T.T.E) Stress Echo (Dobutamine) Professor of Cardiology & Cardio Physiology - Faculty of Medicine - Cairo University Pediatric Cardiology Consultant in National Heart Institute ECAVI board member",
+      "ar": "موجات صوتيه علي القلب موجات صوتيه علي القلب عن طريق المريء (منظار علي القلب) رسم قلب بالمجهود الدوائي (الدوبيوتامين) البورد الاوروبي للموجات الصوتية لعيوب القلب الخلقية زميل قلب الأطفال في معهد القلب",
+      "fr": "Echocardiography"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=41",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=41"
-    }
+    },
+    "description": {
+      "en": [
+        "Echogradiography (T.T.E)",
+        "Stress Echo (Dobutamine)",
+        "Professor of Cardiology & Cardio Physiology - Faculty of Medicine - Cairo University",
+        "Pediatric Cardiology Consultant in National Heart Institute ECAVI board member",
+        "Consultant of Cardiology - National Heart Institute",
+        "Consultant of Cardiology",
+        "Consultant of Echocardiography",
+        "Professor of Pediatric Cardiology & Consultant of Pediatric - Faculty of Medicine - Cairo University",
+        "Consultant of Cardiologist"
+      ],
+      "ar": [
+        "موجات صوتيه علي القلب",
+        "موجات صوتيه علي القلب عن طريق المريء (منظار علي القلب)",
+        "رسم قلب بالمجهود الدوائي (الدوبيوتامين)",
+        "البورد الاوروبي للموجات الصوتية لعيوب القلب الخلقية زميل قلب الأطفال في معهد القلب",
+        "أستاذ أمراض القلب وعلم وظائف القلب - كليه الطب - جامعة القاهرة",
+        "استشاري أمراض القلب",
+        "أستاذ طب أطفال واستشاري قلب الأطفال - كليه الطب - جامعة القاهرة",
+        "استشاري أمراض القلب - معهد القلب القومي",
+        "استشاري موجات صوتية للقلب"
+      ],
+      "fr": [
+        "Echogradiography (T.T.E)"
+      ]
+    },
+    "linkedDocCds": [
+      147,
+      272,
+      400,
+      434,
+      527,
+      572,
+      717,
+      774
+    ]
   },
   {
     "depCd": 45,
@@ -838,16 +2170,24 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/45_1.webp",
     "title": {
       "en": "CT Scan",
-      "ar": "الأشعة المقطعية"
+      "ar": "الأشعة المقطعية",
+      "fr": "Scanner (TDM) Scan"
     },
     "summary": {
       "en": "",
-      "ar": ""
+      "ar": "",
+      "fr": "Scanner (TDM) Scan"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=45",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=45"
-    }
+    },
+    "description": {
+      "en": [],
+      "ar": [],
+      "fr": []
+    },
+    "linkedDocCds": []
   },
   {
     "depCd": 68,
@@ -855,15 +2195,51 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/68_1.webp",
     "title": {
       "en": "Duplex",
-      "ar": "دوبلكس الأوعية الدموية"
+      "ar": "دوبلكس الأوعية الدموية",
+      "fr": "Duplex"
     },
     "summary": {
-      "en": "",
-      "ar": ""
+      "en": "The Alsalam Hospital Duplex Department is a specialized unit dedicated to providing comprehensive diagnostic imaging services using duplex ultrasound technology. Our department is staffed with highly skilled and experienced radiologists and technicians who specialize in performin",
+      "ar": "قسم الدوبلكس بمستشفى السلام هو وحدة متخصصة في تقديم خدمات التصوير التشخيصي الشاملة باستخدام تقنية الموجات فوق الصوتية المزدوجة. يضم قسمنا أطباء وفنيين متخصصين في مجال الأشعة ذوي المهارات العالية والخبرة والمتخصصين في إجراء وتفسير عمليات الفحص بالموجات فوق الصوتية المزدوجة. الموجا",
+      "fr": "Duplex"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=68",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=68"
-    }
+    },
+    "description": {
+      "en": [
+        "The Alsalam Hospital Duplex Department is a specialized unit dedicated to providing comprehensive diagnostic imaging services using duplex ultrasound technology. Our department is staffed with highly skilled and experienced radiologists and technicians who specialize in performing and interpreting duplex ultrasound scans.",
+        "Duplex ultrasound is a non-invasive imaging technique that combines traditional ultrasound with Doppler ultrasound to evaluate blood flow and detect abnormalities in the arteries and veins. It is commonly used to diagnose and monitor conditions such as deep vein thrombosis, peripheral artery disease, carotid artery disease, and varicose veins.",
+        "At Alsalam Hospital Duplex Department, we offer a wide range of duplex ultrasound services to address various vascular conditions. Our team provides accurate and detailed assessments of blood flow, identifies blockages or narrowing in the blood vessels, and helps guide treatment decisions.",
+        "Our department is equipped with state-of-the-art duplex ultrasound machines that provide high-resolution images and real-time blood flow information. Our skilled technicians are trained to perform the scans with precision and care, ensuring patient comfort and safety throughout the procedure.",
+        "Patient care and satisfaction are our top priorities. We strive to create a welcoming and comfortable environment for our patients during their duplex ultrasound exams. Our team takes the time to explain the procedure, answer any questions, and provide support throughout the imaging process.",
+        "Alsalam Hospital Duplex Department works collaboratively with other healthcare professionals, including vascular surgeons, cardiologists, and interventional radiologists, to provide comprehensive care for our patients. We prioritize effective communication and interdisciplinary collaboration to ensure accurate diagnoses and appropriate treatment plans.",
+        "Choose Alsalam Hospital Duplex Department for comprehensive and specialized duplex ultrasound imaging services. Our team of radiologists and technicians is dedicated to providing exceptional care, precise interpretations, and timely results to support optimal patient outcomes. Let us be your trusted partner in diagnosing and managing vascular conditions effectively.",
+        "Consultant of Ultrasound, Doppler and Interventional Sonography",
+        "Ultrasound and Doppler Specialist",
+        "Specialist of Radiology"
+      ],
+      "ar": [
+        "قسم الدوبلكس بمستشفى السلام هو وحدة متخصصة في تقديم خدمات التصوير التشخيصي الشاملة باستخدام تقنية الموجات فوق الصوتية المزدوجة. يضم قسمنا أطباء وفنيين متخصصين في مجال الأشعة ذوي المهارات العالية والخبرة والمتخصصين في إجراء وتفسير عمليات الفحص بالموجات فوق الصوتية المزدوجة.",
+        "الموجات فوق الصوتية المزدوجة هي تقنية تصوير غير جراحية تجمع بين الموجات فوق الصوتية التقليدية والموجات فوق الصوتية دوبلر لتقييم تدفق الدم والكشف عن التشوهات في الشرايين والأوردة. يُستخدم عادةً لتشخيص ومراقبة حالات مثل تجلط الأوردة العميقة ومرض الشريان المحيطي ومرض الشريان السباتي والدوالي.",
+        "في قسم الدوبلكس بمستشفى السلام، نقدم مجموعة واسعة من خدمات الموجات فوق الصوتية المزدوجة لمعالجة أمراض الأوعية الدموية المختلفة. يقدم فريقنا تقييمات دقيقة ومفصلة لتدفق الدم، ويحدد الانسدادات أو التضييق في الأوعية الدموية، ويساعد في توجيه قرارات العلاج.",
+        "تم تجهيز قسمنا بأحدث أجهزة الموجات فوق الصوتية المزدوجة التي توفر صورًا عالية الدقة ومعلومات عن تدفق الدم في الوقت الفعلي. يتم تدريب الفنيين المهرة لدينا على إجراء عمليات الفحص بدقة وعناية، مما يضمن راحة المريض وسلامته طوال الإجراء.",
+        "رعاية المرضى ورضاهم هي أهم أولوياتنا. نحن نسعى جاهدين لخلق بيئة ترحيبية ومريحة لمرضانا أثناء فحوصات الموجات فوق الصوتية المزدوجة. يأخذ فريقنا الوقت الكافي لشرح الإجراء والإجابة على أي أسئلة وتقديم الدعم طوال عملية التصوير.",
+        "يعمل قسم الدوبلكس بمستشفى السلام بشكل تعاوني مع متخصصي الرعاية الصحية الآخرين، بما في ذلك جراحي الأوعية الدموية، وأطباء القلب، وأخصائي الأشعة التداخلية، لتوفير رعاية شاملة لمرضانا. نحن نعطي الأولوية للتواصل الفعال والتعاون متعدد التخصصات لضمان التشخيص الدقيق وخطط العلاج المناسبة.",
+        "اختر قسم الدوبلكس بمستشفى السلام للحصول على خدمات التصوير بالموجات فوق الصوتية المزدوجة الشاملة والمتخصصة. يكرس فريقنا من أخصائيين الأشعة والفنيين جهودهم لتقديم رعاية استثنائية وتفسيرات دقيقة ونتائج في الوقت المناسب لدعم النتائج المثلى للمرضى. دعونا نكون شريكك الموثوق به في تشخيص أمراض الأوعية الدموية وإدارتها بشكل فعال.",
+        "استشاري الموجات فوق صوتية والدوبلر والأشعة التداخليه",
+        "أخصائي أشعة و الموجات فوق صوتية والدوبلر"
+      ],
+      "fr": [
+        "The Alsalam Hospital Duplex Service is a specialized Unité dedicated to providing comprehensive Diagnostique Imagerie services using duplex Échographie technology. Our Service is staffed avec highly skilled et experienced Radiologues et technicians who specialize en performing et interpreting duplex Échographie scans."
+      ]
+    },
+    "linkedDocCds": [
+      235,
+      654,
+      731,
+      745
+    ]
   }
 ]

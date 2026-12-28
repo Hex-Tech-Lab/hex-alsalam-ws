@@ -1,5 +1,5 @@
 {
-  "extractedAtUtc": "2026-12-28T21:55:46.191Z",
+  "extractedAtUtc": "2026-12-28T22:52:39.687Z",
   "sourceBaseUrl": "https://www.alsalamhospital.org",
   "hotline": "15745",
   "address": {
@@ -20,6 +20,11 @@
       "الاستفادة من أحدث التقنيات التكنولوجية والأدلة العلمية لنصبح أفضل مركز للخدمة السريرية المميزة ورعاية المرضي في مصر والعالم العربي.",
       "تقديم رعاية شخصية عالية الجودة للمرضى من خلال أفضل الاطباء المتخصصين، وأحدث المعدات الطبية والأدلة العلمية ضمن نظام ملزم قائم عليه موظفون أكفاء في بيئة تحترم المريض والقائمين على خدمته.",
       "جميع الحقوق محفوظه لمستشفى السلام المهندسين@2026"
+    ],
+    "fr": [
+      "Fondé en août 1982 par le regretté Professeur Fathi Iskander, professeur de chirurgie à l'Université du Caire, l'Hôpital Al Salam — Mohandessin est un établissement médical indépendant reconnu au cœur du Caire.",
+      "Pendant plus de quatre décennies, l'hôpital a réuni des professeurs universitaires, des consultants expérimentés et des technologies diagnostiques modernes pour offrir des soins humains et fondés sur les preuves.",
+      "Ouvert 24h/24 et 7j/7, l'Hôpital Al Salam accompagne les patients individuels, les familles et plus de 78 réseaux d'assurances et entreprises."
     ]
   },
   "faqs": [
@@ -49,7 +54,7 @@
     "services": 10,
     "contractors": 78,
     "doctorsIndex": 200,
-    "doctorsDeepSample": 36,
+    "doctorsDeepSample": 200,
     "sampleBinCounts": {
       "0": 3,
       "100": 3,
@@ -65,6 +70,303 @@
       0,
       233,
       754
-    ]
-  }
+    ],
+    "departmentDoctorLinks": 211,
+    "frDepartments": 51,
+    "frDoctors": 200
+  },
+  "history": [
+    {
+      "year": "1982",
+      "title": {
+        "en": "Founding in Mohandessin",
+        "ar": "التأسيس في قلب المهندسين",
+        "fr": "Fondation à Mohandessin"
+      },
+      "detail": {
+        "en": "Established in August 1982 by Prof. Dr. Fathi Iskander (Professor of Surgery, Cairo University) alongside senior physicians and civic leaders.",
+        "ar": "تأسس المستشفى في أغسطس 1982 على يد الأستاذ الدكتور فتحي إسكندر، أستاذ الجراحة بجامعة القاهرة، بالتعاون مع نخبة من الأطباء ورواد الأعمال.",
+        "fr": "Fondé en août 1982 par le Pr Dr Fathi Iskander (professeur de chirurgie, Université du Caire) avec un groupe de médecins éminents."
+      }
+    },
+    {
+      "year": "1990s",
+      "title": {
+        "en": "Multidisciplinary Expansion",
+        "ar": "توسع التخصصات والخدمات الطبية",
+        "fr": "Expansion multidisciplinaire"
+      },
+      "detail": {
+        "en": "Added specialized surgical suites, intensive care capabilities, diagnostic imaging, and corporate healthcare partnerships across Greater Cairo.",
+        "ar": "إضافة غرف عمليات متخصصة، ووحدات رعاية مركزة، وتصوير تشخيصي، وشبكة واسعة من التعاقدات الطبية للشركات.",
+        "fr": "Développement de blocs chirurgicaux spécialisés, de soins intensifs, d'imagerie diagnostique et de partenariats d'entreprises."
+      }
+    },
+    {
+      "year": "2000s–2010s",
+      "title": {
+        "en": "Academic & Diagnostic Excellence",
+        "ar": "التميز الأكاديمي والتشخيصي",
+        "fr": "Excellence académique et diagnostique"
+      },
+      "detail": {
+        "en": "Expanded outpatient clinics, advanced endoscopy, laboratory medicine, and neonatal care staffed by university faculty.",
+        "ar": "التوسع في العيادات الخارجية، والمناظير المتقدمة، والتحاليل الطبية، ورعاية حديثي الولادة بإشراف أساتذة الجامعات.",
+        "fr": "Agrandissement des consultations externes, de l'endoscopie, du laboratoire médical et de la néonatologie."
+      }
+    },
+    {
+      "year": "Today",
+      "title": {
+        "en": "40+ Years of 24/7 Care",
+        "ar": "أكثر من 40 عامًا من الرعاية المتواصلة",
+        "fr": "Plus de 40 ans de soins 24h/24"
+      },
+      "detail": {
+        "en": "Serving patients around the clock with 41 outpatient clinics, 10 diagnostic services, 200 physicians, and 78 accepted insurance partners.",
+        "ar": "نخدم مرضانا على مدار الساعة عبر 41 عيادة خارجية، و10 خدمات تشخيصية، و200 طبيب، و78 جهة تأمين وتعاقد.",
+        "fr": "Au service des patients 24h/24 avec 41 cliniques externes, 10 services diagnostiques, 200 médecins et 78 assurances acceptées."
+      }
+    }
+  ],
+  "faqsLocalized": [
+    {
+      "q": {
+        "en": "What is the 24/7 emergency hotline and address?",
+        "ar": "ما هو رقم الطوارئ والعنوان؟",
+        "fr": "Quel est le numéro d'urgence 24h/24 et l'adresse ?"
+      },
+      "a": {
+        "en": "Call 15745 anytime for emergency care, ambulance dispatch, or appointments. We are located at 3 Syria St., El Mohandeseen, Giza, Egypt.",
+        "ar": "اتصل بالخط الساخن 15745 في أي وقت للطوارئ أو الحجز. العنوان: 3 شارع سوريا، المهندسين، الجيزة، مصر.",
+        "fr": "Appelez le 15745 à tout moment pour les urgences ou rendez-vous. Adresse : 3 rue Syria, El Mohandeseen, Gizeh, Égypte."
+      }
+    },
+    {
+      "q": {
+        "en": "Are emergency, laboratory, and radiology services open 24/7?",
+        "ar": "هل خدمات الطوارئ والمعمل والأشعة متاحة 24 ساعة؟",
+        "fr": "Les urgences, le laboratoire et la radiologie sont-ils ouverts 24h/24 ?"
+      },
+      "a": {
+        "en": "Yes. Emergency medicine, inpatient care, core laboratory testing, and urgent diagnostic imaging operate 24 hours a day, 7 days a week.",
+        "ar": "نعم، تعمل أقسام الطوارئ والرعاية الداخلية والتحاليل الأساسية والأشعة العاجلة على مدار 24 ساعة طوال أيام الأسبوع.",
+        "fr": "Oui. Les urgences, l'hospitalisation, le laboratoire et l'imagerie urgente fonctionnent 24h/24 et 7j/7."
+      }
+    },
+    {
+      "q": {
+        "en": "How do I book an outpatient clinic appointment?",
+        "ar": "كيف أحجز موعدًا في العيادات الخارجية؟",
+        "fr": "Comment réserver une consultation externe ?"
+      },
+      "a": {
+        "en": "Browse our Clinics or Doctors directory, select a physician's weekly schedule slot to submit a booking request, or call 15745 for immediate confirmation.",
+        "ar": "تصفح العيادات أو دليل الأطباء، واختر الموعد المناسب لطلب الحجز، أو اتصل على 15745 للتأكيد الفوري.",
+        "fr": "Parcourez nos cliniques ou médecins, sélectionnez un créneau horaire pour demander un rendez-vous, ou appelez le 15745."
+      }
+    },
+    {
+      "q": {
+        "en": "Which insurance companies and corporate networks are accepted?",
+        "ar": "ما شركات التأمين والتعاقدات المعتمدة؟",
+        "fr": "Quelles assurances et réseaux d'entreprises sont acceptés ?"
+      },
+      "a": {
+        "en": "We partner with 78 insurance providers and corporate medical networks. Bring your valid insurance card and national ID or passport; pre-approval may be required for inpatient or specialized procedures.",
+        "ar": "نتعاقد مع 78 شركة تأمين وشبكة طبية. يُرجى إحضار بطاقة التأمين والبطاقة الشخصية أو جواز السفر؛ قد تتطلب بعض الإجراءات موافقة مسبقة.",
+        "fr": "Nous travaillons avec 78 assureurs et réseaux. Apportez votre carte d'assurance et votre pièce d'identité ; une pré-approbation peut être nécessaire."
+      }
+    },
+    {
+      "q": {
+        "en": "How should I prepare for fasting blood tests or imaging?",
+        "ar": "كيف أستعد للتحاليل الصائمة أو الأشعة؟",
+        "fr": "Comment me préparer aux analyses à jeun ou à l'imagerie ?"
+      },
+      "a": {
+        "en": "Use our Diagnostic Preparation Guide above for clear fasting, hydration, and medication checklists covering blood panels, ultrasound, CT/MRI, and endoscopy.",
+        "ar": "راجع دليل التحضير للفحوصات أعلاه لمعرفة تعليمات الصيام وشرب المياه والأدوية للتحاليل والموجات الصوتية والأشعة المقطعية والرنين والمناظير.",
+        "fr": "Consultez notre Guide de préparation aux examens ci-dessus pour les consignes de jeûne et d'hydratation."
+      }
+    },
+    {
+      "q": {
+        "en": "How do I receive diagnostic lab or radiology results?",
+        "ar": "كيف أحصل على نتائج التحاليل والأشعة؟",
+        "fr": "Comment obtenir mes résultats d'analyses et d'imagerie ?"
+      },
+      "a": {
+        "en": "Bring your receipt or national ID to the hospital reception/lab desk, or call 15745 to check report readiness and collection hours.",
+        "ar": "أحضر إيصال الفحص أو البطاقة الشخصية إلى مكتب المعمل/الاستقبال بالمستشفى، أو اتصل على 15745 للاستعلام عن جاهزية النتائج.",
+        "fr": "Présentez votre reçu ou pièce d'identité au guichet du laboratoire, ou appelez le 15745 pour vérifier la disponibilité."
+      }
+    },
+    {
+      "q": {
+        "en": "Can international patients request French or English support?",
+        "ar": "هل يتوفر دعم باللغتين الإنجليزية والفرنسية؟",
+        "fr": "Une assistance en français et en anglais est-elle disponible ?"
+      },
+      "a": {
+        "en": "Yes. Use the EN / AR / FR language switcher in the header, or inform our 15745 reception team when booking so we can coordinate language support.",
+        "ar": "نعم، يمكنك التبديل بين العربية والإنجليزية والفرنسية من أعلى الصفحة، أو إبلاغ فريق الاستقبال على 15745 عند الحجز.",
+        "fr": "Oui. Utilisez le sélecteur EN / AR / FR en haut de la page ou informez l'accueil au 15745 lors de la réservation."
+      }
+    }
+  ],
+  "labPrepGuides": [
+    {
+      "id": "blood-fasting",
+      "category": {
+        "en": "Laboratory",
+        "ar": "المعمل",
+        "fr": "Laboratoire"
+      },
+      "title": {
+        "en": "Fasting Blood Panel (Glucose / Lipid)",
+        "ar": "تحاليل الدم الصائمة (السكر / الدهون)",
+        "fr": "Bilan sanguin à jeun (Glycémie / Lipides)"
+      },
+      "duration": {
+        "en": "8–12 hours fasting",
+        "ar": "صيام 8–12 ساعة",
+        "fr": "8–12 h à jeun"
+      },
+      "steps": {
+        "en": [
+          "Fast from food, coffee, tea, and juices for 8–12 hours before sampling.",
+          "Plain water is permitted and encouraged to keep veins hydrated.",
+          "Take essential prescribed medications only if advised by your physician.",
+          "Avoid vigorous exercise and smoking for 12 hours prior."
+        ],
+        "ar": [
+          "الصيام عن الطعام والقهوة والشاي والعصائر لمدة 8 إلى 12 ساعة قبل السحب.",
+          "يُسمح بشرب الماء العادي ويُفضل لتسهيل سحب العينة.",
+          "تناول الأدوية الضرورية فقط حسب إرشادات الطبيب المعالج.",
+          "تجنب المجهود البدني الشديد والتدخين قبل التحليل بـ 12 ساعة."
+        ],
+        "fr": [
+          "Restez à jeun (aliments, café, thé, jus) pendant 8 à 12 heures.",
+          "L'eau plate est autorisée et recommandée.",
+          "Prenez vos médicaments essentiels uniquement selon l'avis de votre médecin.",
+          "Évitez l'exercice intense et le tabac 12 heures avant."
+        ]
+      }
+    },
+    {
+      "id": "ultrasound-abdomen",
+      "category": {
+        "en": "Imaging",
+        "ar": "الأشعة",
+        "fr": "Imagerie"
+      },
+      "title": {
+        "en": "Abdominal & Pelvic Ultrasound",
+        "ar": "الموجات الصوتية على البطن والحوض",
+        "fr": "Échographie abdominale et pelvienne"
+      },
+      "duration": {
+        "en": "6 hours fasting",
+        "ar": "صيام 6 ساعات",
+        "fr": "6 h à jeun"
+      },
+      "steps": {
+        "en": [
+          "Avoid solid food for 6 hours before an abdominal ultrasound.",
+          "For pelvic scans, drink 3–4 glasses of water 1 hour prior and do not empty your bladder.",
+          "Wear loose, comfortable two-piece clothing.",
+          "Bring any previous ultrasound or lab reports for comparison."
+        ],
+        "ar": [
+          "الامتناع عن الطعام الصلب لمدة 6 ساعات قبل فحص البطن.",
+          "لفحص الحوض اشرب 3–4 أكواب ماء قبل الموعد بساعة دون تفريغ المثانة.",
+          "ارتدِ ملابس مريحة وفضفاضة.",
+          "أحضر أي تقارير أشعة أو تحاليل سابقة للمقارنة."
+        ],
+        "fr": [
+          "Évitez les aliments solides 6 heures avant une échographie abdominale.",
+          "Pour une échographie pelvienne, buvez 3–4 verres d'eau 1 heure avant sans vider la vessie.",
+          "Portez des vêtements amples et confortables.",
+          "Apportez vos anciens examens pour comparaison."
+        ]
+      }
+    },
+    {
+      "id": "ct-mri",
+      "category": {
+        "en": "Radiology",
+        "ar": "الأشعة المقطعية والرنين",
+        "fr": "Scanner & IRM"
+      },
+      "title": {
+        "en": "CT / MRI Scan (With or Without Contrast)",
+        "ar": "الأشعة المقطعية / الرنين المغناطيسي",
+        "fr": "Scanner / IRM (avec ou sans contraste)"
+      },
+      "duration": {
+        "en": "30–45 min arrival early",
+        "ar": "الحضور قبل الموعد بـ 30 دقيقة",
+        "fr": "Arrivée 30 min avant"
+      },
+      "steps": {
+        "en": [
+          "Remove watches, jewelry, hairpins, and all metallic objects before MRI.",
+          "Inform the radiology team of pacemakers, implants, pregnancy, or contrast allergies.",
+          "If contrast dye is ordered, fast 4–6 hours and bring a recent kidney-function (creatinine) test.",
+          "Bring your physician's written referral and insurance pre-approval if applicable."
+        ],
+        "ar": [
+          "خلع الساعات والمجوهرات وأي أجسام معدنية قبل الرنين المغناطيسي.",
+          "إبلاغ فريق الأشعة بأي أجهزة مزروعة أو حمل أو حساسية من الصبغة.",
+          "عند طلب صبغة: الصيام 4–6 ساعات وإحضار تحليل وظائف كلى (كرياتينين) حديث.",
+          "إحضار طلب الطبيب وموافقة التأمين المسبقة إن وُجدت."
+        ],
+        "fr": [
+          "Retirez montres, bijoux et tout objet métallique avant une IRM.",
+          "Signalez pacemaker, implants, grossesse ou allergie au produit de contraste.",
+          "Avec contraste : jeûne de 4–6 h et bilan de créatinine récent.",
+          "Apportez l'ordonnance médicale et l'accord d'assurance."
+        ]
+      }
+    },
+    {
+      "id": "endoscopy",
+      "category": {
+        "en": "Endoscopy",
+        "ar": "المناظير",
+        "fr": "Endoscopie"
+      },
+      "title": {
+        "en": "Upper GI Endoscopy",
+        "ar": "منظار المعدة والجهاز الهضمي العلوي",
+        "fr": "Endoscopie digestive haute"
+      },
+      "duration": {
+        "en": "8 hours fasting + escort",
+        "ar": "صيام 8 ساعات + مرافق",
+        "fr": "8 h à jeun + accompagnant"
+      },
+      "steps": {
+        "en": [
+          "Do not eat or drink anything for at least 8 hours before the procedure.",
+          "Discuss blood thinners and diabetes medicines with your physician ahead of time.",
+          "Arrange an adult companion to escort you home after sedation.",
+          "Do not drive for 24 hours following sedation."
+        ],
+        "ar": [
+          "الامتناع التام عن الطعام والشراب لمدة لا تقل عن 8 ساعات قبل المنظار.",
+          "مراجعة أدوية السيولة والسكري مع الطبيب قبل الموعد.",
+          "إحضار مرافق بالغ لمرافقتك للمنزل بعد التخدير.",
+          "عدم القيادة لمدة 24 ساعة بعد الإجراء."
+        ],
+        "fr": [
+          "Ne mangez et ne buvez rien pendant au moins 8 heures avant l'examen.",
+          "Discutez des anticoagulants et médicaments du diabète avec votre médecin.",
+          "Prévoyez un accompagnant adulte pour le retour après sédation.",
+          "Ne conduisez pas pendant 24 heures après l'anesthésie."
+        ]
+      }
+    }
+  ]
 }

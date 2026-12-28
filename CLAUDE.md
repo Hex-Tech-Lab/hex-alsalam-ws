@@ -6,6 +6,10 @@
 
 ExpanPress (`expanpress.com`, Vercel Hobby) is 1000% priority above this project. Never consume Vercel slots, limits, or production resources belonging to ExpanPress. `hex-alsalam-ws` deploys on Cloudflare Pages (static export `output: 'export'`, zero 3 MiB Worker cap, unlimited bandwidth) + Namecheap DNS (`alsalam.getvintel.com`).
 
+## Strict Client-Facing Copy Hygiene (Hard Ban — 2026-12-29)
+
+Live client-facing pages must read 100% as Al Salam Hospital's own production website. NEVER display internal tooling, hosting (`Cloudflare Pages`, `Vercel`, `Next.js`), process (`Phase 1`, `Phase 2`, `preview`, `replica`, `prototype`, `extraction`, `scrape`, `index card`), internal IDs (`Doc_Cd=`, `Dep_Cd=`), or provenance flags (`founder_provided`, `verified by founder`) anywhere in visible UI copy, footers, badges, or dialogs. Keep provenance/tracking strictly inside code/DB/private docs.
+
 ## Universal DNA (canonical copy: `docs/templates/UNIVERSAL_DNA.md`)
 
 Zero-trust posture + 4 Development Tenets + Premise Gate (`CONFIRMED` / `DRIFTED` / `ABSENT`) apply on every turn:
