@@ -1,0 +1,36 @@
+# CLAUDE.md — hex-alsalam-ws (Alsalam Hospital Modern Replica)
+
+`CLAUDE.md` is the master rulebook for this repository. Read `AGENTS.md` and `GEMINI.md` alongside it before making any edits. Conventions mirror `hex-expan` (two-repo split under `Hex-Tech-Lab`).
+
+## Two-Repo Split (confirmed 2026-12-28)
+
+- **Public repo:** `Hex-Tech-Lab/hex-alsalam-ws` (`~/projects/hex-alsalam-ws`) — app code, engineering ADRs (`docs/adr/`), free PR review bots.
+- **Private companion repo:** `Hex-Tech-Lab/hex-alsalam-ws-private` (`~/projects/hex-alsalam-ws-private`) — `handover/` (symlinked from gitignored `docs/handover`), private/business ADRs (indexed in public `docs/adr/README.md`), `decisions/`, `ledger/`, `ops/`, `research/`, `specs/`, `checklists/`, `agy-briefs/`. Zero secret values in either repo.
+
+## Critical Rules (binding for all agents)
+
+1. **Package manager & runtime:** Use **pnpm** (via Corepack) exclusively (`pnpm create`, `pnpm add`, `pnpm dlx`, `pnpm dev`, `pnpm exec`). Use `uv` for Python. NEVER run `npm`, `npx`, `yarn`, or `bun`.
+2. **Search & navigation tools:** Use `rg` (never `grep`), `fzf` (never `plocate`), and `code-review-graph` for callers/impact/blast radius before editing.
+3. **Public repo hygiene:** Never commit `.env*`, API keys, raw scrapes (`data/raw/`), or handover/strategy docs (`docs/handover/`). Check `git check-ignore <path>` before staging.
+4. **Always present 3 options when proposing decisions:** One side-by-side comparison table covering all 3 options with a 6-point answer for each.
+5. **No hand-rolled ARIA or keyboard behavior:** Use `@astryxdesign/core` primitives first. Only cross the headless primitive escape hatch bridge if a widget is actually missing from Astryx's 123 exports (ask first before installing a single targeted primitive).
+6. **No bold in body text:** Use bold only for headings and highlights.
+7. **Time & timezone:** Display times to K. in Cairo time (`EET`/`EEST`, `Africa/Cairo`) only. Store UTC with milliseconds in data files and exact `date -u +%FT%TZ` in `docs/agent_ledger.jsonl`.
+8. **Errors & verification:** Name every error with its HTTP/code number (e.g., `404 Not Found`). Never fail silently. Never bypass git hooks.
+9. **Tech freeze & version policy:** Pin latest stable/LTS versions that interoperate cleanly (no beta/RC/nightly) in `tech-freeze.json`.
+10. **Recipes first:** Read `~/.claude/recipes/ROSTER.md` before researching or building; write a new recipe + ROSTER line for any solved multi-attempt problem.
+11. **Ledger protocol v2:** Follow `/home/kellyb_dev/projects/hex-expan/docs/agent_ledger.PROTOCOL.md`. Read `docs/handover/THOS_ALSALAM_ROLLING.md` RESUME block and latest state per `task_id` in `docs/agent_ledger.jsonl` before acting.
+12. **Architecture:** DDD-lite / Hexagonal (ports-and-adapters). Keep bilingual domain models (`src/domain/`) and data adapters (`src/infrastructure/data/`) decoupled from UI (`src/components/`, `src/app/`). JSON adapters for Phase 1, swap cleanly to DB adapter later.
+13. **Twofold doctor placement (core domain rule):** Every doctor record supports both (a) Department/Clinic/Service memberships (many-to-many) and (b) Org Structure placement (`orgRole`, `reportsTo`, committee/leadership flags — e.g., Dr. Sherif Fam, `Doc_Cd=233`, Medical Director — missing from legacy site, modeled from day one).
+14. **Preview preference:** K. prefers published live preview on a subdomain over localhost-only review.
+15. **PRs & merges:** One concern per PR; go through `pr-review-workflow`; never force-push.
+
+## UI Component, Motion & Styling Stack
+
+- **Verified from last 3 UI projects (`hex-expan/web`, `hex-diva`, `hex-yt-intel/web`):**
+  - Framework: Next.js `16.4.5` (App Router), React `19.2.7`, TypeScript `6.0.3`, Tailwind CSS `4.3.0`.
+  - Component library: `@astryxdesign/core` `0.1.8` + `@astryxdesign/theme-neutral` `0.1.8` (peer `@stylexjs/stylex ^0.19.0`, internal dep `intl-messageformat ^11.2.9`, 123 exports, ZERO `@radix-ui/*` deps).
+  - Motion: `framer-motion` `12.40.0` (used identically in all 3 recent projects). Respect `prefers-reduced-motion`.
+  - Upstash parity (for Phase 2 / background / caching / media): `@upstash/redis`, `@upstash/qstash`, `@upstash/ratelimit`, `@upstash/blob`.
+- **Multilingual (`ar`, `en`, `fr`+):** Logical Tailwind properties (`ms-*`, `me-*`, `ps-*`, `pe-*`, `start-*`, `end-*`) for seamless `RTL`/`LTR` switching; exact i18n library pending founder pick.
+- **Doctor sampling (Phase 1):** All 200 unique index cards (`EN`+`AR`) + 36-doctor stratified dispersion deep scrape (`Doc_Cd` 100-bins + `Dep_Grp` + photo/placeholder + `Doc_Cd=754` + `Doc_Cd=0` + Dr. Sherif Fam `Doc_Cd=233`), followed by a second scrape later.

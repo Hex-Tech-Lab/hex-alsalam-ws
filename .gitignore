@@ -1,0 +1,22 @@
+# Dependencies & builds
+node_modules/
+.next/
+out/
+coverage/
+.vercel/
+.turbo/
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+
+# Raw scrapes & private working files (keep public repo clean)
+data/raw/
+docs/handover
+docs/handover/
+.scratch*
+
+# OS / editor
+.DS_Store
+*.log
