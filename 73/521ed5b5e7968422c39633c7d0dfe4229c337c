@@ -1,0 +1,27 @@
+apps/web/src/app/globals.css
+  s_39358bebae2990::t_2d8e876a1d284d 121-125,127-132,196-207
+apps/web/src/app/layout.tsx
+  s_39358bebae2990::t_6cd0b6f5b95cb5 1,5-18
+apps/web/src/components/DepartmentDetailView.tsx
+  s_39358bebae2990::t_38961a1a67caad 6,8-10,13-18,47,53,86,99,101,154,204
+apps/web/src/components/DoctorProfileView.tsx
+  s_39358bebae2990::t_1443a6252adf5c 7,9-11,14-19,76,101,134,147,149,238,241-243,245,254,395-403,406,461
+apps/web/src/components/HospitalPortal.tsx
+  s_39358bebae2990::t_6e4737e10d933f 17,19-20,22,102-104,155-160,180-193,297-306,308,318,324,327-329,371,374,377,380-389,393,395-401,445-448,457,459-465,472,515-553,558-587,590-619,634-647,824-833,836-837,839,841-868,872-914,928-949,985-995,1041,1043,1045-1049,1308,1317-1318
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "73521ed5b5e7968422c39633c7d0dfe4229c337c",
+  "prompts": {},
+  "sessions": {
+    "s_39358bebae2990": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "508b5174-3df8-4a45-b918-8d4d457936b3",
+        "model": "unknown"
+      },
+      "human_author": "CCW <104952356+TechHypeXP@users.noreply.github.com>"
+    }
+  }
+}
