@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Impeccable Critique — Al Salam Hospital (Pass 2)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background:#0b1220; color:#e6edf7; line-height:1.55; padding:28px; margin:0; }
+    .wrap { max-width:1040px; margin:0 auto; }
+    h1 { margin:0 0 6px; font-size:25px; }
+    h2 { margin:24px 0 10px; font-size:18px; color:#5eead4; border-bottom:1px solid #23314f; padding-bottom:6px; }
+    .meta { color:#93a4c3; font-size:13px; margin-bottom:20px; }
+    .meta a { color:#5eead4; text-decoration:none; }
+    .card { background:#111a2e; border:1px solid #23314f; border-radius:10px; overflow:hidden; margin-bottom:16px; }
+    table { width:100%; border-collapse:collapse; font-size:13px; }
+    th, td { padding:9px 12px; border-bottom:1px solid #23314f; text-align:left; vertical-align:top; }
+    th { background:#16223b; }
+    tr:last-child td { border-bottom:none; }
+    code { background:#0a101d; padding:1px 5px; border-radius:4px; color:#7dd3fc; font-size:12px; }
+    .score { display:inline-block; background:#064e3b; color:#6ee7b7; border:1px solid #059669; border-radius:6px; padding:2px 10px; font-weight:700; }
+    ul, ol { margin:8px 0 0 20px; }
+    li { margin-bottom:6px; font-size:13.5px; }
+  </style>
+</head>
+<body><div class="wrap">
+  <h1>Impeccable Critique — Al Salam Hospital (Pass 2)</h1>
+  <div class="meta">2026-12-29 01:06 EET &nbsp;|&nbsp; <span class="score">21/40 → 36/40 (Excellent)</span> &nbsp;|&nbsp; Live: <a href="https://alsalam.getvintel.com">alsalam.getvintel.com</a></div>
+
+  <h2>Heuristic Score Progression</h2>
+  <div class="card"><table>
+    <thead><tr><th>#</th><th>Heuristic</th><th>Pass 1</th><th>Pass 2</th><th>Evidence</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Visibility of System Status</td><td>3</td><td>4</td><td>Instant search, interactive checklist, confirmation states, 0 console errors.</td></tr>
+      <tr><td>2</td><td>Match System / Real World</td><td>1</td><td>4</td><td>0 leaked internal/dev/hosting strings verified in DOM + <code>rg</code> gate.</td></tr>
+      <tr><td>3</td><td>User Control &amp; Freedom</td><td>2</td><td>4</td><td>50 clickable depts, 200 clickable doctors, 78 insurance dialogs, clear-filters button.</td></tr>
+      <tr><td>4</td><td>Consistency &amp; Standards</td><td>2</td><td>4</td><td>Official logo/favicons, crisp rectangular tags, unified teal palette, <code>detect.mjs: []</code>.</td></tr>
+      <tr><td>5</td><td>Error Prevention</td><td>2</td><td>3</td><td>Validated Contact form + booking modal.</td></tr>
+      <tr><td>6</td><td>Recognition Over Recall</td><td>2</td><td>3</td><td>50/50 depts + 200/200 doctors localized in EN/AR/FR (minor British-spelling FR tweaks left).</td></tr>
+      <tr><td>7</td><td>Flexibility &amp; Efficiency</td><td>3</td><td>4</td><td>Sticky utility bar, instant search, rank/schedule/portrait filters, dept↔doctor cross-links.</td></tr>
+      <tr><td>8</td><td>Aesthetic &amp; Minimalist</td><td>3</td><td>4</td><td>High-trust clinical feel in EN, AR RTL &amp; FR; legacy bio noise removed.</td></tr>
+      <tr><td>9</td><td>Error Recovery</td><td>2</td><td>3</td><td>Zero Lorem Ipsum; 15745 emergency fallback everywhere.</td></tr>
+      <tr><td>10</td><td>Help &amp; Documentation</td><td>1</td><td>3</td><td>7 verified EN/AR/FR FAQs + 4-category Lab &amp; Diagnostic Prep guide.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Live QA Screenshots</h2>
+  <div class="card" style="padding:14px 18px;"><ul>
+    <li><code>pass2_en_desktop.png</code> — EN desktop hero + quick-action bar</li>
+    <li><code>pass2_ar_rtl_desktop.png</code> &amp; <code>pass2_ar_rtl_mobile.png</code> — AR RTL desktop &amp; mobile (390px, 0 overflow)</li>
+    <li><code>pass2_fr_desktop.png</code> &amp; <code>pass2_dept3_fr.png</code> — FR home &amp; <code>Ophtalmologie</code> page</li>
+    <li><code>pass2_doc754_en.png</code> &amp; <code>pass2_doc233_ar.png</code> — Dr. Eva &amp; Dr. Sherif Fam (Medical Director)</li>
+  </ul></div>
+
+  <h2>Remaining Minor Debt (P2/P3)</h2>
+  <div class="card" style="padding:14px 18px;"><ol>
+    <li><strong>P2 FR dictionary polish:</strong> British spellings (<code>Orthopaedic</code>, <code>Oncosurgery</code>) &amp; <code>Pédiatriques</code> -> <code>Pédiatrie</code>.</li>
+    <li><strong>P2 PT degree label:</strong> Physiotherapists show <code>Medical Degree</code> -> change to <code>Physical Therapy Degree</code>.</li>
+    <li><strong>P2 External CV enrichment wave:</strong> Enrich remaining 199 doctors via <code>~/.claude/recipes/physician-standard-bio.md</code>.</li>
+    <li><strong>P3 Lint/QA port:</strong> Port <code>qa-intel</code>, <code>contract-auditor</code>, and <code>@axe-core/playwright</code> from <code>hex-expan</code>.</li>
+    <li><strong>P3 Faster deploys:</strong> Connect CF Pages GitHub integration so builds deploy inside Cloudflare (~30s instead of 359s local uplink).</li>
+  </ol></div>
+</div></body>
+</html>
