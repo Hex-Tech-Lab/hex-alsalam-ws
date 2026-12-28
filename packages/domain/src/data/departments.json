@@ -144,7 +144,7 @@
     "title": {
       "en": "General Surgery & Oncosurgery",
       "ar": "الجراحة العامة وجراحة الأورام",
-      "fr": "Chirurgie générale et Oncosurgery"
+      "fr": "Chirurgie générale et Chirurgie oncologique"
     },
     "summary": {
       "en": "Alsalam hospital General Surgery & Oncosurgery Departments are dedicated to provide comprehensive and compassionate care to patients with a wide range of surgical needs. Our team of highly skilled surgeons is committed to delivering the highest quality of care to our patients in ",
@@ -207,7 +207,7 @@
     "title": {
       "en": "Orthopaedic Surgery",
       "ar": "جراحة العظام",
-      "fr": "Orthopaedic Chirurgie"
+      "fr": "Chirurgie orthopédique"
     },
     "summary": {
       "en": "The Orthopedic department in Alsalam hospital provides an excellent service in diagnosis and management of Orthopedic problems under the guidance of highly qualified University Professors and Consultants equipped with vast experience in the domain of the locomotor system multidis",
@@ -440,7 +440,7 @@
     "title": {
       "en": "Pediatrics",
       "ar": "طب الأطفال",
-      "fr": "Pédiatriques"
+      "fr": "Pédiatrie"
     },
     "summary": {
       "en": "The Pediatric department cooperates with the department of Obstetrics and Gynecology in order to provide all postnatal facilities especially for premature babies. The Neonatal Intensive care unit is under the care of qualified Professors and Consultants and skilled nurses and is ",
@@ -1640,7 +1640,7 @@
     "title": {
       "en": "Pediatric Orthopaedics",
       "ar": "جراحة عظام الأطفال",
-      "fr": "Pédiatrique Orthopaedics"
+      "fr": "Orthopédie pédiatrique"
     },
     "summary": {
       "en": "Lecturer of Orthopaedic & Consultant of Pediatric Orthopedic - Faculty of Medicine - Ain Shams University",

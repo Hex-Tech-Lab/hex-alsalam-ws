@@ -5,6 +5,7 @@ import { pickList, pickText } from "@hex-alsalam/domain";
 import { Icon } from "@iconify/react";
 import { motion } from "framer-motion";
 import { Link } from "@/i18n/navigation";
+import { ThemeToggle } from "./ThemeToggle";
 
 interface DepartmentDetailViewProps {
   department: Department;
@@ -40,8 +41,10 @@ export function DepartmentDetailView({
       <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3">
           <Link href="/" className="flex items-center gap-2.5">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/brand/alsalam-logo.png" alt={brandName} className="h-9 w-auto object-contain" />
+            <span className="brand-logo-wrap inline-flex items-center">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/brand/alsalam-logo.png" alt={brandName} className="h-9 w-auto object-contain" />
+            </span>
             <span className="hidden text-sm font-semibold text-slate-900 sm:inline">{brandName}</span>
           </Link>
           <div className="flex items-center gap-2">
@@ -61,6 +64,7 @@ export function DepartmentDetailView({
                 </Link>
               ))}
             </div>
+            <ThemeToggle />
             <a
               href={`tel:${hotline}`}
               className="inline-flex min-h-9 items-center gap-1.5 rounded-lg bg-teal-700 px-3.5 text-xs font-semibold text-white transition hover:bg-teal-800"

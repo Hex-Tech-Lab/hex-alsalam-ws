@@ -4,17 +4,124 @@
 @import "@astryxdesign/core/astryx.css" layer(astryx);
 @import "@astryxdesign/theme-neutral/theme.css" layer(theme);
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme inline {
   --font-sans: var(--font-inter), var(--font-cairo), system-ui, -apple-system, sans-serif;
 }
 
 html {
   scroll-behavior: smooth;
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
 }
 
 body {
   background-color: #f8fafc;
   color: #0f172a;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+html.dark body {
+  background-color: #07111c;
+  color: #e8f1f8;
+}
+
+/* Dark theme surface overrides for clean high-contrast parity across all views */
+html.dark header {
+  background-color: rgba(11, 22, 36, 0.9) !important;
+  border-color: #1e3148 !important;
+}
+
+html.dark .bg-white,
+html.dark .bg-white\/95,
+html.dark .bg-white\/90 {
+  background-color: #0f1d2e !important;
+}
+
+html.dark .bg-slate-50,
+html.dark .bg-slate-50\/60,
+html.dark .bg-slate-50\/70 {
+  background-color: #0a1624 !important;
+}
+
+html.dark .bg-slate-100 {
+  background-color: #15253a !important;
+}
+
+html.dark .border-slate-200,
+html.dark .border-slate-200\/80,
+html.dark .border-slate-200\/70,
+html.dark .border-slate-300,
+html.dark .border-slate-100,
+html.dark .divide-slate-100 > * + * {
+  border-color: #1f334d !important;
+}
+
+html.dark .text-slate-950,
+html.dark .text-slate-900 {
+  color: #f1f5f9 !important;
+}
+
+html.dark .text-slate-800,
+html.dark .text-slate-700 {
+  color: #cbd5e1 !important;
+}
+
+html.dark .text-slate-600,
+html.dark .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+html.dark .text-teal-950,
+html.dark .text-teal-900,
+html.dark .text-teal-800,
+html.dark .text-teal-700 {
+  color: #5eead4 !important;
+}
+
+html.dark .bg-teal-50,
+html.dark .bg-teal-50\/70,
+html.dark .bg-teal-50\/60,
+html.dark .bg-teal-50\/40,
+html.dark .from-teal-50,
+html.dark .from-teal-50\/90 {
+  background-color: #0c2b33 !important;
+  --tw-gradient-from: #0c2b33 !important;
+  --tw-gradient-to: #0f1d2e !important;
+}
+
+html.dark .border-teal-200,
+html.dark .border-teal-400 {
+  border-color: #1a5c61 !important;
+}
+
+html.dark input,
+html.dark select,
+html.dark textarea {
+  background-color: #091522 !important;
+  color: #f1f5f9 !important;
+  border-color: #27405d !important;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #7c93ae !important;
+}
+
+html.dark dialog {
+  background-color: #0f1d2e !important;
+  color: #f1f5f9 !important;
+  border-color: #233a55 !important;
+}
+
+html.dark .brand-logo-wrap {
+  background-color: #f8fafc;
+  border-radius: 0.5rem;
+  padding: 0.2rem 0.4rem;
 }
 
 /* Crisp slightly-rounded rectangular tags (replaces clipped full-radius pills) */
@@ -52,6 +159,30 @@ body {
   background-color: #e0e7ff;
   color: #3730a3;
   border: 1px solid #c7d2fe;
+}
+
+html.dark .tag-teal {
+  background-color: #0d3a3a;
+  color: #5eead4;
+  border-color: #155e63;
+}
+
+html.dark .tag-emerald {
+  background-color: #0a3a2d;
+  color: #6ee7b7;
+  border-color: #0f6249;
+}
+
+html.dark .tag-slate {
+  background-color: #15263a;
+  color: #cbd5e1;
+  border-color: #263d57;
+}
+
+html.dark .tag-indigo {
+  background-color: #1e244d;
+  color: #a5b4fc;
+  border-color: #313b7a;
 }
 
 @media (prefers-reduced-motion: reduce) {

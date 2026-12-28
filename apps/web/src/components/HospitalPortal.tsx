@@ -17,6 +17,7 @@ import { Icon } from "@iconify/react";
 import { motion } from "framer-motion";
 import { Link } from "@/i18n/navigation";
 import { OrgStructureTree } from "./OrgStructureTree";
+import { ThemeToggle } from "./ThemeToggle";
 
 interface HospitalPortalProps {
   locale: Locale;
@@ -279,12 +280,14 @@ export function HospitalPortal({
       <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3">
           <a href="#top" className="flex items-center gap-3">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/brand/alsalam-logo.png"
-              alt={labels.brandName}
-              className="h-10 w-auto object-contain"
-            />
+            <span className="brand-logo-wrap inline-flex items-center">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/brand/alsalam-logo.png"
+                alt={labels.brandName}
+                className="h-10 w-auto object-contain"
+              />
+            </span>
             <div className="hidden sm:block">
               <p className="text-sm font-semibold leading-tight text-slate-950">
                 {labels.brandName}
@@ -320,6 +323,8 @@ export function HospitalPortal({
                 </Link>
               ))}
             </div>
+
+            <ThemeToggle />
 
             <a
               href={`tel:${site.hotline}`}
