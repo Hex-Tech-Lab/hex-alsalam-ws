@@ -27,7 +27,7 @@ from collections import Counter, defaultdict
 BASE = "https://www.alsalamhospital.org"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "raw"
-OUT_DIR = ROOT / "src" / "infrastructure" / "data"
+OUT_DIR = ROOT / "packages" / "domain" / "src" / "data"
 PINNED_DOCS = [0, 233, 754]
 TARGET_DEEP_SAMPLE = 36
 REQUEST_DELAY_S = 0.25

@@ -4,37 +4,15 @@
   "private": true,
   "packageManager": "pnpm@12.3.4",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint .",
-    "type-check": "tsc --noEmit",
+    "dev": "pnpm --filter @hex-alsalam/web dev",
+    "build": "pnpm --filter @hex-alsalam/web build",
+    "lint": "pnpm --filter @hex-alsalam/web lint",
+    "type-check": "pnpm -r exec tsc --noEmit",
     "test": "vitest run",
-    "extract": "uv run python scripts/extract_alsalam.py"
-  },
-  "dependencies": {
-    "@astryxdesign/core": "0.1.8",
-    "@astryxdesign/theme-neutral": "0.1.8",
-    "@iconify-json/lucide": "1.2.137",
-    "@iconify/react": "6.0.2",
-    "@stylexjs/stylex": "0.19.2",
-    "drizzle-orm": "0.45.4",
-    "framer-motion": "12.40.0",
-    "next": "16.4.5",
-    "next-intl": "4.17.5",
-    "react": "19.2.7",
-    "react-dom": "19.2.7",
-    "zod": "4.6.5"
+    "extract": "uv run --no-project python3 scripts/extract_alsalam.py",
+    "deploy:pages": "pnpm build && WRANGLER_HIDE_BANNER=true wrangler pages deploy apps/web/out --project-name=hex-alsalam-ws"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "4.3.0",
-    "@types/node": "^24",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "drizzle-kit": "0.31.11",
-    "eslint": "9.39.5",
-    "eslint-config-next": "16.4.5",
-    "tailwindcss": "4.3.0",
     "tsx": "4.23.13",
     "typescript": "6.0.3",
     "vitest": "^5.0.1"

@@ -3,17 +3,14 @@ import createNextIntlPlugin from "next-intl/plugin";
 
 const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
-// Hosting adapter (Cloudflare Pages static export vs Cloudflare Workers OpenNext)
-// intentionally deferred until founder confirms hosting decision.
+// Static export for Cloudflare Pages (0 MiB Worker cap, unlimited free bandwidth,
+// zero impact on ExpanPress Vercel account).
 const nextConfig: NextConfig = {
+  output: "export",
+  trailingSlash: true,
+  transpilePackages: ["@hex-alsalam/domain"],
   images: {
     unoptimized: true,
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "www.alsalamhospital.org",
-      },
-    ],
   },
 };
 

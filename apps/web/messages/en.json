@@ -1,0 +1,96 @@
+{
+  "brand": {
+    "name": "Al Salam Hospital",
+    "branch": "Mohandessin",
+    "hotlineLabel": "24/7 Emergency",
+    "hotline": "15745",
+    "address": "3 Syria St., El Mohandeseen, Giza, Egypt"
+  },
+  "nav": {
+    "home": "Home",
+    "departments": "Clinics & Services",
+    "doctors": "Doctors",
+    "org": "Leadership",
+    "insurance": "Insurance",
+    "faqs": "FAQs",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "Mohandessin · Cairo · 24/7 Care",
+    "title": "Modern specialized care, built around your time.",
+    "subtitle": "Search {clinics} outpatient clinics, {services} diagnostic services, {doctors} physicians, and {contractors} accepted insurance partners — in English, Arabic, and French.",
+    "searchPlaceholder": "Search doctors, specialties, or insurance...",
+    "ctaDoctors": "Browse Doctors",
+    "ctaEmergency": "Call 15745",
+    "statClinics": "Outpatient Clinics",
+    "statServices": "Diagnostic Services",
+    "statDoctors": "Listed Physicians",
+    "statInsurance": "Insurance Partners"
+  },
+  "departments": {
+    "title": "Clinics & Diagnostic Services",
+    "subtitle": "Explore every specialty and support department extracted live from alsalamhospital.org.",
+    "tabClinics": "Clinics",
+    "tabServices": "Services",
+    "filterPlaceholder": "Filter clinics or services...",
+    "empty": "No matching department found."
+  },
+  "doctors": {
+    "title": "Medical Directory",
+    "subtitle": "All 200 unique physicians indexed live, with 36 stratified deep profiles carrying verified weekly clinic schedules.",
+    "searchPlaceholder": "Search physician name or specialty...",
+    "filterAll": "All ({count})",
+    "filterDeep": "Full Schedule Profiles ({count})",
+    "filterPhotos": "With Portrait",
+    "groupLabel": "Specialty Group",
+    "badgeDeep": "Full Profile",
+    "badgeIndex": "Index Card",
+    "badgeMedicalDirector": "Medical Director",
+    "viewProfile": "View Schedule & Book",
+    "quickInfo": "Basic Index Profile",
+    "noResults": "No physicians match your filters.",
+    "showMore": "Show more ({remaining} remaining)"
+  },
+  "profile": {
+    "backToDirectory": "Back to Directory",
+    "scheduleTitle": "Weekly Clinic Schedule",
+    "scheduleSubtitle": "Select a day below to request an appointment slot (Phase 1 client-side confirmation; live booking backend ships in Phase 2).",
+    "noSchedule": "Full clinic hours are pending the second live extraction pass. Call 15745 for instant booking.",
+    "credentialsTitle": "Credentials & Profile",
+    "orgRoleTitle": "Hospital Leadership Role",
+    "sourceLabel": "Source",
+    "bookingTitle": "Request Appointment",
+    "selectedSlot": "Selected slot",
+    "patientName": "Full name",
+    "patientPhone": "Mobile number",
+    "notes": "Reason for visit (optional)",
+    "submit": "Confirm Request",
+    "confirmTitle": "Appointment request recorded",
+    "confirmBody": "This Phase 1 preview records your selection locally. For confirmed same-day booking, call hotline 15745.",
+    "callNow": "Call 15745"
+  },
+  "org": {
+    "title": "Medical Leadership & Org Structure",
+    "subtitle": "Twofold physician model: every doctor links both to Departments/Clinics and to the Hospital Org Hierarchy.",
+    "notice": "The legacy site carries no org-chart metadata. Dr. Sherif Fam (Doc_Cd=233) is placed as Medical Director per founder input; open structural nodes await official verification.",
+    "provenanceFounder": "Founder Verified",
+    "provenancePending": "Pending Confirmation",
+    "vacantSlot": "Open / Unverified Seat"
+  },
+  "insurance": {
+    "title": "Insurance & Corporate Partners",
+    "subtitle": "All {count} accepted insurance companies and corporate medical networks.",
+    "searchPlaceholder": "Search insurance provider...",
+    "empty": "No matching insurance partner."
+  },
+  "about": {
+    "title": "About Al Salam Hospital",
+    "faqsTitle": "Frequently Asked Questions",
+    "contactTitle": "Visit or Call 24/7",
+    "hotlineCard": "24/7 Emergency & Appointments",
+    "addressCard": "Mohandessin Campus",
+    "emailCard": "Email",
+    "directions": "Open Location",
+    "footerRights": "Al Salam Hospital — Mohandessin. Modern multilingual replica (Phase 1 preview on Cloudflare Pages)."
+  }
+}

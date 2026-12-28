@@ -1,6 +1,24 @@
 # CLAUDE.md — hex-alsalam-ws (Alsalam Hospital Modern Replica)
 
-`CLAUDE.md` is the master rulebook for this repository. Read `AGENTS.md` and `GEMINI.md` alongside it before making any edits. Conventions mirror `hex-expan` (two-repo split under `Hex-Tech-Lab`).
+`CLAUDE.md` is the master rulebook for this repository. Read `AGENTS.md`, `GEMINI.md`, and `docs/templates/UNIVERSAL_DNA.md` alongside it before making any edits. Conventions mirror `hex-expan` (two-repo split under `Hex-Tech-Lab`) and `hex-aim` (monorepo `packages/*` + `apps/*` for future Expo mobile).
+
+## Priority #0 — Zero Risk to ExpanPress
+
+ExpanPress (`expanpress.com`, Vercel Hobby) is 1000% priority above this project. Never consume Vercel slots, limits, or production resources belonging to ExpanPress. `hex-alsalam-ws` deploys on Cloudflare Pages (static export `output: 'export'`, zero 3 MiB Worker cap, unlimited bandwidth) + Namecheap DNS (`alsalam.getvintel.com`).
+
+## Universal DNA (canonical copy: `docs/templates/UNIVERSAL_DNA.md`)
+
+Zero-trust posture + 4 Development Tenets + Premise Gate (`CONFIRMED` / `DRIFTED` / `ABSENT`) apply on every turn:
+1. End-to-end (E2E) traversal (ingress -> domain -> persistence/adapter -> DOM).
+2. Contract definition and enforcement (no type, field, name, unit, or enum drift).
+3. Hunt breakages and tangents (fix critical leaks minimally; log P0/P1/P2 debt with `file:line`).
+4. Mandatory skill execution (prove claims with real tests, typecheck, lint, build, live checks).
+
+## Monorepo Layout
+
+- `packages/domain` (`@hex-alsalam/domain`): Shared types, hexagonal ports, Drizzle/Neon Postgres twofold schema, `EN`/`AR`/`FR` text helpers, and Phase 1 JSON repository adapters (shared by `apps/web` and future `apps/mobile`).
+- `apps/web` (`@hex-alsalam/web`): Next.js `16.4.5` App Router (`output: 'export'`), Astryx `0.1.8`, Tailwind CSS `4.3.0`, Framer Motion `12.40.0`, `next-intl@4.17.5`.
+- `apps/mobile`: Placeholder workspace for future Expo (iOS & Android) app.
 
 ## Two-Repo Split (confirmed 2026-12-28)
 

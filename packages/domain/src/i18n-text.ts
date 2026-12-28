@@ -1,4 +1,4 @@
-import type { Locale, LocalizedList, LocalizedText } from "@/domain/types";
+import type { Locale, LocalizedList, LocalizedText } from "./types";
 
 export function pickText(text: LocalizedText, locale: Locale): string {
   if (locale === "ar") return text.ar || text.en;

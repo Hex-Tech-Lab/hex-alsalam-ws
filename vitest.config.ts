@@ -4,11 +4,11 @@ import path from "node:path";
 export default defineConfig({
   resolve: {
     alias: {
-      "@": path.resolve(__dirname, "./src"),
+      "@hex-alsalam/domain": path.resolve(__dirname, "./packages/domain/src"),
     },
   },
   test: {
     environment: "node",
-    include: ["src/**/__tests__/*.test.ts"],
+    include: ["packages/**/__tests__/*.test.ts", "apps/**/__tests__/*.test.ts"],
   },
 });

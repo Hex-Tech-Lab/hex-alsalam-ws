@@ -5,6 +5,7 @@ out/
 coverage/
 .vercel/
 .turbo/
+*.tsbuildinfo
 
 # Secrets & local env
 .env

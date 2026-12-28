@@ -1,0 +1,96 @@
+{
+  "brand": {
+    "name": "Hôpital Al Salam",
+    "branch": "Mohandessin",
+    "hotlineLabel": "Urgences 24h/24",
+    "hotline": "15745",
+    "address": "3 rue Syria, El Mohandeseen, Gizeh, Égypte"
+  },
+  "nav": {
+    "home": "Accueil",
+    "departments": "Cliniques & Services",
+    "doctors": "Médecins",
+    "org": "Direction",
+    "insurance": "Assurances",
+    "faqs": "FAQ",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "Mohandessin · Le Caire · Soins 24h/24",
+    "title": "Des soins spécialisés modernes, pensés pour votre temps.",
+    "subtitle": "Recherchez parmi {clinics} cliniques externes, {services} services diagnostiques, {doctors} médecins et {contractors} partenaires d'assurance — en français, anglais et arabe.",
+    "searchPlaceholder": "Rechercher un médecin, une spécialité ou une assurance...",
+    "ctaDoctors": "Voir les médecins",
+    "ctaEmergency": "Appeler le 15745",
+    "statClinics": "Cliniques externes",
+    "statServices": "Services diagnostiques",
+    "statDoctors": "Médecins référencés",
+    "statInsurance": "Assurances acceptées"
+  },
+  "departments": {
+    "title": "Cliniques et services diagnostiques",
+    "subtitle": "Explorez chaque spécialité extraite en direct de alsalamhospital.org.",
+    "tabClinics": "Cliniques",
+    "tabServices": "Services",
+    "filterPlaceholder": "Filtrer les cliniques ou services...",
+    "empty": "Aucun service correspondant."
+  },
+  "doctors": {
+    "title": "Annuaire médical",
+    "subtitle": "Les 200 médecins uniques indexés, avec 36 profils détaillés incluant leurs horaires hebdomadaires vérifiés.",
+    "searchPlaceholder": "Rechercher un médecin ou une spécialité...",
+    "filterAll": "Tous ({count})",
+    "filterDeep": "Horaires complets ({count})",
+    "filterPhotos": "Avec photo",
+    "groupLabel": "Groupe de spécialité",
+    "badgeDeep": "Profil complet",
+    "badgeIndex": "Fiche index",
+    "badgeMedicalDirector": "Directeur médical",
+    "viewProfile": "Horaires & Rendez-vous",
+    "quickInfo": "Fiche de base",
+    "noResults": "Aucun médecin ne correspond à vos filtres.",
+    "showMore": "Afficher plus ({remaining} restants)"
+  },
+  "profile": {
+    "backToDirectory": "Retour à l'annuaire",
+    "scheduleTitle": "Horaires hebdomadaires",
+    "scheduleSubtitle": "Choisissez un créneau pour demander un rendez-vous (confirmation locale en Phase 1 ; réservation en direct en Phase 2).",
+    "noSchedule": "Les horaires complets seront ajoutés lors de la prochaine extraction. Appelez le 15745 pour réserver immédiatement.",
+    "credentialsTitle": "Parcours et qualifications",
+    "orgRoleTitle": "Rôle dans la direction",
+    "sourceLabel": "Source",
+    "bookingTitle": "Demander un rendez-vous",
+    "selectedSlot": "Créneau sélectionné",
+    "patientName": "Nom complet",
+    "patientPhone": "Téléphone",
+    "notes": "Motif de la visite (optionnel)",
+    "submit": "Confirmer la demande",
+    "confirmTitle": "Demande enregistrée",
+    "confirmBody": "Cet aperçu Phase 1 enregistre votre choix localement. Pour confirmer le jour même, appelez le 15745.",
+    "callNow": "Appeler le 15745"
+  },
+  "org": {
+    "title": "Direction médicale et organigramme",
+    "subtitle": "Double rattachement : chaque médecin est relié à ses départements et à l'organigramme de l'hôpital.",
+    "notice": "L'ancien site ne fournit aucun organigramme. Dr Sherif Fam (Doc_Cd=233) est inscrit comme Directeur médical selon le fondateur ; les autres postes attendent confirmation.",
+    "provenanceFounder": "Confirmé fondateur",
+    "provenancePending": "En attente",
+    "vacantSlot": "Poste non confirmé"
+  },
+  "insurance": {
+    "title": "Assurances et partenaires",
+    "subtitle": "Les {count} assureurs et réseaux médicaux acceptés.",
+    "searchPlaceholder": "Rechercher un assureur...",
+    "empty": "Aucun partenaire correspondant."
+  },
+  "about": {
+    "title": "À propos de l'Hôpital Al Salam",
+    "faqsTitle": "Questions fréquentes",
+    "contactTitle": "Nous contacter 24h/24",
+    "hotlineCard": "Urgences & Rendez-vous 24h/24",
+    "addressCard": "Campus Mohandessin",
+    "emailCard": "E-mail",
+    "directions": "Ouvrir le plan",
+    "footerRights": "Hôpital Al Salam — Mohandessin. Réplique multilingue moderne (aperçu Phase 1 sur Cloudflare Pages)."
+  }
+}

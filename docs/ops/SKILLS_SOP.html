@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>hex-alsalam-ws — Skills SOP</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background:#0b1220; color:#e6edf7; line-height:1.55; padding:28px; margin:0; }
+    .wrap { max-width:960px; margin:0 auto; }
+    h1 { margin:0 0 8px; font-size:24px; }
+    h2 { margin:24px 0 8px; font-size:18px; border-bottom:1px solid #23314f; padding-bottom:6px; color:#5eead4; }
+    code, pre { background:#111a2e; border:1px solid #23314f; border-radius:6px; font-size:12.5px; color:#93c5fd; }
+    code { padding:1px 5px; }
+    pre { padding:12px; overflow:x-auto; }
+    li { margin-bottom:6px; }
+    .meta { color:#93a4c3; font-size:13px; margin-bottom:20px; }
+  </style>
+</head>
+<body><div class="wrap">
+  <h1>Skills SOP — hex-alsalam-ws</h1>
+  <div class="meta">Inherited verbatim from <code>hex-expan/docs/ops/SKILLS_SOP.md</code> &amp; <code>~/.claude/recipes/pr-gate-minimum-level-and-agy.md</code> | Canonical DNA: <code>docs/templates/UNIVERSAL_DNA.md</code></div>
+
+  <h2>1. Single Source of Truth</h2>
+  <ul>
+    <li>Global skills: <code>~/.claude/skills/</code> and <code>~/.gemini/antigravity-cli/skills/</code></li>
+    <li>Global recipes roster: <code>~/.claude/recipes/ROSTER.md</code> (read first before researching or building; add a recipe + roster line for every solved multi-attempt problem).</li>
+    <li>Key recipes: <code>pr-gate-minimum-level-and-agy.md</code>, <code>class-sweep-before-gate.md</code>, <code>arabic-social-packs-winter.md</code>, <code>adversarial-audit-prompt.md</code>, <code>atomic-file-write.md</code>, <code>vercel-env-add-stdin.md</code>.</li>
+  </ul>
+
+  <h2>2. Skill Cascade &amp; Escalation/Reiteration Order (No Waivers)</h2>
+  <ol>
+    <li><strong>Graph first:</strong> <code>build-graph</code> + <code>get_minimal_context_tool</code> / <code>get_impact_radius_tool</code> before any edit.</li>
+    <li><strong>Minimal set (7–10 skills):</strong> run on current HEAD, fix, reiterate until clean.</li>
+    <li><strong>Every HEAD change:</strong> rerun minimal set on new HEAD; quarantine old records (never reuse stale SHAs).</li>
+    <li><strong>Required set (10–15 from <code>~/.claude/hooks/skill-gates.sh</code>):</strong> simulate PR create, run missing skills, fix, reiterate.</li>
+    <li><strong>Full set:</strong> run remaining skills matching touched paths (UI: <code>impeccable</code>, <code>ui-ux-pro-max</code>, <code>web-design-guidelines</code>, <code>vercel-react-best-practices</code>, <code>motion-foundations</code>, <code>motion-patterns</code>, <code>accessibility-review</code>).</li>
+    <li><strong>Close:</strong> <code>code-reviewer</code>, then built-in code review.</li>
+  </ol>
+  <pre>printf '%s' '{"tool_input":{"command":"gh pr create --base main"},"cwd":"&lt;repo&gt;"}' | bash ~/.claude/hooks/skill-gates.sh</pre>
+
+  <h2>3. Gate Record Format</h2>
+  <p>Path: <code>$(git rev-parse --git-dir)/skill-gates/&lt;skill&gt;-&lt;first 8 of HEAD&gt;.md</code> with <code>=== SKILL GATE EVIDENCE: &lt;skill&gt; ===</code>, full 40-char <code>Commit:</code>, and <code>Verdict: PASS|N/A|FAIL|PARTIAL</code>.</p>
+
+  <h2>4. Reporting &amp; Universal DNA</h2>
+  <p>Every task reports <code>Skills Run + Findings</code> (skill, HEAD, result, open findings) and applies Universal DNA premise gate (<code>CONFIRMED</code> / <code>DRIFTED</code> / <code>ABSENT</code>).</p>
+</div></body>
+</html>

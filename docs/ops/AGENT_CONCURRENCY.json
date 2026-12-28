@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "inherited_from": "hex-expan/docs/ops/AGENT_CONCURRENCY.json",
+  "machine": { "cpu_cores": 5, "ram_gb": 5 },
+  "session_cap": {
+    "comfortable": 3,
+    "practical": 4,
+    "hard_max_default": 5,
+    "counts_subagents": true,
+    "counts_external_agents": true
+  },
+  "sop": {
+    "universal_dna": "docs/templates/UNIVERSAL_DNA.md",
+    "skills_sop": "docs/ops/SKILLS_SOP.md",
+    "recipes_roster": "~/.claude/recipes/ROSTER.md",
+    "skill_gates_hook": "~/.claude/hooks/skill-gates.sh"
+  }
+}

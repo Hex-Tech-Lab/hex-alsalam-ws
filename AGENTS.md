@@ -10,7 +10,11 @@ Modern bilingual (`EN`/`AR` RTL) replica and upgrade of Al Salam Hospital — Mo
 - **GitHub visibility:** Public repo (for free PR review bots). Confirm owner: `Hex-Tech-Lab` org (per `hex-expan` convention) vs personal `TechHypeXP`.
 - **Ledger protocol v2:** Append-only `docs/agent_ledger.jsonl` using exact `date -u +%FT%TZ` timestamps (protocol: `/home/kellyb_dev/projects/hex-expan/docs/agent_ledger.PROTOCOL.md`). Claim before work; update on state change.
 - **Session resume:** Read `docs/handover/THOS_ALSALAM_ROLLING.md` RESUME block (gitignored local file) and latest `task_id` state in `docs/agent_ledger.jsonl`.
-- **Recipes first:** Check `~/.claude/recipes/ROSTER.md` before building or researching (notably `arabic-social-packs-winter.md` for RTL lessons, `vercel-env-add-stdin.md` for secrets).
+- **Recipes first:** Check `~/.claude/recipes/ROSTER.md` before building or researching (notably `pr-gate-minimum-level-and-agy.md`, `class-sweep-before-gate.md`, `arabic-social-packs-winter.md`, `adversarial-audit-prompt.md`, `atomic-file-write.md`, `vercel-env-add-stdin.md`).
+- **Universal DNA & Skills Cascade SOP (inherited from `hex-expan`, no waivers):**
+  - Canonical DNA: `docs/templates/UNIVERSAL_DNA.md` (zero-trust posture, 4 tenets, premise gate `CONFIRMED`/`DRIFTED`/`ABSENT`).
+  - Full Skill Cascade & Escalation/Reiteration SOP: `docs/ops/SKILLS_SOP.md` (`graph first -> minimal 7-10 -> HEAD change reruns minimal -> required 10-15 from ~/.claude/hooks/skill-gates.sh -> full set -> code-reviewer -> code-review`).
+  - Concurrency cap: `docs/ops/AGENT_CONCURRENCY.json`.
 - **Tech freeze:** `tech-freeze.json` pins exact stable versions. No beta/RC/nightly releases.
 
 ## Agent Roles

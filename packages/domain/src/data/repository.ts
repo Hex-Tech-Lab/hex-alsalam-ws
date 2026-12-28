@@ -1,4 +1,4 @@
-import type { HospitalRepository } from "@/domain/ports";
+import type { HospitalRepository } from "../ports";
 import type {
   Contractor,
   Department,
@@ -10,7 +10,7 @@ import type {
   OrgNode,
   OrgPosition,
   SiteContent,
-} from "@/domain/types";
+} from "../types";
 import contractorsRaw from "./contractors.json";
 import departmentsRaw from "./departments.json";
 import doctorsDeepRaw from "./doctors-deep.json";
