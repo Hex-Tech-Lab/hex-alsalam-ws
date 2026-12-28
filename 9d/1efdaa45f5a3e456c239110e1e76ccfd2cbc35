@@ -1,0 +1,92 @@
+CLAUDE.md
+  h_cdd764b4030252 35-38
+DESIGN.md
+  h_cdd764b4030252 1-37
+docs/agent_ledger.jsonl
+  h_cdd764b4030252 3-5
+docs/for_sharing/phase0-architecture-decisions.html
+  h_cdd764b4030252 1-124
+docs/for_sharing/phase0-architecture-decisions.md
+  h_cdd764b4030252 1-81
+eslint.config.mjs
+  h_cdd764b4030252 1-9
+messages/ar.json
+  h_cdd764b4030252 1-40
+messages/en.json
+  h_cdd764b4030252 1-40
+messages/fr.json
+  h_cdd764b4030252 1-40
+next-env.d.ts
+  h_cdd764b4030252 1-7
+next.config.ts
+  h_cdd764b4030252 1-20
+package.json
+  h_cdd764b4030252 1-42
+pnpm-lock.yaml
+  h_cdd764b4030252 1-6365
+pnpm-workspace.yaml
+  h_cdd764b4030252 1-5
+postcss.config.mjs
+  h_cdd764b4030252 1-7
+scripts/extract_alsalam.py
+  h_cdd764b4030252 1-440
+src/app/[locale]/layout.tsx
+  h_cdd764b4030252 1-39
+src/app/[locale]/page.tsx
+  h_cdd764b4030252 1-126
+src/app/globals.css
+  h_cdd764b4030252 1-16
+src/app/layout.tsx
+  h_cdd764b4030252 1-6
+src/app/page.tsx
+  h_cdd764b4030252 1-6
+src/domain/ports.ts
+  h_cdd764b4030252 1-32
+src/domain/types.ts
+  h_cdd764b4030252 1-112
+src/i18n/navigation.ts
+  h_cdd764b4030252 1-5
+src/i18n/request.ts
+  h_cdd764b4030252 1-15
+src/i18n/routing.ts
+  h_cdd764b4030252 1-14
+src/infrastructure/data/__tests__/repository.test.ts
+  h_cdd764b4030252 1-36
+src/infrastructure/data/contractors.json
+  h_cdd764b4030252 1-626
+src/infrastructure/data/departments.json
+  h_cdd764b4030252 1-869
+src/infrastructure/data/doctors-deep.json
+  h_cdd764b4030252 1-2165
+src/infrastructure/data/doctors-index.json
+  h_cdd764b4030252 1-3935
+src/infrastructure/data/org-structure.seed.json
+  h_cdd764b4030252 1-79
+src/infrastructure/data/repository.ts
+  h_cdd764b4030252 1-130
+src/infrastructure/data/site.json
+  h_cdd764b4030252 1-70
+src/infrastructure/db/schema.ts
+  h_cdd764b4030252 1-120
+src/lib/i18n-text.ts
+  h_cdd764b4030252 1-13
+tech-freeze.json
+  h_cdd764b4030252 3,31-37,39-40
+tsconfig.json
+  h_cdd764b4030252 1-29
+tsconfig.tsbuildinfo
+  h_cdd764b4030252 1
+vitest.config.ts
+  h_cdd764b4030252 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9d1efdaa45f5a3e456c239110e1e76ccfd2cbc35",
+  "prompts": {},
+  "humans": {
+    "h_cdd764b4030252": {
+      "author": "CCW <104952356+TechHypeXP@users.noreply.github.com>"
+    }
+  }
+}
