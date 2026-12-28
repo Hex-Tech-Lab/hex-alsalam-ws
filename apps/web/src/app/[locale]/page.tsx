@@ -107,6 +107,9 @@ export default async function LocaleHomePage({
           resultsTitle: t("labPrep.resultsTitle"),
           resultsBody: t("labPrep.resultsBody"),
           resetChecks: t("labPrep.resetChecks"),
+          printChecklist: t("labPrep.printChecklist"),
+          copied: t("labPrep.copied"),
+          copyHotline: t("labPrep.copyHotline"),
         },
         org: {
           title: t("org.title"),

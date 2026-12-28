@@ -99,7 +99,10 @@
     "subtitle": "Suivez ces consignes avant une prise de sang, une échographie, un scanner/IRM ou une endoscopie.",
     "resultsTitle": "Résultats d'examens et renseignements",
     "resultsBody": "Présentez votre reçu ou pièce d'identité au guichet du laboratoire, ou appelez le 15745 pour vérifier la disponibilité.",
-    "resetChecks": "Réinitialiser la liste"
+    "resetChecks": "Réinitialiser la liste",
+    "printChecklist": "Imprimer le guide",
+    "copied": "Copié",
+    "copyHotline": "Copier 15745"
   },
   "org": {
     "title": "Direction médicale et organigramme",

@@ -99,7 +99,10 @@
     "subtitle": "Follow these checklists before blood tests, ultrasound, CT/MRI, or endoscopy so your visit runs smoothly.",
     "resultsTitle": "Diagnostic Results & Inquiries",
     "resultsBody": "Bring your receipt or national ID to the laboratory desk, or call 15745 to check report readiness and collection hours.",
-    "resetChecks": "Reset Checklist"
+    "resetChecks": "Reset Checklist",
+    "printChecklist": "Print Guide",
+    "copied": "Copied",
+    "copyHotline": "Copy 15745"
   },
   "org": {
     "title": "Medical Leadership & Organization",

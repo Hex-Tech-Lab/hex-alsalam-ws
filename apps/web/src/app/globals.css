@@ -118,10 +118,18 @@ html.dark dialog {
   border-color: #233a55 !important;
 }
 
+.brand-logo-wrap img {
+  filter: brightness(0.8) contrast(1.18) saturate(1.1);
+  transition: filter 0.2s ease;
+}
+
 html.dark .brand-logo-wrap {
-  background-color: #f8fafc;
-  border-radius: 0.5rem;
-  padding: 0.2rem 0.4rem;
+  background-color: transparent;
+  padding: 0;
+}
+
+html.dark .brand-logo-wrap img {
+  filter: brightness(1.08) contrast(1.05);
 }
 
 /* Crisp slightly-rounded rectangular tags (replaces clipped full-radius pills) */
@@ -183,6 +191,18 @@ html.dark .tag-indigo {
   background-color: #1e244d;
   color: #a5b4fc;
   border-color: #313b7a;
+}
+
+@media print {
+  header,
+  footer,
+  .print\:hidden {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

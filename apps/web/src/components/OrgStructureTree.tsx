@@ -3,8 +3,9 @@
 import type { Locale, OrgNode } from "@hex-alsalam/domain";
 import { pickText } from "@hex-alsalam/domain";
 import { Icon } from "@iconify/react";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "@/i18n/navigation";
+import { motionTokens, springs } from "@/lib/motion-tokens";
 
 interface OrgStructureTreeProps {
   nodes: OrgNode[];
@@ -26,15 +27,19 @@ function OrgBranch({
   labels: OrgStructureTreeProps["labels"];
   depth?: number;
 }) {
+  const reduce = useReducedMotion();
+
   return (
     <motion.div
-      initial={{ opacity: 0, y: 10 }}
+      initial={{ opacity: 1, y: reduce ? 0 : motionTokens.distance.sm }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.15 }}
-      transition={{ duration: 0.28, delay: depth * 0.05, ease: [0.22, 1, 0.36, 1] }}
+      transition={{ duration: motionTokens.duration.normal, delay: depth * 0.05, ease: motionTokens.easing.smooth }}
       className={depth > 0 ? "ms-5 border-s-2 border-teal-200 ps-5" : ""}
     >
-      <div
+      <motion.div
+        whileHover={reduce ? undefined : { y: -2 }}
+        transition={springs.snappy}
         className={`rounded-2xl border p-5 transition-colors ${
           node.isMedicalDirector
             ? "border-teal-400 bg-gradient-to-br from-teal-50/90 to-white shadow-xs"
@@ -86,7 +91,7 @@ function OrgBranch({
             <span className="tag-rect tag-emerald">{labels.medicalDirector}</span>
           )}
         </div>
-      </div>
+      </motion.div>
 
       {node.children.length > 0 && (
         <div className="mt-4 space-y-4">

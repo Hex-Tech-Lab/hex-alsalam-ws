@@ -3,9 +3,18 @@
 import type { Department, Doctor, Locale } from "@hex-alsalam/domain";
 import { pickList, pickText } from "@hex-alsalam/domain";
 import { Icon } from "@iconify/react";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "@/i18n/navigation";
+import { motionTokens } from "@/lib/motion-tokens";
+import { BackToTop } from "./BackToTop";
+import { ScrollProgressRail } from "./ScrollProgressRail";
 import { ThemeToggle } from "./ThemeToggle";
+
+const BACK_TO_TOP_LABEL: Record<Locale, string> = {
+  en: "Back to top",
+  ar: "العودة للأعلى",
+  fr: "Haut de page",
+};
 
 interface DepartmentDetailViewProps {
   department: Department;
@@ -35,17 +44,17 @@ export function DepartmentDetailView({
   const paras = department.description
     ? pickList(department.description, locale)
     : [];
+  const reduce = useReducedMotion();
 
   return (
     <div className="min-h-screen bg-slate-50">
       <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3">
-          <Link href="/" className="flex items-center gap-2.5">
+          <Link href="/" className="flex shrink-0 items-center" aria-label={brandName}>
             <span className="brand-logo-wrap inline-flex items-center">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/brand/alsalam-logo.png" alt={brandName} className="h-9 w-auto object-contain" />
             </span>
-            <span className="hidden text-sm font-semibold text-slate-900 sm:inline">{brandName}</span>
           </Link>
           <div className="flex items-center gap-2">
             <div className="flex items-center rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs font-semibold">
@@ -74,6 +83,7 @@ export function DepartmentDetailView({
             </a>
           </div>
         </div>
+        <ScrollProgressRail />
       </header>
 
       <main className="mx-auto max-w-6xl px-5 py-8 md:py-12">
@@ -86,9 +96,9 @@ export function DepartmentDetailView({
         </Link>
 
         <motion.section
-          initial={{ opacity: 0, y: 12 }}
+          initial={{ opacity: 1, y: reduce ? 0 : motionTokens.distance.sm }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: motionTokens.duration.normal, ease: motionTokens.easing.smooth }}
           className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs"
         >
           <div className="grid md:grid-cols-[320px_1fr]">
@@ -141,7 +151,7 @@ export function DepartmentDetailView({
                 <Link
                   key={doc.docCd}
                   href={`/doctors/${doc.docCd}`}
-                  className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 transition hover:border-teal-500 hover:shadow-sm"
+                  className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 transition hover:-translate-y-0.5 hover:border-teal-500 hover:shadow-md"
                 >
                   <div className="flex items-start gap-3.5">
                     <div className="h-14 w-14 shrink-0 overflow-hidden rounded-xl border border-slate-200 bg-slate-50">
@@ -191,6 +201,7 @@ export function DepartmentDetailView({
           )}
         </section>
       </main>
+      <BackToTop label={BACK_TO_TOP_LABEL[locale]} />
     </div>
   );
 }

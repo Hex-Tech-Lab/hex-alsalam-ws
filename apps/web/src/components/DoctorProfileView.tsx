@@ -4,9 +4,18 @@ import { useRef, useState } from "react";
 import type { Department, Doctor, Locale, OrgPosition } from "@hex-alsalam/domain";
 import { pickList, pickText } from "@hex-alsalam/domain";
 import { Icon } from "@iconify/react";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "@/i18n/navigation";
+import { motionTokens, springs } from "@/lib/motion-tokens";
+import { BackToTop } from "./BackToTop";
+import { ScrollProgressRail } from "./ScrollProgressRail";
 import { ThemeToggle } from "./ThemeToggle";
+
+const BACK_TO_TOP_LABEL: Record<Locale, string> = {
+  en: "Back to top",
+  ar: "العودة للأعلى",
+  fr: "Haut de page",
+};
 
 interface DoctorProfileViewProps {
   doctor: Doctor;
@@ -64,6 +73,7 @@ export function DoctorProfileView({
   const bioLines = pickList(doctor.bioLines, locale);
   const isMedicalDirector = orgPositions.some((p) => p.isMedicalDirector);
   const creds = doctor.credentials;
+  const reduce = useReducedMotion();
 
   const [selectedSlot, setSelectedSlot] = useState("");
   const [patientName, setPatientName] = useState("");
@@ -88,12 +98,11 @@ export function DoctorProfileView({
     <div className="min-h-screen bg-slate-50">
       <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
         <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-5 py-3">
-          <Link href="/" className="flex items-center gap-2.5">
+          <Link href="/" className="flex shrink-0 items-center" aria-label={brandName}>
             <span className="brand-logo-wrap inline-flex items-center">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/brand/alsalam-logo.png" alt={brandName} className="h-9 w-auto object-contain" />
             </span>
-            <span className="hidden text-sm font-semibold text-slate-900 sm:inline">{brandName}</span>
           </Link>
           <div className="flex items-center gap-2">
             <div className="flex items-center rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs font-semibold">
@@ -122,6 +131,7 @@ export function DoctorProfileView({
             </a>
           </div>
         </div>
+        <ScrollProgressRail />
       </header>
 
       <main className="mx-auto max-w-5xl px-5 py-8 md:py-12">
@@ -134,9 +144,9 @@ export function DoctorProfileView({
         </Link>
 
         <motion.section
-          initial={{ opacity: 0, y: 12 }}
+          initial={{ opacity: 1, y: reduce ? 0 : motionTokens.distance.sm }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: motionTokens.duration.normal, ease: motionTokens.easing.smooth }}
           className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs"
         >
           <div className="grid gap-6 p-6 md:grid-cols-[192px_1fr] md:p-8">
@@ -225,11 +235,14 @@ export function DoctorProfileView({
                   {dataRows.map((row, idx) => {
                     const slotText = row.join(" · ");
                     return (
-                      <button
+                      <motion.button
                         key={idx}
                         type="button"
+                        whileHover={reduce ? undefined : { y: -2 }}
+                        whileTap={reduce ? undefined : { scale: motionTokens.scale.press }}
+                        transition={springs.snappy}
                         onClick={() => openBooking(slotText)}
-                        className="flex min-h-16 flex-col items-start justify-center rounded-xl border border-slate-200 bg-slate-50 p-4 text-start transition hover:border-teal-500 hover:bg-teal-50/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700"
+                        className="flex min-h-16 flex-col items-start justify-center rounded-xl border border-slate-200 bg-slate-50 p-4 text-start transition-colors hover:border-teal-500 hover:bg-teal-50/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700"
                       >
                         <span className="text-sm font-semibold text-slate-900">
                           {row[0] ?? slotText}
@@ -238,7 +251,7 @@ export function DoctorProfileView({
                           <Icon icon="lucide:clock" width={13} height={13} />
                           {row.slice(1).join(" – ") || headerRow.join(" / ")}
                         </span>
-                      </button>
+                      </motion.button>
                     );
                   })}
                 </div>
@@ -379,10 +392,18 @@ export function DoctorProfileView({
 
           {submitted ? (
             <div className="mt-5 space-y-4">
-              <div className="rounded-xl border border-teal-200 bg-teal-50 p-4 text-sm text-teal-950">
+              <motion.div
+                initial={{ opacity: 0, scale: reduce ? 1 : 0.96 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={springs.snappy}
+                className="rounded-xl border border-teal-200 bg-teal-50 p-4 text-sm text-teal-950"
+              >
+                <div className="mb-2 flex h-9 w-9 items-center justify-center rounded-lg bg-teal-700 text-white">
+                  <Icon icon="lucide:check" width={18} height={18} />
+                </div>
                 <p className="font-semibold">{selectedSlot}</p>
                 <p className="mt-1 text-xs leading-relaxed text-teal-900">{labels.confirmBody}</p>
-              </div>
+              </motion.div>
               <div className="flex justify-end">
                 <a
                   href={`tel:${hotline}`}
@@ -437,6 +458,7 @@ export function DoctorProfileView({
           )}
         </div>
       </dialog>
+      <BackToTop label={BACK_TO_TOP_LABEL[locale]} />
     </div>
   );
 }

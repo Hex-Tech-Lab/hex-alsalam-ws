@@ -14,9 +14,12 @@ import type {
 } from "@hex-alsalam/domain";
 import { pickList, pickText } from "@hex-alsalam/domain";
 import { Icon } from "@iconify/react";
-import { motion } from "framer-motion";
+import { AnimatePresence, motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { Link } from "@/i18n/navigation";
+import { motionTokens, springs } from "@/lib/motion-tokens";
+import { BackToTop } from "./BackToTop";
 import { OrgStructureTree } from "./OrgStructureTree";
+import { ScrollProgressRail } from "./ScrollProgressRail";
 import { ThemeToggle } from "./ThemeToggle";
 
 interface HospitalPortalProps {
@@ -96,6 +99,9 @@ interface HospitalPortalProps {
       resultsTitle: string;
       resultsBody: string;
       resetChecks: string;
+      printChecklist: string;
+      copied: string;
+      copyHotline: string;
     };
     org: {
       title: string;
@@ -143,9 +149,14 @@ interface HospitalPortalProps {
   };
 }
 
-const EASE_CLINICAL = [0.22, 1, 0.36, 1] as const;
 const MAPS_URL =
   "https://www.google.com/maps/search/?api=1&query=Al+Salam+Hospital+3+Syria+St+Mohandessin+Giza+Egypt";
+
+const BACK_TO_TOP_LABEL: Record<Locale, string> = {
+  en: "Back to top",
+  ar: "العودة للأعلى",
+  fr: "Haut de page",
+};
 
 export function HospitalPortal({
   locale,
@@ -166,6 +177,20 @@ export function HospitalPortal({
   const [visibleDocs, setVisibleDocs] = useState(12);
   const [insQuery, setInsQuery] = useState("");
   const [heroSearch, setHeroSearch] = useState("");
+  const [hotlineCopied, setHotlineCopied] = useState(false);
+
+  const reduce = useReducedMotion();
+  const heroRef = useRef<HTMLElement>(null);
+  const { scrollYProgress: heroProgress } = useScroll({
+    target: heroRef,
+    offset: ["start start", "end start"],
+  });
+  const glowOneY = useTransform(heroProgress, [0, 1], [0, 72]);
+  const glowTwoY = useTransform(heroProgress, [0, 1], [0, -56]);
+  const heroContentY = useTransform(heroProgress, [0, 1], [0, 34]);
+  const heroContentScale = useTransform(heroProgress, [0, 1], [1, 0.965]);
+  const heroContentOpacity = useTransform(heroProgress, [0, 1], [1, 0.72]);
+  const statsY = useTransform(heroProgress, [0, 1], [0, -18]);
 
   // Interactive Lab Prep state
   const labGuides: LabPrepGuide[] = site.labPrepGuides ?? [];
@@ -269,7 +294,18 @@ export function HospitalPortal({
     setContactSent(true);
   };
 
+  const handleCopyHotline = async () => {
+    try {
+      await navigator.clipboard.writeText(site.hotline);
+      setHotlineCopied(true);
+      window.setTimeout(() => setHotlineCopied(false), 1800);
+    } catch {
+      setHotlineCopied(false);
+    }
+  };
+
   const activeGuide = labGuides.find((g) => g.id === activePrepId) ?? labGuides[0];
+  const activeDepTotal = depTab === "clinic" ? clinics.length : services.length;
   const history: HistoryMilestone[] = site.history ?? [];
   const faqs: LocalizedFaq[] = site.faqsLocalized ?? [];
   const aboutParas = pickList(site.about, locale);
@@ -279,21 +315,18 @@ export function HospitalPortal({
       {/* Sticky Header with Official Logo */}
       <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3">
-          <a href="#top" className="flex items-center gap-3">
+          <a href="#top" className="flex shrink-0 items-center gap-3" aria-label={labels.brandName}>
             <span className="brand-logo-wrap inline-flex items-center">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/brand/alsalam-logo.png"
                 alt={labels.brandName}
-                className="h-10 w-auto object-contain"
+                className="h-9 w-auto object-contain sm:h-10"
               />
             </span>
-            <div className="hidden sm:block">
-              <p className="text-sm font-semibold leading-tight text-slate-950">
-                {labels.brandName}
-              </p>
-              <p className="text-[11px] text-slate-500">{labels.brandBranch}</p>
-            </div>
+            <span className="hidden border-s border-slate-200 ps-3 text-xs font-medium text-slate-500 sm:inline">
+              {labels.brandBranch}
+            </span>
           </a>
 
           <nav className="hidden items-center gap-5 text-sm font-medium text-slate-600 xl:flex">
@@ -335,22 +368,37 @@ export function HospitalPortal({
             </a>
           </div>
         </div>
+        <ScrollProgressRail />
       </header>
 
-      {/* Hero */}
+      {/* Hero with subtle scroll-linked depth */}
       <section
         id="top"
+        ref={heroRef}
         className="relative overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-teal-950 text-white"
       >
-        <div className="pointer-events-none absolute -top-24 end-0 h-96 w-96 rounded-full bg-teal-500/20 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-24 start-0 h-80 w-80 rounded-full bg-cyan-500/15 blur-3xl" />
+        <motion.div
+          aria-hidden="true"
+          style={reduce ? undefined : { y: glowOneY }}
+          className="pointer-events-none absolute -top-24 end-0 h-96 w-96 rounded-full bg-teal-500/20 blur-3xl will-change-transform"
+        />
+        <motion.div
+          aria-hidden="true"
+          style={reduce ? undefined : { y: glowTwoY }}
+          className="pointer-events-none absolute -bottom-24 start-0 h-80 w-80 rounded-full bg-cyan-500/15 blur-3xl will-change-transform"
+        />
 
         <div className="relative mx-auto max-w-7xl px-5 py-14 md:py-22">
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={{ opacity: 1, y: reduce ? 0 : motionTokens.distance.md }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4, ease: EASE_CLINICAL }}
-            className="max-w-3xl"
+            transition={{ duration: motionTokens.duration.slow, ease: motionTokens.easing.smooth }}
+            style={
+              reduce
+                ? undefined
+                : { y: heroContentY, scale: heroContentScale, opacity: heroContentOpacity }
+            }
+            className="max-w-3xl origin-left will-change-transform rtl:origin-right"
           >
             <span className="inline-flex items-center gap-2 rounded-md border border-teal-400/30 bg-teal-500/10 px-3 py-1 text-xs font-medium text-teal-200">
               <span className="h-1.5 w-1.5 rounded-full bg-teal-300" />
@@ -394,7 +442,10 @@ export function HospitalPortal({
           </motion.div>
 
           {/* Key Hospital Numbers */}
-          <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-4">
+          <motion.div
+            style={reduce ? undefined : { y: statsY }}
+            className="mt-12 grid grid-cols-2 gap-4 will-change-transform md:grid-cols-4"
+          >
             {[
               { value: site.stats.clinics, label: labels.hero.statClinics, icon: "lucide:stethoscope" },
               { value: site.stats.services, label: labels.hero.statServices, icon: "lucide:microscope" },
@@ -403,17 +454,22 @@ export function HospitalPortal({
             ].map((stat, idx) => (
               <motion.div
                 key={stat.label}
-                initial={{ opacity: 0, y: 12 }}
+                initial={{ opacity: 1, y: reduce ? 0 : motionTokens.distance.sm }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.3, delay: 0.08 + idx * 0.05, ease: EASE_CLINICAL }}
-                className="rounded-2xl border border-white/10 bg-white/5 p-5"
+                whileHover={reduce ? undefined : { y: -2 }}
+                transition={{
+                  duration: motionTokens.duration.normal,
+                  delay: 0.06 + idx * 0.04,
+                  ease: motionTokens.easing.smooth,
+                }}
+                className="rounded-2xl border border-white/10 bg-white/5 p-5 transition-colors hover:border-teal-400/40"
               >
                 <Icon icon={stat.icon} width={20} height={20} className="text-teal-300" />
                 <p className="mt-2.5 text-3xl font-semibold tabular-nums text-white">{stat.value}</p>
                 <p className="mt-1 text-xs text-slate-300">{stat.label}</p>
               </motion.div>
             ))}
-          </div>
+          </motion.div>
         </div>
       </section>
 
@@ -456,92 +512,111 @@ export function HospitalPortal({
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
-            <div className="flex rounded-xl border border-slate-200 bg-white p-1">
-              <button
-                type="button"
-                onClick={() => setDepTab("clinic")}
-                className={`min-h-9 rounded-lg px-4 text-sm font-medium transition ${
-                  depTab === "clinic"
-                    ? "bg-teal-700 text-white"
-                    : "text-slate-600 hover:text-slate-950"
-                }`}
-              >
-                {labels.departments.tabClinics} ({clinics.length})
-              </button>
-              <button
-                type="button"
-                onClick={() => setDepTab("service")}
-                className={`min-h-9 rounded-lg px-4 text-sm font-medium transition ${
-                  depTab === "service"
-                    ? "bg-teal-700 text-white"
-                    : "text-slate-600 hover:text-slate-950"
-                }`}
-              >
-                {labels.departments.tabServices} ({services.length})
-              </button>
+            <div className="relative flex rounded-xl border border-slate-200 bg-white p-1">
+              {(
+                [
+                  { key: "clinic", label: `${labels.departments.tabClinics} (${clinics.length})` },
+                  { key: "service", label: `${labels.departments.tabServices} (${services.length})` },
+                ] as const
+              ).map((tab) => {
+                const active = depTab === tab.key;
+                return (
+                  <button
+                    key={tab.key}
+                    type="button"
+                    onClick={() => setDepTab(tab.key)}
+                    className={`relative min-h-9 rounded-lg px-4 text-sm font-medium transition ${
+                      active ? "text-white" : "text-slate-600 hover:text-slate-950"
+                    }`}
+                  >
+                    {active && (
+                      <motion.span
+                        layoutId="depTabPill"
+                        transition={springs.snappy}
+                        className="absolute inset-0 rounded-lg bg-teal-700"
+                      />
+                    )}
+                    <span className="relative z-10">{tab.label}</span>
+                  </button>
+                );
+              })}
             </div>
-            <input
-              value={depQuery}
-              onChange={(e) => setDepQuery(e.target.value)}
-              placeholder={labels.departments.filterPlaceholder}
-              className="min-h-11 rounded-xl border border-slate-300 bg-white px-3.5 text-sm outline-none focus:border-teal-600"
-            />
+            <div className="flex items-center gap-2">
+              <input
+                value={depQuery}
+                onChange={(e) => setDepQuery(e.target.value)}
+                placeholder={labels.departments.filterPlaceholder}
+                className="min-h-11 rounded-xl border border-slate-300 bg-white px-3.5 text-sm outline-none focus:border-teal-600"
+              />
+              <span className="tag-rect tag-slate tabular-nums">
+                {filteredDeps.length} / {activeDepTotal}
+              </span>
+            </div>
           </div>
         </div>
 
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {filteredDeps.map((dept) => {
-            const count = dept.linkedDocCds?.length ?? 0;
-            return (
-              <Link
-                key={dept.depCd}
-                href={`/departments/${dept.depCd}`}
-                className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white transition hover:border-teal-500 hover:shadow-md"
-              >
-                <div className="relative h-36 overflow-hidden bg-slate-100">
-                  {dept.imageUrl ? (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img
-                      src={dept.imageUrl}
-                      alt={pickText(dept.title, locale)}
-                      loading="lazy"
-                      className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
-                    />
-                  ) : (
-                    <div className="flex h-full w-full items-center justify-center text-teal-600">
-                      <Icon icon="lucide:hospital" width={32} height={32} />
-                    </div>
-                  )}
-                </div>
-                <div className="flex flex-1 flex-col justify-between p-4">
-                  <div>
-                    <h3 className="line-clamp-2 text-sm font-semibold text-slate-950 group-hover:text-teal-800">
-                      {pickText(dept.title, locale)}
-                    </h3>
-                    {count > 0 && (
-                      <p className="mt-1.5 text-xs text-slate-500">
-                        {labels.departments.physiciansCount.replace("{count}", String(count))}
-                      </p>
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={depTab}
+            initial={{ opacity: reduce ? 1 : 0, y: reduce ? 0 : motionTokens.distance.xs }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: reduce ? 1 : 0, y: reduce ? 0 : -motionTokens.distance.xs }}
+            transition={{ duration: motionTokens.duration.fast, ease: motionTokens.easing.smooth }}
+            className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
+          >
+            {filteredDeps.map((dept) => {
+              const count = dept.linkedDocCds?.length ?? 0;
+              return (
+                <Link
+                  key={dept.depCd}
+                  href={`/departments/${dept.depCd}`}
+                  className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white transition hover:-translate-y-0.5 hover:border-teal-500 hover:shadow-md"
+                >
+                  <div className="relative h-36 overflow-hidden bg-slate-100">
+                    {dept.imageUrl ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img
+                        src={dept.imageUrl}
+                        alt={pickText(dept.title, locale)}
+                        loading="lazy"
+                        className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                      />
+                    ) : (
+                      <div className="flex h-full w-full items-center justify-center text-teal-600">
+                        <Icon icon="lucide:hospital" width={32} height={32} />
+                      </div>
                     )}
                   </div>
-                  <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-teal-700">
-                    {labels.departments.viewDetails}
-                    <Icon
-                      icon={locale === "ar" ? "lucide:arrow-left" : "lucide:arrow-right"}
-                      width={13}
-                      height={13}
-                    />
-                  </span>
-                </div>
-              </Link>
-            );
-          })}
-          {filteredDeps.length === 0 && (
-            <p className="col-span-full py-10 text-center text-sm text-slate-500">
-              {labels.departments.empty}
-            </p>
-          )}
-        </div>
+                  <div className="flex flex-1 flex-col justify-between p-4">
+                    <div>
+                      <h3 className="line-clamp-2 text-sm font-semibold text-slate-950 group-hover:text-teal-800">
+                        {pickText(dept.title, locale)}
+                      </h3>
+                      {count > 0 && (
+                        <p className="mt-1.5 text-xs text-slate-500">
+                          {labels.departments.physiciansCount.replace("{count}", String(count))}
+                        </p>
+                      )}
+                    </div>
+                    <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-teal-700">
+                      {labels.departments.viewDetails}
+                      <Icon
+                        icon={locale === "ar" ? "lucide:arrow-left" : "lucide:arrow-right"}
+                        width={13}
+                        height={13}
+                      />
+                    </span>
+                  </div>
+                </Link>
+              );
+            })}
+            {filteredDeps.length === 0 && (
+              <p className="col-span-full py-10 text-center text-sm text-slate-500">
+                {labels.departments.empty}
+              </p>
+            )}
+          </motion.div>
+        </AnimatePresence>
       </section>
 
       {/* Doctors Directory (ALL 200 CLICKABLE + RANK/DEGREE TAGS) */}
@@ -556,15 +631,20 @@ export function HospitalPortal({
                 {labels.doctors.subtitle}
               </p>
             </div>
-            <input
-              value={docQuery}
-              onChange={(e) => {
-                setDocQuery(e.target.value);
-                setVisibleDocs(12);
-              }}
-              placeholder={labels.doctors.searchPlaceholder}
-              className="min-h-11 w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 text-sm outline-none focus:border-teal-600 focus:bg-white sm:w-80"
-            />
+            <div className="flex w-full items-center gap-2 sm:w-auto">
+              <input
+                value={docQuery}
+                onChange={(e) => {
+                  setDocQuery(e.target.value);
+                  setVisibleDocs(12);
+                }}
+                placeholder={labels.doctors.searchPlaceholder}
+                className="min-h-11 w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 text-sm outline-none focus:border-teal-600 focus:bg-white sm:w-80"
+              />
+              <span className="tag-rect tag-slate shrink-0 tabular-nums">
+                {filteredDocs.length} / {doctors.length}
+              </span>
+            </div>
           </div>
 
           <div className="mt-5 flex flex-wrap items-center gap-2">
@@ -741,67 +821,97 @@ export function HospitalPortal({
                 {labels.labPrep.subtitle}
               </p>
             </div>
-            <button
-              type="button"
-              onClick={() => setCheckedSteps({})}
-              className="min-h-9 rounded-lg border border-slate-300 bg-white px-3.5 text-xs font-semibold text-slate-700 hover:border-teal-500"
-            >
-              {labels.labPrep.resetChecks}
-            </button>
+            <div className="flex flex-wrap items-center gap-2 print:hidden">
+              <motion.button
+                type="button"
+                whileTap={reduce ? undefined : { scale: motionTokens.scale.press }}
+                onClick={() => window.print()}
+                className="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3.5 text-xs font-semibold text-slate-700 transition hover:border-teal-500"
+              >
+                <Icon icon="lucide:printer" width={14} height={14} />
+                {labels.labPrep.printChecklist}
+              </motion.button>
+              <button
+                type="button"
+                onClick={() => setCheckedSteps({})}
+                className="min-h-9 rounded-lg border border-slate-300 bg-white px-3.5 text-xs font-semibold text-slate-700 transition hover:border-teal-500"
+              >
+                {labels.labPrep.resetChecks}
+              </button>
+            </div>
           </div>
 
-          <div className="mt-6 flex flex-wrap gap-2">
-            {labGuides.map((g) => (
-              <button
-                key={g.id}
-                type="button"
-                onClick={() => setActivePrepId(g.id)}
-                className={`min-h-10 rounded-lg border px-4 text-sm font-medium transition ${
-                  activeGuide.id === g.id
-                    ? "border-teal-700 bg-teal-700 text-white"
-                    : "border-slate-200 bg-white text-slate-700 hover:border-teal-400"
-                }`}
-              >
-                {pickText(g.category, locale)}
-              </button>
-            ))}
+          <div className="mt-6 flex flex-wrap gap-2 print:hidden">
+            {labGuides.map((g) => {
+              const active = activeGuide.id === g.id;
+              return (
+                <button
+                  key={g.id}
+                  type="button"
+                  onClick={() => setActivePrepId(g.id)}
+                  className={`relative min-h-10 rounded-lg border px-4 text-sm font-medium transition ${
+                    active
+                      ? "border-teal-700 text-white"
+                      : "border-slate-200 bg-white text-slate-700 hover:border-teal-400"
+                  }`}
+                >
+                  {active && (
+                    <motion.span
+                      layoutId="labPrepPill"
+                      transition={springs.snappy}
+                      className="absolute inset-0 rounded-[7px] bg-teal-700"
+                    />
+                  )}
+                  <span className="relative z-10">{pickText(g.category, locale)}</span>
+                </button>
+              );
+            })}
           </div>
 
           <div className="mt-6 grid gap-6 lg:grid-cols-[1.4fr_1fr]">
-            <div className="rounded-2xl border border-slate-200 bg-white p-6">
-              <div className="flex flex-wrap items-center justify-between gap-3">
-                <h3 className="text-lg font-semibold text-slate-950">
-                  {pickText(activeGuide.title, locale)}
-                </h3>
-                <span className="tag-rect tag-teal">
-                  <Icon icon="lucide:clock" width={12} height={12} />
-                  {pickText(activeGuide.duration, locale)}
-                </span>
-              </div>
-              <ul className="mt-5 space-y-3">
-                {pickList(activeGuide.steps, locale).map((step, idx) => {
-                  const key = `${activeGuide.id}:${idx}`;
-                  const checked = Boolean(checkedSteps[key]);
-                  return (
-                    <li key={key}>
-                      <label className="flex cursor-pointer items-start gap-3 rounded-xl border border-slate-200 bg-slate-50 p-3.5 text-sm transition hover:border-teal-400">
-                        <input
-                          type="checkbox"
-                          checked={checked}
-                          onChange={() =>
-                            setCheckedSteps((prev) => ({ ...prev, [key]: !prev[key] }))
-                          }
-                          className="mt-0.5 h-4 w-4 accent-teal-700"
-                        />
-                        <span className={checked ? "text-slate-400 line-through" : "text-slate-800"}>
-                          {step}
-                        </span>
-                      </label>
-                    </li>
-                  );
-                })}
-              </ul>
-            </div>
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={activeGuide.id}
+                initial={{ opacity: reduce ? 1 : 0, y: reduce ? 0 : motionTokens.distance.xs }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: reduce ? 1 : 0, y: reduce ? 0 : -motionTokens.distance.xs }}
+                transition={{ duration: motionTokens.duration.fast, ease: motionTokens.easing.smooth }}
+                className="rounded-2xl border border-slate-200 bg-white p-6"
+              >
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <h3 className="text-lg font-semibold text-slate-950">
+                    {pickText(activeGuide.title, locale)}
+                  </h3>
+                  <span className="tag-rect tag-teal">
+                    <Icon icon="lucide:clock" width={12} height={12} />
+                    {pickText(activeGuide.duration, locale)}
+                  </span>
+                </div>
+                <ul className="mt-5 space-y-3">
+                  {pickList(activeGuide.steps, locale).map((step, idx) => {
+                    const key = `${activeGuide.id}:${idx}`;
+                    const checked = Boolean(checkedSteps[key]);
+                    return (
+                      <li key={key}>
+                        <label className="flex cursor-pointer items-start gap-3 rounded-xl border border-slate-200 bg-slate-50 p-3.5 text-sm transition hover:border-teal-400">
+                          <input
+                            type="checkbox"
+                            checked={checked}
+                            onChange={() =>
+                              setCheckedSteps((prev) => ({ ...prev, [key]: !prev[key] }))
+                            }
+                            className="mt-0.5 h-4 w-4 accent-teal-700"
+                          />
+                          <span className={checked ? "text-slate-400 line-through" : "text-slate-800"}>
+                            {step}
+                          </span>
+                        </label>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </motion.div>
+            </AnimatePresence>
 
             <div className="flex flex-col justify-between rounded-2xl border border-teal-200 bg-gradient-to-br from-teal-50 to-white p-6">
               <div>
@@ -815,13 +925,28 @@ export function HospitalPortal({
                   {labels.labPrep.resultsBody}
                 </p>
               </div>
-              <a
-                href={`tel:${site.hotline}`}
-                className="mt-6 inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-teal-700 px-5 text-sm font-semibold text-white transition hover:bg-teal-800"
-              >
-                <Icon icon="lucide:phone-call" width={16} height={16} />
-                {site.hotline}
-              </a>
+              <div className="mt-6 flex flex-wrap gap-2 print:hidden">
+                <a
+                  href={`tel:${site.hotline}`}
+                  className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-xl bg-teal-700 px-5 text-sm font-semibold text-white transition hover:bg-teal-800"
+                >
+                  <Icon icon="lucide:phone-call" width={16} height={16} />
+                  {site.hotline}
+                </a>
+                <motion.button
+                  type="button"
+                  whileTap={reduce ? undefined : { scale: motionTokens.scale.press }}
+                  onClick={handleCopyHotline}
+                  className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl border border-slate-300 bg-white px-4 text-xs font-semibold text-teal-950 transition hover:border-teal-500"
+                >
+                  <Icon
+                    icon={hotlineCopied ? "lucide:check" : "lucide:copy"}
+                    width={15}
+                    height={15}
+                  />
+                  <span>{hotlineCopied ? labels.labPrep.copied : labels.labPrep.copyHotline}</span>
+                </motion.button>
+              </div>
             </div>
           </div>
         </section>
@@ -857,12 +982,17 @@ export function HospitalPortal({
               </h2>
               <p className="mt-1.5 text-sm text-slate-600">{labels.insurance.subtitle}</p>
             </div>
-            <input
-              value={insQuery}
-              onChange={(e) => setInsQuery(e.target.value)}
-              placeholder={labels.insurance.searchPlaceholder}
-              className="min-h-11 w-full rounded-xl border border-slate-300 bg-white px-3.5 text-sm outline-none focus:border-teal-600 sm:w-72"
-            />
+            <div className="flex w-full items-center gap-2 sm:w-auto">
+              <input
+                value={insQuery}
+                onChange={(e) => setInsQuery(e.target.value)}
+                placeholder={labels.insurance.searchPlaceholder}
+                className="min-h-11 w-full rounded-xl border border-slate-300 bg-white px-3.5 text-sm outline-none focus:border-teal-600 sm:w-72"
+              />
+              <span className="tag-rect tag-slate shrink-0 tabular-nums">
+                {filteredContractors.length} / {contractors.length}
+              </span>
+            </div>
           </div>
 
           <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
@@ -908,10 +1038,15 @@ export function HospitalPortal({
               {history.map((m, idx) => (
                 <motion.div
                   key={m.year}
-                  initial={{ opacity: 0, y: 12 }}
+                  initial={{ opacity: 1, y: reduce ? 0 : motionTokens.distance.sm }}
                   whileInView={{ opacity: 1, y: 0 }}
+                  whileHover={reduce ? undefined : { y: -2 }}
                   viewport={{ once: true, amount: 0.2 }}
-                  transition={{ duration: 0.3, delay: idx * 0.06, ease: EASE_CLINICAL }}
+                  transition={{
+                    duration: motionTokens.duration.normal,
+                    delay: idx * 0.05,
+                    ease: motionTokens.easing.smooth,
+                  }}
                   className="rounded-2xl border border-slate-200 bg-slate-50 p-5"
                 >
                   <span className="tag-rect tag-teal">{m.year}</span>
@@ -1170,7 +1305,7 @@ export function HospitalPortal({
       </dialog>
 
       {/* Persistent Mobile Emergency Bar */}
-      <div className="fixed inset-x-0 bottom-0 z-50 border-t border-slate-200 bg-white/95 p-3 backdrop-blur-md md:hidden">
+      <div className="fixed inset-x-0 bottom-0 z-50 border-t border-slate-200 bg-white/95 p-3 backdrop-blur-md md:hidden print:hidden">
         <a
           href={`tel:${site.hotline}`}
           className="flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-teal-700 text-sm font-semibold text-white shadow-sm"
@@ -1179,6 +1314,8 @@ export function HospitalPortal({
           {labels.hotlineLabel}: {site.hotline}
         </a>
       </div>
+
+      <BackToTop label={BACK_TO_TOP_LABEL[locale]} />
     </div>
   );
 }
