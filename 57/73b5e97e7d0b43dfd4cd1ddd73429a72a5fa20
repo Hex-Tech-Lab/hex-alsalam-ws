@@ -1,0 +1,84 @@
+.gitignore
+  h_cdd764b4030252 8
+.wrangler/tmp/pages-A7uuRl.pid
+  h_cdd764b4030252 1
+AGENTS.md
+  h_cdd764b4030252 13-17
+CLAUDE.md
+  h_cdd764b4030252 3-21
+apps/mobile/README.md
+  h_cdd764b4030252 1-5
+apps/web/messages/ar.json
+  h_cdd764b4030252 5,11,13-14,16,19-21,23-94
+apps/web/messages/en.json
+  h_cdd764b4030252 5,11,14,16,19-94
+apps/web/messages/fr.json
+  h_cdd764b4030252 11,14,16,19-21,23-94
+apps/web/next-env.d.ts
+  h_cdd764b4030252 1-7
+apps/web/next.config.ts
+  h_cdd764b4030252 6-7,9-11
+apps/web/package.json
+  h_cdd764b4030252 1-34
+apps/web/src/app/[locale]/doctors/[docCd]/page.tsx
+  h_cdd764b4030252 1-4,6,8-62
+apps/web/src/app/[locale]/page.tsx
+  h_cdd764b4030252 2-4,19,21-25,28-52,57-114
+apps/web/src/app/globals.css
+  h_cdd764b4030252 1-2,9-17
+apps/web/src/app/page.tsx
+  h_cdd764b4030252 1-18
+apps/web/src/components/DoctorProfileView.tsx
+  h_cdd764b4030252 1-314
+apps/web/src/components/HospitalPortal.tsx
+  h_cdd764b4030252 1-710
+apps/web/src/components/OrgStructureTree.tsx
+  h_cdd764b4030252 1-129
+apps/web/tsconfig.json
+  h_cdd764b4030252 1-29
+docs/agent-prompts/UNIVERSAL_EXECUTOR_DNA.md
+  h_cdd764b4030252 1-10
+docs/agent_ledger.jsonl
+  h_cdd764b4030252 6
+docs/ops/AGENT_CONCURRENCY.json
+  h_cdd764b4030252 1-18
+docs/ops/SKILLS_SOP.html
+  h_cdd764b4030252 1-47
+docs/ops/SKILLS_SOP.md
+  h_cdd764b4030252 1-58
+docs/templates/UNIVERSAL_DNA.md
+  h_cdd764b4030252 1-35
+package.json
+  h_cdd764b4030252 7-10,12-13
+packages/domain/package.json
+  h_cdd764b4030252 1-18
+packages/domain/src/data/repository.ts
+  h_cdd764b4030252 1,13
+packages/domain/src/i18n-text.ts
+  h_cdd764b4030252 1
+packages/domain/src/index.ts
+  h_cdd764b4030252 1-4
+packages/domain/tsconfig.json
+  h_cdd764b4030252 1-15
+pnpm-lock.yaml
+  h_cdd764b4030252 111-122,130-132,182-197
+pnpm-workspace.yaml
+  h_cdd764b4030252 1-3
+scripts/extract_alsalam.py
+  h_cdd764b4030252 30
+tsconfig.json
+  h_cdd764b4030252 6,8
+vitest.config.ts
+  h_cdd764b4030252 7,12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5773b5e97e7d0b43dfd4cd1ddd73429a72a5fa20",
+  "prompts": {},
+  "humans": {
+    "h_cdd764b4030252": {
+      "author": "CCW <104952356+TechHypeXP@users.noreply.github.com>"
+    }
+  }
+}
