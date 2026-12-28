@@ -1,0 +1,869 @@
+[
+  {
+    "depCd": 1,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/1_1.webp",
+    "title": {
+      "en": "Dental Clinics",
+      "ar": "الأسنان"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=1",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=1"
+    }
+  },
+  {
+    "depCd": 2,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/2_1.webp",
+    "title": {
+      "en": "ENT",
+      "ar": "الأنف والأذن والحنجرة"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=2",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=2"
+    }
+  },
+  {
+    "depCd": 3,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/3_1.webp",
+    "title": {
+      "en": "Ophthalmology",
+      "ar": "الرمد"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=3",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=3"
+    }
+  },
+  {
+    "depCd": 5,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/5_1.webp",
+    "title": {
+      "en": "General Surgery & Oncosurgery",
+      "ar": "الجراحة العامة وجراحة الأورام"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=5",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=5"
+    }
+  },
+  {
+    "depCd": 6,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/6_1.webp",
+    "title": {
+      "en": "Orthopaedic Surgery",
+      "ar": "جراحة العظام"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=6",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=6"
+    }
+  },
+  {
+    "depCd": 7,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/7_1.webp",
+    "title": {
+      "en": "Endocrinology",
+      "ar": "طب الغدد الصماء"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=7",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=7"
+    }
+  },
+  {
+    "depCd": 8,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/8_1.webp",
+    "title": {
+      "en": "Neurology",
+      "ar": "المخ والأعصاب"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=8",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=8"
+    }
+  },
+  {
+    "depCd": 9,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/9_1.webp",
+    "title": {
+      "en": "Oncology",
+      "ar": "علاج الأورام"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=9",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=9"
+    }
+  },
+  {
+    "depCd": 10,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/10_1.webp",
+    "title": {
+      "en": "Urology",
+      "ar": "جراحة المسالك البولية"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=10",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=10"
+    }
+  },
+  {
+    "depCd": 11,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/11_1.webp",
+    "title": {
+      "en": "Pediatrics",
+      "ar": "طب الأطفال"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=11",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=11"
+    }
+  },
+  {
+    "depCd": 12,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/12_1.webp",
+    "title": {
+      "en": "Pain Clinic",
+      "ar": "علاج الآلام المزمنة"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=12",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=12"
+    }
+  },
+  {
+    "depCd": 14,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/14_1.webp",
+    "title": {
+      "en": "Gynecology & Obstetrics",
+      "ar": "أمراض النساء والتوليد"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=14",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=14"
+    }
+  },
+  {
+    "depCd": 15,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/15_1.webp",
+    "title": {
+      "en": "Chest",
+      "ar": "الأمراض الصدرية"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=15",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=15"
+    }
+  },
+  {
+    "depCd": 16,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/16_1.webp",
+    "title": {
+      "en": "Cardiology",
+      "ar": "أمراض القلب"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=16",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=16"
+    }
+  },
+  {
+    "depCd": 18,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/18_1.webp",
+    "title": {
+      "en": "Psychiatry",
+      "ar": "الأمراض النفسية"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=18",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=18"
+    }
+  },
+  {
+    "depCd": 19,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/19_1.webp",
+    "title": {
+      "en": "Rheumatology and Rehabilitation",
+      "ar": "الروماتيزم والتأهيل"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=19",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=19"
+    }
+  },
+  {
+    "depCd": 21,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/21_1.webp",
+    "title": {
+      "en": "Gastroenterology, Hepatology & Endoscopy",
+      "ar": "الجهاز الهضمي والكبد والمناظير"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=21",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=21"
+    }
+  },
+  {
+    "depCd": 23,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/23_1.webp",
+    "title": {
+      "en": "Nephrology",
+      "ar": "أمراض الكلى"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=23",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=23"
+    }
+  },
+  {
+    "depCd": 24,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/24_1.webp",
+    "title": {
+      "en": "Cardiothoracic Surgery",
+      "ar": "جراحة القلب والصدر"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=24",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=24"
+    }
+  },
+  {
+    "depCd": 25,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/25_1.webp",
+    "title": {
+      "en": "Plastic Surgery",
+      "ar": "جراحة التجميل"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=25",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=25"
+    }
+  },
+  {
+    "depCd": 36,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/36_1.webp",
+    "title": {
+      "en": "Dermatology",
+      "ar": "الجلدية"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=36",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=36"
+    }
+  },
+  {
+    "depCd": 38,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/38_1.webp",
+    "title": {
+      "en": "Internal Medicine",
+      "ar": "أمراض باطنة"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=38",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=38"
+    }
+  },
+  {
+    "depCd": 49,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/49_1.webp",
+    "title": {
+      "en": "Phoniatrics",
+      "ar": "التخاطب وأمراض الصوت واللغة والنطق"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=49",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=49"
+    }
+  },
+  {
+    "depCd": 56,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/56_1.webp",
+    "title": {
+      "en": "Vascular Surgery",
+      "ar": "جراحة الأوعية الدموية"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=56",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=56"
+    }
+  },
+  {
+    "depCd": 63,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/63_1.webp",
+    "title": {
+      "en": "Spinal Surgery",
+      "ar": "جراحة العمود الفقري"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=63",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=63"
+    }
+  },
+  {
+    "depCd": 76,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/76_1.webp",
+    "title": {
+      "en": "Haematology",
+      "ar": "أمراض الدم"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=76",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=76"
+    }
+  },
+  {
+    "depCd": 84,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/84_1.webp",
+    "title": {
+      "en": "Hand & Microsurgery",
+      "ar": "جراحة اليد والجراحات الميكروسكوبية"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=84",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=84"
+    }
+  },
+  {
+    "depCd": 92,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/92_1.webp",
+    "title": {
+      "en": "Neurosurgery & Spinal Surgery",
+      "ar": "جراحة المخ والأعصاب والعمود الفقري"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=92",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=92"
+    }
+  },
+  {
+    "depCd": 100,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/100_1.webp",
+    "title": {
+      "en": "Child & Adolescent Psychiatry",
+      "ar": "الطب النفسي للأطفال والمراهقين"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=100",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=100"
+    }
+  },
+  {
+    "depCd": 101,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/101_1.webp",
+    "title": {
+      "en": "Pediatric Gastroenterology & Endoscopy",
+      "ar": "الجهاز الهضمي ومناظير الأطفال"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=101",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=101"
+    }
+  },
+  {
+    "depCd": 102,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/102_1.webp",
+    "title": {
+      "en": "Pediatric Dentist",
+      "ar": "أسنان الأطفال"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=102",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=102"
+    }
+  },
+  {
+    "depCd": 106,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/106_1.webp",
+    "title": {
+      "en": "Pediatric Surgery",
+      "ar": "جراحة الأطفال"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=106",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=106"
+    }
+  },
+  {
+    "depCd": 108,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/108_1.webp",
+    "title": {
+      "en": "Neurophysiology",
+      "ar": "رسم الأعصاب"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=108",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=108"
+    }
+  },
+  {
+    "depCd": 109,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/109_1.webp",
+    "title": {
+      "en": "Audiology",
+      "ar": "السمعيات"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=109",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=109"
+    }
+  },
+  {
+    "depCd": 110,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/110_1.webp",
+    "title": {
+      "en": "Nutrition",
+      "ar": "التغذية"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=110",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=110"
+    }
+  },
+  {
+    "depCd": 111,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/111_1.webp",
+    "title": {
+      "en": "Pediatric Cardiology & Echocardiography",
+      "ar": "أمراض قلب الأطفال وفحص موجات صوتية على قلب الأطفال"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=111",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=111"
+    }
+  },
+  {
+    "depCd": 112,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/112_1.webp",
+    "title": {
+      "en": "Pediatric Orthopaedics",
+      "ar": "جراحة عظام الأطفال"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=112",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=112"
+    }
+  },
+  {
+    "depCd": 118,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/118_1.webp",
+    "title": {
+      "en": "Laryngeal Diseases and Laryngoscopy Clinic",
+      "ar": "أمراض الحنجرة والتصوير الحنجري"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=118",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=118"
+    }
+  },
+  {
+    "depCd": 119,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/119_1.webp",
+    "title": {
+      "en": "Rheumatology and Immunology",
+      "ar": "أمراض الباطنة والروماتيزم والمناعة"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=119",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=119"
+    }
+  },
+  {
+    "depCd": 121,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/121_1.webp",
+    "title": {
+      "en": "Pulmonary Function",
+      "ar": "وظائف التنفس"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=121",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=121"
+    }
+  },
+  {
+    "depCd": 122,
+    "type": "clinic",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/122_1.webp",
+    "title": {
+      "en": "Fever and Infectious Diseases",
+      "ar": "الحميات والامراض المعديه"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=122",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=122"
+    }
+  },
+  {
+    "depCd": 20,
+    "type": "service",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/20_1.webp",
+    "title": {
+      "en": "Ultrasonography",
+      "ar": "موجات فوق الصوتية"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=20",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=20"
+    }
+  },
+  {
+    "depCd": 21,
+    "type": "service",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/21_1.webp",
+    "title": {
+      "en": "Gastroenterology, Hepatology & Endoscopy",
+      "ar": "الجهاز الهضمي والكبد والمناظير"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=21",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=21"
+    }
+  },
+  {
+    "depCd": 28,
+    "type": "service",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/28_1.webp",
+    "title": {
+      "en": "Radiology",
+      "ar": "الأشعة التشخيصية"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=28",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=28"
+    }
+  },
+  {
+    "depCd": 29,
+    "type": "service",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/29_1.webp",
+    "title": {
+      "en": "Physiotherapy",
+      "ar": "العلاج الطبيعي"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=29",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=29"
+    }
+  },
+  {
+    "depCd": 30,
+    "type": "service",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/30_1.webp",
+    "title": {
+      "en": "Laboratory",
+      "ar": "المعمل"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=30",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=30"
+    }
+  },
+  {
+    "depCd": 34,
+    "type": "service",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/34_1.webp",
+    "title": {
+      "en": "Cardiac Lab.",
+      "ar": "معمل القلب"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=34",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=34"
+    }
+  },
+  {
+    "depCd": 39,
+    "type": "service",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/39_1.webp",
+    "title": {
+      "en": "Pathology",
+      "ar": "باثولوجي"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=39",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=39"
+    }
+  },
+  {
+    "depCd": 41,
+    "type": "service",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/41_1.webp",
+    "title": {
+      "en": "Echocardiography",
+      "ar": "موجات فوق صوتية على القلب"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=41",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=41"
+    }
+  },
+  {
+    "depCd": 45,
+    "type": "service",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/45_1.webp",
+    "title": {
+      "en": "CT Scan",
+      "ar": "الأشعة المقطعية"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=45",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=45"
+    }
+  },
+  {
+    "depCd": 68,
+    "type": "service",
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/68_1.webp",
+    "title": {
+      "en": "Duplex",
+      "ar": "دوبلكس الأوعية الدموية"
+    },
+    "summary": {
+      "en": "",
+      "ar": ""
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=68",
+      "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=68"
+    }
+  }
+]

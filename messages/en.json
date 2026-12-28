@@ -1,0 +1,40 @@
+{
+  "brand": {
+    "name": "Al Salam Hospital",
+    "branch": "Mohandessin",
+    "hotlineLabel": "24/7 Hotline",
+    "hotline": "15745",
+    "address": "3 Syria St., El Mohandeseen, Giza, Egypt"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "clinics": "Clinics",
+    "services": "Services",
+    "doctors": "Doctors",
+    "org": "Leadership",
+    "contractors": "Insurance",
+    "faqs": "FAQs",
+    "contact": "Contact",
+    "book": "Book Appointment"
+  },
+  "hero": {
+    "eyebrow": "Mohandessin · Cairo · 24/7 Emergency Care",
+    "title": "Specialized medical care, rebuilt for clarity and speed.",
+    "subtitle": "Explore {clinics} outpatient clinics, {services} diagnostic services, {doctors} physicians, and {contractors} insurance partners.",
+    "ctaPrimary": "Find a Doctor",
+    "ctaSecondary": "Call 15745"
+  },
+  "sections": {
+    "clinicsTitle": "Outpatient Clinics",
+    "servicesTitle": "Diagnostic & Support Services",
+    "doctorsTitle": "Medical Directory",
+    "orgTitle": "Medical Leadership & Org Structure",
+    "orgNotice": "Twofold schema preview: legacy site has no org hierarchy. Dr. Sherif Fam (Doc_Cd=233) is placed per founder input; remaining leadership slots await confirmation.",
+    "contractorsTitle": "Insurance & Corporate Partners",
+    "deepProfileBadge": "Full Profile",
+    "indexOnlyBadge": "Index Card",
+    "searchPlaceholder": "Search doctors, specialties, or insurance partners...",
+    "footerRights": "Al Salam Hospital — Mohandessin. Modern bilingual replica prototype."
+  }
+}

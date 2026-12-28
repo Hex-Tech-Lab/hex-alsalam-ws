@@ -1,0 +1,2165 @@
+[
+  {
+    "docCd": 0,
+    "pinned": true,
+    "hasRealPhoto": false,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "heading": {
+      "en": "Dr. Mohamed Elsayed",
+      "ar": "د.محمد محمد السيد"
+    },
+    "bioLines": {
+      "en": [
+        "Ultrasound and Doppler Specialist",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Monday",
+          "9:00 AM",
+          "11:00 AM"
+        ],
+        [
+          "Wednesday",
+          "9:00 AM",
+          "11:00 AM"
+        ],
+        [
+          "Saturday",
+          "9:00 AM",
+          "11:00 AM"
+        ],
+        [
+          "Saturday",
+          "4:00 PM",
+          "6:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاثنين",
+          "9:00 ص",
+          "11:00 ص"
+        ],
+        [
+          "الاربعاء",
+          "9:00 ص",
+          "11:00 ص"
+        ],
+        [
+          "السبت",
+          "9:00 ص",
+          "11:00 ص"
+        ],
+        [
+          "السبت",
+          "4:00 م",
+          "6:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=0",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=0"
+    }
+  },
+  {
+    "docCd": 27,
+    "pinned": false,
+    "hasRealPhoto": false,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "heading": {
+      "en": "Dr. Mohsen Barsoum",
+      "ar": "د.محسن برسوم"
+    },
+    "bioLines": {
+      "en": [
+        "Professor of Oncology & Radiatherapy - National Canser Institute - Cairo University",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Wednesday",
+          "10:00 AM",
+          "12:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاربعاء",
+          "10:00 ص",
+          "12:00 ظ"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=27",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=27"
+    }
+  },
+  {
+    "docCd": 66,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/66.webp",
+    "heading": {
+      "en": "Dr. Hazem Badie Saba",
+      "ar": "د.حازم بديع سابا"
+    },
+    "bioLines": {
+      "en": [
+        "Oral & Dental Surgeon",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Monday",
+          "5:00 PM",
+          "7:00 PM"
+        ],
+        [
+          "Wednesday",
+          "5:00 PM",
+          "7:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاثنين",
+          "5:00 م",
+          "7:00 م"
+        ],
+        [
+          "الاربعاء",
+          "5:00 م",
+          "7:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=66",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=66"
+    }
+  },
+  {
+    "docCd": 109,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/109.webp",
+    "heading": {
+      "en": "Dr. Michel Aziz",
+      "ar": "د.ميشيل عزيز"
+    },
+    "bioLines": {
+      "en": [
+        "Consultant of Obstetrics, Gynecosurgery & Gynecological Oncology",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Monday",
+          "9:30 AM",
+          "11:30 AM"
+        ],
+        [
+          "Tuesday",
+          "9:30 AM",
+          "11:30 AM"
+        ],
+        [
+          "Thursday",
+          "9:30 AM",
+          "11:30 AM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاثنين",
+          "9:30 ص",
+          "11:30 ص"
+        ],
+        [
+          "الثلاثاء",
+          "9:30 ص",
+          "11:30 ص"
+        ],
+        [
+          "الخميس",
+          "9:30 ص",
+          "11:30 ص"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=109",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=109"
+    }
+  },
+  {
+    "docCd": 196,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/196.webp",
+    "heading": {
+      "en": "Dr. Maged Zekry",
+      "ar": "د.ماجد ذكرى"
+    },
+    "bioLines": {
+      "en": [
+        "Professor of Cardiothoracic Surgery - Faculty of Medicine - Cairo University",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Monday",
+          "6:00 PM",
+          "8:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاثنين",
+          "6:00 م",
+          "8:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=196",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=196"
+    }
+  },
+  {
+    "docCd": 197,
+    "pinned": false,
+    "hasRealPhoto": false,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "heading": {
+      "en": "Dr. Wahid Doss",
+      "ar": "د.وحيد دوس"
+    },
+    "bioLines": {
+      "en": [
+        "Professor of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine - Cairo University",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "أستاذ الجهاز الهضمى والكبد والمناظير - كليه الطب - جامعة القاهرة",
+        "مواعيد الطبيب",
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Saturday",
+          "10:00 AM",
+          "12:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "السبت",
+          "10:00 ص",
+          "12:00 ظ"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=197",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=197"
+    }
+  },
+  {
+    "docCd": 200,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/200.webp",
+    "heading": {
+      "en": "Dr. Antoine Halibian",
+      "ar": "د.انطون هالبيان"
+    },
+    "bioLines": {
+      "en": [
+        "Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Monday",
+          "4:00 PM",
+          "6:00 PM"
+        ],
+        [
+          "Wednesday",
+          "6:00 PM",
+          "8:00 PM"
+        ],
+        [
+          "Thursday",
+          "6:00 PM",
+          "8:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاثنين",
+          "4:00 م",
+          "6:00 م"
+        ],
+        [
+          "الاربعاء",
+          "6:00 م",
+          "8:00 م"
+        ],
+        [
+          "الخميس",
+          "6:00 م",
+          "8:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=200",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=200"
+    }
+  },
+  {
+    "docCd": 233,
+    "pinned": true,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/233.webp",
+    "heading": {
+      "en": "Dr. Sherif Fam",
+      "ar": "د.شريف فام"
+    },
+    "bioLines": {
+      "en": [
+        "Consultant of Pediatrics & Infection Diseases",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "استشاري الأطفال والأمراض المعدية",
+        "مواعيد الطبيب",
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Tuesday",
+          "10:00 AM",
+          "12:00 PM"
+        ],
+        [
+          "Wednesday",
+          "10:00 AM",
+          "12:00 PM"
+        ],
+        [
+          "Thursday",
+          "11:00 AM",
+          "1:00 PM"
+        ],
+        [
+          "Saturday",
+          "1:00 PM",
+          "3:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الثلاثاء",
+          "10:00 ص",
+          "12:00 ظ"
+        ],
+        [
+          "الاربعاء",
+          "10:00 ص",
+          "12:00 ظ"
+        ],
+        [
+          "الخميس",
+          "11:00 ص",
+          "1:00 م"
+        ],
+        [
+          "السبت",
+          "1:00 م",
+          "3:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=233",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=233"
+    }
+  },
+  {
+    "docCd": 251,
+    "pinned": false,
+    "hasRealPhoto": false,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "heading": {
+      "en": "Dr. Hani Neametalla",
+      "ar": "د.هانى نعمة الله"
+    },
+    "bioLines": {
+      "en": [
+        "Consultant of Cardiology - Faculty of Medicine - Paris University",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Wednesday",
+          "12:00 PM",
+          "2:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاربعاء",
+          "12:00 ظ",
+          "2:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=251",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=251"
+    }
+  },
+  {
+    "docCd": 296,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/296.webp",
+    "heading": {
+      "en": "Dr. Adel Soultan",
+      "ar": "د.عادل سلطان"
+    },
+    "bioLines": {
+      "en": [
+        "Consultant of Dermatology - Andrology",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Monday",
+          "6:00 PM",
+          "8:00 PM"
+        ],
+        [
+          "Wednesday",
+          "12:00 PM",
+          "2:00 PM"
+        ],
+        [
+          "Saturday",
+          "12:00 PM",
+          "2:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاثنين",
+          "6:00 م",
+          "8:00 م"
+        ],
+        [
+          "الاربعاء",
+          "12:00 ظ",
+          "2:00 م"
+        ],
+        [
+          "السبت",
+          "12:00 ظ",
+          "2:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=296",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=296"
+    }
+  },
+  {
+    "docCd": 300,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/300.webp",
+    "heading": {
+      "en": "Dr. Moheb Wadie Alfezy",
+      "ar": "د.محب وديع الفيزى"
+    },
+    "bioLines": {
+      "en": [
+        "Consultant of Pulmonology",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Sunday",
+          "12:00 PM",
+          "2:00 PM"
+        ],
+        [
+          "Tuesday",
+          "7:00 PM",
+          "9:00 PM"
+        ],
+        [
+          "Thursday",
+          "12:00 PM",
+          "2:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاحد",
+          "12:00 ظ",
+          "2:00 م"
+        ],
+        [
+          "الثلاثاء",
+          "7:00 م",
+          "9:00 م"
+        ],
+        [
+          "الخميس",
+          "12:00 ظ",
+          "2:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=300",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=300"
+    }
+  },
+  {
+    "docCd": 326,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/326.webp",
+    "heading": {
+      "en": "Dr. Medhat ElSahhar",
+      "ar": "د.مدحت السحار"
+    },
+    "bioLines": {
+      "en": [
+        "Consultant of Gastroenterology, Hepatology & Endoscopy - Police Hospitals",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Wednesday",
+          "4:00 PM",
+          "6:00 PM"
+        ],
+        [
+          "Saturday",
+          "4:00 PM",
+          "6:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاربعاء",
+          "4:00 م",
+          "6:00 م"
+        ],
+        [
+          "السبت",
+          "4:00 م",
+          "6:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=326",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=326"
+    }
+  },
+  {
+    "docCd": 383,
+    "pinned": false,
+    "hasRealPhoto": false,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "heading": {
+      "en": "Dr. Dina Ahmed Morsy",
+      "ar": "د.دينا احمد مرسى"
+    },
+    "bioLines": {
+      "en": [
+        "Assistant Professor of Endodontics - Faculty of Dentistry - Cairo University",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Wednesday",
+          "2:00 PM",
+          "4:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاربعاء",
+          "2:00 م",
+          "4:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=383",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=383"
+    }
+  },
+  {
+    "docCd": 398,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/398.webp",
+    "heading": {
+      "en": "Dr. Samy Albert",
+      "ar": "د.سامى البير"
+    },
+    "bioLines": {
+      "en": [
+        "Consultant of Orthopedic & Trauma Surgery",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Sunday",
+          "9:00 AM",
+          "11:00 AM"
+        ],
+        [
+          "Thursday",
+          "9:00 AM",
+          "11:00 AM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاحد",
+          "9:00 ص",
+          "11:00 ص"
+        ],
+        [
+          "الخميس",
+          "9:00 ص",
+          "11:00 ص"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=398",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=398"
+    }
+  },
+  {
+    "docCd": 400,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/400.webp",
+    "heading": {
+      "en": "Dr. Emmanuel Louka",
+      "ar": "د.عمانوئيل لوقا"
+    },
+    "bioLines": {
+      "en": [
+        "Consultant of Cardiology - National Heart Institute",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Monday",
+          "4:00 PM",
+          "6:00 PM"
+        ],
+        [
+          "Wednesday",
+          "4:00 PM",
+          "6:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاثنين",
+          "4:00 م",
+          "6:00 م"
+        ],
+        [
+          "الاربعاء",
+          "4:00 م",
+          "6:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=400",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=400"
+    }
+  },
+  {
+    "docCd": 439,
+    "pinned": false,
+    "hasRealPhoto": false,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "heading": {
+      "en": "Dr. Amin Kamal Sharobim",
+      "ar": "د.امين كمال شاروبيم"
+    },
+    "bioLines": {
+      "en": [
+        "Consultant of Dermatology",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Sunday",
+          "2:30 PM",
+          "4:30 PM"
+        ],
+        [
+          "Thursday",
+          "4:00 PM",
+          "6:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاحد",
+          "2:30 م",
+          "4:30 م"
+        ],
+        [
+          "الخميس",
+          "4:00 م",
+          "6:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=439",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=439"
+    }
+  },
+  {
+    "docCd": 456,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/456.webp",
+    "heading": {
+      "en": "Dr. Hani Mourice Sabry",
+      "ar": "د.هانى موريس صبرى"
+    },
+    "bioLines": {
+      "en": [
+        "Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Sunday",
+          "3:30 PM",
+          "5:30 PM"
+        ],
+        [
+          "Tuesday",
+          "1:30 PM",
+          "3:30 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاحد",
+          "3:30 م",
+          "5:30 م"
+        ],
+        [
+          "الثلاثاء",
+          "1:30 م",
+          "3:30 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=456",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=456"
+    }
+  },
+  {
+    "docCd": 503,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/503.webp",
+    "heading": {
+      "en": "Dr. Maha Farouk Youssef",
+      "ar": "د.مها فاروق يوسف"
+    },
+    "bioLines": {
+      "en": [
+        "Assistant Professor of Internal Medicine & Clinical Hematology - Faculty of Medicine - Cairo University",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Monday",
+          "3:00 PM",
+          "5:00 PM"
+        ],
+        [
+          "Wednesday",
+          "4:00 PM",
+          "6:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاثنين",
+          "3:00 م",
+          "5:00 م"
+        ],
+        [
+          "الاربعاء",
+          "4:00 م",
+          "6:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=503",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=503"
+    }
+  },
+  {
+    "docCd": 508,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/508.webp",
+    "heading": {
+      "en": "Dr. Shahira Samy",
+      "ar": "د.شهيره سامى"
+    },
+    "bioLines": {
+      "en": [
+        "Consultant of Psychiatry",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Monday",
+          "7:00 PM",
+          "9:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاثنين",
+          "7:00 م",
+          "9:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=508",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=508"
+    }
+  },
+  {
+    "docCd": 512,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/512.webp",
+    "heading": {
+      "en": "Dr. Fady Nabil Youssef Sabry",
+      "ar": "د.فادى نبيل يوسف"
+    },
+    "bioLines": {
+      "en": [
+        "Consultant of Orthopedic & Trauma Surgery",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Monday",
+          "1:00 PM",
+          "3:00 PM"
+        ],
+        [
+          "Thursday",
+          "1:00 PM",
+          "3:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاثنين",
+          "1:00 م",
+          "3:00 م"
+        ],
+        [
+          "الخميس",
+          "1:00 م",
+          "3:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=512",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=512"
+    }
+  },
+  {
+    "docCd": 519,
+    "pinned": false,
+    "hasRealPhoto": false,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "heading": {
+      "en": "Dr. Mohamed Hosny",
+      "ar": "د.محمد حسني"
+    },
+    "bioLines": {
+      "en": [
+        "Professor of Vascular & Endovascular Surgery - Faculty of Medicine - Cairo University",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Sunday",
+          "8:00 AM",
+          "10:00 AM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاحد",
+          "8:00 ص",
+          "10:00 ص"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=519",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=519"
+    }
+  },
+  {
+    "docCd": 529,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/529.webp",
+    "heading": {
+      "en": "Dr. Sherif Ramzy Elbaroudy",
+      "ar": "د.شريف رمزى البارودى"
+    },
+    "bioLines": {
+      "en": [
+        "Lecturer of Pediatrics & Pediatric Hepatology - Faculty of Medicine - Cairo University",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Monday",
+          "5:00 PM",
+          "7:00 PM"
+        ],
+        [
+          "Wednesday",
+          "3:00 PM",
+          "5:00 PM"
+        ],
+        [
+          "Saturday",
+          "7:00 PM",
+          "9:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاثنين",
+          "5:00 م",
+          "7:00 م"
+        ],
+        [
+          "الاربعاء",
+          "3:00 م",
+          "5:00 م"
+        ],
+        [
+          "السبت",
+          "7:00 م",
+          "9:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=529",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=529"
+    }
+  },
+  {
+    "docCd": 549,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/549.webp",
+    "heading": {
+      "en": "Dr. Ramy Rafik",
+      "ar": "د.رامى رفيق"
+    },
+    "bioLines": {
+      "en": [
+        "Oral & Dental Surgeon",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Sunday",
+          "3:00 PM",
+          "5:00 PM"
+        ],
+        [
+          "Tuesday",
+          "10:00 AM",
+          "12:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاحد",
+          "3:00 م",
+          "5:00 م"
+        ],
+        [
+          "الثلاثاء",
+          "10:00 ص",
+          "12:00 ظ"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=549",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=549"
+    }
+  },
+  {
+    "docCd": 587,
+    "pinned": false,
+    "hasRealPhoto": false,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "heading": {
+      "en": "Dr. Maged Farid",
+      "ar": "د.ماجد فريد"
+    },
+    "bioLines": {
+      "en": [
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Monday",
+          "3:30 PM",
+          "5:30 PM"
+        ],
+        [
+          "Wednesday",
+          "6:30 PM",
+          "8:30 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاثنين",
+          "3:30 م",
+          "5:30 م"
+        ],
+        [
+          "الاربعاء",
+          "6:30 م",
+          "8:30 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=587",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=587"
+    }
+  },
+  {
+    "docCd": 656,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/656.webp",
+    "heading": {
+      "en": "Dr. Ahmed Balboul",
+      "ar": "د.احمد بلبول"
+    },
+    "bioLines": {
+      "en": [
+        "Lecturer of Vasscular & Endovascular Surgery - Faculty of Medicine - Cairo University",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Tuesday",
+          "1:30 PM",
+          "3:30 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الثلاثاء",
+          "1:30 م",
+          "3:30 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=656",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=656"
+    }
+  },
+  {
+    "docCd": 676,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/676.webp",
+    "heading": {
+      "en": "Dr. Mahmoud Ahmed",
+      "ar": "د.محمود احمد"
+    },
+    "bioLines": {
+      "en": [
+        "Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Tuesday",
+          "7:00 PM",
+          "9:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الثلاثاء",
+          "7:00 م",
+          "9:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=676",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=676"
+    }
+  },
+  {
+    "docCd": 685,
+    "pinned": false,
+    "hasRealPhoto": false,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "heading": {
+      "en": "Dr. Mostafa Abd ElAziz",
+      "ar": "د.مصطفى عبد العزيز"
+    },
+    "bioLines": {
+      "en": [
+        "Lecturer of general surgery - Faculty of Medicine - Cairo University",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Saturday",
+          "7:00 PM",
+          "9:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "السبت",
+          "7:00 م",
+          "9:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=685",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=685"
+    }
+  },
+  {
+    "docCd": 696,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/696.webp",
+    "heading": {
+      "en": "Dr. Ayman Emil Eskander",
+      "ar": "د.ايمن اميل اسكندر"
+    },
+    "bioLines": {
+      "en": [
+        "Professor of Pediatrics - Consultant of Pediatric Gastroenterology & Pediatric Endoscopy - Faculty of Medicine - Cairo University",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Saturday",
+          "10:00 AM",
+          "12:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "السبت",
+          "10:00 ص",
+          "12:00 ظ"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=696",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=696"
+    }
+  },
+  {
+    "docCd": 700,
+    "pinned": false,
+    "hasRealPhoto": false,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "heading": {
+      "en": "Dr. Mina Sameh Zaki",
+      "ar": "د.مينا سامح ذكى"
+    },
+    "bioLines": {
+      "en": [
+        "Lecturer of Orthopaedic Surgery & Consultant of Spinal Surgery - Faculty of Medicine - Ain Shams University",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Sunday",
+          "7:00 PM",
+          "9:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاحد",
+          "7:00 م",
+          "9:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=700",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=700"
+    }
+  },
+  {
+    "docCd": 701,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/701.webp",
+    "heading": {
+      "en": "Dr. Hossam Zarif",
+      "ar": "د.حسام ظريف"
+    },
+    "bioLines": {
+      "en": [
+        "Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Thursday",
+          "6:00 PM",
+          "8:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الخميس",
+          "6:00 م",
+          "8:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=701",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=701"
+    }
+  },
+  {
+    "docCd": 722,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/722.webp",
+    "heading": {
+      "en": "Dr. Mohamed Elneklawi",
+      "ar": "د.محمد النكلاوى"
+    },
+    "bioLines": {
+      "en": [
+        "Consultant of Gastroenterology, Hepatology & Endoscopy - Hepatology and Tropical Medicine Institute",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Thursday",
+          "4:00 PM",
+          "6:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الخميس",
+          "4:00 م",
+          "6:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=722",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=722"
+    }
+  },
+  {
+    "docCd": 739,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/739.webp",
+    "heading": {
+      "en": "Dr. Eriny Aziz",
+      "ar": "د.ايرينى عزيز"
+    },
+    "bioLines": {
+      "en": [
+        "General Medicine Specialist",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Wednesday",
+          "2:00 PM",
+          "4:00 PM"
+        ],
+        [
+          "Wednesday",
+          "4:00 PM",
+          "6:00 PM"
+        ],
+        [
+          "Friday",
+          "12:00 PM",
+          "2:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاربعاء",
+          "2:00 م",
+          "4:00 م"
+        ],
+        [
+          "الاربعاء",
+          "4:00 م",
+          "6:00 م"
+        ],
+        [
+          "الجمعه",
+          "12:00 ظ",
+          "2:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=739",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=739"
+    }
+  },
+  {
+    "docCd": 750,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/750.webp",
+    "heading": {
+      "en": "Dr. Samir Lotfy Rizk Allah",
+      "ar": "د.سمير لطفى رزق الله"
+    },
+    "bioLines": {
+      "en": [
+        "Consultant of Physical Therapy",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Sunday",
+          "5:00 PM",
+          "7:00 PM"
+        ],
+        [
+          "Monday",
+          "2:00 PM",
+          "4:00 PM"
+        ],
+        [
+          "Tuesday",
+          "5:00 PM",
+          "7:00 PM"
+        ],
+        [
+          "Wednesday",
+          "2:00 PM",
+          "4:00 PM"
+        ],
+        [
+          "Thursday",
+          "5:00 PM",
+          "7:00 PM"
+        ],
+        [
+          "Saturday",
+          "2:00 PM",
+          "4:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاحد",
+          "5:00 م",
+          "7:00 م"
+        ],
+        [
+          "الاثنين",
+          "2:00 م",
+          "4:00 م"
+        ],
+        [
+          "الثلاثاء",
+          "5:00 م",
+          "7:00 م"
+        ],
+        [
+          "الاربعاء",
+          "2:00 م",
+          "4:00 م"
+        ],
+        [
+          "الخميس",
+          "5:00 م",
+          "7:00 م"
+        ],
+        [
+          "السبت",
+          "2:00 م",
+          "4:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=750",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=750"
+    }
+  },
+  {
+    "docCd": 754,
+    "pinned": true,
+    "hasRealPhoto": false,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "heading": {
+      "en": "Dr. Eva Magdy Botros Nakhla",
+      "ar": "د.ايفا مجدى بطرس نخله"
+    },
+    "bioLines": {
+      "en": [
+        "Physiotherapist",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Monday",
+          "5:00 PM",
+          "7:00 PM"
+        ],
+        [
+          "Wednesday",
+          "5:00 PM",
+          "7:00 PM"
+        ],
+        [
+          "Saturday",
+          "5:00 PM",
+          "7:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الاثنين",
+          "5:00 م",
+          "7:00 م"
+        ],
+        [
+          "الاربعاء",
+          "5:00 م",
+          "7:00 م"
+        ],
+        [
+          "السبت",
+          "5:00 م",
+          "7:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=754",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=754"
+    }
+  },
+  {
+    "docCd": 778,
+    "pinned": false,
+    "hasRealPhoto": true,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/778.webp",
+    "heading": {
+      "en": "Dr. Mina Talaat",
+      "ar": "د.مينا طلعت"
+    },
+    "bioLines": {
+      "en": [
+        "Consultant of Internal Medicine",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Tuesday",
+          "7:00 PM",
+          "9:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الثلاثاء",
+          "7:00 م",
+          "9:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=778",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=778"
+    }
+  },
+  {
+    "docCd": 798,
+    "pinned": false,
+    "hasRealPhoto": false,
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "heading": {
+      "en": "Dr. Ahmed Afan Zedan",
+      "ar": "د.احمد عفان زيدان"
+    },
+    "bioLines": {
+      "en": [
+        "Consultant of Gastroenterology, Hepatology & Endoscopy - Hepatology and Tropical Medicine Institute",
+        "DOCTOR APPOINTMENTS",
+        "Book An Appointment"
+      ],
+      "ar": [
+        "حجز موعد"
+      ]
+    },
+    "scheduleRows": {
+      "en": [
+        [
+          "Date",
+          "From",
+          "To"
+        ],
+        [
+          "Tuesday",
+          "4:00 PM",
+          "6:00 PM"
+        ],
+        [
+          "Thursday",
+          "7:00 PM",
+          "9:00 PM"
+        ]
+      ],
+      "ar": [
+        [
+          "التاريخ",
+          "من",
+          "الى"
+        ],
+        [
+          "الثلاثاء",
+          "4:00 م",
+          "6:00 م"
+        ],
+        [
+          "الخميس",
+          "7:00 م",
+          "9:00 م"
+        ]
+      ]
+    },
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=798",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=798"
+    }
+  }
+]

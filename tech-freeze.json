@@ -1,6 +1,6 @@
 {
   "_note": "Proposed tech freeze for hex-alsalam-ws (pattern inherited from hex-expan/tech-freeze.json). Latest stable/LTS releases only — no beta, RC, or nightly. Verified against last 3 UI projects (hex-expan/web, hex-diva, hex-yt-intel/web).",
-  "status": "proposed_pending_bootstrap",
+  "status": "locked_phase1_foundation_hosting_pending",
   "frozen_on": "2026-12-28",
   "policy": "Latest stable/LTS releases that interoperate cleanly. Change a pin only with founder approval in the same commit.",
   "runtime": {
@@ -28,11 +28,16 @@
     "@upstash/ratelimit": "2.0.8",
     "@upstash/blob": "0.0.13"
   },
+  "approved_stack_decisions": {
+    "i18n": "next-intl (en, ar RTL, fr + extensible)",
+    "aria_escape_hatch": "@radix-ui/* single-package only if missing from @astryxdesign/core@0.1.8 (no hand-rolled ARIA/keyboard)",
+    "motion": "framer-motion 12.40.0",
+    "database_phase2_schema": "Neon Postgres + Drizzle ORM (typed JSON adapters in Phase 1; twofold doctor departments + org_positions schema designed upfront)",
+    "upstash_parity": "@upstash/redis, @upstash/qstash, @upstash/ratelimit, @upstash/blob"
+  },
   "pending_founder_picks": {
-    "i18n": "next-intl vs FormatJS/react-intl vs Paraglide JS",
-    "hosting": "Vercel Hobby vs Cloudflare Pages vs Netlify",
-    "database": "Neon Postgres vs Cloudflare D1 vs Turso (libSQL)",
-    "subdomain": "TBD (existing Vercel/CF domains: expanpress.com, getvintel.com, getmytestdrive.com)"
+    "hosting": "Cloudflare Pages (static export Phase 1) vs Cloudflare Workers + OpenNext (SSR) [Upstash confirmed data-only, not web hosting]",
+    "subdomain": "TBD (existing CF/Vercel domains: expanpress.com, getvintel.com, getmytestdrive.com)"
   },
   "verified_notes": [
     "@astryxdesign/core 0.1.8 inspected in hex-expan/web/node_modules: deps={intl-messageformat:^11.2.9}, peers={@stylexjs/stylex:^0.19.0, react:>=19.0.0, react-dom:>=19.0.0}, exports=123, zero @radix-ui/* deps.",

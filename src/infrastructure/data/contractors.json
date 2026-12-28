@@ -1,0 +1,626 @@
+[
+  {
+    "slug": "aa-technologies",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/T1.webp",
+    "name": {
+      "en": "AA Technologies",
+      "ar": "A-A TECHNOLOGIES"
+    }
+  },
+  {
+    "slug": "african-union",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/OA.webp",
+    "name": {
+      "en": "African Union",
+      "ar": "مفوضية الاتحاد الافريقى"
+    }
+  },
+  {
+    "slug": "agriculture-research-center",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/CE.webp",
+    "name": {
+      "en": "Agriculture Research Center",
+      "ar": "مركز البحوث الزراعية"
+    }
+  },
+  {
+    "slug": "al-ahly-for-medical-company",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/HE.webp",
+    "name": {
+      "en": "Al Ahly for Medical Company",
+      "ar": "الاهلى الخدمات الطبية"
+    }
+  },
+  {
+    "slug": "al-mashreq-insurance",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/EK.webp",
+    "name": {
+      "en": "Al Mashreq Insurance",
+      "ar": "المشرق للتأمين"
+    }
+  },
+  {
+    "slug": "allianz",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/IL.webp",
+    "name": {
+      "en": "Allianz",
+      "ar": "إليانز"
+    }
+  },
+  {
+    "slug": "american-university",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/A4.webp",
+    "name": {
+      "en": "American University",
+      "ar": "الجامعة الامريكية"
+    }
+  },
+  {
+    "slug": "amon",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/NO.webp",
+    "name": {
+      "en": "Amon",
+      "ar": "امون"
+    }
+  },
+  {
+    "slug": "arabic-countries-league",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/A0.webp",
+    "name": {
+      "en": "Arabic Countries League",
+      "ar": "جامعة الدول العربية"
+    }
+  },
+  {
+    "slug": "arco-steel-co",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/AR.webp",
+    "name": {
+      "en": "Arco Steel CO.",
+      "ar": "الشركه العربية للصلب المخصوص"
+    }
+  },
+  {
+    "slug": "ass-of-businessmen-in-dakahlia",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/BD.webp",
+    "name": {
+      "en": "Ass.Of Businessmen IN Dakahlia",
+      "ar": "جمعية رجال الاعمال والمستثمرين بالدقهلية"
+    }
+  },
+  {
+    "slug": "assubur-consult",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/K7.webp",
+    "name": {
+      "en": "Assubur Consult",
+      "ar": "اسوبور كونسلت"
+    }
+  },
+  {
+    "slug": "axa",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/X7.webp",
+    "name": {
+      "en": "AXA",
+      "ar": "اكسا"
+    }
+  },
+  {
+    "slug": "axon",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/AX.webp",
+    "name": {
+      "en": "Axon",
+      "ar": "اكسون"
+    }
+  },
+  {
+    "slug": "bavaria",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/BV.webp",
+    "name": {
+      "en": "Bavaria",
+      "ar": "بافاريا"
+    }
+  },
+  {
+    "slug": "bupa",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/PB.webp",
+    "name": {
+      "en": "Bupa",
+      "ar": "بوبا"
+    }
+  },
+  {
+    "slug": "cairo-oil-refining-co",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/C3.webp",
+    "name": {
+      "en": "Cairo Oil Refining Co.",
+      "ar": "شركه القاهرة لتكرير البترول"
+    }
+  },
+  {
+    "slug": "care-plus",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/CP.webp",
+    "name": {
+      "en": "Care Plus",
+      "ar": "كير بلاس"
+    }
+  },
+  {
+    "slug": "central-auditing-organization",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/CU.webp",
+    "name": {
+      "en": "Central Auditing Organization",
+      "ar": "الجهاز المركزى للمحاسبات"
+    }
+  },
+  {
+    "slug": "cib",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/CB.webp",
+    "name": {
+      "en": "CIB",
+      "ar": "البنك التجارى الدولى"
+    }
+  },
+  {
+    "slug": "cigna",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/CN.webp",
+    "name": {
+      "en": "Cigna",
+      "ar": "سيجنا"
+    }
+  },
+  {
+    "slug": "concord",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/R6.webp",
+    "name": {
+      "en": "Concord",
+      "ar": "كمبر لاند"
+    }
+  },
+  {
+    "slug": "diamond-medical-services",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/DM.webp",
+    "name": {
+      "en": "Diamond Medical Services",
+      "ar": "الماسيه للخدمات الطبيه"
+    }
+  },
+  {
+    "slug": "edita-food-industries",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/E3.webp",
+    "name": {
+      "en": "Edita Food Industries",
+      "ar": "ايديتا"
+    }
+  },
+  {
+    "slug": "egycare",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/EC.webp",
+    "name": {
+      "en": "Egycare",
+      "ar": "ايجيكير للرعاية الطبية"
+    }
+  },
+  {
+    "slug": "egymed",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/GM.webp",
+    "name": {
+      "en": "Egymed",
+      "ar": "ايجيميد"
+    }
+  },
+  {
+    "slug": "egypt-in-touch",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/TG.webp",
+    "name": {
+      "en": "Egypt in Touch",
+      "ar": "ايجيبت ان تاتش"
+    }
+  },
+  {
+    "slug": "egyptian-arab-land-bank",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/AK.webp",
+    "name": {
+      "en": "Egyptian Arab Land Bank",
+      "ar": "البنك العقارى المصرى العربى"
+    }
+  },
+  {
+    "slug": "egyptian-german-automotives-co-ega",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/MZ.webp",
+    "name": {
+      "en": "Egyptian German Automotives CO. EGA",
+      "ar": "الشركه المصريه الالمانيه للسيارات أجا"
+    }
+  },
+  {
+    "slug": "embassy-of-united-arab-emirate",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/EE.webp",
+    "name": {
+      "en": "Embassy OF United Arab Emirate",
+      "ar": "سفارة دولة الامارات العربية المتحدة"
+    }
+  },
+  {
+    "slug": "eprom",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/EP.webp",
+    "name": {
+      "en": "Eprom",
+      "ar": "المصرية للتشغيل وصيانه المشروعات"
+    }
+  },
+  {
+    "slug": "estsharion-medical-care",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/CS.webp",
+    "name": {
+      "en": "Estsharion Medical Care",
+      "ar": "الاستشاريون للرعايه الطبيه"
+    }
+  },
+  {
+    "slug": "european-union",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/EN.webp",
+    "name": {
+      "en": "European Union",
+      "ar": "الاتحاد الاوربى"
+    }
+  },
+  {
+    "slug": "first-engineer-computer-sys",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/FU.webp",
+    "name": {
+      "en": "First Engineer & Computer Sys.",
+      "ar": "فرست"
+    }
+  },
+  {
+    "slug": "fresh",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/FS.webp",
+    "name": {
+      "en": "Fresh",
+      "ar": "فريش"
+    }
+  },
+  {
+    "slug": "future-health-care",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/F5.webp",
+    "name": {
+      "en": "Future Health Care",
+      "ar": "فيوتشر هيليث كير"
+    }
+  },
+  {
+    "slug": "gesco",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/GO.webp",
+    "name": {
+      "en": "Gesco",
+      "ar": "الشركة المصرية للغازات الطبيعية"
+    }
+  },
+  {
+    "slug": "glextel",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/GX.webp",
+    "name": {
+      "en": "Glextel",
+      "ar": "جلكستل"
+    }
+  },
+  {
+    "slug": "globemed-limited",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/LM.webp",
+    "name": {
+      "en": "Globemed Limited",
+      "ar": "جلوب ميد"
+    }
+  },
+  {
+    "slug": "health-wealth-health-care-solutions",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/HW.webp",
+    "name": {
+      "en": "Health & Wealth Health Care Solutions",
+      "ar": "هيلث اند ويلث"
+    }
+  },
+  {
+    "slug": "henner-gmc",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/GL.webp",
+    "name": {
+      "en": "Henner - GMC",
+      "ar": "جى ام سى ميدنت"
+    }
+  },
+  {
+    "slug": "housing-national-reserch-cente",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/HR.webp",
+    "name": {
+      "en": "Housing National Reserch Cente",
+      "ar": "المركز القومى لبحوث الاسكان والبناء"
+    }
+  },
+  {
+    "slug": "inaya-egypt",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/IA.webp",
+    "name": {
+      "en": "Inaya Egypt",
+      "ar": "عناية مصر"
+    }
+  },
+  {
+    "slug": "instituto-cervantes-de-el-cairo",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/IU.webp",
+    "name": {
+      "en": "Instituto Cervantes de El Cairo",
+      "ar": "معهد ثربانتس بالقاهرة"
+    }
+  },
+  {
+    "slug": "invap-co",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/IN.webp",
+    "name": {
+      "en": "Invap CO.",
+      "ar": "انفاب"
+    }
+  },
+  {
+    "slug": "it-industry-development",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/IV.webp",
+    "name": {
+      "en": "IT Industry Development",
+      "ar": "هيئة تنمية صناعة تكنولوجيا المعلومات"
+    }
+  },
+  {
+    "slug": "justice-ministry",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/J5.webp",
+    "name": {
+      "en": "Justice Ministry",
+      "ar": "وزاره العدل"
+    }
+  },
+  {
+    "slug": "khalda-petroleum",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/KN.webp",
+    "name": {
+      "en": "Khalda Petroleum",
+      "ar": "خالده للبترول"
+    }
+  },
+  {
+    "slug": "life-health-care",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/LF.webp",
+    "name": {
+      "en": "Life Health Care",
+      "ar": "لايف هيلث كير"
+    }
+  },
+  {
+    "slug": "limitless-care",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/HK.webp",
+    "name": {
+      "en": "Limitless Care",
+      "ar": "ليمتلس كير"
+    }
+  },
+  {
+    "slug": "lona",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/LO.webp",
+    "name": {
+      "en": "Lona",
+      "ar": "لونا"
+    }
+  },
+  {
+    "slug": "mamipa-cosmetics",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/C0.webp",
+    "name": {
+      "en": "Mamipa Cosmetics",
+      "ar": "ماميبا"
+    }
+  },
+  {
+    "slug": "medi-care",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/MA.webp",
+    "name": {
+      "en": "Medi Care",
+      "ar": "ميدى كير"
+    }
+  },
+  {
+    "slug": "medmark-horizon",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/VA.webp",
+    "name": {
+      "en": "Medmark-Horizon",
+      "ar": "هوريزون"
+    }
+  },
+  {
+    "slug": "mednet",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/NT.webp",
+    "name": {
+      "en": "Mednet",
+      "ar": "ميدنت"
+    }
+  },
+  {
+    "slug": "medright",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/RT.webp",
+    "name": {
+      "en": "Medright",
+      "ar": "ميدرايت"
+    }
+  },
+  {
+    "slug": "medsure",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/DS.webp",
+    "name": {
+      "en": "Medsure",
+      "ar": "ميد شور"
+    }
+  },
+  {
+    "slug": "metlife",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/A7.webp",
+    "name": {
+      "en": "MetLife",
+      "ar": "اليكو"
+    }
+  },
+  {
+    "slug": "misr-health-care",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/ES.webp",
+    "name": {
+      "en": "Misr Health Care",
+      "ar": "أيجبت هيلث كير"
+    }
+  },
+  {
+    "slug": "misr-life-insurance",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/MY.webp",
+    "name": {
+      "en": "Misr Life Insurance",
+      "ar": "مصر للتأمين"
+    }
+  },
+  {
+    "slug": "mozambique-embassy",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/ZM.webp",
+    "name": {
+      "en": "Mozambique Embassy",
+      "ar": "سفارة موزمبيق"
+    }
+  },
+  {
+    "slug": "national-assembly",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/NA.webp",
+    "name": {
+      "en": "National Assembly",
+      "ar": "مجلس الشعب"
+    }
+  },
+  {
+    "slug": "national-steel-nsf",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/ON.webp",
+    "name": {
+      "en": "National Steel-Nsf",
+      "ar": "الوطنية للصناعات الحديديه"
+    }
+  },
+  {
+    "slug": "next-care",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/NX.webp",
+    "name": {
+      "en": "Next Care",
+      "ar": "نيكست كير"
+    }
+  },
+  {
+    "slug": "nigara-brounei-darelsalam",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/N4.webp",
+    "name": {
+      "en": "Nigara Brounei Darelsalam",
+      "ar": "سفارة بروناى دار السلام"
+    }
+  },
+  {
+    "slug": "omega-care",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/O4.webp",
+    "name": {
+      "en": "Omega Care",
+      "ar": "اوميجا كير"
+    }
+  },
+  {
+    "slug": "orascom-constructions",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/OI.webp",
+    "name": {
+      "en": "Orascom - Constructions",
+      "ar": "اوراسكوم للإنشاءات"
+    }
+  },
+  {
+    "slug": "petroleum-air-services",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/PL.webp",
+    "name": {
+      "en": "Petroleum AIR Services",
+      "ar": "شركة خدمات البترول الجويه"
+    }
+  },
+  {
+    "slug": "petroshahd",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/P5.webp",
+    "name": {
+      "en": "Petroshahd",
+      "ar": "بتروشهد"
+    }
+  },
+  {
+    "slug": "phosphate-misr",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/PH.webp",
+    "name": {
+      "en": "Phosphate Misr",
+      "ar": "شركه فوفسفات مصر"
+    }
+  },
+  {
+    "slug": "reliance-health",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/RH.webp",
+    "name": {
+      "en": "Reliance Health",
+      "ar": "ريليانس هيلث ايجيت"
+    }
+  },
+  {
+    "slug": "s-one",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/H1.webp",
+    "name": {
+      "en": "S One",
+      "ar": "اس وان"
+    }
+  },
+  {
+    "slug": "shalakany-law-office",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/SY.webp",
+    "name": {
+      "en": "Shalakany Law Office",
+      "ar": "الشلقانى للمحاماه والاستشارات القانونيه"
+    }
+  },
+  {
+    "slug": "smart-care",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/CR.webp",
+    "name": {
+      "en": "Smart Care",
+      "ar": "سمارت كير"
+    }
+  },
+  {
+    "slug": "supreme-court",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/SR.webp",
+    "name": {
+      "en": "Supreme Court",
+      "ar": "المحكمة الدستورية العليا"
+    }
+  },
+  {
+    "slug": "the-world-bank",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/WB.webp",
+    "name": {
+      "en": "The World Bank",
+      "ar": "البنك الدولى"
+    }
+  },
+  {
+    "slug": "unicare",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/UC.webp",
+    "name": {
+      "en": "Unicare",
+      "ar": "يونيكير"
+    }
+  },
+  {
+    "slug": "usaid",
+    "logoUrl": "https://www.alsalamhospital.org/Pict/Cont/US.webp",
+    "name": {
+      "en": "Usaid",
+      "ar": "المعونة الامريكيه"
+    }
+  }
+]

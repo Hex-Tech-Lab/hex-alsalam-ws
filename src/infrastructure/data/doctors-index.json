@@ -1,0 +1,3935 @@
+[
+  {
+    "docCd": 0,
+    "name": {
+      "en": "Dr. Mohamed Elsayed",
+      "ar": "د.محمد محمد السيد"
+    },
+    "title": {
+      "en": "Ultrasound and Doppler Specialist",
+      "ar": "أخصائي أشعة و الموجات فوق صوتية والدوبلر"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=0",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=0"
+    }
+  },
+  {
+    "docCd": 27,
+    "name": {
+      "en": "Dr. Mohsen Barsoum",
+      "ar": "د.محسن برسوم"
+    },
+    "title": {
+      "en": "Professor of Oncology & Radiatherapy - National Canser Institute - Cairo University",
+      "ar": "أستاذ علاج الآورام والأشعة العلاجية - المعهد القومي للأورام - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=27",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=27"
+    }
+  },
+  {
+    "docCd": 28,
+    "name": {
+      "en": "Dr. Kamal Sharoubime",
+      "ar": "د.كمال شاروبيم"
+    },
+    "title": {
+      "en": "Consultant of Dermatology & Andrology",
+      "ar": "استشاري الأمراض الجلدية، التناسلية و أمراض الذكورة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/28.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=28",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=28"
+    }
+  },
+  {
+    "docCd": 46,
+    "name": {
+      "en": "Dr. Nagy Said",
+      "ar": "د.ناجى سعيد"
+    },
+    "title": {
+      "en": "Oral & Dental Surgeon",
+      "ar": "أخصائي جراحة الفم والأسنان"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/46.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=46",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=46"
+    }
+  },
+  {
+    "docCd": 63,
+    "name": {
+      "en": "Dr. Ahmed Morsy",
+      "ar": "د.احمد مرسى"
+    },
+    "title": {
+      "en": "Professor of Urology - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ جراحة المسالك البولية - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/63.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=63",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=63"
+    }
+  },
+  {
+    "docCd": 64,
+    "name": {
+      "en": "Dr. Hussein Abou Taleb",
+      "ar": "د.حسين ابو طالب"
+    },
+    "title": {
+      "en": "Professor of Urology - Faculty of Medicine - Zagazig University",
+      "ar": "أستاذ جراحة المسالك البولية - كليه الطب - جامعة الزقازيق"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/64.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=64",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=64"
+    }
+  },
+  {
+    "docCd": 66,
+    "name": {
+      "en": "Dr. Hazem Badie Saba",
+      "ar": "د.حازم بديع سابا"
+    },
+    "title": {
+      "en": "Oral & Dental Surgeon",
+      "ar": "أخصائي جراحة الفم والأسنان"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/66.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=66",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=66"
+    }
+  },
+  {
+    "docCd": 70,
+    "name": {
+      "en": "Dr. Raouf H. Sadek",
+      "ar": "د.روؤف صادق"
+    },
+    "title": {
+      "en": "Consultant of Ultrasound",
+      "ar": "استشاري الموجات فوق صوتية"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/70.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=70",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=70"
+    }
+  },
+  {
+    "docCd": 80,
+    "name": {
+      "en": "Dr. Mounir Azmy Rizk Allah",
+      "ar": "د.منير عزمى رزق الله"
+    },
+    "title": {
+      "en": "General & Oncosurgeon",
+      "ar": "استشاري الجراحة العامة و جراحة الأورام"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/80.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=80",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=80"
+    }
+  },
+  {
+    "docCd": 85,
+    "name": {
+      "en": "Dr. Magdy Ramzy Iskander",
+      "ar": "د.مجدى رمزى اسكندر"
+    },
+    "title": {
+      "en": "Professor of Anesthesiology and Pain Relief - National cancer Institute - Cairo University",
+      "ar": "أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للأورام - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/85.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=85",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=85"
+    }
+  },
+  {
+    "docCd": 109,
+    "name": {
+      "en": "Dr. Michel Aziz",
+      "ar": "د.ميشيل عزيز"
+    },
+    "title": {
+      "en": "Consultant of Obstetrics, Gynecosurgery & Gynecological Oncology",
+      "ar": "استشاري أمراض النساء والتوليد، وأمراض الأورام النسائية"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/109.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=109",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=109"
+    }
+  },
+  {
+    "docCd": 124,
+    "name": {
+      "en": "Dr. Omar Sorour",
+      "ar": "د.عمر سرور"
+    },
+    "title": {
+      "en": "Professor of Neurosugery & Spinal Surgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ جراحة المخ و الأعصاب والعمود الفقري - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/124.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=124",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=124"
+    }
+  },
+  {
+    "docCd": 143,
+    "name": {
+      "en": "Dr. Shahira Azmy",
+      "ar": "د.شهيره عزمى"
+    },
+    "title": {
+      "en": "Consultant of Ultrasound",
+      "ar": "استشاري الموجات فوق صوتية"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/143.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=143",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=143"
+    }
+  },
+  {
+    "docCd": 147,
+    "name": {
+      "en": "Dr. Mohamed Shalaby",
+      "ar": "د.محمد شلبى"
+    },
+    "title": {
+      "en": "Consultant of Echocardiography",
+      "ar": "استشاري موجات صوتية للقلب"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/147.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=147",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=147"
+    }
+  },
+  {
+    "docCd": 148,
+    "name": {
+      "en": "Dr. Emad Shenouda Naguib",
+      "ar": "د.عماد شنوده نجيب"
+    },
+    "title": {
+      "en": "Consultant Radiologist - Head of Rediology Department",
+      "ar": "استشاري الأشعة - رئيش قسم الأشعة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/148.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=148",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=148"
+    }
+  },
+  {
+    "docCd": 150,
+    "name": {
+      "en": "Dr. Charles Boushra Megally",
+      "ar": "د.شارل بشرى مجلى"
+    },
+    "title": {
+      "en": "Consultant of Cardiology - National Heart Institute",
+      "ar": "استشاري أمراض القلب - معهد القلب القومي"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/150.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=150",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=150"
+    }
+  },
+  {
+    "docCd": 152,
+    "name": {
+      "en": "Dr. Maher Asaad",
+      "ar": "د.ماهر اسعد"
+    },
+    "title": {
+      "en": "Consultant of Internal Medicine & Nephrology",
+      "ar": "استشاري أمراض الباطنة و الكلى"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/152.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=152",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=152"
+    }
+  },
+  {
+    "docCd": 155,
+    "name": {
+      "en": "Dr. Sherif Adly Raafat",
+      "ar": "د.شريف عدلى رأفت"
+    },
+    "title": {
+      "en": "Professor of Otolaryngology, Head & Neck Surgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/155.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=155",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=155"
+    }
+  },
+  {
+    "docCd": 160,
+    "name": {
+      "en": "Dr. Atef Abdelaziz Hanna",
+      "ar": "د.عاطف عبد العزيز حنا"
+    },
+    "title": {
+      "en": "Professor of Orthopedic, Trauma & Consultant of Pediatric Orthopedic surgery - Faculty of Medicine - Cairo university",
+      "ar": "أستاذ جراحة العظام والكسور - استشاري جراحة عظام الأطفال - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/160.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=160",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=160"
+    }
+  },
+  {
+    "docCd": 161,
+    "name": {
+      "en": "Dr. Samir Fanous",
+      "ar": "د.سمير فانوس"
+    },
+    "title": {
+      "en": "Consultant of Orthopedic, Trauma & Sport injury",
+      "ar": "استشاري جراحة العظام والكسور واصابات الملاعب"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/161.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=161",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=161"
+    }
+  },
+  {
+    "docCd": 169,
+    "name": {
+      "en": "Dr. Shadia Ibrahim Abdelsayed",
+      "ar": "د.شاديه ابراهيم عبد السيد"
+    },
+    "title": {
+      "en": "Consultant of Ophthalmology",
+      "ar": "استشاري الرمد وجراحة العيون"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/169.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=169",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=169"
+    }
+  },
+  {
+    "docCd": 177,
+    "name": {
+      "en": "Dr. Karim Adly Raafat",
+      "ar": "د.كريم عدلى رأفت"
+    },
+    "title": {
+      "en": "Professor of Ophthalmology - Faculty of Medicine - Cairo university",
+      "ar": "أستاذ الرمد وجراحة العيون - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/177.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=177",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=177"
+    }
+  },
+  {
+    "docCd": 178,
+    "name": {
+      "en": "Dr. Sameh Bahgat",
+      "ar": "د.سامح بهجت"
+    },
+    "title": {
+      "en": "Professor of Internal Medicine - Faculty of Medicine - Banha University",
+      "ar": "أستاذ أمراض الباطنة و الكبد - كليه الطب - جامعة بنها"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/178.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=178",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=178"
+    }
+  },
+  {
+    "docCd": 179,
+    "name": {
+      "en": "Dr. Hazem Bebawi",
+      "ar": "د.حازم بيباوى"
+    },
+    "title": {
+      "en": "Professor of Internal Medicine & Rheumatology - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ أمراض الباطنة و الروماتيزم - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=179",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=179"
+    }
+  },
+  {
+    "docCd": 182,
+    "name": {
+      "en": "Dr. Adel Mohamed Zaki",
+      "ar": "د.عادل محمد زكى"
+    },
+    "title": {
+      "en": "Professor of Cardiology - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ أمراض القلب - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/182.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=182",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=182"
+    }
+  },
+  {
+    "docCd": 196,
+    "name": {
+      "en": "Dr. Maged Zekry",
+      "ar": "د.ماجد ذكرى"
+    },
+    "title": {
+      "en": "Professor of Cardiothoracic Surgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ جراحة القلب والصدر - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/196.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=196",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=196"
+    }
+  },
+  {
+    "docCd": 197,
+    "name": {
+      "en": "Dr. Wahid Doss",
+      "ar": "د.وحيد دوس"
+    },
+    "title": {
+      "en": "Professor of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ الجهاز الهضمى والكبد والمناظير - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=197",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=197"
+    }
+  },
+  {
+    "docCd": 200,
+    "name": {
+      "en": "Dr. Antoine Halibian",
+      "ar": "د.انطون هالبيان"
+    },
+    "title": {
+      "en": "Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/200.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=200",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=200"
+    }
+  },
+  {
+    "docCd": 201,
+    "name": {
+      "en": "Dr. Nessim Guirguis",
+      "ar": "د.نسيم جرجس"
+    },
+    "title": {
+      "en": "Consultant of General, Laparoscopic & Oncosurgery",
+      "ar": "استشاري الجراحة العامة، جراحة المناظير والأورام"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/201.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=201",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=201"
+    }
+  },
+  {
+    "docCd": 203,
+    "name": {
+      "en": "Dr. Hani Edward",
+      "ar": "د.هانى ادوارد"
+    },
+    "title": {
+      "en": "Consultant of Internal Medicine & Nephrology",
+      "ar": "استشاري أمراض الباطنة و الكلى"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/203.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=203",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=203"
+    }
+  },
+  {
+    "docCd": 205,
+    "name": {
+      "en": "Dr. Shahir Farag",
+      "ar": "د.شهير فرج"
+    },
+    "title": {
+      "en": "Consultant of Pulmonology",
+      "ar": "استشاري الأمراض الصدرية"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/205.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=205",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=205"
+    }
+  },
+  {
+    "docCd": 210,
+    "name": {
+      "en": "Dr. Maher William",
+      "ar": "د.ماهر وليم"
+    },
+    "title": {
+      "en": "Consultant of General, Laparoscopic & Oncosurgery",
+      "ar": "استشاري الجراحة العامة، جراحة المناظير والأورام"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/210.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=210",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=210"
+    }
+  },
+  {
+    "docCd": 213,
+    "name": {
+      "en": "Dr. Nadia Nakhla",
+      "ar": "د.ناديه نخله"
+    },
+    "title": {
+      "en": "Consultant of Rheumatology & Rehabilitation Medicine",
+      "ar": "استشاري الأمراض الروماتيزمية والتأهيل"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/213.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=213",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=213"
+    }
+  },
+  {
+    "docCd": 215,
+    "name": {
+      "en": "Dr. Maher Helmy",
+      "ar": "د.ماهر حلمى"
+    },
+    "title": {
+      "en": "Orthopedic & Trauma Surgeon",
+      "ar": "جراح العظام والكسور"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/215.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=215",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=215"
+    }
+  },
+  {
+    "docCd": 224,
+    "name": {
+      "en": "Dr. Maged Leon",
+      "ar": "د.ماجد ليون"
+    },
+    "title": {
+      "en": "Consultant of Vascular & Endovascular Surgery",
+      "ar": "استشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/224.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=224",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=224"
+    }
+  },
+  {
+    "docCd": 226,
+    "name": {
+      "en": "Dr. Sameh Bakhoum",
+      "ar": "د.سامح باخوم"
+    },
+    "title": {
+      "en": "Professor of Cardiology - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ أمراض القلب - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/226.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=226",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=226"
+    }
+  },
+  {
+    "docCd": 233,
+    "name": {
+      "en": "Dr. Sherif Fam",
+      "ar": "د.شريف فام"
+    },
+    "title": {
+      "en": "Consultant of Pediatrics & Infection Diseases",
+      "ar": "استشاري الأطفال والأمراض المعدية"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/233.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      3
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=233",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=233"
+    }
+  },
+  {
+    "docCd": 234,
+    "name": {
+      "en": "Dr. Adel Naguib",
+      "ar": "د.عادل نجيب"
+    },
+    "title": {
+      "en": "Consultant of Pediatrics - National Research Centre",
+      "ar": "استشاري طب الأطفال - المعهد القومي للبحوث"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/234.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      3
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=234",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=234"
+    }
+  },
+  {
+    "docCd": 235,
+    "name": {
+      "en": "Dr. Emad Ramsis",
+      "ar": "د.عماد رمسيس"
+    },
+    "title": {
+      "en": "Consultant of Ultrasound, Doppler and Interventional Sonography",
+      "ar": "استشاري الموجات فوق صوتية والدوبلر والأشعة التداخليه"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/235.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=235",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=235"
+    }
+  },
+  {
+    "docCd": 247,
+    "name": {
+      "en": "Dr. Karim Nashat Abdelmalek",
+      "ar": "د.كريم نشأت عبد الملك"
+    },
+    "title": {
+      "en": "Oral & Dental Surgeon",
+      "ar": "أخصائي جراحة الفم والأسنان"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/247.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=247",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=247"
+    }
+  },
+  {
+    "docCd": 251,
+    "name": {
+      "en": "Dr. Hani Neametalla",
+      "ar": "د.هانى نعمة الله"
+    },
+    "title": {
+      "en": "Consultant of Cardiology - Faculty of Medicine - Paris University",
+      "ar": "استشاري أمراض القلب - كليه الطب - جامعة باريس"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=251",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=251"
+    }
+  },
+  {
+    "docCd": 264,
+    "name": {
+      "en": "Dr. Sherif Magdy Amin",
+      "ar": "د.شريف مجدى امين"
+    },
+    "title": {
+      "en": "Consultant of Otolaryngology",
+      "ar": "استشاري جراحة الأنف والأذن والحنجرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/264.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1,
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=264",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=264"
+    }
+  },
+  {
+    "docCd": 272,
+    "name": {
+      "en": "Dr. Ashraf Wadee Andraos",
+      "ar": "د.اشرف وديع اندراوس"
+    },
+    "title": {
+      "en": "Professor of Cardiology & Cardio Physiology - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ أمراض القلب وعلم وظائف القلب - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/272.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=272",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=272"
+    }
+  },
+  {
+    "docCd": 274,
+    "name": {
+      "en": "Dr. Amir Anwar",
+      "ar": "د.امير انور"
+    },
+    "title": {
+      "en": "Consultant of Cardiovascular Medicine",
+      "ar": "استشاري أمراض القلب والأوعية الدمويه"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/274.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=274",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=274"
+    }
+  },
+  {
+    "docCd": 275,
+    "name": {
+      "en": "Dr. Iman Fathy Iskander",
+      "ar": "د.ايمان فتحى اسكندر"
+    },
+    "title": {
+      "en": "Professor of Pediatrics & Neonatology - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ طب الأطفال و حديثي الولادة - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/275.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      3
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=275",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=275"
+    }
+  },
+  {
+    "docCd": 279,
+    "name": {
+      "en": "Dr. Abd Alsalam Mousa",
+      "ar": "د.عبد السلام موسى"
+    },
+    "title": {
+      "en": "Consultant of Oral Surgeon & Dental Implantologist",
+      "ar": "استشاري جراحة الفم وزراعة الأسنان"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/279.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=279",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=279"
+    }
+  },
+  {
+    "docCd": 284,
+    "name": {
+      "en": "Dr. Atef George",
+      "ar": "د.عاطف جورج"
+    },
+    "title": {
+      "en": "Pulmonologist",
+      "ar": "أخصائي الأمراض الصدرية"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/284.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=284",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=284"
+    }
+  },
+  {
+    "docCd": 289,
+    "name": {
+      "en": "Dr. Maher Tadros",
+      "ar": "د.ماهر تادرس"
+    },
+    "title": {
+      "en": "Consultant of Pediatrics",
+      "ar": "استشاري طب الأطفال"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/289.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      3
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=289",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=289"
+    }
+  },
+  {
+    "docCd": 295,
+    "name": {
+      "en": "Dr. Mohamed Medhat Elkomy",
+      "ar": "د.محمد مدحت الكومى"
+    },
+    "title": {
+      "en": "Professor of Dermatology - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ أمراض الجلدية - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/295.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=295",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=295"
+    }
+  },
+  {
+    "docCd": 296,
+    "name": {
+      "en": "Dr. Adel Soultan",
+      "ar": "د.عادل سلطان"
+    },
+    "title": {
+      "en": "Consultant of Dermatology - Andrology",
+      "ar": "استشاري الأمراض الجلدية، التناسلية و أمراض الذكورة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/296.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=296",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=296"
+    }
+  },
+  {
+    "docCd": 300,
+    "name": {
+      "en": "Dr. Moheb Wadie Alfezy",
+      "ar": "د.محب وديع الفيزى"
+    },
+    "title": {
+      "en": "Consultant of Pulmonology",
+      "ar": "استشاري الأمراض الصدرية"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/300.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=300",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=300"
+    }
+  },
+  {
+    "docCd": 302,
+    "name": {
+      "en": "Dr. George Abdelfady",
+      "ar": "د.جورج عبد الفادى"
+    },
+    "title": {
+      "en": "Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/302.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=302",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=302"
+    }
+  },
+  {
+    "docCd": 304,
+    "name": {
+      "en": "Dr. Azza Adel Aziz",
+      "ar": "د.عزه عادل عزيز"
+    },
+    "title": {
+      "en": "Professor of Phoniatrics - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ أمراض الصوت واللغة والنطق - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/304.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=304",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=304"
+    }
+  },
+  {
+    "docCd": 316,
+    "name": {
+      "en": "Dr. Mai Helaly",
+      "ar": "د.مى هلالى"
+    },
+    "title": {
+      "en": "Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University",
+      "ar": "أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/316.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=316",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=316"
+    }
+  },
+  {
+    "docCd": 318,
+    "name": {
+      "en": "Dr. Hani Lewis",
+      "ar": "د.هانى لويس"
+    },
+    "title": {
+      "en": "Consultant of Neurology",
+      "ar": "استشاري أمراض المخ والأعصاب"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/318.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=318",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=318"
+    }
+  },
+  {
+    "docCd": 319,
+    "name": {
+      "en": "Dr. Ramez Halim",
+      "ar": "د.رامز حليم"
+    },
+    "title": {
+      "en": "Orthopedic & Trauma Surgeon",
+      "ar": "جراح العظام والكسور"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/319.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=319",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=319"
+    }
+  },
+  {
+    "docCd": 322,
+    "name": {
+      "en": "Dr. Ihab Yacoub Elias",
+      "ar": "د.ايهاب يعقوب الياس"
+    },
+    "title": {
+      "en": "Consultant of Ophthalmology",
+      "ar": "استشاري الرمد وجراحة العيون"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/322.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=322",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=322"
+    }
+  },
+  {
+    "docCd": 323,
+    "name": {
+      "en": "Dr. Emad Ezzat Habib",
+      "ar": "د.عماد عزت حبيب"
+    },
+    "title": {
+      "en": "Professor of Oncology & Radiotherapy - National Cancer Institute - Cairo University",
+      "ar": "أستاذ الأورام والأشعة العلاجية - المعهد القومي للأورام - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/323.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=323",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=323"
+    }
+  },
+  {
+    "docCd": 326,
+    "name": {
+      "en": "Dr. Medhat ElSahhar",
+      "ar": "د.مدحت السحار"
+    },
+    "title": {
+      "en": "Consultant of Gastroenterology, Hepatology & Endoscopy - Police Hospitals",
+      "ar": "استشاري الجهاز الهضمى والكبد والمناظير بمستشفيات هيئه الشرطة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/326.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=326",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=326"
+    }
+  },
+  {
+    "docCd": 328,
+    "name": {
+      "en": "Dr. Emad Samuel Sawiris",
+      "ar": "د.عماد صموئيل ساويرس"
+    },
+    "title": {
+      "en": "Consultant of Orthopedic & Trauma Surgery and chairman of the Orthopaedic Advisiory Committee - Teaching Hospitals and Instituttes",
+      "ar": "استشاري جراحة العظام والمفاصل ورئيس اللجنة الاستشارية لجراحة العظام - المستشفيات والمعاهد التعليمية"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/328.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=328",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=328"
+    }
+  },
+  {
+    "docCd": 341,
+    "name": {
+      "en": "Dr. Hoda Ishak Abou Moussa",
+      "ar": "د.هدى ابو موسى"
+    },
+    "title": {
+      "en": "Consultant of Audiology & vestibular Medicine - Hearing and Speech Institute",
+      "ar": "استشاري السمعيات والطب الدهليزي - المعهد القومي للسمع والكلام"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/341.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=341",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=341"
+    }
+  },
+  {
+    "docCd": 353,
+    "name": {
+      "en": "Dr. Walid Fouad Elhoshy",
+      "ar": "د.وليد فؤاد الحوشى"
+    },
+    "title": {
+      "en": "Consultant of Neurosurgery &Spinal Surgery",
+      "ar": "استشاري جراحة المخ و الأعصاب والعمود الفقري"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/353.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=353",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=353"
+    }
+  },
+  {
+    "docCd": 358,
+    "name": {
+      "en": "Dr. Samy Mounir Asaad",
+      "ar": "د.سامى منير اسعد"
+    },
+    "title": {
+      "en": "Consultant of Obstetrics & Gynecology",
+      "ar": "استشاري أمراض النساء والتوليد"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/358.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=358",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=358"
+    }
+  },
+  {
+    "docCd": 359,
+    "name": {
+      "en": "Dr. Ashraf Abou Elalla",
+      "ar": "د.اشرف ابو العلا"
+    },
+    "title": {
+      "en": "Professor of Urology - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ جراحة المسالك البولية - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/359.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=359",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=359"
+    }
+  },
+  {
+    "docCd": 363,
+    "name": {
+      "en": "Dr. Magy Louis",
+      "ar": "د.ماجى لويس"
+    },
+    "title": {
+      "en": "Professor of Pediatrics & Pediatric Pneumonology - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ طب الأطفال وأمراض صدر الأطفال - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/363.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      3
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=363",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=363"
+    }
+  },
+  {
+    "docCd": 364,
+    "name": {
+      "en": "Dr. Abd Elmeguid Kassem",
+      "ar": "د.عبد المجيد قاسم"
+    },
+    "title": {
+      "en": "Professor of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ الجهاز الهضمى والكبد والمناظير - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=364",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=364"
+    }
+  },
+  {
+    "docCd": 367,
+    "name": {
+      "en": "Dr. Salah Abdelghany",
+      "ar": "د.صلاح عبد الغنى"
+    },
+    "title": {
+      "en": "Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كليه الطب جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/367.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=367",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=367"
+    }
+  },
+  {
+    "docCd": 383,
+    "name": {
+      "en": "Dr. Dina Ahmed Morsy",
+      "ar": "د.دينا احمد مرسى"
+    },
+    "title": {
+      "en": "Assistant Professor of Endodontics - Faculty of Dentistry - Cairo University",
+      "ar": "أستاذ مساعد بقسم علاج الجذور - كليه طب الأسنان - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=383",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=383"
+    }
+  },
+  {
+    "docCd": 384,
+    "name": {
+      "en": "Dr. Samer Youssef Kalta",
+      "ar": "د.سامر يوسف قلته"
+    },
+    "title": {
+      "en": "Obstetrician & Gynecologist",
+      "ar": "أخصائي أمراض النساء والتوليد"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/384.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=384",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=384"
+    }
+  },
+  {
+    "docCd": 398,
+    "name": {
+      "en": "Dr. Samy Albert",
+      "ar": "د.سامى البير"
+    },
+    "title": {
+      "en": "Consultant of Orthopedic & Trauma Surgery",
+      "ar": "استشاري جراحة العظام والكسور"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/398.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=398",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=398"
+    }
+  },
+  {
+    "docCd": 400,
+    "name": {
+      "en": "Dr. Emmanuel Louka",
+      "ar": "د.عمانوئيل لوقا"
+    },
+    "title": {
+      "en": "Consultant of Cardiology - National Heart Institute",
+      "ar": "استشاري أمراض القلب - معهد القلب القومي"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/400.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=400",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=400"
+    }
+  },
+  {
+    "docCd": 406,
+    "name": {
+      "en": "Dr. Aziz Akil Youssef",
+      "ar": "د.عزيز عقيل يوسف"
+    },
+    "title": {
+      "en": "Neurologist",
+      "ar": "أخصائي أمراض المخ والأعصاب"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/406.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=406",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=406"
+    }
+  },
+  {
+    "docCd": 407,
+    "name": {
+      "en": "Dr. Sherif Ismail Mamoun",
+      "ar": "د.شريف اسماعيل مأمون"
+    },
+    "title": {
+      "en": "Professor of Oncosurgery - National Cancer Institute - Cairo University",
+      "ar": "أستاذ جراحة الأورام - المعهد القومي للاورام - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/407.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=407",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=407"
+    }
+  },
+  {
+    "docCd": 417,
+    "name": {
+      "en": "Dr. Emad Helmy Labib",
+      "ar": "د.عماد حلمى"
+    },
+    "title": {
+      "en": "Consultant of Otolaryngology",
+      "ar": "استشاري جراحة الأنف والأذن والحنجرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/417.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=417",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=417"
+    }
+  },
+  {
+    "docCd": 430,
+    "name": {
+      "en": "Dr. Amr Abdelbary",
+      "ar": "د.عمرو عبد البارى"
+    },
+    "title": {
+      "en": "Lecturer of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine –Beni Suef University",
+      "ar": "مدرس الجهاز الهضمى والكبد والمناطير - كليه الطب – جامعة بني سويف"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=430",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=430"
+    }
+  },
+  {
+    "docCd": 434,
+    "name": {
+      "en": "Dr. Rafik William Morcos",
+      "ar": "د.رفيق وليم"
+    },
+    "title": {
+      "en": "Consultant of Cardiology",
+      "ar": "استشاري أمراض القلب"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/434.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=434",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=434"
+    }
+  },
+  {
+    "docCd": 437,
+    "name": {
+      "en": "Dr. Emad Youanas",
+      "ar": "د.عماد يؤنس"
+    },
+    "title": {
+      "en": "Obstetrician & Gynecologist",
+      "ar": "أخصائي أمراض النساء والتوليد"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/437.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=437",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=437"
+    }
+  },
+  {
+    "docCd": 439,
+    "name": {
+      "en": "Dr. Amin Kamal Sharobim",
+      "ar": "د.امين كمال شاروبيم"
+    },
+    "title": {
+      "en": "Consultant of Dermatology",
+      "ar": "استشاري الأمراض الجلدية، التناسلية"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=439",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=439"
+    }
+  },
+  {
+    "docCd": 451,
+    "name": {
+      "en": "Dr. Ashraf Ghobrial",
+      "ar": "د.اشرف غبريال"
+    },
+    "title": {
+      "en": "General, Laparoscopic & Oncosurgeon",
+      "ar": "جراح عام وجراح المناظير والأورام"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/451.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=451",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=451"
+    }
+  },
+  {
+    "docCd": 456,
+    "name": {
+      "en": "Dr. Hani Mourice Sabry",
+      "ar": "د.هانى موريس صبرى"
+    },
+    "title": {
+      "en": "Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/456.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=456",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=456"
+    }
+  },
+  {
+    "docCd": 458,
+    "name": {
+      "en": "Dr. Mary Wadie",
+      "ar": "د.مارى وديع"
+    },
+    "title": {
+      "en": "Professor of Rheumatology & Immunology - Cairo University",
+      "ar": "أستاذ الأمراض الروماتيزميه والمناعة - بجامعة القاهره"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=458",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=458"
+    }
+  },
+  {
+    "docCd": 503,
+    "name": {
+      "en": "Dr. Maha Farouk Youssef",
+      "ar": "د.مها فاروق يوسف"
+    },
+    "title": {
+      "en": "Assistant Professor of Internal Medicine & Clinical Hematology - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ مساعد الأمراض الباطنة وأمراض الدم - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/503.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=503",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=503"
+    }
+  },
+  {
+    "docCd": 504,
+    "name": {
+      "en": "Dr. Tarek Elfar",
+      "ar": "د.طارق الفار"
+    },
+    "title": {
+      "en": "Professor of Neurosurgery &Spinal Surgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ جراحة المخ و الأعصاب والعمود الفقري - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/504.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=504",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=504"
+    }
+  },
+  {
+    "docCd": 505,
+    "name": {
+      "en": "Dr. Saleh Refaat Saleh",
+      "ar": "د.صالح رفعت صالح"
+    },
+    "title": {
+      "en": "Orthopedic & Trauma Surgeon",
+      "ar": "جراح العظام والكسور"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/505.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=505",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=505"
+    }
+  },
+  {
+    "docCd": 506,
+    "name": {
+      "en": "Dr. Mourad Ibrahim Keliny",
+      "ar": "د.مراد ابراهيم قلينى"
+    },
+    "title": {
+      "en": "General Medicine Specialist",
+      "ar": "أخصائي باطنة عامة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/506.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=506",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=506"
+    }
+  },
+  {
+    "docCd": 508,
+    "name": {
+      "en": "Dr. Shahira Samy",
+      "ar": "د.شهيره سامى"
+    },
+    "title": {
+      "en": "Consultant of Psychiatry",
+      "ar": "استشاري الأمراض النفسية"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/508.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=508",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=508"
+    }
+  },
+  {
+    "docCd": 509,
+    "name": {
+      "en": "Dr. Osama Louis",
+      "ar": "د.اسامه لويس"
+    },
+    "title": {
+      "en": "Consultant of Cardiology - National Heart Institute",
+      "ar": "استشاري أمراض القلب - معهد القلب القومي"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/509.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=509",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=509"
+    }
+  },
+  {
+    "docCd": 510,
+    "name": {
+      "en": "Dr. Ihab Nabil Amin Hanna",
+      "ar": "د.ايهاب نبيل امين حنا"
+    },
+    "title": {
+      "en": "Consultant of Vascular & Endovascular Surgery - Dean of the Institute of Diabetes & Endocrinology",
+      "ar": "استشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية - عميد معهد السكر والغدد الصماء"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/510.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=510",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=510"
+    }
+  },
+  {
+    "docCd": 511,
+    "name": {
+      "en": "Dr. Emad Emil Ghobrial",
+      "ar": "د.عماد اميل غبريال"
+    },
+    "title": {
+      "en": "Professor of Pediatric and Pediatric Nephrology - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ طب الأطفال وأمراض كلي الأطفال - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/511.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      3
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=511",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=511"
+    }
+  },
+  {
+    "docCd": 512,
+    "name": {
+      "en": "Dr. Fady Nabil Youssef Sabry",
+      "ar": "د.فادى نبيل يوسف"
+    },
+    "title": {
+      "en": "Consultant of Orthopedic & Trauma Surgery",
+      "ar": "استشاري جراحة العظام والكسور"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/512.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=512",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=512"
+    }
+  },
+  {
+    "docCd": 513,
+    "name": {
+      "en": "Dr. Baher Atef Kaissar",
+      "ar": "د.باهر عاطف قيصر"
+    },
+    "title": {
+      "en": "Consultant of Orthopedic & Trauma Surgery",
+      "ar": "استشاري جراحة العظام والكسور"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/513.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=513",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=513"
+    }
+  },
+  {
+    "docCd": 514,
+    "name": {
+      "en": "Dr. Nevine Ramzy Elbaroudy",
+      "ar": "د.نيفين رمزى البارودى"
+    },
+    "title": {
+      "en": "Assistant Professor of Pediatrics & Pediatric Pulmonology - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ مساعد طب الأطفال وأمراض صدر الأطفال - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/514.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      3
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=514",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=514"
+    }
+  },
+  {
+    "docCd": 519,
+    "name": {
+      "en": "Dr. Mohamed Hosny",
+      "ar": "د.محمد حسني"
+    },
+    "title": {
+      "en": "Professor of Vascular & Endovascular Surgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=519",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=519"
+    }
+  },
+  {
+    "docCd": 522,
+    "name": {
+      "en": "Dr. Heba Kamal Sedrak",
+      "ar": "د.هبه كمال سدراك"
+    },
+    "title": {
+      "en": "Professor of Diabetology & Endocrinology - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ أمراض السكر والغدد الصماء - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/522.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=522",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=522"
+    }
+  },
+  {
+    "docCd": 526,
+    "name": {
+      "en": "Dr. Emad Mohsen Barsoum",
+      "ar": "د.عماد محسن برسوم"
+    },
+    "title": {
+      "en": "Consultant of Oncology",
+      "ar": "استشاري علاج الأورام"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=526",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=526"
+    }
+  },
+  {
+    "docCd": 527,
+    "name": {
+      "en": "Dr. George Ghaly",
+      "ar": "د.جورج غالى"
+    },
+    "title": {
+      "en": "Consultant of Cardiology",
+      "ar": "استشاري أمراض القلب"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=527",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=527"
+    }
+  },
+  {
+    "docCd": 529,
+    "name": {
+      "en": "Dr. Sherif Ramzy Elbaroudy",
+      "ar": "د.شريف رمزى البارودى"
+    },
+    "title": {
+      "en": "Lecturer of Pediatrics & Pediatric Hepatology - Faculty of Medicine - Cairo University",
+      "ar": "مدرس طب الأطفال وأمراض الكبد للأطفال - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/529.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      3
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=529",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=529"
+    }
+  },
+  {
+    "docCd": 530,
+    "name": {
+      "en": "Dr. Magued Adel Aziz",
+      "ar": "د.ماجد عادل عزيز"
+    },
+    "title": {
+      "en": "Consultant of Obstetrics & Gynecology",
+      "ar": "استشاري أمراض النساء والتوليد"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/530.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=530",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=530"
+    }
+  },
+  {
+    "docCd": 539,
+    "name": {
+      "en": "Dr. Mohamed Ahmed Hafez",
+      "ar": "د.محمد احمد حافظ"
+    },
+    "title": {
+      "en": "Consultant of Neurosurgery",
+      "ar": "استشاري جراح المخ والاعصاب - دكتوراه بجامعه القاهره"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=539",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=539"
+    }
+  },
+  {
+    "docCd": 540,
+    "name": {
+      "en": "Dr. George Halim Ibrahim",
+      "ar": "د.جورج حليم ابراهيم"
+    },
+    "title": {
+      "en": "Consultant of Neurosurgery",
+      "ar": "استشاري المخ والاعصاب"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=540",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=540"
+    }
+  },
+  {
+    "docCd": 546,
+    "name": {
+      "en": "Dr. Ayman Maher",
+      "ar": "د.ايمن ماهر"
+    },
+    "title": {
+      "en": "Consultant of Orthopedic & Trauma Surgery",
+      "ar": "استشاري جراحة العظام والكسور"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/546.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=546",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=546"
+    }
+  },
+  {
+    "docCd": 547,
+    "name": {
+      "en": "Dr. Amir Adel Gergis",
+      "ar": "د.امير عادل"
+    },
+    "title": {
+      "en": "Consultant of Cardiology - National Heart Institute",
+      "ar": "استشاري أمراض القلب - معهد القلب القومي"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/547.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=547",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=547"
+    }
+  },
+  {
+    "docCd": 549,
+    "name": {
+      "en": "Dr. Ramy Rafik",
+      "ar": "د.رامى رفيق"
+    },
+    "title": {
+      "en": "Oral & Dental Surgeon",
+      "ar": "أخصائي جراحة الفم والأسنان"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/549.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=549",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=549"
+    }
+  },
+  {
+    "docCd": 553,
+    "name": {
+      "en": "Dr. Karim Elmahdawy",
+      "ar": "د.كريم المهداوى"
+    },
+    "title": {
+      "en": "Lecturer of Neurology - Faculty of Medicine - Cairo University",
+      "ar": "مدرس أمراض المخ والأعصاب - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=553",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=553"
+    }
+  },
+  {
+    "docCd": 555,
+    "name": {
+      "en": "Dr. Rafik Soliman",
+      "ar": "د.رفيق سليمان"
+    },
+    "title": {
+      "en": "Professor of Cardiothoracic Surgery - Faculty of Medicine - Al-Monoufia University",
+      "ar": "أستاذ جراحة القلب والصدر - كليه الطب - جامعة المنوفية"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=555",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=555"
+    }
+  },
+  {
+    "docCd": 557,
+    "name": {
+      "en": "Dr. Cheristien Ezzat",
+      "ar": "د.كريستين عزت"
+    },
+    "title": {
+      "en": "Internist",
+      "ar": "أخصائي باطنه"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=557",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=557"
+    }
+  },
+  {
+    "docCd": 558,
+    "name": {
+      "en": "Dr. Bishouy Adel Beshir",
+      "ar": "د.بيشوى عادل بشير"
+    },
+    "title": {
+      "en": "",
+      "ar": ""
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=558",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=558"
+    }
+  },
+  {
+    "docCd": 565,
+    "name": {
+      "en": "Dr. Amir Hani Louise",
+      "ar": "د.امير هانى لويس"
+    },
+    "title": {
+      "en": "Consultant of Neurology",
+      "ar": "استشاري مخ واعصاب"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=565",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=565"
+    }
+  },
+  {
+    "docCd": 572,
+    "name": {
+      "en": "Dr. Shady Adel",
+      "ar": "د.شادى عادل"
+    },
+    "title": {
+      "en": "Consultant of Cardiologist",
+      "ar": "استشاري أمراض القلب"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=572",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=572"
+    }
+  },
+  {
+    "docCd": 573,
+    "name": {
+      "en": "Dr. Dina Benyamin Azmy",
+      "ar": "د.دينا بينيامين عزمى"
+    },
+    "title": {
+      "en": "Consultant of Rheumatology & Immunology",
+      "ar": "استشاري الأمراض الروماتيزميه والمناعة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=573",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=573"
+    }
+  },
+  {
+    "docCd": 575,
+    "name": {
+      "en": "Dr. Ibrahim Zaky Fouad",
+      "ar": "د.إبراهيم زكى"
+    },
+    "title": {
+      "en": "",
+      "ar": ""
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=575",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=575"
+    }
+  },
+  {
+    "docCd": 576,
+    "name": {
+      "en": "Dr. Ahmed Eltawel",
+      "ar": "د.احمد الطويل"
+    },
+    "title": {
+      "en": "",
+      "ar": ""
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=576",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=576"
+    }
+  },
+  {
+    "docCd": 577,
+    "name": {
+      "en": "Dr. Wael Samir Makar",
+      "ar": "د.وائل سمير مقار"
+    },
+    "title": {
+      "en": "",
+      "ar": ""
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=577",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=577"
+    }
+  },
+  {
+    "docCd": 579,
+    "name": {
+      "en": "Dr. Joseph Michel Merhem",
+      "ar": "د.جوزيف ميشيل"
+    },
+    "title": {
+      "en": "",
+      "ar": ""
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=579",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=579"
+    }
+  },
+  {
+    "docCd": 583,
+    "name": {
+      "en": "Dr. Andrew Rouhee",
+      "ar": "د. اندرو روحى راغب"
+    },
+    "title": {
+      "en": "",
+      "ar": ""
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=583",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=583"
+    }
+  },
+  {
+    "docCd": 585,
+    "name": {
+      "en": "Dr. Fatma Elzahraa Ahmed",
+      "ar": "د.فاطمه الزهراء"
+    },
+    "title": {
+      "en": "",
+      "ar": ""
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=585",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=585"
+    }
+  },
+  {
+    "docCd": 586,
+    "name": {
+      "en": "Dr. Sherine Mohamed Khatab",
+      "ar": "د.شيرين محمد خطاب"
+    },
+    "title": {
+      "en": "",
+      "ar": ""
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=586",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=586"
+    }
+  },
+  {
+    "docCd": 587,
+    "name": {
+      "en": "Dr. Maged Farid",
+      "ar": "د.ماجد فريد"
+    },
+    "title": {
+      "en": "",
+      "ar": ""
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=587",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=587"
+    }
+  },
+  {
+    "docCd": 654,
+    "name": {
+      "en": "Dr. Marian Mina",
+      "ar": "د.ماريان مينا"
+    },
+    "title": {
+      "en": "Specialist of Radiology",
+      "ar": "أخصائي الأشعة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=654",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=654"
+    }
+  },
+  {
+    "docCd": 655,
+    "name": {
+      "en": "Dr. Bassem Amin",
+      "ar": "د.باسم امين"
+    },
+    "title": {
+      "en": "Consultant of Gastroenterology, Hepatology & Endoscopy",
+      "ar": "استشاري الجهاز الهضمى والكبد والمناظير"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=655",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=655"
+    }
+  },
+  {
+    "docCd": 656,
+    "name": {
+      "en": "Dr. Ahmed Balboul",
+      "ar": "د.احمد بلبول"
+    },
+    "title": {
+      "en": "Lecturer of Vasscular & Endovascular Surgery - Faculty of Medicine - Cairo University",
+      "ar": "مدرس جراحة الاوعية الدموية وجراحة الأوعية الدموية التداخلية - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/656.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=656",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=656"
+    }
+  },
+  {
+    "docCd": 658,
+    "name": {
+      "en": "Dr. Mina Gamil",
+      "ar": "د.مينا جميل"
+    },
+    "title": {
+      "en": "Lecturer of Vascular & Endovascular Surgery - Faculty of medicine - Ain Shams University",
+      "ar": "مدرس جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخليه - كليه الطب - جامعة عين شمس"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/658.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=658",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=658"
+    }
+  },
+  {
+    "docCd": 659,
+    "name": {
+      "en": "Dr. Refaat Nashed Behman",
+      "ar": "د.رفعت ناشد بهمان"
+    },
+    "title": {
+      "en": "Lecturer of Otolaryngology - Faculty of Medicine - Cairo University",
+      "ar": "مدرس جراحة الأنف والأذن والحنجرة - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/659.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=659",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=659"
+    }
+  },
+  {
+    "docCd": 663,
+    "name": {
+      "en": "Dr. Haitham Mohamed Atef Torky",
+      "ar": "د.هيثم محمد عاطف تركى"
+    },
+    "title": {
+      "en": "Professor of Obstetrics & Gynecology - Faculty of Medicine - Cairo university",
+      "ar": "أستاذ أمراض النساء والتوليد - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=663",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=663"
+    }
+  },
+  {
+    "docCd": 664,
+    "name": {
+      "en": "Dr. Nader Makram Milad",
+      "ar": "د.نادر مكرم ميلاد"
+    },
+    "title": {
+      "en": "Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/664.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=664",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=664"
+    }
+  },
+  {
+    "docCd": 666,
+    "name": {
+      "en": "Dr. Sameh Adel Aziz",
+      "ar": "د.سامح عادل عزيز"
+    },
+    "title": {
+      "en": "Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=666",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=666"
+    }
+  },
+  {
+    "docCd": 667,
+    "name": {
+      "en": "Dr. Mina Mounir Rezk",
+      "ar": "د.مينا منير"
+    },
+    "title": {
+      "en": "Lecturer of Neurosugery & Spinal Surgery - Faculty of Medicine - Ain Shams University",
+      "ar": "مدرس جراحة المخ والاعصاب والعمود الفقري - كليه الطب - جامعة عين شمس"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/667.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=667",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=667"
+    }
+  },
+  {
+    "docCd": 670,
+    "name": {
+      "en": "Dr. Younan Kabara",
+      "ar": "د.يونان كباره"
+    },
+    "title": {
+      "en": "Consultant of Gastroenterology, Hepatology & Endoscopy",
+      "ar": "استشاري الجهاز الهضمى والكبد والمناظير"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=670",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=670"
+    }
+  },
+  {
+    "docCd": 674,
+    "name": {
+      "en": "Dr. Nehal Mahmoud Basiouny",
+      "ar": "د.نهال محمود بسيونى"
+    },
+    "title": {
+      "en": "Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University",
+      "ar": "مدرس أمراض النساء والتوليد - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/674.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=674",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=674"
+    }
+  },
+  {
+    "docCd": 676,
+    "name": {
+      "en": "Dr. Mahmoud Ahmed",
+      "ar": "د.محمود احمد"
+    },
+    "title": {
+      "en": "Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University",
+      "ar": "مدرس أمراض النساء والتوليد - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/676.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=676",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=676"
+    }
+  },
+  {
+    "docCd": 680,
+    "name": {
+      "en": "Dr. Nadia Mohamed Helmy",
+      "ar": "د.ناديه محمد حلمى"
+    },
+    "title": {
+      "en": "Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University",
+      "ar": "مدرس أمراض النساء والتوليد - كليه الطب - جامعه القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/680.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=680",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=680"
+    }
+  },
+  {
+    "docCd": 683,
+    "name": {
+      "en": "Dr. Mina Safwat",
+      "ar": "د.مينا صفوت"
+    },
+    "title": {
+      "en": "Lecturer of Urology - Faculty of Medicine - Misr University for Science and Technology",
+      "ar": "مدرس جراحة المسالك البولية - كليه الطب - جامعة مصر للعلوم والتكنولوجيا"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/683.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=683",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=683"
+    }
+  },
+  {
+    "docCd": 685,
+    "name": {
+      "en": "Dr. Mostafa Abd ElAziz",
+      "ar": "د.مصطفى عبد العزيز"
+    },
+    "title": {
+      "en": "Lecturer of general surgery - Faculty of Medicine - Cairo University",
+      "ar": "مدرس جراحة عامة - كلية الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=685",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=685"
+    }
+  },
+  {
+    "docCd": 687,
+    "name": {
+      "en": "Dr. Kirellos Ishak",
+      "ar": "د.كيرلس اسحق شنوده"
+    },
+    "title": {
+      "en": "Consultant of Gastroenterology, Hepatology & Endoscopy",
+      "ar": "استشاري الجهاز الهضمى والكبد والمناظير"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=687",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=687"
+    }
+  },
+  {
+    "docCd": 688,
+    "name": {
+      "en": "Dr. Emad Gergis Saleh",
+      "ar": "د.عماد جرجس"
+    },
+    "title": {
+      "en": "Professor of Anesthesiology and Pain Relief - National cancer Institute - Cairo University",
+      "ar": "أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/688.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=688",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=688"
+    }
+  },
+  {
+    "docCd": 689,
+    "name": {
+      "en": "Dr. Wessam Sherin",
+      "ar": "د.وسام شرين"
+    },
+    "title": {
+      "en": "Assistant Professor of Neuro- and Body Interventional Radiology",
+      "ar": "استاد مساعد الأشعة التداخليه و قسطره المخ"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=689",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=689"
+    }
+  },
+  {
+    "docCd": 690,
+    "name": {
+      "en": "Dr. Rafaat Mahfouz",
+      "ar": "د.رأفت محفوظ"
+    },
+    "title": {
+      "en": "Assistant Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University",
+      "ar": "أستاذ مساعد التخدير وعلاج الالام المزمنة - المعهد القومي للأورام - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=690",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=690"
+    }
+  },
+  {
+    "docCd": 691,
+    "name": {
+      "en": "Dr. May Shoeib",
+      "ar": "د.مى شعيب"
+    },
+    "title": {
+      "en": "Lecturer & Consultant of Dermatology - Faculty of Medicine - Al-Monoufia University",
+      "ar": "مدرس واستشاري الأمراض الجلدية - كليه الطب - جامعة المنوفية"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/691.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=691",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=691"
+    }
+  },
+  {
+    "docCd": 693,
+    "name": {
+      "en": "Dr. Adel Said Elantably",
+      "ar": "د.عادل سعيد العنتبلى"
+    },
+    "title": {
+      "en": "Assistant Professor of Otolaryngology - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ مساعد جراحة الأنف والأذن والحنجرة - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=693",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=693"
+    }
+  },
+  {
+    "docCd": 694,
+    "name": {
+      "en": "Dr. Mai Mehriz",
+      "ar": "د.مى محرز"
+    },
+    "title": {
+      "en": "Consultant of Gastroenterology, Hepatology & Endoscopy - Hepatology and Tropical Medicine Institute",
+      "ar": "استشاري الجهاز الهضمى والكبد والمناظير - المعهد القومي للكبد والأمراض المتوطنه"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/694.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=694",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=694"
+    }
+  },
+  {
+    "docCd": 695,
+    "name": {
+      "en": "Dr. Sandra Moussa",
+      "ar": "د.ساندرا موسى"
+    },
+    "title": {
+      "en": "Pediatric Dentist Specialist",
+      "ar": "أخصائي أسنان الأطفال"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/695.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      3
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=695",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=695"
+    }
+  },
+  {
+    "docCd": 696,
+    "name": {
+      "en": "Dr. Ayman Emil Eskander",
+      "ar": "د.ايمن اميل اسكندر"
+    },
+    "title": {
+      "en": "Professor of Pediatrics - Consultant of Pediatric Gastroenterology & Pediatric Endoscopy - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ طب الأطفال واستشاري الجهاز الهضمي و مناظير أطفال - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/696.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      3
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=696",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=696"
+    }
+  },
+  {
+    "docCd": 697,
+    "name": {
+      "en": "Dr. Amira Abdelaziz Hanna",
+      "ar": "د.اميره عبد العزيز حنا"
+    },
+    "title": {
+      "en": "Consultant of Child Psychiatry & Behavioral Psychiotherapy",
+      "ar": "استشاري النفسيه وتعديل سلوك استشاري الطب النفسي وتعديل سلوك الأطفال"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      3
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=697",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=697"
+    }
+  },
+  {
+    "docCd": 700,
+    "name": {
+      "en": "Dr. Mina Sameh Zaki",
+      "ar": "د.مينا سامح ذكى"
+    },
+    "title": {
+      "en": "Lecturer of Orthopaedic Surgery & Consultant of Spinal Surgery - Faculty of Medicine - Ain Shams University",
+      "ar": "مدرس جراحة العظام - استشاري جراحة العمود الفقري - كليه الطب - جامعة عين شمس"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=700",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=700"
+    }
+  },
+  {
+    "docCd": 701,
+    "name": {
+      "en": "Dr. Hossam Zarif",
+      "ar": "د.حسام ظريف"
+    },
+    "title": {
+      "en": "Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University",
+      "ar": "أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/701.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=701",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=701"
+    }
+  },
+  {
+    "docCd": 702,
+    "name": {
+      "en": "Dr. Rophail Adib Yonan",
+      "ar": "د.روفائيل اديب يونان"
+    },
+    "title": {
+      "en": "EMG & Nerve Conduction Consultant",
+      "ar": "استشاري رسم العضلات والاعصاب"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/702.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=702",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=702"
+    }
+  },
+  {
+    "docCd": 705,
+    "name": {
+      "en": "Dr. Christine Alfons",
+      "ar": "د.كريستين الفونس"
+    },
+    "title": {
+      "en": "Assistant Professor of Internal Medicine - Faculty of Medicine - Ain Shams University",
+      "ar": "أستاذ مساعد أمراض الباطنة - كليه الطب - جامعة عين شمس"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/705.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=705",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=705"
+    }
+  },
+  {
+    "docCd": 708,
+    "name": {
+      "en": "Dr. Mohamed Kenawy",
+      "ar": "د.محمد قناوى"
+    },
+    "title": {
+      "en": "Lecturer of Pediatric Surgery -Faculty of Medicine - Cairo University",
+      "ar": "مدرس جراحة أطفال - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/708.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=708",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=708"
+    }
+  },
+  {
+    "docCd": 709,
+    "name": {
+      "en": "Dr. Andrew Gamal Boulos",
+      "ar": "د.اندرو جمال بولس"
+    },
+    "title": {
+      "en": "Lecturer of Orthopaedic & Consultant of Hand and Microsurgery - Faculty of Medicine - Cairo University",
+      "ar": "مدرس جراحة العظام - استشاري جراحة اليد والجراحات الميكروسكوبية - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/709.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=709",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=709"
+    }
+  },
+  {
+    "docCd": 710,
+    "name": {
+      "en": "Dr. Hanaa Rady",
+      "ar": "د.هناء راضى"
+    },
+    "title": {
+      "en": "Professor of Pediatrics - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ طب الأطفال - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/710.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      3
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=710",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=710"
+    }
+  },
+  {
+    "docCd": 712,
+    "name": {
+      "en": "Dr. Amany Toudary",
+      "ar": "د.امانى تودرى"
+    },
+    "title": {
+      "en": "Consultant of Pulmonology",
+      "ar": "استشاري الأمراض الصدرية"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/712.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=712",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=712"
+    }
+  },
+  {
+    "docCd": 714,
+    "name": {
+      "en": "Dr. Nancy Samir Sobhy",
+      "ar": "د.نانسى سمير صبحى"
+    },
+    "title": {
+      "en": "Consultant of Pediatrics",
+      "ar": "استشاري طب الأطفال"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/714.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      3
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=714",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=714"
+    }
+  },
+  {
+    "docCd": 716,
+    "name": {
+      "en": "Dr. Mohamed Shabana",
+      "ar": "د.محمد شبانه"
+    },
+    "title": {
+      "en": "Professor of Audiology & Vestibular Medicine - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ السمعيات والطب الدهليزي - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=716",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=716"
+    }
+  },
+  {
+    "docCd": 717,
+    "name": {
+      "en": "Dr. Rania Hegazy",
+      "ar": "د.رانيا حجازى"
+    },
+    "title": {
+      "en": "Professor of Pediatric Cardiology & Consultant of Pediatric - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ طب أطفال واستشاري قلب الأطفال - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      3
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=717",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=717"
+    }
+  },
+  {
+    "docCd": 720,
+    "name": {
+      "en": "Dr. John Fathy",
+      "ar": "د.جون فتحى"
+    },
+    "title": {
+      "en": "Lecturer of Orthopaedic & Consultant of Pediatric Orthopedic - Faculty of Medicine - Ain Shams University",
+      "ar": "مدرس جراحة العظام - استشاري جراحة عظام الأطفال - كليه الطب - جامعة عين شمس"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/720.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=720",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=720"
+    }
+  },
+  {
+    "docCd": 722,
+    "name": {
+      "en": "Dr. Mohamed Elneklawi",
+      "ar": "د.محمد النكلاوى"
+    },
+    "title": {
+      "en": "Consultant of Gastroenterology, Hepatology & Endoscopy - Hepatology and Tropical Medicine Institute",
+      "ar": "استشاري الجهاز الهضمى والكبد والمناظير - المعهد القومي للكبد والأمراض المتوطنه"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/722.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=722",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=722"
+    }
+  },
+  {
+    "docCd": 723,
+    "name": {
+      "en": "Dr. Nermin Mahfouz",
+      "ar": "د.نرمين محفوظ"
+    },
+    "title": {
+      "en": "Assistant Professor & Consultant of Nutrition at National Research Center",
+      "ar": "أستاذ مساعد واستشاري تغذية - المعهد القومي للبحوث"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/723.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=723",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=723"
+    }
+  },
+  {
+    "docCd": 727,
+    "name": {
+      "en": "Dr. Mina Zaref Rezk Allah",
+      "ar": "د.مينا ظريف"
+    },
+    "title": {
+      "en": "Consultant of Gastroenterology, Hepatology & Endoscopy",
+      "ar": "استشاري الجهاز الهضمي والكبد والمناظير"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/727.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=727",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=727"
+    }
+  },
+  {
+    "docCd": 728,
+    "name": {
+      "en": "Dr. Tari Magdy",
+      "ar": "د.تارى مجدى عزيز"
+    },
+    "title": {
+      "en": "Consultant of Gastroenterology",
+      "ar": "استشاري الجهاز الهضمي"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/728.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=728",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=728"
+    }
+  },
+  {
+    "docCd": 730,
+    "name": {
+      "en": "Dr. Rasha Abd ElKader",
+      "ar": "د.رشا عبد القادر"
+    },
+    "title": {
+      "en": "Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كليه الطب جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/730.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=730",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=730"
+    }
+  },
+  {
+    "docCd": 731,
+    "name": {
+      "en": "Dr. Marina Nashaat",
+      "ar": "د.مارينا نشأت"
+    },
+    "title": {
+      "en": "Specialist",
+      "ar": "أخصائي أشعة و الموجات فوق صوتية والدوبلر"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=731",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=731"
+    }
+  },
+  {
+    "docCd": 734,
+    "name": {
+      "en": "Dr. Steven Emil",
+      "ar": "د.ستيفن اميل"
+    },
+    "title": {
+      "en": "Lecturer of Neurology - Faculty of Medicine - Ain Shams University",
+      "ar": "مدرس أمراض المخ والأعصاب - كليه الطب – جامعة عين شمس"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/734.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=734",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=734"
+    }
+  },
+  {
+    "docCd": 736,
+    "name": {
+      "en": "Dr. Manssa Anwar",
+      "ar": "د.منسىَ انور"
+    },
+    "title": {
+      "en": "General Medicine Specialist",
+      "ar": "أخصائي باطنة عامة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/736.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=736",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=736"
+    }
+  },
+  {
+    "docCd": 737,
+    "name": {
+      "en": "Dr. Samy Atteya",
+      "ar": "د.سامى عطيه"
+    },
+    "title": {
+      "en": "General Medicine Specialist",
+      "ar": "أخصائي باطنة عامة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/737.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=737",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=737"
+    }
+  },
+  {
+    "docCd": 738,
+    "name": {
+      "en": "Dr. Asaad Mounir",
+      "ar": "د.اسعد منير"
+    },
+    "title": {
+      "en": "General Medicine Specialist",
+      "ar": "أخصائي باطنة عامة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/738.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=738",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=738"
+    }
+  },
+  {
+    "docCd": 739,
+    "name": {
+      "en": "Dr. Eriny Aziz",
+      "ar": "د.ايرينى عزيز"
+    },
+    "title": {
+      "en": "General Medicine Specialist",
+      "ar": "أخصائي باطنة عامة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/739.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=739",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=739"
+    }
+  },
+  {
+    "docCd": 740,
+    "name": {
+      "en": "Dr. Fady Magdy Gamil",
+      "ar": "د.فادى مجدى جميل"
+    },
+    "title": {
+      "en": "General Medicine Specialist",
+      "ar": "أخصائي باطنة عامة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/740.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=740",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=740"
+    }
+  },
+  {
+    "docCd": 741,
+    "name": {
+      "en": "Dr. Reda Ramsis",
+      "ar": "د.رضا رمسيس"
+    },
+    "title": {
+      "en": "General Medicine Specialist",
+      "ar": "أخصائي باطنة عامة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/741.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=741",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=741"
+    }
+  },
+  {
+    "docCd": 742,
+    "name": {
+      "en": "Dr. Samir Assad",
+      "ar": "د.سمير اسعد"
+    },
+    "title": {
+      "en": "General Medicine & Fever Specialist",
+      "ar": "أخصائي باطنة عامة وحميات"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/742.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=742",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=742"
+    }
+  },
+  {
+    "docCd": 743,
+    "name": {
+      "en": "Dr. Shery Fayek SawIris",
+      "ar": "د.شيرى فايق ساويرس"
+    },
+    "title": {
+      "en": "General Medicine Specialist",
+      "ar": "أخصائي باطنة عامة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/743.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=743",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=743"
+    }
+  },
+  {
+    "docCd": 744,
+    "name": {
+      "en": "Dr. Ahmed Basiouny",
+      "ar": "د.احمد بسيونى"
+    },
+    "title": {
+      "en": "Professor of Orthodonist - Faculty of Dentistry - Misr University for Science and Technology",
+      "ar": "أستاذ تقويم الأسنان - كليه طب الأسنان - جامعة مصر للعلوم والتكنولوجيا"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=744",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=744"
+    }
+  },
+  {
+    "docCd": 745,
+    "name": {
+      "en": "Dr. Mahmoud Elshennawy",
+      "ar": "د.محمود الشناوى"
+    },
+    "title": {
+      "en": "Ultrasound and Doppler Specialist",
+      "ar": "أخصائي أشعة و الموجات فوق صوتية والدوبلر"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/745.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=745",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=745"
+    }
+  },
+  {
+    "docCd": 746,
+    "name": {
+      "en": "Dr. Magdy Khalil Ibrahim",
+      "ar": "د.مجدى خليل ابراهيم"
+    },
+    "title": {
+      "en": "Consultant of Physical Therapy",
+      "ar": "استشاري العلاج الطبيعي"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/746.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=746",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=746"
+    }
+  },
+  {
+    "docCd": 747,
+    "name": {
+      "en": "Dr. Magda Kamel Ibrahim",
+      "ar": "د.ماجده كامل ابراهيم"
+    },
+    "title": {
+      "en": "Consultant of Physical Therapy",
+      "ar": "استشاري العلاج الطبيعي"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/747.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=747",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=747"
+    }
+  },
+  {
+    "docCd": 748,
+    "name": {
+      "en": "Dr. Amal Adib",
+      "ar": "د.امل اديب"
+    },
+    "title": {
+      "en": "Consultant of Physical Therapy",
+      "ar": "استشاري العلاج الطبيعي"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/748.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=748",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=748"
+    }
+  },
+  {
+    "docCd": 749,
+    "name": {
+      "en": "Dr. Hanan Yacoub",
+      "ar": "د.حنان يعقوب"
+    },
+    "title": {
+      "en": "Consultant of Physical Therapy",
+      "ar": "استشاري العلاج الطبيعي"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/749.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=749",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=749"
+    }
+  },
+  {
+    "docCd": 750,
+    "name": {
+      "en": "Dr. Samir Lotfy Rizk Allah",
+      "ar": "د.سمير لطفى رزق الله"
+    },
+    "title": {
+      "en": "Consultant of Physical Therapy",
+      "ar": "استشاري العلاج الطبيعي"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/750.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=750",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=750"
+    }
+  },
+  {
+    "docCd": 751,
+    "name": {
+      "en": "Dr. Sameh Gaid Rizk Alaah",
+      "ar": "د.سامح جيد رزق الله"
+    },
+    "title": {
+      "en": "Consultant of Physical Therapy",
+      "ar": "استشاري العلاج الطبيعي"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/751.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=751",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=751"
+    }
+  },
+  {
+    "docCd": 752,
+    "name": {
+      "en": "Dr. Fady Aziz Naguib Ghazal",
+      "ar": "د.فادى عزيز نجيب غزال"
+    },
+    "title": {
+      "en": "Physiotherapist",
+      "ar": "أخصائي العلاج الطبيعي"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/752.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=752",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=752"
+    }
+  },
+  {
+    "docCd": 753,
+    "name": {
+      "en": "Dr. Beshouy Michel Adib",
+      "ar": "د.بيشوى ميشيل اديب"
+    },
+    "title": {
+      "en": "Physiotherapist",
+      "ar": "أخصائي العلاج الطبيعي"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/753.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=753",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=753"
+    }
+  },
+  {
+    "docCd": 754,
+    "name": {
+      "en": "Dr. Eva Magdy Botros Nakhla",
+      "ar": "د.ايفا مجدى بطرس نخله"
+    },
+    "title": {
+      "en": "Physiotherapist",
+      "ar": "أخصائي العلاج الطبيعي"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=754",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=754"
+    }
+  },
+  {
+    "docCd": 755,
+    "name": {
+      "en": "Dr. Joseph Adly",
+      "ar": "د.جوزيف عدلى"
+    },
+    "title": {
+      "en": "Cardiologist",
+      "ar": "أخصائي أمراض القلب"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=755",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=755"
+    }
+  },
+  {
+    "docCd": 756,
+    "name": {
+      "en": "Dr. Hani Ragaei Sadek",
+      "ar": "د.هانى رجائى صادق"
+    },
+    "title": {
+      "en": "Cardiologist",
+      "ar": "أخصائي أمراض القلب"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=756",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=756"
+    }
+  },
+  {
+    "docCd": 757,
+    "name": {
+      "en": "Dr. Mariana Victor",
+      "ar": "د.ماريانا فيكتور"
+    },
+    "title": {
+      "en": "Lecturer of Internal Medicine - Faculty of Medicine - Cairo university",
+      "ar": "مدرس أمراض الباطنة - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=757",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=757"
+    }
+  },
+  {
+    "docCd": 760,
+    "name": {
+      "en": "Dr. Magdy Elserafy",
+      "ar": "د.مجدى الصرافى"
+    },
+    "title": {
+      "en": "Professor of Gastroenterology, Hepatology & Endoscopy, Cairo University",
+      "ar": "استاد الجهاز الهضمى والكبد والمناظير القصر العيني"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=760",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=760"
+    }
+  },
+  {
+    "docCd": 765,
+    "name": {
+      "en": "Dr. Ashraf Maher",
+      "ar": "د.اشرف ماهر"
+    },
+    "title": {
+      "en": "Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Ain Shams University",
+      "ar": "أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كليه الطب جامعه عين شمس"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/765.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=765",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=765"
+    }
+  },
+  {
+    "docCd": 774,
+    "name": {
+      "en": "Dr. Asmaa Salah Eldin",
+      "ar": "د.اسماء صلاح الدين"
+    },
+    "title": {
+      "en": "Pediatric Cardiology Consultant in National Heart Institute ECAVI board member",
+      "ar": "البورد الاوروبي للموجات الصوتية لعيوب القلب الخلقية زميل قلب الأطفال في معهد القلب"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/774.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      3
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=774",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=774"
+    }
+  },
+  {
+    "docCd": 775,
+    "name": {
+      "en": "Dr. Verina Atef",
+      "ar": "د.فيرينا عاطف"
+    },
+    "title": {
+      "en": "Oral & Dental Surgeon",
+      "ar": "أخصائي جراحة الفم والأسنان"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/775.webp",
+    "hasRealPhoto": true,
+    "depGrp": [],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=775",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=775"
+    }
+  },
+  {
+    "docCd": 776,
+    "name": {
+      "en": "Dr. Osama Kuzman",
+      "ar": "د.اسامه قزمان"
+    },
+    "title": {
+      "en": "Lecturer of Internal Medicine & Clinical Hematology - Faculty of Medicine - Cairo University",
+      "ar": "دكتوراه أمراض الباطنه وأمراض الدم - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/776.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=776",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=776"
+    }
+  },
+  {
+    "docCd": 777,
+    "name": {
+      "en": "Dr. Shady Charles Boushra",
+      "ar": "د.شادى شارل بشرى"
+    },
+    "title": {
+      "en": "Consultant of Cardiology",
+      "ar": "استشاري أمراض القلب"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/777.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=777",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=777"
+    }
+  },
+  {
+    "docCd": 778,
+    "name": {
+      "en": "Dr. Mina Talaat",
+      "ar": "د.مينا طلعت"
+    },
+    "title": {
+      "en": "Consultant of Internal Medicine",
+      "ar": "استشاري أمراض الباطنة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/778.webp",
+    "hasRealPhoto": true,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=778",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=778"
+    }
+  },
+  {
+    "docCd": 780,
+    "name": {
+      "en": "Dr. David Zarif",
+      "ar": "د.ديفيد ظريف"
+    },
+    "title": {
+      "en": "Lecture of Cardiothoracic Surgery - Faculty of Medicine - Cairo University",
+      "ar": "مدرس جراحة الصدر والقلب - كلية الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=780",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=780"
+    }
+  },
+  {
+    "docCd": 785,
+    "name": {
+      "en": "Dr. Mona Ahmed Aslan",
+      "ar": "د.منى احمد اصلان"
+    },
+    "title": {
+      "en": "Lecturer of Internal Medicine & Clinical Hematology - Faculty of Medicine - Tanta University",
+      "ar": "دكتوراه أمراض الباطنه وأمراض الدم - كليه الطب - جامعة طنطا"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=785",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=785"
+    }
+  },
+  {
+    "docCd": 786,
+    "name": {
+      "en": "Dr. Hesham Ahmed Fathy",
+      "ar": "د.هشام احمد فتحى"
+    },
+    "title": {
+      "en": "Professor of Otolaryngology, Head & Neck Surgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كلية الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=786",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=786"
+    }
+  },
+  {
+    "docCd": 788,
+    "name": {
+      "en": "Dr. Mai Ahmed Samir",
+      "ar": "د.مى احمد سمير"
+    },
+    "title": {
+      "en": "Lecturer & Consultant of Dermatology - Faculty of Medicine - Zagazig University",
+      "ar": "مدرس واستشاري الأمراض الجلدية - كليه الطب - جامعة الزقازيق"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=788",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=788"
+    }
+  },
+  {
+    "docCd": 790,
+    "name": {
+      "en": "Dr. Nehal Hamdy Elsaid",
+      "ar": "د.نهال حمدى السعيد"
+    },
+    "title": {
+      "en": "Professor of Diabetology & Endocrinology - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ أمراض السكر والغدد الصماء - كليه الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=790",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=790"
+    }
+  },
+  {
+    "docCd": 794,
+    "name": {
+      "en": "Dr. Shady Zaki Said",
+      "ar": "د.شادى زكى سعيد"
+    },
+    "title": {
+      "en": "Assistant Professor of Andrology - Cairo University",
+      "ar": "أستاذ مساعد طب وجراحة أمراض الذكورة - القصر العيني - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=794",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=794"
+    }
+  },
+  {
+    "docCd": 795,
+    "name": {
+      "en": "Dr. Ghada Ahmed Mokhtar",
+      "ar": "د.غادة احمد مختار"
+    },
+    "title": {
+      "en": "Assistant Professor of Rheumatology & Immunology Medicine - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ مساعد الأمراض الروماتيزمية - كلية الطب - جامعة القاهرة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=795",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=795"
+    }
+  },
+  {
+    "docCd": 797,
+    "name": {
+      "en": "Dr. Andrew Talaat Helmy",
+      "ar": "د.اندرو طلعت حلمى"
+    },
+    "title": {
+      "en": "Lecturer of general surgery - Faculty of Medicine - New Giza University",
+      "ar": "مدرس جراحة عامة - كلية الطب - جامعة الجيزة الجديدة"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      1
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=797",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=797"
+    }
+  },
+  {
+    "docCd": 798,
+    "name": {
+      "en": "Dr. Ahmed Afan Zedan",
+      "ar": "د.احمد عفان زيدان"
+    },
+    "title": {
+      "en": "Consultant of Gastroenterology, Hepatology & Endoscopy - Hepatology and Tropical Medicine Institute",
+      "ar": "استشاري الجهاز الهضمى والكبد والمناظير - المعهد القومي للكبد والأمراض المتوطنه"
+    },
+    "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
+    "hasRealPhoto": false,
+    "depGrp": [
+      2
+    ],
+    "sourceUrl": {
+      "en": "https://www.alsalamhospital.org/Doctor_One?Lang=en&Doc_Cd=798",
+      "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=798"
+    }
+  }
+]

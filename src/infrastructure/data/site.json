@@ -1,0 +1,70 @@
+{
+  "extractedAtUtc": "2026-12-28T21:55:46.191Z",
+  "sourceBaseUrl": "https://www.alsalamhospital.org",
+  "hotline": "15745",
+  "address": {
+    "en": "3 Syria St., El Mohandeseen, Giza, Egypt",
+    "ar": "3 شارع سوريا، المهندسين، الجيزة، مصر",
+    "fr": "3 rue Syria, El Mohandeseen, Gizeh, Égypte"
+  },
+  "email": "info@alsalamhospital.org",
+  "facebook": "https://www.facebook.com/AlSalamHospitalMohandeseen",
+  "about": {
+    "en": [
+      "Al Salam Hospital is a private independent medical hospital, founded in August 1982 by the late well renowned Dr. Fathi Iskander, Professor of Surgery at Cairo University. As a member of the founding group of highly qualified medical professionals and successful businessmen, they built a team of fully dedicated professionals committed to offer comprehensive and effective private medical services based on the highest standards of patient care. Al Salam Hospital is located in Mohandessin, in the heart of Cairo. It is considered one of the best hospitals in Egypt and provides a wide range of diagnostic, therapeutic, and other specialized services covering multiple medical and surgical domains. In order to retain its position in the market, it continually undergoes systematic upgrade of both its premises and equipment and encourages prime young specialists to join its team. Over four decades, Al Salam Hospital family has grown with its top physicians, who are leaders in their respective fields, its dedicated staff and its strong leadership. It continually strives to deliver personalized patient care while applying the most up to date evidence-based medicine guidelines to maintain top medical performance and achieve full patient satisfaction.",
+      "To utilize the latest technology and evidence based medical guidelines to become the best center for clinical excellence and patient care in Egypt and the Arab world.",
+      "To deliver high quality personalized patient care through top medical professionals, state of the art equipment and evidence-based guidelines, within a competent system run by efficient employees in an environment that respects both the patient and those who serve him."
+    ],
+    "ar": [
+      "مستشفى السلام هو مستشفى طبي خاص مستقل، تأسس في أغسطس 1982 على يد الراحل الدكتور فتحي إسكندر، أستاذ الجراحة بكلية طب جامعة القاهرة. وبالتعاون مع المجموعة المؤسسة من الاطباء المؤهلين تأهيلاً عاليًا ورجال الأعمال الناجحين، قاموا ببناء فريق من المتخصصين قادر علي تقديم الخدمة الطبية الخاصة بصورة فعالة بناءً على أعلى معايير رعاية المرضى. يقع مستشفى السلام في المهندسين، في قلب القاهرة، ويعتبر من أفضل المستشفيات في مصر. يقدم مستشفى السلام مجموعة واسعة من الخدمات التشخيصية والعلاجية في التخصصات الطبية والجراحية المتعددة. وحفاظا من مستشفى السلام على مكانته في السوق، فهو يخضع باستمرار لترقية منهجية لكل المباني والمعدات بالإضافة إلى تشجيع الاستشاريين البارعين من الأطباء الشباب على الانضمام إلى فريقه لخلق جيل جديد يستمر في تقديم الخدمة الطبية المتميزة. على مر السنين، نمت عائلة مستشفى السلام بأطبائها، الذين هم قادة في مجالات تخصصهم، وموظفيها المتفانين وقيادتها القوية. على مدار ما يقرب من أربعة عقود من التشغيل الناجح، يواصل المستشفى سعيه لتقديم رعاية شخصية للمرضى مع تطبيق أحدث المبادئ التوجيهية الطبية القائمة على الأدلة من أجل الحفاظ على أعلى مستوى من الأداء الطبي ورضا المرضي.",
+      "الاستفادة من أحدث التقنيات التكنولوجية والأدلة العلمية لنصبح أفضل مركز للخدمة السريرية المميزة ورعاية المرضي في مصر والعالم العربي.",
+      "تقديم رعاية شخصية عالية الجودة للمرضى من خلال أفضل الاطباء المتخصصين، وأحدث المعدات الطبية والأدلة العلمية ضمن نظام ملزم قائم عليه موظفون أكفاء في بيئة تحترم المريض والقائمين على خدمته.",
+      "جميع الحقوق محفوظه لمستشفى السلام المهندسين@2026"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "FAQ Two",
+      "answer": "Donec ullamcorper nulla non metus auctor fringilla, sed posuere consectetur est at lobortis, Aenean eu leo quam pellentesque ornare sem lacinia quam venenatis vestibulum, donec ullamcorper nulla non metus auctor fringilla, sed posuere consectetur est at lobortis, Aenean eu leo quam pellentesque ornare sem lacinia quam venenatis vestibulum."
+    },
+    {
+      "question": "FAQ Three",
+      "answer": "Donec ullamcorper nulla non metus auctor fringilla, sed posuere consectetur est at lobortis, Aenean eu leo quam pellentesque ornare sem lacinia quam venenatis vestibulum, donec ullamcorper nulla non metus auctor fringilla, sed posuere consectetur est at lobortis, Aenean eu leo quam pellentesque ornare sem lacinia quam venenatis vestibulum."
+    },
+    {
+      "question": "FAQ Four",
+      "answer": "Donec ullamcorper nulla non metus auctor fringilla, sed posuere consectetur est at lobortis, Aenean eu leo quam pellentesque ornare sem lacinia quam venenatis vestibulum, donec ullamcorper nulla non metus auctor fringilla, sed posuere consectetur est at lobortis, Aenean eu leo quam pellentesque ornare sem lacinia quam venenatis vestibulum."
+    },
+    {
+      "question": "FAQ Five",
+      "answer": "Donec ullamcorper nulla non metus auctor fringilla, sed posuere consectetur est at lobortis, Aenean eu leo quam pellentesque ornare sem lacinia quam venenatis vestibulum, donec ullamcorper nulla non metus auctor fringilla, sed posuere consectetur est at lobortis, Aenean eu leo quam pellentesque ornare sem lacinia quam venenatis vestibulum."
+    },
+    {
+      "question": "FAQ Six",
+      "answer": "Donec ullamcorper nulla non metus auctor fringilla, sed posuere consectetur est at lobortis, Aenean eu leo quam pellentesque ornare sem lacinia quam venenatis vestibulum, donec ullamcorper nulla non metus auctor fringilla, sed posuere consectetur est at lobortis, Aenean eu leo quam pellentesque ornare sem lacinia quam venenatis vestibulum."
+    }
+  ],
+  "stats": {
+    "clinics": 41,
+    "services": 10,
+    "contractors": 78,
+    "doctorsIndex": 200,
+    "doctorsDeepSample": 36,
+    "sampleBinCounts": {
+      "0": 3,
+      "100": 3,
+      "200": 4,
+      "300": 4,
+      "400": 3,
+      "500": 7,
+      "600": 4,
+      "700": 8
+    },
+    "sampleRealPhotos": 24,
+    "samplePinnedDocCds": [
+      0,
+      233,
+      754
+    ]
+  }
+}

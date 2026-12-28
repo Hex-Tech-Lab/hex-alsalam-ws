@@ -1,0 +1,79 @@
+[
+  {
+    "id": "board-executive",
+    "parentPositionId": null,
+    "level": 0,
+    "rankOrder": 1,
+    "unit": {
+      "en": "Executive Governance",
+      "ar": "الإدارة التنفيذية",
+      "fr": "Gouvernance exécutive"
+    },
+    "title": {
+      "en": "Board / Executive Management",
+      "ar": "مجلس الإدارة / الإدارة التنفيذية",
+      "fr": "Conseil / Direction générale"
+    },
+    "holderDocCd": null,
+    "provenance": "inferred_pending_confirmation",
+    "note": "Placeholder root node until official hospital leadership roster is verified."
+  },
+  {
+    "id": "medical-director",
+    "parentPositionId": "board-executive",
+    "level": 1,
+    "rankOrder": 1,
+    "unit": {
+      "en": "Medical Directorate",
+      "ar": "الإدارة الطبية",
+      "fr": "Direction médicale"
+    },
+    "title": {
+      "en": "Medical Director",
+      "ar": "المدير الطبي",
+      "fr": "Directeur médical"
+    },
+    "holderDocCd": 233,
+    "isMedicalDirector": true,
+    "provenance": "founder_provided",
+    "note": "Dr. Sherif Fam (Doc_Cd=233) supplied by founder; legacy HTML lacks org-structure metadata."
+  },
+  {
+    "id": "head-outpatient-clinics",
+    "parentPositionId": "medical-director",
+    "level": 2,
+    "rankOrder": 1,
+    "unit": {
+      "en": "Outpatient Clinics",
+      "ar": "العيادات الخارجية",
+      "fr": "Consultations externes"
+    },
+    "title": {
+      "en": "Head of Outpatient Clinics",
+      "ar": "رئيس العيادات الخارجية",
+      "fr": "Chef des consultations externes"
+    },
+    "holderDocCd": null,
+    "provenance": "inferred_pending_confirmation",
+    "note": "Structural slot covering 41 clinics (Dep_Type=C). Assign holder upon confirmation."
+  },
+  {
+    "id": "head-diagnostic-services",
+    "parentPositionId": "medical-director",
+    "level": 2,
+    "rankOrder": 2,
+    "unit": {
+      "en": "Diagnostic & Support Services",
+      "ar": "الخدمات التشخيصية والمساعدة",
+      "fr": "Services diagnostiques et de soutien"
+    },
+    "title": {
+      "en": "Head of Diagnostic Services",
+      "ar": "رئيس الخدمات التشخيصية",
+      "fr": "Chef des services diagnostiques"
+    },
+    "holderDocCd": null,
+    "provenance": "inferred_pending_confirmation",
+    "note": "Structural slot covering 10 services (Dep_Type=S). Assign holder upon confirmation."
+  }
+]

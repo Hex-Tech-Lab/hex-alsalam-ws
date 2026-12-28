@@ -32,5 +32,8 @@
   - Component library: `@astryxdesign/core` `0.1.8` + `@astryxdesign/theme-neutral` `0.1.8` (peer `@stylexjs/stylex ^0.19.0`, internal dep `intl-messageformat ^11.2.9`, 123 exports, ZERO `@radix-ui/*` deps).
   - Motion: `framer-motion` `12.40.0` (used identically in all 3 recent projects). Respect `prefers-reduced-motion`.
   - Upstash parity (for Phase 2 / background / caching / media): `@upstash/redis`, `@upstash/qstash`, `@upstash/ratelimit`, `@upstash/blob`.
-- **Multilingual (`ar`, `en`, `fr`+):** Logical Tailwind properties (`ms-*`, `me-*`, `ps-*`, `pe-*`, `start-*`, `end-*`) for seamless `RTL`/`LTR` switching; exact i18n library pending founder pick.
+- **Multilingual (`ar`, `en`, `fr`+):** `next-intl` (approved) + logical Tailwind properties (`ms-*`, `me-*`, `ps-*`, `pe-*`, `start-*`, `end-*`) for seamless `RTL`/`LTR` switching.
+- **Database & schema:** Neon Postgres + Drizzle ORM (approved for Phase 2; typed JSON adapters behind hexagonal ports in Phase 1).
+- **ARIA/keyboard escape hatch:** Zero hand-rolled ARIA/keyboard; single `@radix-ui/*` package only if a widget is missing from `@astryxdesign/core@0.1.8` (approved).
+- **Hosting:** Vercel unavailable; Netlify dropped. Upstash confirmed data-only (`Redis`/`QStash`/`Workflow`/`Vector`/`Ratelimit`/`Blob`), not a web host. Pending pick between Cloudflare Pages (static export Phase 1) vs Cloudflare Workers + `@opennextjs/cloudflare` (SSR) + custom subdomain.
 - **Doctor sampling (Phase 1):** All 200 unique index cards (`EN`+`AR`) + 36-doctor stratified dispersion deep scrape (`Doc_Cd` 100-bins + `Dep_Grp` + photo/placeholder + `Doc_Cd=754` + `Doc_Cd=0` + Dr. Sherif Fam `Doc_Cd=233`), followed by a second scrape later.

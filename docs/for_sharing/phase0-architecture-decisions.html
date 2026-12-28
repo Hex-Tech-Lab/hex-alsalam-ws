@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>hex-alsalam-ws — Phase 0 Architecture Decisions</title>
+  <style>
+    :root { --bg:#0b1220; --card:#111a2e; --border:#23314f; --text:#e6edf7; --muted:#93a4c3; --accent:#2dd4bf; --rec:#132a2c; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.5; padding:28px; }
+    .wrap { max-width: 1220px; margin: 0 auto; }
+    h1 { margin:0 0 6px; font-size: 26px; }
+    .meta { color:var(--muted); font-size: 13px; margin-bottom: 24px; }
+    .meta a { color:var(--accent); text-decoration:none; }
+    h2 { margin: 28px 0 10px; font-size: 19px; color:#fff; border-bottom:1px solid var(--border); padding-bottom:6px; }
+    p.note { color:var(--muted); font-size: 13px; margin: 0 0 10px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:10px; overflow:hidden; margin-bottom: 18px; }
+    table { width:100%; border-collapse: collapse; font-size: 13px; }
+    th, td { padding:10px 12px; border-bottom:1px solid var(--border); border-right:1px solid var(--border); vertical-align: top; text-align:left; }
+    th:last-child, td:last-child { border-right:none; }
+    tr:last-child td { border-bottom:none; }
+    th { background:#16223b; color:#fff; font-weight:600; }
+    th.rec, td.rec { background: var(--rec); }
+    th.crit { width: 170px; color: var(--muted); }
+    code { background:#0a101d; padding:1px 5px; border-radius:4px; font-size: 12px; color:#7dd3fc; }
+    .pill { display:inline-block; background:#0f3d3e; color:var(--accent); border:1px solid #1f6f6a; border-radius:999px; font-size:11px; padding:1px 8px; margin-left:6px; }
+    ul { margin: 8px 0 0 18px; padding:0; color: var(--text); font-size: 13.5px; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <h1>hex-alsalam-ws — Phase 0 Architecture &amp; Stack Decision Sheet</h1>
+  <div class="meta">
+    Updated: 2026-12-28 Cairo (EET) &nbsp;|&nbsp;
+    Public: <a href="https://github.com/Hex-Tech-Lab/hex-alsalam-ws">Hex-Tech-Lab/hex-alsalam-ws</a> &nbsp;|&nbsp;
+    Private: <a href="https://github.com/Hex-Tech-Lab/hex-alsalam-ws-private">Hex-Tech-Lab/hex-alsalam-ws-private</a>
+  </div>
+
+  <h2>Verified Baseline (Last 3 Recent UI Projects)</h2>
+  <div class="card">
+    <table>
+      <thead><tr><th>Project</th><th>Framework</th><th>UI Kit</th><th>Motion</th><th>Upstash / Cloud</th></tr></thead>
+      <tbody>
+        <tr><td><code>hex-expan/web</code></td><td>Next.js <code>16.4.5</code>, React <code>19.2.7</code>, Tailwind <code>4.3.0</code>, TS <code>6.0.3</code></td><td><code>@astryxdesign/core</code> <code>0.1.8</code> + <code>theme-neutral</code> <code>0.1.8</code></td><td><code>framer-motion</code> <code>12.40.0</code></td><td><code>@upstash/blob</code> <code>0.0.13</code>, Cloudflare R2</td></tr>
+        <tr><td><code>hex-diva</code></td><td>Next.js <code>16.2.6</code>, React <code>19.2.7</code>, Tailwind <code>4.3.0</code>, TS <code>6.0.3</code></td><td><code>@astryxdesign/core</code> <code>^0.1.4</code> + <code>theme-neutral</code> <code>^0.1.4</code></td><td><code>framer-motion</code> <code>^12.40.0</code></td><td><code>@upstash/redis</code>, <code>qstash</code>, <code>ratelimit</code>, <code>vector</code></td></tr>
+        <tr><td><code>hex-yt-intel/web</code></td><td>Next.js <code>16.3.8</code>, React <code>19.2.7</code>, Tailwind <code>4.3.0</code></td><td>Custom</td><td><code>framer-motion</code> <code>^12.40.0</code></td><td>Cloudflare Worker (<code>wrangler</code>)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">Verified on disk: <code>@astryxdesign/core</code> <code>0.1.8</code> ships 123 exports, internal dep <code>intl-messageformat</code> <code>^11.2.9</code>, peers <code>@stylexjs/stylex</code> <code>^0.19.0</code> + React <code>&gt;=19</code>, and zero <code>@radix-ui/*</code> dependencies.</p>
+
+  <h2>1. Multilingual (ar RTL, en, fr + Future Locales)</h2>
+  <div class="card">
+    <table>
+      <thead><tr><th class="crit">Criterion</th><th class="rec">A. <code>next-intl</code> <span class="pill">Recommended</span></th><th>B. <code>react-intl</code> (FormatJS)</th><th>C. <code>Paraglide JS</code> (Inlang)</th></tr></thead>
+      <tbody>
+        <tr><td>1. Core strength</td><td class="rec">Purpose-built for Next.js App Router (<code>[locale]</code>, RSC, middleware, SSG)</td><td>Mature ICU standard engine (<code>intl-messageformat</code>)</td><td>Compile-time zero-runtime message functions</td></tr>
+        <tr><td>2. Astryx &amp; stack fit</td><td class="rec">Shares exact <code>intl-messageformat</code> engine bundled in Astryx <code>0.1.8</code></td><td>Same ICU engine; pairs cleanly with React 19</td><td>Works with React 19; extra build plugin with StyleX</td></tr>
+        <tr><td>3. ar / en / fr RTL &amp; plurals</td><td class="rec">Full ICU Arabic 6-plural rules + localized URLs + <code>dir</code> switch</td><td>Full Arabic/French ICU plurals, dates, numbers</td><td>ICU/plural rules supported; manual routing setup</td></tr>
+        <tr><td>4. Why choose it</td><td class="rec">Zero reinventing routing; SSR/SSG-safe; clean JSON catalogs for 4+ locales</td><td>Best if migrating to non-Next.js React apps later</td><td>Smallest client JS bundle; compile-time missing-key errors</td></tr>
+        <tr><td>5. Why not choose it</td><td class="rec">Tied to Next.js App Router conventions</td><td>More boilerplate for RSC &amp; locale routing</td><td>Smaller Next.js 16 ecosystem; fewer RTL/StyleX recipes</td></tr>
+        <tr><td>6. Industry norm / verdict</td><td class="rec">De facto Next.js App Router i18n standard — pick A</td><td>Strong enterprise fallback</td><td>Rising SPA option</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>2. Headless ARIA / Keyboard Escape Hatch ("Why Radix in specific?")</h2>
+  <p class="note">Zero hand-rolled ARIA or keyboard behavior. Only used if Astryx <code>0.1.8</code> (123 exports) actually lacks a needed widget.</p>
+  <div class="card">
+    <table>
+      <thead><tr><th class="crit">Criterion</th><th class="rec">A. <code>@radix-ui/*</code> single pkg <span class="pill">Recommended</span></th><th>B. <code>React Aria</code> (Adobe)</th><th>C. <code>Base UI</code> (MUI)</th></tr></thead>
+      <tbody>
+        <tr><td>1. Core strength</td><td class="rec">Granular single-primitive npm packages (install 1 widget only)</td><td>Strongest WAI-ARIA + intl calendar/date/locale hooks</td><td>Modern unstyled successor from former Radix + MUI authors</td></tr>
+        <tr><td>2. RTL &amp; Arabic/French a11y</td><td class="rec">Native <code>dir="rtl"</code> keyboard nav &amp; screen-reader parity</td><td>Best global calendar/date/combobox RTL coverage</td><td>Good modern RTL/focus handling; fewer battle-tests</td></tr>
+        <tr><td>3. Stack &amp; Astryx fit</td><td class="rec">Unstyled; wraps StyleX/Tailwind cleanly with minimal footprint</td><td>Unstyled, heavier hook/prop API to wrap with Astryx</td><td>Unstyled, React 19-first design</td></tr>
+        <tr><td>4. Why choose it</td><td class="rec">Add only the 1 missing widget; widest React 19 proof &amp; AI/docs coverage</td><td>Best if Phase 2 booking needs rich Arabic date/range pickers</td><td>Clean modern API if Radix maintenance slows</td></tr>
+        <tr><td>5. Why not choose it</td><td class="rec">Less built-in intl calendar/date logic than React Aria</td><td>Steeper API complexity &amp; heavier hooks for simple widgets</td><td>Newer release line; fewer community audits</td></tr>
+        <tr><td>6. Industry norm / verdict</td><td class="rec">Default headless React escape hatch — keep A as 1-widget backup</td><td>Runner-up for heavy Arabic calendars</td><td>Watchlist alternative</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>3. Hosting &amp; Live Subdomain Preview (Updated — Vercel Unavailable, Netlify Dropped)</h2>
+  <p class="note">Verified: Upstash is strictly a serverless data/infra layer (<code>Redis</code>, <code>QStash</code>, <code>Workflow</code>, <code>Vector</code>, <code>Ratelimit</code>, <code>Blob</code>) over HTTP — it does NOT host Next.js HTML/CSS/JS bundles.</p>
+  <div class="card">
+    <table>
+      <thead><tr><th class="crit">Criterion</th><th class="rec">A. Cloudflare Pages — Static Export <span class="pill">Recommended (Phase 1)</span></th><th>B. Cloudflare Workers + OpenNext (SSR)</th><th>C. Upstash (Data Layer Only)</th></tr></thead>
+      <tbody>
+        <tr><td>1. Core strength</td><td class="rec">Unlimited free bandwidth, zero Worker size cap, zero adapter bugs, global CDN</td><td>Full Next.js 16 SSR, ISR, Server Actions, middleware on Cloudflare edge</td><td>HTTP serverless <code>Redis</code>, <code>QStash</code>/<code>Workflow</code>, <code>Vector</code>, <code>Ratelimit</code>, <code>Blob</code></td></tr>
+        <tr><td>2. Next.js 16 fit</td><td class="rec">Clean <code>output: 'export'</code> for <code>[locale]/...</code> (<code>en</code>, <code>ar</code>, <code>fr</code>) + client search/filters</td><td>Supported via <code>@opennextjs/cloudflare</code> + <code>nodejs_compat</code></td><td>N/A — cannot serve Next.js pages or React bundles</td></tr>
+        <tr><td>3. Free-tier limits</td><td class="rec">Unlimited requests &amp; bandwidth; 500 builds/mo; no 3 MiB script cap</td><td>Free tier enforces 3 MiB compressed Worker script cap (Paid = $5/mo, 15 MiB)</td><td>Free tiers + K.'s existing Upstash credit</td></tr>
+        <tr><td>4. Why choose it</td><td class="rec">Phase 1 hospital data is pre-renderable; instant CF DNS subdomain; Phase 2 APIs run in a tiny separate Worker</td><td>Only needed for day-1 dynamic SSR, middleware redirects, or Server Actions</td><td>Always pair with A or B for caching, rate limiting, QStash jobs, and Blob media</td></tr>
+        <tr><td>5. Why not choose it</td><td class="rec">No dynamic API routes inside the static bundle (Phase 2 adds tiny Worker or moves to B)</td><td>Next.js 16 + Astryx + Framer Motion + <code>next-intl</code> risks exceeding 3 MiB free cap</td><td>Cannot host the website itself</td></tr>
+        <tr><td>6. Industry norm / verdict</td><td class="rec">Safest free zero-limit host for Phase 1 — pick A + pair with C</td><td>Strong Phase 2 upgrade path (or $5/mo Workers Paid)</td><td>Required companion layer (not a web host)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>4. Free Database (Replacing Supabase; JSON First, Twofold Schema Now)</h2>
+  <p class="note">Schema models doctors twofold from day one: (1) many-to-many Departments/Clinics/Services, (2) hierarchical Org Structure (e.g., Dr. Sherif Fam, <code>Doc_Cd=233</code>, Medical Director).</p>
+  <div class="card">
+    <table>
+      <thead><tr><th class="crit">Criterion</th><th class="rec">A. Neon Postgres + Drizzle <span class="pill">Recommended</span></th><th>B. Cloudflare D1 (SQLite) + Drizzle</th><th>C. Turso (libSQL/SQLite) + Drizzle</th></tr></thead>
+      <tbody>
+        <tr><td>1. Core strength</td><td class="rec">True serverless Postgres, scale-to-zero, PR database branching</td><td>Edge SQLite inside Cloudflare free tier, fast reads</td><td>Distributed SQLite over HTTP, replicas &amp; branching</td></tr>
+        <tr><td>2. Free tier &amp; longevity</td><td class="rec">Generous free compute/storage, no Supabase-style pause trap</td><td>Bundled in Cloudflare account free tier</td><td>Generous free tier reads/writes</td></tr>
+        <tr><td>3. Twofold schema fit</td><td class="rec">Recursive CTEs (<code>WITH RECURSIVE</code>), real FKs, enums, JSONB, Arabic FTS</td><td>Handles joins &amp; CTEs; weaker JSON/FTS/enum tools (SQLite)</td><td>Joins &amp; CTEs; SQLite limits on complex scheduling</td></tr>
+        <tr><td>4. Why choose it</td><td class="rec">Zero lock-in Postgres, native Vercel integration, pairs with Upstash Redis</td><td>Lowest latency if hosting moves to Cloudflare Workers</td><td>Simple HTTP client from Vercel without poolers</td></tr>
+        <tr><td>5. Why not choose it</td><td class="rec">Minor cold-start wake latency (hidden by Upstash Redis cache)</td><td>Tightly tied to CF Workers runtime; awkward from Vercel</td><td>Smaller Postgres-tool ecosystem; SQLite write limits</td></tr>
+        <tr><td>6. Industry norm / verdict</td><td class="rec">Top free serverless Postgres replacing Supabase — pick A</td><td>Strong if moving full stack to Cloudflare</td><td>Good lightweight SQLite option</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Upstash &amp; Cloudflare Parity</h2>
+  <div class="card" style="padding:14px 18px;">
+    <ul>
+      <li>Phase 1 runs on typed local/static JSON adapters (<code>src/domain/</code> + <code>src/infrastructure/data/</code>) with zero DB/paid service dependency.</li>
+      <li>Phase 2 wires parity stack behind the same adapter ports: <code>@upstash/redis</code> (caching/sessions), <code>@upstash/qstash</code> (scheduled re-scrapes &amp; booking reminders), <code>@upstash/ratelimit</code> (public forms), and <code>@upstash/blob</code> or Cloudflare R2 (media).</li>
+    </ul>
+  </div>
+</div>
+</body>
+</html>

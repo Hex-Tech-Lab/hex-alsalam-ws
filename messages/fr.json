@@ -1,0 +1,40 @@
+{
+  "brand": {
+    "name": "Hôpital Al Salam",
+    "branch": "Mohandessin",
+    "hotlineLabel": "Urgences 24h/24",
+    "hotline": "15745",
+    "address": "3 rue Syria, El Mohandeseen, Gizeh, Égypte"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "clinics": "Cliniques",
+    "services": "Services",
+    "doctors": "Médecins",
+    "org": "Direction",
+    "contractors": "Assurances",
+    "faqs": "FAQ",
+    "contact": "Contact",
+    "book": "Prendre rendez-vous"
+  },
+  "hero": {
+    "eyebrow": "Mohandessin · Le Caire · Urgences 24h/24",
+    "title": "Des soins médicaux spécialisés, repensés pour la clarté et la rapidité.",
+    "subtitle": "Découvrez {clinics} cliniques externes, {services} services diagnostiques, {doctors} médecins et {contractors} partenaires d'assurance.",
+    "ctaPrimary": "Trouver un médecin",
+    "ctaSecondary": "Appeler le 15745"
+  },
+  "sections": {
+    "clinicsTitle": "Cliniques externes",
+    "servicesTitle": "Services diagnostiques et de soutien",
+    "doctorsTitle": "Annuaire médical",
+    "orgTitle": "Direction médicale et organigramme",
+    "orgNotice": "Aperçu du double schéma : l'ancien site ne contient aucun organigramme. Dr Sherif Fam (Doc_Cd=233) est positionné selon les indications du fondateur ; les autres postes attendent confirmation.",
+    "contractorsTitle": "Assurances et partenaires",
+    "deepProfileBadge": "Profil complet",
+    "indexOnlyBadge": "Fiche index",
+    "searchPlaceholder": "Rechercher un médecin, une spécialité ou une assurance...",
+    "footerRights": "Hôpital Al Salam — Mohandessin. Prototype multilingue moderne."
+  }
+}
