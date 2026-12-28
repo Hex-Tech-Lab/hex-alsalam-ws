@@ -1,0 +1,26 @@
+.gitignore
+  h_cdd764b4030252 1-22
+AGENTS.md
+  h_cdd764b4030252 1-47
+CLAUDE.md
+  h_cdd764b4030252 1-36
+GEMINI.md
+  h_cdd764b4030252 1-28
+docs/adr/README.md
+  h_cdd764b4030252 1-19
+docs/agent_ledger.jsonl
+  h_cdd764b4030252 1-2
+tech-freeze.json
+  h_cdd764b4030252 1-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "934ffb7e9dc9eb438cb5f45a9ec90340d19e5eee",
+  "prompts": {},
+  "humans": {
+    "h_cdd764b4030252": {
+      "author": "CCW <104952356+TechHypeXP@users.noreply.github.com>"
+    }
+  }
+}
