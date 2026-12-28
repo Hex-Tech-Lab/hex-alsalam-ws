@@ -1,0 +1,32 @@
+apps/web/src/app/[locale]/layout.tsx
+  h_cdd764b4030252 15-16,33-41
+apps/web/src/app/globals.css
+  h_cdd764b4030252 7-8,15-19,25-124,164-187
+apps/web/src/components/DepartmentDetailView.tsx
+  h_cdd764b4030252 8,44-47,67
+apps/web/src/components/DoctorProfileView.tsx
+  h_cdd764b4030252 9,92-95,115
+apps/web/src/components/HospitalPortal.tsx
+  h_cdd764b4030252 20,283-290,327-328
+apps/web/src/components/ThemeToggle.tsx
+  h_cdd764b4030252 1-56
+docs/agent_ledger.jsonl
+  h_cdd764b4030252 9
+packages/domain/src/data/departments.json
+  h_cdd764b4030252 147,210,443,1643
+packages/domain/src/data/doctors-deep.json
+  h_cdd764b4030252 20255-20257,20427-20429,20554-20556
+packages/domain/src/data/doctors-index.json
+  h_cdd764b4030252 7451-7453,7491-7493,7531-7533
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "838836056024dae61df63b169fc33e0582a2c49f",
+  "prompts": {},
+  "humans": {
+    "h_cdd764b4030252": {
+      "author": "CCW <104952356+TechHypeXP@users.noreply.github.com>"
+    }
+  }
+}
