@@ -19,7 +19,9 @@ import { Link } from "@/i18n/navigation";
 import { copyTextSafely } from "@/lib/clipboard";
 import { motionTokens, springs } from "@/lib/motion-tokens";
 import { BackToTop } from "./BackToTop";
+import { HeritageScrollTimeline } from "./HeritageScrollTimeline";
 import { OrgStructureTree } from "./OrgStructureTree";
+import { RollingCounter } from "./RollingCounter";
 import { ScrollProgressRail } from "./ScrollProgressRail";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -191,12 +193,12 @@ export function HospitalPortal({
     target: heroRef,
     offset: ["start start", "end start"],
   });
-  const glowOneY = useTransform(heroProgress, [0, 1], [0, 72]);
-  const glowTwoY = useTransform(heroProgress, [0, 1], [0, -56]);
-  const heroContentY = useTransform(heroProgress, [0, 1], [0, 34]);
-  const heroContentScale = useTransform(heroProgress, [0, 1], [1, 0.965]);
-  const heroContentOpacity = useTransform(heroProgress, [0, 1], [1, 0.72]);
-  const statsY = useTransform(heroProgress, [0, 1], [0, -18]);
+  const glowOneY = useTransform(heroProgress, [0, 1], [0, 130]);
+  const glowTwoY = useTransform(heroProgress, [0, 1], [0, -95]);
+  const heroContentY = useTransform(heroProgress, [0, 1], [0, 62]);
+  const heroContentScale = useTransform(heroProgress, [0, 1], [1, 0.94]);
+  const heroContentOpacity = useTransform(heroProgress, [0, 1], [1, 0.55]);
+  const statsY = useTransform(heroProgress, [0, 1], [0, -34]);
 
   // Interactive Lab Prep state
   const labGuides: LabPrepGuide[] = site.labPrepGuides ?? [];
@@ -436,7 +438,7 @@ export function HospitalPortal({
               <span className="h-1.5 w-1.5 rounded-full bg-teal-600 dark:bg-teal-300" />
               {labels.hero.eyebrow}
             </span>
-            <h1 className="mt-5 text-4xl font-semibold leading-tight tracking-tight text-slate-950 md:text-5xl dark:text-white">
+            <h1 className="font-display mt-5 text-4xl font-semibold leading-[1.08] tracking-tight text-slate-950 md:text-6xl dark:text-white">
               {labels.hero.title}
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 md:text-lg dark:text-slate-300">
@@ -497,7 +499,10 @@ export function HospitalPortal({
                 className="rounded-2xl border border-slate-200 bg-white/85 p-5 shadow-xs hover:border-teal-400 dark:border-white/10 dark:bg-white/5 dark:hover:border-teal-400/40"
               >
                 <Icon icon={stat.icon} width={20} height={20} className="text-teal-700 dark:text-teal-300" />
-                <p className="mt-2.5 text-3xl font-semibold tabular-nums text-slate-950 dark:text-white">{stat.value}</p>
+                <RollingCounter
+                  value={stat.value}
+                  className="font-display mt-2.5 text-4xl font-semibold tabular-nums text-slate-950 dark:text-white"
+                />
                 <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">{stat.label}</p>
               </motion.div>
             ))}
@@ -537,7 +542,7 @@ export function HospitalPortal({
       <section id="departments" className="mx-auto max-w-7xl px-5 py-16">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <h2 className="text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl dark:text-white">
+            <h2 className="font-display text-2xl font-semibold tracking-tight text-slate-950 md:text-4xl dark:text-white">
               {labels.departments.title}
             </h2>
             <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-300">{labels.departments.subtitle}</p>
@@ -656,7 +661,7 @@ export function HospitalPortal({
         <div className="mx-auto max-w-7xl px-5">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <h2 className="text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl dark:text-white">
+              <h2 className="font-display text-2xl font-semibold tracking-tight text-slate-950 md:text-4xl dark:text-white">
                 {labels.doctors.title}
               </h2>
               <p className="mt-1.5 max-w-2xl text-sm text-slate-600 dark:text-slate-300">
@@ -846,7 +851,7 @@ export function HospitalPortal({
         <section id="lab-prep" className="mx-auto max-w-7xl px-5 py-16">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <h2 className="text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl dark:text-white">
+              <h2 className="font-display text-2xl font-semibold tracking-tight text-slate-950 md:text-4xl dark:text-white">
                 {labels.labPrep.title}
               </h2>
               <p className="mt-1.5 max-w-2xl text-sm text-slate-600 dark:text-slate-300">
@@ -994,7 +999,7 @@ export function HospitalPortal({
       <section id="org" className="border-t border-slate-200 bg-white py-16 dark:border-slate-800 dark:bg-[#0b1624]">
         <div className="mx-auto max-w-5xl px-5">
           <div className="mb-8">
-            <h2 className="text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl dark:text-white">
+            <h2 className="font-display text-2xl font-semibold tracking-tight text-slate-950 md:text-4xl dark:text-white">
               {labels.org.title}
             </h2>
             <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-300">{labels.org.subtitle}</p>
@@ -1015,7 +1020,7 @@ export function HospitalPortal({
         <div className="mx-auto max-w-7xl px-5">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <h2 className="text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl dark:text-white">
+              <h2 className="font-display text-2xl font-semibold tracking-tight text-slate-950 md:text-4xl dark:text-white">
                 {labels.insurance.title}
               </h2>
               <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-300">{labels.insurance.subtitle}</p>
@@ -1064,43 +1069,14 @@ export function HospitalPortal({
         </div>
       </section>
 
-      {/* Heritage / History Timeline (1982–Today) */}
+      {/* Editorial Sticky Scroll-Scrubbed Heritage Timeline (1982–2026) */}
       {history.length > 0 && (
-        <section id="history" className="border-t border-slate-200 bg-white py-16 dark:border-slate-800 dark:bg-[#0b1624]">
-          <div className="mx-auto max-w-6xl px-5">
-            <div className="mb-10">
-              <h2 className="text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl dark:text-white">
-                {labels.history.title}
-              </h2>
-              <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-300">{labels.history.subtitle}</p>
-            </div>
-            <div className="grid gap-5 md:grid-cols-4">
-              {history.map((m, idx) => (
-                <motion.div
-                  key={m.year}
-                  initial={{ opacity: 1, y: reduce ? 0 : motionTokens.distance.sm }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  whileHover={reduce ? undefined : { y: -2 }}
-                  viewport={{ once: true, amount: 0.2 }}
-                  transition={{
-                    duration: motionTokens.duration.normal,
-                    delay: idx * 0.05,
-                    ease: motionTokens.easing.smooth,
-                  }}
-                  className="rounded-2xl border border-slate-200 bg-slate-50 p-5 dark:border-slate-800 dark:bg-[#0f1d2e]"
-                >
-                  <span className="tag-rect tag-teal">{m.year}</span>
-                  <h3 className="mt-3 text-base font-semibold text-slate-950 dark:text-white">
-                    {pickText(m.title, locale)}
-                  </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-                    {pickText(m.detail, locale)}
-                  </p>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-        </section>
+        <HeritageScrollTimeline
+          title={labels.history.title}
+          subtitle={labels.history.subtitle}
+          milestones={history}
+          locale={locale}
+        />
       )}
 
       {/* About & Verified FAQs */}

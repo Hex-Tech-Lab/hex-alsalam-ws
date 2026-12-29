@@ -2,10 +2,12 @@ import type { ReactNode } from "react";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
-import { Cairo, Inter } from "next/font/google";
+import { Cairo, Fraunces, Inter } from "next/font/google";
+import { IconifyInit } from "@/components/IconifyInit";
 import { isRtlLocale, routing } from "@/i18n/routing";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
+const fraunces = Fraunces({ subsets: ["latin"], variable: "--font-display", weight: ["400", "500", "600", "700"] });
 const cairo = Cairo({ subsets: ["arabic", "latin"], variable: "--font-cairo" });
 
 export function generateStaticParams() {
@@ -34,12 +36,13 @@ export default async function LocaleLayout({
       lang={locale}
       dir={dir}
       suppressHydrationWarning
-      className={`${inter.variable} ${cairo.variable}`}
+      className={`${inter.variable} ${fraunces.variable} ${cairo.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>
       <body className="min-h-screen bg-slate-50 font-sans text-slate-900 antialiased dark:bg-[#07111c] dark:text-slate-100">
+        <IconifyInit />
         <NextIntlClientProvider messages={messages}>
           {children}
         </NextIntlClientProvider>

@@ -20,7 +20,19 @@
     "@astryxdesign/theme-neutral": "0.1.8",
     "@stylexjs/stylex": "^0.19.0",
     "typescript": "6.0.3",
-    "zod": "4.6.5"
+    "zod": "4.6.7",
+    "@schedule-x/react": "4.1.0",
+    "@schedule-x/calendar": "4.9.2",
+    "@schedule-x/translations": "4.9.2",
+    "@schedule-x/theme-default": "4.9.2",
+    "@schedule-x/drag-and-drop": "3.7.3",
+    "@schedule-x/event-modal": "4.9.2",
+    "@schedule-x/events-service": "4.9.2",
+    "@schedule-x/calendar-controls": "4.9.2",
+    "temporal-polyfill": "0.3.2",
+    "@tanstack/react-table": "9.3.8",
+    "react-hook-form": "7.94.0",
+    "@hookform/resolvers": "7.0.39"
   },
   "upstash_parity_refs_hex_diva_expan": {
     "@upstash/redis": "1.38.0",

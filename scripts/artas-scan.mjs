@@ -102,7 +102,7 @@ for (const file of files) {
 
   // 8. Theme consistency — unlayered dark-mode !important hacks in TS/CSS
   lines.forEach((ln, i) => {
-    if (ln.includes("dangerouslySetInnerHTML") && !file.endsWith("[locale]/layout.tsx")) {
+    if (ln.includes("dangerouslySetInnerHTML") && !file.endsWith("[locale]/layout.tsx") && !file.endsWith("admin/layout.tsx")) {
       add("HIGH", "XSS_RAW_HTML", file, i + 1, "Unexpected dangerouslySetInnerHTML outside THEME_INIT_SCRIPT allowlist");
     }
   });

@@ -140,3 +140,82 @@ export const contractors = pgTable("contractors", {
   nameFr: text("name_fr"),
   logoUrl: text("logo_url").notNull(),
 });
+
+/** Phase 2 Scheduling Engine (Option A: Neon Postgres + Upstash Redis/QStash). */
+export const appointmentStatusEnum = pgEnum("appointment_status", [
+  "pending",
+  "confirmed",
+  "checked_in",
+  "completed",
+  "cancelled",
+  "no_show",
+]);
+
+export const bookingSourceEnum = pgEnum("booking_source", ["web", "phone", "walk_in"]);
+
+export const scheduleExceptionTypeEnum = pgEnum("schedule_exception_type", [
+  "vacation",
+  "conference",
+  "holiday",
+  "closure",
+]);
+
+export const doctorSchedules = pgTable("doctor_schedules", {
+  id: text("id").primaryKey(),
+  docCd: integer("doc_cd")
+    .notNull()
+    .references(() => doctors.docCd, { onDelete: "cascade" }),
+  depCd: integer("dep_cd").references(() => departments.depCd, { onDelete: "set null" }),
+  weekday: integer("weekday").notNull(), // 0 = Sun .. 6 = Sat
+  startTime: text("start_time").notNull(), // HH:mm Africa/Cairo
+  endTime: text("end_time").notNull(),
+  slotMinutes: integer("slot_minutes").notNull().default(20),
+  bufferMinutes: integer("buffer_minutes").notNull().default(0),
+  roomLabel: text("room_label").notNull().default("Outpatient Clinic"),
+  maxOverbook: integer("max_overbook").notNull().default(0),
+  active: boolean("active").notNull().default(true),
+  updatedAt: timestamp("updated_at", { withTimezone: true }).defaultNow().notNull(),
+});
+
+export const scheduleExceptions = pgTable("schedule_exceptions", {
+  id: text("id").primaryKey(),
+  docCd: integer("doc_cd")
+    .notNull()
+    .references(() => doctors.docCd, { onDelete: "cascade" }),
+  date: text("date").notNull(), // YYYY-MM-DD
+  type: scheduleExceptionTypeEnum("type").notNull(),
+  reason: text("reason").notNull(),
+  createdAt: timestamp("created_at", { withTimezone: true }).defaultNow().notNull(),
+});
+
+export const appointments = pgTable(
+  "appointments",
+  {
+    id: text("id").primaryKey(),
+    referenceCode: text("reference_code").notNull().unique(),
+    docCd: integer("doc_cd")
+      .notNull()
+      .references(() => doctors.docCd, { onDelete: "restrict" }),
+    depCd: integer("dep_cd").references(() => departments.depCd, { onDelete: "set null" }),
+    shiftId: text("shift_id").references(() => doctorSchedules.id, { onDelete: "set null" }),
+    date: text("date").notNull(),
+    startTime: text("start_time").notNull(),
+    endTime: text("end_time").notNull(),
+    patientName: text("patient_name").notNull(),
+    patientPhone: text("patient_phone").notNull(),
+    notes: text("notes").notNull().default(""),
+    status: appointmentStatusEnum("status").notNull().default("pending"),
+    source: bookingSourceEnum("source").notNull().default("web"),
+    createdAt: timestamp("created_at", { withTimezone: true }).defaultNow().notNull(),
+    updatedAt: timestamp("updated_at", { withTimezone: true }).defaultNow().notNull(),
+  },
+  (t) => [uniqueIndex("appointments_active_slot_idx").on(t.docCd, t.date, t.startTime)]
+);
+
+export const bookingAuditLog = pgTable("booking_audit_log", {
+  id: text("id").primaryKey(),
+  appointmentId: text("appointment_id").references(() => appointments.id, { onDelete: "set null" }),
+  action: text("action").notNull(),
+  summary: text("summary").notNull(),
+  atUtc: timestamp("at_utc", { withTimezone: true }).defaultNow().notNull(),
+});

@@ -8,6 +8,46 @@
 
 @theme inline {
   --font-sans: var(--font-inter), var(--font-cairo), system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-display), var(--font-cairo), Georgia, serif;
+}
+
+.font-display {
+  font-family: var(--font-display), var(--font-cairo), Georgia, serif;
+}
+
+html[lang="ar"] .font-display {
+  font-family: var(--font-cairo), system-ui, sans-serif;
+}
+
+/* Schedule-X brand & dark theme tuning */
+.sx-alsalam-wrap {
+  --sx-color-primary: #0f766e;
+  --sx-color-on-primary: #ffffff;
+  --sx-color-primary-container: #ccfbf1;
+  --sx-color-on-primary-container: #042f2e;
+}
+
+.sx-alsalam-wrap .sx-react-calendar-wrapper {
+  width: 100%;
+  min-height: 620px;
+  height: 70vh;
+  max-height: 820px;
+}
+
+html.dark .sx-alsalam-wrap {
+  --sx-color-primary: #2dd4bf;
+  --sx-color-on-primary: #042f2e;
+  --sx-color-surface: #0f1d2e;
+  --sx-color-surface-dim: #0b1624;
+  --sx-color-surface-bright: #15263a;
+  --sx-color-surface-container: #0f1d2e;
+  --sx-color-surface-container-low: #0a1624;
+  --sx-color-surface-container-high: #16283e;
+  --sx-color-on-surface: #f1f5f9;
+  --sx-color-outline: #263d57;
+  --sx-color-outline-variant: #1f334d;
+  --sx-color-background: #0f1d2e;
+  --sx-color-on-background: #f1f5f9;
 }
 
 html {

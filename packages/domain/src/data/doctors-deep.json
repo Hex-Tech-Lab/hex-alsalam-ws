@@ -173,23 +173,36 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Oncology & Radiatherapy - National Canser Institute - Cairo University"
+        "Former Chairman, Radiotherapy Treatment Department, National Cancer Institute (Cairo University)",
+        "Founder & Chairman, Barsoum Oncology Center (BOC), Dokki",
+        "Clinical oncology and modern radiotherapy (IMRT and image-guided radiotherapy)",
+        "Advanced breast cancer and prostate cancer management",
+        "International training at Institut Gustave-Roussy (Paris), AVL (Amsterdam), and Royal Marsden Hospital (London)"
       ],
       "ar": [
-        "أستاذ علاج الآورام والأشعة العلاجية - المعهد القومي للأورام - جامعة القاهرة",
-        "حجز موعد"
+        "علاج الأورام الإكلينيكي وتقنيات العلاج الإشعاعي الحديثة (IMRT والإشعاع الموجّه بالصور)",
+        "علاج حالات سرطان الثدي وسرطان البروستاتا المتقدمة",
+        "تدريب دولي في معهد غوستاف روسي (باريس) ومعهد AVL (أمستردام) ومستشفى رويال مارسدن (لندن)"
       ],
       "fr": [
-        "Professeur en Oncologie et Radiatherapy - National Canser Institute - Université du Caire"
+        "Oncologie clinique et radiothérapie moderne (IMRT et radiothérapie guidée par l'image)",
+        "Prise en charge avancée des cancers du sein et de la prostate",
+        "Formation internationale à l'Institut Gustave-Roussy (Paris), à l'AVL (Amsterdam) et au Royal Marsden Hospital (Londres)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Mohsen Barsoum — Professor of Oncology & Radiotherapy - National Cancer Institute - Cairo University.",
-        "ar": "د.محسن برسوم — أستاذ علاج الأورام والأشعة العلاجية - المعهد القومي للأورام - جامعة القاهرة.",
-        "fr": "Dr Mohsen Barsoum — Professeur en Oncologie et Radiothérapie - Institut national du cancer - Université du Caire."
+        "en": "Prof. Dr. Mohsen Barsoum — Professor of Clinical Oncology & Radiotherapy at the National Cancer Institute, Cairo University, practicing at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. محسن برسوم — أستاذ علاج الأورام والعلاج الإشعاعي بالمعهد القومي للأورام، جامعة القاهرة، بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Mohsen Barsoum — Professeur d'oncologie clinique et de radiothérapie à l'Institut national du cancer de l'Université du Caire, exerçant à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": "Barsoum Oncology Center (BOC)",
+          "address": "92 El Tahrir Street, Saridar Medical Tower, Floor 6, Dokki, Giza, Egypt",
+          "phone": "+20 2 37606660 / +20 2 37612568 / +20 2 37612681 / +20 1010056056 / +20 1022917171"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -524,23 +537,36 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Urology - Faculty of Medicine - Cairo University"
+        "Director, King Fahd Uronephrology Center, Cairo University",
+        "Chairman, Scientific Council for the Egyptian Fellowship of Urology",
+        "General urology and kidney disorders",
+        "Uro-oncology",
+        "Academic leadership and postgraduate urology fellowship training"
       ],
       "ar": [
-        "أستاذ جراحة المسالك البولية - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "جراحة المسالك البولية العامة وأمراض الكلى",
+        "أورام المسالك البولية",
+        "القيادة الأكاديمية والتدريب في الزمالة المصرية للمسالك البولية"
       ],
       "fr": [
-        "Professeur en Urologie - Faculté de médecine — Université du Caire"
+        "Urologie générale et pathologies rénales",
+        "Uro-oncologie",
+        "Direction académique et formation en fellowship d'urologie"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Ahmed Morsy — Professor of Urology - Faculty of Medicine - Cairo University.",
-        "ar": "د.احمد مرسى — أستاذ جراحة المسالك البولية - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Ahmed Morsy — Professeur en Urologie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Ahmed Morsy — Professor of Urology at Cairo University and Chairman of the Urology Department at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. أحمد مرسي — أستاذ جراحة المسالك البولية بكلية الطب جامعة القاهرة ورئيس قسم المسالك البولية بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Ahmed Morsy — Professeur d'urologie à l'Université du Caire et chef du service d'urologie à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": "Mohandessin Private Clinic",
+          "address": "2 El-Fawakeh St., El Mohandeseen, Giza, Egypt (near Mostafa Mahmoud Mosque)",
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -636,23 +662,38 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Urology - Faculty of Medicine - Zagazig University"
+        "Professor / Emeritus Professor, Department of Urology and Genitourinary Surgery, Zagazig University",
+        "Consultant of Urology and Andrology, Mohandessin",
+        "Adult and pediatric urology and andrology",
+        "Prostate surgeries (open, transurethral resection, and laser procedures)",
+        "Urinary stone management (lithotripsy) and urinary incontinence"
       ],
       "ar": [
-        "أستاذ جراحة المسالك البولية - كليه الطب - جامعة الزقازيق",
-        "حجز موعد"
+        "جراحة المسالك البولية والتناسلية للبالغين والأطفال",
+        "جراحات البروستاتا (الجراحة المفتوحة والمنظار والليزر)",
+        "علاج حصوات المسالك البولية (التفتيت) وسلس البول",
+        "جراحات القيلة المائية ودوالي الخصية"
       ],
       "fr": [
-        "Professeur en Urologie - Faculté de médecine — Université de Zagazig"
+        "Urologie et andrologie de l'adulte et de l'enfant",
+        "Chirurgies prostatiques (ouverte, résection transurétrale et laser)",
+        "Traitement des calculs urinaires (lithotritie) et incontinence urinaire",
+        "Chirurgie de l'hydrocèle et de la varicocèle"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Hussein Abou Taleb — Professor of Urology - Faculty of Medicine - Zagazig University.",
-        "ar": "د.حسين ابو طالب — أستاذ جراحة المسالك البولية - كلية الطب - جامعة الزقازيق.",
-        "fr": "Dr Hussein Abou Taleb — Professeur en Urologie - Faculté de médecine — Université de Zagazig."
+        "en": "Prof. Dr. Hussein Abou Taleb — Professor of Urology at Zagazig University and Consultant Urologist at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. حسين صوفي أبو طالب — أستاذ جراحة المسالك البولية بكلية الطب جامعة الزقازيق واستشاري المسالك البولية بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Hussein Abou Taleb — Professeur d'urologie à l'Université de Zagazig et urologue consultant à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": "Mohandessin Private Clinic",
+          "address": "3 Salah El-Din Street (off Amr St., off Syria St.), Mohandeseen, Giza, Egypt",
+          "phone": "+20 2 33018670 / +20 2 33365050"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -1099,23 +1140,38 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Anesthesiology and Pain Relief - National cancer Institute - Cairo University"
+        "President & Founder, Egyptian Foundation for Interventional Pain Practice (EFIPP)",
+        "Past Chairman of Sections & Executive Board Member, World Institute of Pain (WIP)",
+        "Interventional pain management",
+        "Cancer pain relief and palliative care",
+        "Chronic pain treatments for adults and children"
       ],
       "ar": [
-        "أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للأورام - جامعة القاهرة",
-        "حجز موعد"
+        "علاج الألم التداخلي",
+        "تخفيف آلام الأورام والرعاية التلطيفية",
+        "علاج الألم المزمن للبالغين والأطفال",
+        "التخدير والعناية المركزة"
       ],
       "fr": [
-        "Professeur en Anesthesiology et Douleur Relief - Institut national du cancer - Université du Caire"
+        "Traitement interventionnel de la douleur",
+        "Soulagement de la douleur cancéreuse et soins palliatifs",
+        "Prise en charge de la douleur chronique chez l'adulte et l'enfant",
+        "Anesthésiologie et réanimation"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Magdy Ramzy Iskander — Professor of Anesthesiology and Pain Relief - National cancer Institute - Cairo University.",
-        "ar": "د.مجدى رمزى اسكندر — أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للأورام - جامعة القاهرة.",
-        "fr": "Dr Magdy Ramzy Iskander — Professeur en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire."
+        "en": "Prof. Dr. Magdy Ramzy Iskander — Professor of Anesthesiology, Intensive Care & Pain Management at the National Cancer Institute, Cairo University, practicing at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. مجدي رمزي إسكندر — أستاذ التخدير والعناية المركزة وعلاج الألم بالمعهد القومي للأورام، جامعة القاهرة، بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Magdy Ramzy Iskander — Professeur d'anesthésiologie, de soins intensifs et de médecine de la douleur à l'Institut national du cancer de l'Université du Caire, exerçant à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": "Private Office (Downtown Cairo)",
+          "address": "33 El-Kasr El-Eini St., Cairo, Egypt",
+          "phone": "+20 100 143 9375"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -1338,23 +1394,32 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Neurosugery & Spinal Surgery - Faculty of Medicine - Cairo University"
+        "Professor of Neurosurgery and Spine Surgery, Faculty of Medicine, Cairo University",
+        "Adult neurosurgery",
+        "Adult spine surgery"
       ],
       "ar": [
-        "أستاذ جراحة المخ و الأعصاب والعمود الفقري - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "جراحة المخ والأعصاب للبالغين",
+        "جراحة العمود الفقري للبالغين"
       ],
       "fr": [
-        "Professeur en Neurosugery et Spinal Chirurgie - Faculté de médecine — Université du Caire"
+        "Neurochirurgie adulte",
+        "Chirurgie du rachis adulte"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Omar Sorour — Professor of Neurosurgery & Spinal Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.عمر سرور — أستاذ جراحة المخ و الأعصاب والعمود الفقري - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Omar Sorour — Professeur en Neurochirurgie et Chirurgie du rachis - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Omar Sorour — Professor of Neurosurgery & Spinal Surgery at Cairo University, practicing at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. عمر سرور — أستاذ جراحة المخ والأعصاب والعمود الفقري بكلية الطب جامعة القاهرة بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Omar Sorour — Professeur de neurochirurgie et de chirurgie du rachis à l'Université du Caire, exerçant à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": "Bab El Louk Private Clinic",
+          "address": "2 Sherif Pasha St., Bab El Louk, Abdeen, Cairo, Egypt",
+          "phone": "+20 2 23932178"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -1659,21 +1724,28 @@
     },
     "bioLines": {
       "en": [
-        "Consultant Radiologist - Head of Rediology Department"
+        "Head of Radiology Department, General Manager & Board Member, Alsalam Hospital (Mohandessin)",
+        "Chairman & Co-Founder, YellowDotMed",
+        "Diagnostic radiology and department leadership (practicing at Alsalam Hospital since 1995)",
+        "Integrated radiology workflow and AI-driven imaging solutions (YellowDotMed)",
+        "Regional and international radiology governance (PAARS, ASR, ISR, RSNA, ESR)"
       ],
       "ar": [
-        "استشاري الأشعة - رئيش قسم الأشعة",
-        "حجز موعد"
+        "الأشعة التشخيصية وقيادة قسم الأشعة (يمارس بمستشفى السلام منذ عام 1995)",
+        "حلول سير عمل الأشعة المتكاملة وتقنيات التصوير المدعومة بالذكاء الاصطناعي (YellowDotMed)",
+        "التمثيل الإقليمي والدولي في جمعيات الأشعة (PAARS وASR وISR وRSNA وESR)"
       ],
       "fr": [
-        "Consultant Radiologue - Chef de Rediology Service"
+        "Radiologie diagnostique et direction de service (à l'hôpital Alsalam depuis 1995)",
+        "Flux de travail en radiologie intégrée et solutions d'imagerie par IA (YellowDotMed)",
+        "Gouvernance régionale et internationale en radiologie (PAARS, ASR, ISR, RSNA, ESR)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Emad Shenouda Naguib — Consultant Radiologist - Head of Radiology Department.",
-        "ar": "د.عماد شنوده نجيب — استشاري الأشعة - رئيس قسم الأشعة.",
-        "fr": "Dr Emad Shenouda Naguib — Consultant Radiologue - Chef du service de radiologie."
+        "en": "Dr. Emad Shenouda Naguib — Consultant Radiologist, Head of Radiology Department, and General Manager at Alsalam Hospital, Mohandessin.",
+        "ar": "د. عماد شنودة نجيب — استشاري الأشعة ورئيس قسم الأشعة والمدير العام في مستشفى السلام بالمهندسين.",
+        "fr": "Dr Emad Shenouda Naguib — Radiologue consultant, chef du service de radiologie et directeur général à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
@@ -1962,23 +2034,32 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Otolaryngology, Head & Neck Surgery - Faculty of Medicine - Cairo University"
+        "Professor of Otolaryngology, Head & Neck Surgery, Faculty of Medicine, Cairo University",
+        "Otolaryngology (ear, nose, and throat — ENT)",
+        "Head and neck surgery"
       ],
       "ar": [
-        "أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أمراض وجراحة الأنف والأذن والحنجرة",
+        "جراحة الرأس والرقبة"
       ],
       "fr": [
-        "Professeur en ORL (Oto-rhino-laryngologie), Tête et cou Chirurgie - Faculté de médecine — Université du Caire"
+        "Oto-rhino-laryngologie (ORL)",
+        "Chirurgie de la tête et du cou"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Sherif Adly Raafat — Professor of Otolaryngology, Head & Neck Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.شريف عدلى رأفت — أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Sherif Adly Raafat — Professeur en ORL (Oto-rhino-laryngologie), Chirurgie de la tête et du cou - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Sherif Adly Raafat — Professor of Otolaryngology, Head & Neck Surgery at Cairo University, practicing at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. شريف عدلي رأفت — أستاذ جراحة الأنف والأذن والحنجرة والرأس والرقبة بكلية الطب جامعة القاهرة بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Sherif Adly Raafat — Professeur d'oto-rhino-laryngologie et de chirurgie cervico-faciale à l'Université du Caire, exerçant à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": "Downtown Cairo Private Clinic",
+          "address": "164 Tahrir Street, Bab El-Louq, Downtown, Cairo, Egypt",
+          "phone": "+20 2 23930245"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -2104,21 +2185,24 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Orthopedic, Trauma & Consultant of Pediatric Orthopedic surgery - Faculty of Medicine - Cairo university"
+        "Senior Professor / Academic Staff, Department of Orthopaedics, Kasr Al-Ainy, Cairo University",
+        "Orthopedic and trauma surgery",
+        "Pediatric orthopedic surgery"
       ],
       "ar": [
-        "أستاذ جراحة العظام والكسور - استشاري جراحة عظام الأطفال - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "جراحة العظام والكسور",
+        "جراحة عظام الأطفال"
       ],
       "fr": [
-        "Professeur en Orthopedic, Traumatologie et Consultant en Pédiatrique Chirurgie orthopédique - Faculté de médecine — Université du Caire"
+        "Chirurgie orthopédique et traumatologique",
+        "Chirurgie orthopédique pédiatrique"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Atef Abdelaziz Hanna — Professor of Orthopedic, Trauma & Consultant of Pediatric Orthopedic surgery - Faculty of Medicine - Cairo university.",
-        "ar": "د.عاطف عبد العزيز حنا — أستاذ جراحة العظام والكسور - استشاري جراحة عظام الأطفال - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Atef Abdelaziz Hanna — Professeur en Orthopédie, Traumatologie et Consultant en Chirurgie orthopédique pédiatrique - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Atef Abdelaziz Hanna — Professor of Orthopedic & Trauma Surgery and Consultant of Pediatric Orthopedic Surgery at Cairo University, practicing at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. عاطف عبد العزيز حنا — أستاذ جراحة العظام والكسور واستشاري جراحة عظام الأطفال بكلية الطب جامعة القاهرة بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Atef Abdelaziz Hanna — Professeur de chirurgie orthopédique et traumatologique et consultant en orthopédie pédiatrique à l'Université du Caire, exerçant à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
@@ -2455,23 +2539,36 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Ophthalmology - Faculty of Medicine - Cairo university"
+        "Professor of Ophthalmology, Faculty of Medicine, Cairo University (Kasr Al-Ainy)",
+        "Consultant in Ophthalmology and Ophthalmic Imaging / Investigations",
+        "General ophthalmology and eye surgery",
+        "Ophthalmic imaging and diagnostic investigations",
+        "Retinal imaging, optical coherence tomography (OCT), and corneal/medical retina research"
       ],
       "ar": [
-        "أستاذ الرمد وجراحة العيون - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "طب وجراحة العيون العام",
+        "تصوير وفحوصات العين التشخيصية",
+        "أبحاث تصوير الشبكية والتصوير المقطعي البصري (OCT) والقرنية والشبكية الطبية"
       ],
       "fr": [
-        "Professeur en Ophtalmologie - Faculté de médecine — Université du Caire"
+        "Ophtalmologie générale et chirurgie oculaire",
+        "Imagerie ophtalmologique et examens diagnostiques",
+        "Recherche en imagerie rétinienne, OCT et rétine médicale/cornée"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Karim Adly Raafat — Professor of Ophthalmology - Faculty of Medicine - Cairo university.",
-        "ar": "د.كريم عدلى رأفت — أستاذ الرمد وجراحة العيون - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Karim Adly Raafat — Professeur en Ophtalmologie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Karim Adly Raafat — Professor of Ophthalmology at Cairo University, practicing at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. كريم عدلي رأفت — أستاذ طب وجراحة العيون بكلية الطب جامعة القاهرة بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Karim Adly Raafat — Professeur d'ophtalmologie à l'Université du Caire, exerçant à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": "Downtown Cairo Private Clinic",
+          "address": "164 Tahrir Street, Bab El-Louq, Downtown, Cairo, Egypt",
+          "phone": "+20 2 23930245"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -2578,25 +2675,31 @@
         "ar": "أ.د.",
         "fr": "Pr Dr"
       },
-      "university": ""
+      "university": "Benha University"
     },
     "bioLines": {
       "en": [
-        "Professor of Internal Medicine - Faculty of Medicine - Banha University"
+        "Professor Emeritus of Internal Medicine, Faculty of Medicine, Benha University",
+        "General internal medicine",
+        "Liver diseases (hepatology)",
+        "Chronic and metabolic conditions (diabetes and hypertension management)"
       ],
       "ar": [
-        "أستاذ أمراض الباطنة و الكبد - كليه الطب - جامعة بنها",
-        "حجز موعد"
+        "الأمراض الباطنية العامة",
+        "أمراض الكبد",
+        "الأمراض المزمنة والتمثيل الغذائي (السكري وارتفاع ضغط الدم)"
       ],
       "fr": [
-        "Professeur en Médecine interne - Faculté de médecine - Banha University"
+        "Médecine interne générale",
+        "Maladies du foie (hépatologie)",
+        "Pathologies chroniques et métaboliques (diabète et hypertension)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Sameh Bahgat — Professor of Internal Medicine - Faculty of Medicine - Banha University.",
-        "ar": "د.سامح بهجت — أستاذ أمراض الباطنة و الكبد - كلية الطب - جامعة بنها.",
-        "fr": "Dr Sameh Bahgat — Professeur en Médecine interne - Faculté de médecine - Banha University."
+        "en": "Prof. Dr. Sameh Bahgat — Professor Emeritus of Internal Medicine at Benha University, practicing at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. سامح بهجت حنا الله اسكاروس — أستاذ متفرغ للأمراض الباطنية بكلية الطب جامعة بنها بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Sameh Bahgat — Professeur émérite de médecine interne à l'Université de Benha, exerçant à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
@@ -2709,23 +2812,32 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Internal Medicine & Rheumatology - Faculty of Medicine - Cairo University"
+        "Professor of Internal Medicine & Rheumatology, Faculty of Medicine, Cairo University",
+        "Internal medicine",
+        "Rheumatology"
       ],
       "ar": [
-        "أستاذ أمراض الباطنة و الروماتيزم - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "الأمراض الباطنية",
+        "أمراض الروماتيزم"
       ],
       "fr": [
-        "Professeur en Médecine interne et Rhumatologie - Faculté de médecine — Université du Caire"
+        "Médecine interne",
+        "Rhumatologie"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Hazem Bebawi — Professor of Internal Medicine & Rheumatology - Faculty of Medicine - Cairo University.",
-        "ar": "د.حازم بيباوى — أستاذ أمراض الباطنة و الروماتيزم - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Hazem Bebawi — Professeur en Médecine interne et Rhumatologie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Hazem Bebawi — Professor of Internal Medicine & Rheumatology at Cairo University, practicing at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. حازم ارنست بباوي — أستاذ الأمراض الباطنية والروماتيزم بكلية الطب جامعة القاهرة بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Hazem Bebawi — Professeur de médecine interne et de rhumatologie à l'Université du Caire, exerçant à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": "Bab El-Louq Private Clinic",
+          "address": "12 Youssef El Gindi Street, Bab El-Louq, Downtown, Cairo, Egypt",
+          "phone": "+20 2 27955057 / +20 2 27950903"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -2806,21 +2918,25 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Cardiology - Faculty of Medicine - Cairo University"
+        "Former Head of the Department of Cardiovascular Medicine, Cairo University (Kasr Alainy), 2007–2008",
+        "Professor of Cardiology, Faculty of Medicine, Cairo University",
+        "Clinical cardiology and cardiovascular medicine",
+        "Departmental academic leadership (Kasr Alainy, 2007–2008)"
       ],
       "ar": [
-        "أستاذ أمراض القلب - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أمراض القلب والأوعية الدموية الإكلينيكية",
+        "القيادة الأكاديمية لقسم القلب (قصر العيني، 2007–2008)"
       ],
       "fr": [
-        "Professeur en Cardiologie - Faculté de médecine — Université du Caire"
+        "Cardiologie clinique et médecine cardiovasculaire",
+        "Direction académique du service (Kasr Alainy, 2007–2008)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Adel Mohamed Zaki — Professor of Cardiology - Faculty of Medicine - Cairo University.",
-        "ar": "د.عادل محمد زكى — أستاذ أمراض القلب - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Adel Mohamed Zaki — Professeur en Cardiologie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Adel Mohamed Zaki — Professor of Cardiology and former Head of Cardiovascular Medicine at Cairo University, practicing at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. عادل محمد زكي غنيمة — أستاذ أمراض القلب ورئيس قسم القلب والأوعية الدموية الأسبق بكلية الطب جامعة القاهرة بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Adel Mohamed Zaki — Professeur de cardiologie et ancien chef du service de médecine cardiovasculaire à l'Université du Caire, exerçant à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
@@ -2918,23 +3034,36 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Cardiothoracic Surgery - Faculty of Medicine - Cairo University"
+        "Fellow of the Cleveland Clinic Foundation (USA)",
+        "Former Chairman, Cardiothoracic Surgery Department & Head of Thoracic Surgery Unit, Dar Al Fouad Hospital",
+        "Complex adult cardiac surgery (ischemic heart disease and myocardial dysfunction)",
+        "Adult and pediatric thoracic surgery",
+        "Lung cancer resection and thoracic tumor surgery"
       ],
       "ar": [
-        "أستاذ جراحة القلب والصدر - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "جراحات القلب المعقدة للبالغين (قصور الشرايين التاجية وضعف عضلة القلب)",
+        "جراحة الصدر للبالغين والأطفال",
+        "استئصال أورام الرئة وجراحات أورام الصدر"
       ],
       "fr": [
-        "Professeur en Cardiothoracique Chirurgie - Faculté de médecine — Université du Caire"
+        "Chirurgie cardiaque complexe de l'adulte (cardiopathie ischémique et dysfonction myocardique)",
+        "Chirurgie thoracique adulte et pédiatrique",
+        "Résection du cancer du poumon et chirurgie des tumeurs thoraciques"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Maged Zekry — Professor of Cardiothoracic Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.ماجد ذكرى — أستاذ جراحة القلب والصدر - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Maged Zekry — Professeur en Cardiothoracique Chirurgie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Maged Zekry — Professor of Cardiothoracic Surgery at Cairo University, practicing at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. ماجد زكري — أستاذ جراحة القلب والصدر بكلية الطب جامعة القاهرة بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Maged Zekry — Professeur de chirurgie cardiothoracique à l'Université du Caire, exerçant à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": "Oasis Clinics (Sheikh Zayed)",
+          "address": "Sheikh Zayed, Giza, Egypt",
+          "phone": "+20 100 400 0777"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -3015,23 +3144,38 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine - Cairo University"
+        "Head, National Committee for the Control of Viral Hepatitis (NCCVH), Egypt (since 2006)",
+        "Former Head/Dean, National Hepatology and Tropical Medicine Institute (NHTMI), Cairo (2006–2015)",
+        "Hepatology and viral hepatitis control (national HCV eradication programs)",
+        "Gastroenterology and therapeutic GI endoscopy",
+        "Liver transplantation program leadership"
       ],
       "ar": [
-        "أستاذ الجهاز الهضمى والكبد والمناظير - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أمراض الكبد ومكافحة الفيروسات الكبدية (البرامج القومية للقضاء على فيروس سي)",
+        "أمراض الجهاز الهضمي والمناظير العلاجية",
+        "قيادة برامج زراعة الكبد",
+        "عضوية الجمعيات الدولية للكبد والمناظير (EASL وAASLD وASGE)"
       ],
       "fr": [
-        "Professeur en Gastro-entérologie, Hépatologie et Endoscopie - Faculté de médecine — Université du Caire"
+        "Hépatologie et lutte contre les hépatites virales (programmes nationaux VHC)",
+        "Gastro-entérologie et endoscopie digestive thérapeutique",
+        "Direction de programme de transplantation hépatique",
+        "Affiliations internationales en hépatologie et endoscopie (EASL, AASLD, ASGE)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Wahid Doss — Professor of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine - Cairo University.",
-        "ar": "د.وحيد دوس — أستاذ الجهاز الهضمى والكبد والمناظير - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Wahid Doss — Professeur en Gastro-entérologie, Hépatologie et Endoscopie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Wahid Doss — Professor of Gastroenterology, Hepatology & Endemic Medicine at Cairo University, practicing at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. وحيد دوس — أستاذ الجهاز الهضمي والكبد والأمراض المتوطنة بكلية الطب جامعة القاهرة بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Wahid Doss — Professeur de gastro-entérologie, d'hépatologie et de médecine endémique à l'Université du Caire, exerçant à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": "Dar Al Fouad Hospital (6th of October City)",
+          "address": "Extension of 26th of July Axis, Tourist Area, First Section, 6th of October, Giza, Egypt",
+          "phone": "19352 / +20 1044437797 / +20 1508888770"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -3112,23 +3256,36 @@
     },
     "bioLines": {
       "en": [
-        "Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University"
+        "Fellow of the International College of Surgeons (since 2010)",
+        "Advanced surgical training via SAMU program, France (1995)",
+        "Advanced general and minimally invasive laparoscopic surgery",
+        "Head and neck oncology and endocrine/thyroid surgery",
+        "Surgical laser applications"
       ],
       "ar": [
-        "أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "الجراحة العامة المتقدمة وجراحة المناظير الدقيقة",
+        "جراحة أورام الرأس والرقبة والغدد الصماء والغدة الدرقية",
+        "تطبيقات الليزر الجراحية"
       ],
       "fr": [
-        "Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire"
+        "Chirurgie générale avancée et laparoscopie mini-invasive",
+        "Oncologie cervico-faciale et chirurgie endocrinienne/thyroïdienne",
+        "Applications du laser chirurgical"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Antoine Halibian — Professor of General, Laparoscopic & Oncologic Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.انطون هالبيان — أستاذ الجراحة العامة، جراحة المناظير والأورام - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Antoine Halibian — Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Antoine Halibian — Professor of General, Laparoscopic & Oncologic Surgery at Cairo University, practicing at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. أنطوان هالبيان — أستاذ الجراحة العامة وجراحة المناظير والأورام بكلية الطب جامعة القاهرة بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Antoine Halibian — Professeur de chirurgie générale, laparoscopique et oncologique à l'Université du Caire, exerçant à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": "Mohandessin Private Clinic",
+          "address": "14 Syria St., Floor 5, Mohandessin, Giza, Egypt",
+          "phone": "+20 2 33366302"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -3993,23 +4150,32 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Cardiology - Faculty of Medicine - Cairo University"
+        "Professor of Cardiology, Faculty of Medicine, Cairo University (Kasr Al-Ainy)",
+        "Cardiology and vascular diseases",
+        "Valvular heart interventions and echocardiography"
       ],
       "ar": [
-        "أستاذ أمراض القلب - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أمراض القلب والأوعية الدموية",
+        "تدخلات صمامات القلب وموجات القلب الصوتية (الإيكو)"
       ],
       "fr": [
-        "Professeur en Cardiologie - Faculté de médecine — Université du Caire"
+        "Cardiologie et maladies vasculaires",
+        "Interventions valvulaires cardiaques et échocardiographie"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Sameh Bakhoum — Professor of Cardiology - Faculty of Medicine - Cairo University.",
-        "ar": "د.سامح باخوم — أستاذ أمراض القلب - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Sameh Bakhoum — Professeur en Cardiologie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Sameh Bakhoum — Professor of Cardiology at Cairo University, practicing at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. سامح وديع غالي باخوم — أستاذ أمراض القلب بكلية الطب جامعة القاهرة بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Sameh Bakhoum — Professeur de cardiologie à l'Université du Caire, exerçant à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": "Mohandessin Private Clinic",
+          "address": "85 Sudan Street, Mohandessin, Giza, Egypt",
+          "phone": "+20 2 33386513"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -4913,23 +5079,32 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Cardiology & Cardio Physiology - Faculty of Medicine - Cairo University"
+        "Professor of Cardiology & Cardio-Physiology, Faculty of Medicine, Cairo University",
+        "Cardiovascular diseases and clinical cardiology",
+        "Cardiac physiology"
       ],
       "ar": [
-        "أستاذ أمراض القلب وعلم وظائف القلب - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أمراض القلب والأوعية الدموية",
+        "فسيولوجيا القلب"
       ],
       "fr": [
-        "Professeur en Cardiologie et Cardio Physiology - Faculté de médecine — Université du Caire"
+        "Maladies cardiovasculaires et cardiologie clinique",
+        "Physiologie cardiaque"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Ashraf Wadee Andraos — Professor of Cardiology & Cardio Physiology - Faculty of Medicine - Cairo University.",
-        "ar": "د.اشرف وديع اندراوس — أستاذ أمراض القلب وعلم وظائف القلب - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Ashraf Wadee Andraos — Professeur en Cardiologie et Cardio Physiology - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Ashraf Wadee Andraos — Professor of Cardiology & Cardio-Physiology at Cairo University, practicing at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. أشرف وديع أندراوس — أستاذ أمراض القلب وفسيولوجيا القلب بكلية الطب جامعة القاهرة بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Ashraf Wadee Andraos — Professeur de cardiologie et de physiologie cardiaque à l'Université du Caire, exerçant à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": "Dokki Private Clinic",
+          "address": "19 El Messaha Street, Dokki, Giza, Egypt",
+          "phone": "+20 2 33386507 / +20 2 37496704"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -5137,21 +5312,30 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Pediatrics & Neonatology - Faculty of Medicine - Cairo University"
+        "Professor of Pediatrics & Neonatology, Faculty of Medicine, Cairo University (Kasr Al-Ainy)",
+        "Member, Egyptian Association of Neonatology (EAN)",
+        "Newborn care and neonatal intensive care",
+        "Respiratory distress syndrome (RDS) in neonates and neonatal resuscitation",
+        "Prevention of bilirubin encephalopathy"
       ],
       "ar": [
-        "أستاذ طب الأطفال و حديثي الولادة - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "رعاية حديثي الولادة والعناية المركزة لحديثي الولادة",
+        "متلازمة الضائقة التنفسية وإنعاش حديثي الولادة",
+        "الوقاية من اعتلال الدماغ البيليروبيني (الصفراء الشديدة)",
+        "طب الأطفال العام"
       ],
       "fr": [
-        "Professeur en Pédiatriques et Néonatologie - Faculté de médecine — Université du Caire"
+        "Soins aux nouveau-nés et réanimation néonatale",
+        "Syndrome de détresse respiratoire néonatale (SDR) et réanimation",
+        "Prévention de l'encéphalopathie bilirubinique",
+        "Pédiatrie générale"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Iman Fathy Iskander — Professor of Pediatrics & Neonatology - Faculty of Medicine - Cairo University.",
-        "ar": "د.ايمان فتحى اسكندر — أستاذ طب الأطفال و حديثي الولادة - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Iman Fathy Iskander — Professeur en Pédiatriques et Néonatologie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Iman Fathy Iskander — Professor of Pediatrics & Neonatology at Cairo University, practicing at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. إيمان فتحي إسكندر — أستاذ طب الأطفال وحديثي الولادة بكلية الطب جامعة القاهرة بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Iman Fathy Iskander — Professeure de pédiatrie et de néonatalogie à l'Université du Caire, exerçant à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
@@ -5675,23 +5859,36 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Dermatology - Faculty of Medicine - Cairo University"
+        "Affiliated with Kasr Al-Ainy Psoriasis Unit & international psoriasis research networks",
+        "Published peer-reviewed dermatology researcher (PubMed PMID 34409325)",
+        "General clinical and cosmetic dermatology",
+        "Psoriasis diagnosis, management, and epidemiology",
+        "Nail disorders"
       ],
       "ar": [
-        "أستاذ أمراض الجلدية - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "الأمراض الجلدية الإكلينيكية والتجميلية",
+        "تشخيص وعلاج الصدفية وأبحاثها الوبائية",
+        "اضطرابات وأمراض الأظافر"
       ],
       "fr": [
-        "Professeur en Dermatologie - Faculté de médecine — Université du Caire"
+        "Dermatologie clinique et esthétique générale",
+        "Diagnostic, prise en charge et épidémiologie du psoriasis",
+        "Pathologies des ongles"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Mohamed Medhat Elkomy — Professor of Dermatology - Faculty of Medicine - Cairo University.",
-        "ar": "د.محمد مدحت الكومى — أستاذ أمراض الجلدية - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Mohamed Medhat Elkomy — Professeur en Dermatologie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Mohamed Medhat Elkomy — Professor of Dermatology at Cairo University, practicing at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. محمد مدحت الكومي — أستاذ الأمراض الجلدية بكلية الطب جامعة القاهرة بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Mohamed Medhat Elkomy — Professeur de dermatologie à l'Université du Caire, exerçant à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": "Bab El-Louq Private Clinic",
+          "address": "22 El Bostan St., Bab El Louk, Cairo, Egypt",
+          "phone": "+20 2 23938434"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -6041,23 +6238,43 @@
     },
     "bioLines": {
       "en": [
-        "Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University"
+        "Member, European Association for Endoscopic Surgery (EAES) & International Federation for the Surgery of Obesity (IFSO)",
+        "Board Member, Egyptian Society for Laparoscopic Surgery (ESLS); Member, Egyptian Society of Surgeons (ESS)",
+        "Advanced laparoscopic and minimally invasive surgery",
+        "Bariatric and metabolic surgery (sleeve gastrectomy, mini/full gastric bypass, revisional procedures)",
+        "Surgical oncology (abdominal, gastrointestinal, and tumor surgeries)"
       ],
       "ar": [
-        "أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "جراحة المناظير المتقدمة والتدخل المحدود",
+        "جراحات السمنة والتمثيل الغذائي (التكميم وتحويل المسار والمصغر وجراحات الإعادة)",
+        "جراحة الأورام (البطن والجهاز الهضمي)",
+        "الجراحة العامة (إصلاح الفتق واستئصال المرارة)"
       ],
       "fr": [
-        "Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire"
+        "Chirurgie laparoscopique avancée et mini-invasive",
+        "Chirurgie bariatrique et métabolique (sleeve, bypass gastrique complet/mini, chirurgies de révision)",
+        "Chirurgie oncologique (abdominale, digestive et tumorale)",
+        "Chirurgie générale (réparation herniaire, cholécystectomie)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. George Abdelfady — Professor of General, Laparoscopic & Oncologic Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.جورج عبد الفادى — أستاذ الجراحة العامة، جراحة المناظير والأورام - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr George Abdelfady — Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. George Abdelfady — Professor of General, Laparoscopic, Bariatric & Oncologic Surgery at Cairo University, practicing at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. جورج عبد الفادي ناشد — أستاذ الجراحة العامة والمناظير والسمنة والأورام بكلية الطب جامعة القاهرة بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr George Abdelfady — Professeur de chirurgie générale, laparoscopique, bariatrique et oncologique à l'Université du Caire, exerçant à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": "Downtown Cairo Private Clinic",
+          "address": "11 Al Falaky Square, Bab El Louk, Downtown, Cairo, Egypt",
+          "phone": "+20 100 967 3742 / +20 122 398 0146 / +20 2 23922998"
+        },
+        {
+          "label": "Al Mehwar Hospital",
+          "address": "Laparoscopic and obesity surgery outpatient clinic",
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
