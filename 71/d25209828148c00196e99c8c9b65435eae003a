@@ -1,0 +1,37 @@
+apps/web/package.json
+  s_39358bebae2990::t_bed6ed3f61ce04 15,18-25,27,32-35
+apps/web/src/app/[locale]/layout.tsx
+  s_39358bebae2990::t_04a7778839d83f 5-6,10,39,45
+apps/web/src/app/admin/layout.tsx
+  s_39358bebae2990::t_61393239f4741d 1-22
+apps/web/src/app/admin/manage-schedules/page.tsx
+  s_39358bebae2990::t_4df74d7053b05b 1-9
+apps/web/src/app/admin/schedules/page.tsx
+  s_39358bebae2990::t_4d3fc4848bdb73 1-9
+apps/web/src/components/HeritageScrollTimeline.tsx
+  s_39358bebae2990::t_4a5be257ca283c 1-108
+apps/web/src/components/RollingCounter.tsx
+  s_39358bebae2990::t_027f64efb1ecbd 1-27
+apps/web/src/components/admin/ShiftManagerView.tsx
+  s_39358bebae2990::t_57f9ee0e361dd0 1-414
+packages/domain/src/scheduling/__tests__/scheduling.test.ts
+  s_39358bebae2990::t_5fd83066241b7b 1-66
+scripts/artas-scan.mjs
+  s_39358bebae2990::t_7a1ab5e27df36b 105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "71d25209828148c00196e99c8c9b65435eae003a",
+  "prompts": {},
+  "sessions": {
+    "s_39358bebae2990": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "508b5174-3df8-4a45-b918-8d4d457936b3",
+        "model": "unknown"
+      },
+      "human_author": "CCW <104952356+TechHypeXP@users.noreply.github.com>"
+    }
+  }
+}
