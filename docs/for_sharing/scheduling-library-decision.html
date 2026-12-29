@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Al Salam Hospital — Scheduling Library Decision &amp; Full Enhancement Backlog</title>
+<style>
+  :root { color-scheme: light dark; --bg: #f8fafc; --card: #ffffff; --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --accent: #0f766e; --accent-soft: #ccfbf1; --warn: #92400e; --warn-soft: #fef3c7; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #07111c; --card: #0f1d2e; --ink: #f1f5f9; --muted: #94a3b8; --line: #1f334d; --accent: #5eead4; --accent-soft: #0d3a3a; --warn: #fcd34d; --warn-soft: #3f2e08; } }
+  body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; }
+  main { max-width: 1180px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.85rem; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 32px 0 12px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+  h3 { font-size: 1rem; margin: 18px 0 8px; color: var(--accent); }
+  .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
+  .note { background: var(--warn-soft); color: var(--warn); border-radius: 10px; padding: 12px 14px; font-size: 0.9rem; margin: 14px 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin: 12px 0; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; font-size: 0.87rem; }
+  th, td { border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+  th:last-child, td:last-child { border-right: none; }
+  th { background: var(--accent-soft); color: var(--ink); font-weight: 600; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.84em; background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; }
+  ol, ul { margin: 8px 0 0; padding-left: 22px; }
+  li { margin: 5px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Al Salam Hospital — Scheduling Library Decision &amp; Full Enhancement Backlog</h1>
+  <p class="meta">Date: 2026-12-29 (Cairo EET) &middot; Standing SOP codified in <code>CLAUDE.md</code>, <code>AGENTS.md</code>, <code>GEMINI.md</code></p>
+  <div class="note">SOP locked repo-wide: never hand-roll components or utilities. Always reuse/extend battle-tested stable libraries and compare 3 options side-by-side with 6 detailed points before installing or building.</div>
+
+  <h2>1. Admin Scheduling Engine — 3 Options &times; 6 Points</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:14%">6-Point Criterion</th>
+        <th style="width:29%">Option A: Schedule-X (<code>@schedule-x/react@4.1.0</code>) — Recommended</th>
+        <th style="width:29%">Option B: FullCalendar (<code>@fullcalendar/react@7.2.0</code> / plugins <code>6.1.22</code>)</th>
+        <th style="width:28%">Option C: React Big Calendar (<code>react-big-calendar@1.20.0</code>)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1. Stack &amp; Stability</strong></td>
+        <td><code>@schedule-x/react@4.1.0</code>, <code>calendar@4.9.2</code>, <code>translations@4.9.2</code>, <code>theme-default@4.9.2</code>, <code>drag-and-drop@3.7.3</code>, <code>temporal-polyfill@0.3.2</code> peer. All MIT, all stable, zero RC/beta, React 19 supported. ~50 KB gz Preact+signals core.</td>
+        <td><code>@fullcalendar/react@7.2.0</code> + <code>core@7.2.0</code> exist, but <code>daygrid</code>/<code>timegrid</code>/<code>interaction</code> latest stable on npm are still <code>6.1.22</code> (<code>7.0.0-rc.0</code> banned by tech freeze). Must pin v6.1.22 or wait for v7 suite.</td>
+        <td><code>react-big-calendar@1.20.0</code> (MIT, React 19 peer). Uses <code>date-fns</code>/<code>dayjs</code>/<code>luxon</code> localizer. Zero plugin skew; older class-component heritage and larger legacy styling surface.</td>
+      </tr>
+      <tr>
+        <td><strong>2. Arabic RTL &amp; i18n</strong></td>
+        <td>Ships native <code>ar-EG</code> (Egyptian Arabic), <code>en-US</code>, and <code>fr-FR</code>. Auto-flips RTL from <code>&lt;html dir="rtl"&gt;</code> with zero extra direction wiring.</td>
+        <td>Gold-standard <code>direction: 'rtl'</code> + <code>ar</code>/<code>fr</code>/<code>en</code> locales including virtualized RTL timelines once v7 plugins exit RC (or on v6.1.22).</td>
+        <td>Requires manual locale wiring, <code>rtl</code> prop, and custom CSS overrides for RTL header, gutter, scrollbar, and slot alignment.</td>
+      </tr>
+      <tr>
+        <td><strong>3. Clinic/Doctor Features</strong></td>
+        <td>Day/Week/Month/Agenda, DnD reschedule, resize, event modals, color-coded clinic calendars, <code>Africa/Cairo</code> Temporal support. Side-by-side multi-doctor Resource columns are Premium (paid); free MIT core handles filtered clinic views + <code>@tanstack/react-table@9.3.8</code> matrix.</td>
+        <td>Day/Week/Month/List, DnD/resize, snapping, business hours for shifts vs booked slots. Side-by-side Resource TimeGrid/Timeline is NOT MIT (paid commercial or AGPLv3).</td>
+        <td>Day/Week/Work-Week/Month/Agenda plus <strong>FREE built-in Resource columns</strong> (multiple doctors side-by-side at $0) and DnD addon.</td>
+      </tr>
+      <tr>
+        <td><strong>4. License &amp; Cost</strong></td>
+        <td>MIT core ($0). Optional paid Premium only if multi-doctor Resource/Gantt view is later bought. Zero ExpanPress/Vercel risk.</td>
+        <td>MIT core ($0); commercial license required for Resource views (AGPLv3 copyleft incompatible with private commercial hospital app). Zero ExpanPress/Vercel risk.</td>
+        <td>100% MIT ($0 forever) including Resource views &amp; DnD. Zero paywall or commercial tripwire. Zero ExpanPress/Vercel risk.</td>
+      </tr>
+      <tr>
+        <td><strong>5. Visual &amp; Dark/Light Fit</strong></td>
+        <td>Cleanest modern UI out of the box; native CSS custom properties match Light/Dark toggle cleanly with zero <code>!important</code> hacks alongside Astryx + Tailwind v4.</td>
+        <td>Enterprise structured aesthetic; v6 requires overriding <code>.fc-*</code> rules for dark mode and modern polish.</td>
+        <td>Dated 2015-style grid out of the box; needs custom CSS skin so it does not look like legacy intranet software.</td>
+      </tr>
+      <tr>
+        <td><strong>6. Phase 2 Upgrade Path</strong></td>
+        <td>Shifts &amp; bookings map 1:1 to Neon Drizzle tables using ISO/Temporal timestamps. Lowest rework when moving from mock <code>ScheduleRepository</code> to Worker API + Upstash Redis/QStash.</td>
+        <td>Solid ecosystem, though pinning v6.1.22 today introduces a future v6-&gt;v7 migration wave.</td>
+        <td>Zero license lock-in, higher custom CSS &amp; RTL/Temporal maintenance burden over time.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="meta" style="margin-top:10px">Shared supporting libraries (all MIT, zero hand-rolling): <code>@tanstack/react-table@9.3.8</code> (clinic/booking tables), <code>react-hook-form@7.94.0</code> + <code>zod@4.6.7</code> (shift editor &amp; booking forms), existing <code>@iconify-json/lucide@1.2.137</code> bundled offline.</p>
+
+  <h2>2. Two-Page Scheduling Flow</h2>
+  <div class="card">
+    <ul>
+      <li><code>/admin/manage-schedules/</code>: define/edit weekly doctor shifts, slot durations (15/20/30/45m), buffer time, room/clinic assignment, active/paused toggle, and blackout dates.</li>
+      <li><code>/admin/schedules/</code>: staff clinic schedule view showing clinics, physicians, and realistic mock appointments seeded strictly from the real 199 live doctor schedules.</li>
+      <li>Both share <code>ScheduleRepository</code> in <code>@hex-alsalam/domain</code>: localStorage mock now (live interactive sync between both admin pages!) -&gt; swap cleanly to Neon Postgres + Cloudflare Worker + Upstash Redis holds + QStash reminders &amp; test email to K.</li>
+    </ul>
+  </div>
+
+  <h2>3. Full Enhanced Functionalities Backlog (49 Items — Big &amp; Small)</h2>
+  <div class="card">
+    <h3>A. Scheduling &amp; Booking (Option A Core — 14 items)</h3>
+    <ul>
+      <li>Weekly shift editor, blackout dates/holidays, schedule-derived mock bookings, live slot calculation, walk-in quick booking, booking status workflow + audit log, drag-reschedule with conflict detection, 5-min Redis slot hold, test email alerts to K., printable daily clinic roster, CSV/Excel export, patient reference code + cancel/reschedule link, waitlist auto-notify via QStash, emergency/overbook slot toggle.</li>
+    </ul>
+    <h3>B. Patient Discovery &amp; Convenience (16 items)</h3>
+    <ul>
+      <li>Symptom-to-specialty chips (non-diagnostic; red flags -&gt; 15745), "Available Today / Tomorrow" filter, "Next Available Slot" pill on doctor cards, insurance eligibility checker, URL-synced search filters, recently viewed doctors, favorites/bookmarks, WhatsApp link, one-tap <code>.ics</code> calendar download, Web Share + copy fallback, copy clinic address + Waze/Apple Maps links, live Cairo Open-24/7 clock badge, click-to-call extensions directory, printable doctor card, persisted Lab Prep progress counter, typo-tolerant &amp; Arabic hamza-normalized search.</li>
+    </ul>
+    <h3>C. Accessibility, Language &amp; Typography (7 items)</h3>
+    <ul>
+      <li>Offline Lucide icon bundling via <code>addCollection</code> (kills icon flash), <code>A- / A / A+</code> font scaler, high-contrast focus rings + skip link, <code>/</code> and <code>Esc</code> keyboard shortcuts, Western vs Eastern Arabic numerals toggle, native FR/AR medical terminology pass, localized EN/AR/FR 404 page with search + 15745 CTA.</li>
+    </ul>
+    <h3>D. SEO, Performance, Trust &amp; PWA (6 items)</h3>
+    <ul>
+      <li><code>sitemap.xml</code> + <code>robots.txt</code> with <code>hreflang</code>, JSON-LD (<code>Hospital</code>, <code>MedicalClinic</code>, <code>Physician</code>, <code>FAQPage</code>), Open Graph/WhatsApp link previews, installable PWA + offline 15745 emergency card, Cloudflare Web Analytics, automated <code>@axe-core/playwright</code> WCAG gate.</li>
+    </ul>
+    <h3>E. Anti-AI-Slop Polish &amp; True Rolling Scroll (6 items)</h3>
+    <ul>
+      <li>Editorial serif/display typography pairing (breaks generic SaaS look), signature art-directed hero centerpiece, asymmetric bento/editorial section rhythm, sticky scroll-scrubbed 1982&ndash;2026 Heritage timeline + perceptible scroll-linked parallax/scale/reveals + animated stat counters + header compression, skeleton shimmers &amp; tactile spring states, dark-mode-aware photo scrims &amp; surface elevation.</li>
+    </ul>
+  </div>
+
+  <h2>4. Exact Sequence: When Do Critique, Upgrade, Rolling Scroll &amp; Polish Happen?</h2>
+  <div class="card">
+    <ol>
+      <li><strong>Step 1 (Now, after K. picks A / B / C + confirms test email):</strong> Install chosen calendar + TanStack Table + RHF + Zod. Build <code>/admin/schedules/</code> and <code>/admin/manage-schedules/</code> on the shared <code>ScheduleRepository</code> seeded from the real 200 doctors &amp; 199 schedules, with <code>.ics</code> export &amp; printable clinic roster.</li>
+      <li><strong>Step 2 (Immediately after Step 1):</strong> Brutal Anti-AI-Slop Visual Redesign &amp; Real Rolling Scroll Wave — <code>impeccable critique</code> -&gt; <code>typeset</code> -&gt; <code>layout</code> -&gt; <code>bolder</code> -&gt; <code>animate</code> (real sticky scroll-scrubbed timeline, perceptible parallax/counters/reveals, header compression) -&gt; <code>polish</code> + offline Lucide icons -&gt; target critique score <strong>38+/40</strong>.</li>
+      <li><strong>Step 3 (Live Option A Backend):</strong> Neon Postgres schema + Cloudflare Worker API + Upstash Redis slot holds + QStash reminder queue + test emails to K., guarded by Turnstile, rate limits, <code>pnpm audit:artas</code>, and Adversarial Audit v3.</li>
+    </ol>
+  </div>
+</main>
+</body>
+</html>

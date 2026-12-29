@@ -9,6 +9,7 @@ See `CLAUDE.md` and `AGENTS.md` for authoritative rules, architecture, tech free
 - **Ledger protocol v2:** Claim before work and log tick-level state changes in `docs/agent_ledger.jsonl` with exact `date -u +%FT%TZ`. Read `docs/handover/THOS_ALSALAM_ROLLING.md` RESUME block first.
 - **Public repo hygiene:** Never commit `.env*`, raw private scrapes, or `docs/handover/`.
 - **Time & formatting:** Cairo time (`EET`/`EEST`) in chat, UTC+ms in data. No bold in body text (headings/highlights only). Name errors with their HTTP/code number.
+- **Library-first + 3-options × 6-points SOP (binding, 2026-12-29):** Never hand-roll components or functionality (always prefer/extend battle-tested libraries). Present 3 options side-by-side in 1 detailed 6-point table before picking or building any component/feature.
 
 ## Comms Protocol & Response Quality Gate
 

@@ -16,6 +16,7 @@ Modern bilingual (`EN`/`AR` RTL) replica and upgrade of Al Salam Hospital — Mo
   - Full Skill Cascade & Escalation/Reiteration SOP: `docs/ops/SKILLS_SOP.md` (`graph first -> minimal 7-10 -> HEAD change reruns minimal -> required 10-15 from ~/.claude/hooks/skill-gates.sh -> full set -> code-reviewer -> code-review`).
   - Concurrency cap: `docs/ops/AGENT_CONCURRENCY.json`.
 - **Tech freeze:** `tech-freeze.json` pins exact stable versions. No beta/RC/nightly releases.
+- **Library-first + 3-options × 6-points SOP (binding, 2026-12-29):** Never hand-roll components or utilities (calendars, tables, forms, validation, editors, charts, ARIA/keyboard). Always evaluate proven OSS libraries and present 3 options side-by-side in 1 detailed 6-point comparison table before building any component or feature.
 
 ## Agent Roles
 
