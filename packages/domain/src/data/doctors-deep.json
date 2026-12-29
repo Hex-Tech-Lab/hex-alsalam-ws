@@ -198,8 +198,16 @@
       },
       "externalClinics": [
         {
-          "label": "Barsoum Oncology Center (BOC)",
-          "address": "92 El Tahrir Street, Saridar Medical Tower, Floor 6, Dokki, Giza, Egypt",
+          "label": {
+            "en": "Barsoum Oncology Center (BOC)",
+            "ar": "Barsoum Oncology Center (BOC)",
+            "fr": "Barsoum Oncology Center (BOC)"
+          },
+          "address": {
+            "en": "92 El Tahrir Street, Saridar Medical Tower, Floor 6, Dokki, Giza, Egypt",
+            "ar": "92 El Tahrir Street, Saridar Medical Tower, Floor 6, Dokki, Giza, Egypt",
+            "fr": "92 El Tahrir Street, Saridar Medical Tower, Floor 6, Dokki, Giza, Egypt"
+          },
           "phone": "+20 2 37606660 / +20 2 37612568 / +20 2 37612681 / +20 1010056056 / +20 1022917171"
         }
       ],
@@ -562,8 +570,16 @@
       },
       "externalClinics": [
         {
-          "label": "Mohandessin Private Clinic",
-          "address": "2 El-Fawakeh St., El Mohandeseen, Giza, Egypt (near Mostafa Mahmoud Mosque)",
+          "label": {
+            "en": "Mohandessin Private Clinic",
+            "ar": "Mohandessin Private Clinic",
+            "fr": "Mohandessin Private Clinic"
+          },
+          "address": {
+            "en": "2 El-Fawakeh St., El Mohandeseen, Giza, Egypt (near Mostafa Mahmoud Mosque)",
+            "ar": "2 El-Fawakeh St., El Mohandeseen, Giza, Egypt (near Mostafa Mahmoud Mosque)",
+            "fr": "2 El-Fawakeh St., El Mohandeseen, Giza, Egypt (near Mostafa Mahmoud Mosque)"
+          },
           "phone": ""
         }
       ],
@@ -689,8 +705,16 @@
       },
       "externalClinics": [
         {
-          "label": "Mohandessin Private Clinic",
-          "address": "3 Salah El-Din Street (off Amr St., off Syria St.), Mohandeseen, Giza, Egypt",
+          "label": {
+            "en": "Mohandessin Private Clinic",
+            "ar": "Mohandessin Private Clinic",
+            "fr": "Mohandessin Private Clinic"
+          },
+          "address": {
+            "en": "3 Salah El-Din Street (off Amr St., off Syria St.), Mohandeseen, Giza, Egypt",
+            "ar": "3 Salah El-Din Street (off Amr St., off Syria St.), Mohandeseen, Giza, Egypt",
+            "fr": "3 Salah El-Din Street (off Amr St., off Syria St.), Mohandeseen, Giza, Egypt"
+          },
           "phone": "+20 2 33018670 / +20 2 33365050"
         }
       ],
@@ -1167,8 +1191,16 @@
       },
       "externalClinics": [
         {
-          "label": "Private Office (Downtown Cairo)",
-          "address": "33 El-Kasr El-Eini St., Cairo, Egypt",
+          "label": {
+            "en": "Private Office (Downtown Cairo)",
+            "ar": "Private Office (Downtown Cairo)",
+            "fr": "Private Office (Downtown Cairo)"
+          },
+          "address": {
+            "en": "33 El-Kasr El-Eini St., Cairo, Egypt",
+            "ar": "33 El-Kasr El-Eini St., Cairo, Egypt",
+            "fr": "33 El-Kasr El-Eini St., Cairo, Egypt"
+          },
           "phone": "+20 100 143 9375"
         }
       ],
@@ -1415,8 +1447,16 @@
       },
       "externalClinics": [
         {
-          "label": "Bab El Louk Private Clinic",
-          "address": "2 Sherif Pasha St., Bab El Louk, Abdeen, Cairo, Egypt",
+          "label": {
+            "en": "Bab El Louk Private Clinic",
+            "ar": "Bab El Louk Private Clinic",
+            "fr": "Bab El Louk Private Clinic"
+          },
+          "address": {
+            "en": "2 Sherif Pasha St., Bab El Louk, Abdeen, Cairo, Egypt",
+            "ar": "2 Sherif Pasha St., Bab El Louk, Abdeen, Cairo, Egypt",
+            "fr": "2 Sherif Pasha St., Bab El Louk, Abdeen, Cairo, Egypt"
+          },
           "phone": "+20 2 23932178"
         }
       ],
@@ -2055,8 +2095,16 @@
       },
       "externalClinics": [
         {
-          "label": "Downtown Cairo Private Clinic",
-          "address": "164 Tahrir Street, Bab El-Louq, Downtown, Cairo, Egypt",
+          "label": {
+            "en": "Downtown Cairo Private Clinic",
+            "ar": "Downtown Cairo Private Clinic",
+            "fr": "Downtown Cairo Private Clinic"
+          },
+          "address": {
+            "en": "164 Tahrir Street, Bab El-Louq, Downtown, Cairo, Egypt",
+            "ar": "164 Tahrir Street, Bab El-Louq, Downtown, Cairo, Egypt",
+            "fr": "164 Tahrir Street, Bab El-Louq, Downtown, Cairo, Egypt"
+          },
           "phone": "+20 2 23930245"
         }
       ],
@@ -2564,8 +2612,16 @@
       },
       "externalClinics": [
         {
-          "label": "Downtown Cairo Private Clinic",
-          "address": "164 Tahrir Street, Bab El-Louq, Downtown, Cairo, Egypt",
+          "label": {
+            "en": "Downtown Cairo Private Clinic",
+            "ar": "Downtown Cairo Private Clinic",
+            "fr": "Downtown Cairo Private Clinic"
+          },
+          "address": {
+            "en": "164 Tahrir Street, Bab El-Louq, Downtown, Cairo, Egypt",
+            "ar": "164 Tahrir Street, Bab El-Louq, Downtown, Cairo, Egypt",
+            "fr": "164 Tahrir Street, Bab El-Louq, Downtown, Cairo, Egypt"
+          },
           "phone": "+20 2 23930245"
         }
       ],
@@ -2833,8 +2889,16 @@
       },
       "externalClinics": [
         {
-          "label": "Bab El-Louq Private Clinic",
-          "address": "12 Youssef El Gindi Street, Bab El-Louq, Downtown, Cairo, Egypt",
+          "label": {
+            "en": "Bab El-Louq Private Clinic",
+            "ar": "Bab El-Louq Private Clinic",
+            "fr": "Bab El-Louq Private Clinic"
+          },
+          "address": {
+            "en": "12 Youssef El Gindi Street, Bab El-Louq, Downtown, Cairo, Egypt",
+            "ar": "12 Youssef El Gindi Street, Bab El-Louq, Downtown, Cairo, Egypt",
+            "fr": "12 Youssef El Gindi Street, Bab El-Louq, Downtown, Cairo, Egypt"
+          },
           "phone": "+20 2 27955057 / +20 2 27950903"
         }
       ],
@@ -3059,8 +3123,16 @@
       },
       "externalClinics": [
         {
-          "label": "Oasis Clinics (Sheikh Zayed)",
-          "address": "Sheikh Zayed, Giza, Egypt",
+          "label": {
+            "en": "Oasis Clinics (Sheikh Zayed)",
+            "ar": "Oasis Clinics (Sheikh Zayed)",
+            "fr": "Oasis Clinics (Sheikh Zayed)"
+          },
+          "address": {
+            "en": "Sheikh Zayed, Giza, Egypt",
+            "ar": "Sheikh Zayed, Giza, Egypt",
+            "fr": "Sheikh Zayed, Giza, Egypt"
+          },
           "phone": "+20 100 400 0777"
         }
       ],
@@ -3171,8 +3243,16 @@
       },
       "externalClinics": [
         {
-          "label": "Dar Al Fouad Hospital (6th of October City)",
-          "address": "Extension of 26th of July Axis, Tourist Area, First Section, 6th of October, Giza, Egypt",
+          "label": {
+            "en": "Dar Al Fouad Hospital (6th of October City)",
+            "ar": "Dar Al Fouad Hospital (6th of October City)",
+            "fr": "Dar Al Fouad Hospital (6th of October City)"
+          },
+          "address": {
+            "en": "Extension of 26th of July Axis, Tourist Area, First Section, 6th of October, Giza, Egypt",
+            "ar": "Extension of 26th of July Axis, Tourist Area, First Section, 6th of October, Giza, Egypt",
+            "fr": "Extension of 26th of July Axis, Tourist Area, First Section, 6th of October, Giza, Egypt"
+          },
           "phone": "19352 / +20 1044437797 / +20 1508888770"
         }
       ],
@@ -3281,8 +3361,16 @@
       },
       "externalClinics": [
         {
-          "label": "Mohandessin Private Clinic",
-          "address": "14 Syria St., Floor 5, Mohandessin, Giza, Egypt",
+          "label": {
+            "en": "Mohandessin Private Clinic",
+            "ar": "Mohandessin Private Clinic",
+            "fr": "Mohandessin Private Clinic"
+          },
+          "address": {
+            "en": "14 Syria St., Floor 5, Mohandessin, Giza, Egypt",
+            "ar": "14 Syria St., Floor 5, Mohandessin, Giza, Egypt",
+            "fr": "14 Syria St., Floor 5, Mohandessin, Giza, Egypt"
+          },
           "phone": "+20 2 33366302"
         }
       ],
@@ -4171,8 +4259,16 @@
       },
       "externalClinics": [
         {
-          "label": "Mohandessin Private Clinic",
-          "address": "85 Sudan Street, Mohandessin, Giza, Egypt",
+          "label": {
+            "en": "Mohandessin Private Clinic",
+            "ar": "Mohandessin Private Clinic",
+            "fr": "Mohandessin Private Clinic"
+          },
+          "address": {
+            "en": "85 Sudan Street, Mohandessin, Giza, Egypt",
+            "ar": "85 Sudan Street, Mohandessin, Giza, Egypt",
+            "fr": "85 Sudan Street, Mohandessin, Giza, Egypt"
+          },
           "phone": "+20 2 33386513"
         }
       ],
@@ -5100,8 +5196,16 @@
       },
       "externalClinics": [
         {
-          "label": "Dokki Private Clinic",
-          "address": "19 El Messaha Street, Dokki, Giza, Egypt",
+          "label": {
+            "en": "Dokki Private Clinic",
+            "ar": "Dokki Private Clinic",
+            "fr": "Dokki Private Clinic"
+          },
+          "address": {
+            "en": "19 El Messaha Street, Dokki, Giza, Egypt",
+            "ar": "19 El Messaha Street, Dokki, Giza, Egypt",
+            "fr": "19 El Messaha Street, Dokki, Giza, Egypt"
+          },
           "phone": "+20 2 33386507 / +20 2 37496704"
         }
       ],
@@ -5884,8 +5988,16 @@
       },
       "externalClinics": [
         {
-          "label": "Bab El-Louq Private Clinic",
-          "address": "22 El Bostan St., Bab El Louk, Cairo, Egypt",
+          "label": {
+            "en": "Bab El-Louq Private Clinic",
+            "ar": "Bab El-Louq Private Clinic",
+            "fr": "Bab El-Louq Private Clinic"
+          },
+          "address": {
+            "en": "22 El Bostan St., Bab El Louk, Cairo, Egypt",
+            "ar": "22 El Bostan St., Bab El Louk, Cairo, Egypt",
+            "fr": "22 El Bostan St., Bab El Louk, Cairo, Egypt"
+          },
           "phone": "+20 2 23938434"
         }
       ],
@@ -6265,13 +6377,29 @@
       },
       "externalClinics": [
         {
-          "label": "Downtown Cairo Private Clinic",
-          "address": "11 Al Falaky Square, Bab El Louk, Downtown, Cairo, Egypt",
+          "label": {
+            "en": "Downtown Cairo Private Clinic",
+            "ar": "Downtown Cairo Private Clinic",
+            "fr": "Downtown Cairo Private Clinic"
+          },
+          "address": {
+            "en": "11 Al Falaky Square, Bab El Louk, Downtown, Cairo, Egypt",
+            "ar": "11 Al Falaky Square, Bab El Louk, Downtown, Cairo, Egypt",
+            "fr": "11 Al Falaky Square, Bab El Louk, Downtown, Cairo, Egypt"
+          },
           "phone": "+20 100 967 3742 / +20 122 398 0146 / +20 2 23922998"
         },
         {
-          "label": "Al Mehwar Hospital",
-          "address": "Laparoscopic and obesity surgery outpatient clinic",
+          "label": {
+            "en": "Al Mehwar Hospital",
+            "ar": "Al Mehwar Hospital",
+            "fr": "Al Mehwar Hospital"
+          },
+          "address": {
+            "en": "Laparoscopic and obesity surgery outpatient clinic",
+            "ar": "Laparoscopic and obesity surgery outpatient clinic",
+            "fr": "Laparoscopic and obesity surgery outpatient clinic"
+          },
           "phone": ""
         }
       ],
@@ -6385,21 +6513,24 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Phoniatrics - Faculty of Medicine - Cairo University"
+        "Professor of Phoniatrics, Faculty of Medicine, Cairo University (Phoniatric Unit, Kasr Al Ainy)",
+        "Voice, language, and speech disorders (phoniatrics)",
+        "Published research in speech/language development, cochlear implant auditory skills, and dysphagia screening"
       ],
       "ar": [
-        "أستاذ أمراض الصوت واللغة والنطق - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أمراض الصوت واللغة والنطق",
+        "أبحاث منشورة في تطور النطق واللغة ومهارات السمع بعد زراعة القوقعة وفحص صعوبات البلع"
       ],
       "fr": [
-        "Professeur en Phoniatrics - Faculté de médecine — Université du Caire"
+        "Troubles de la voix, du langage et de la parole (phoniatrie)",
+        "Travaux publiés sur le développement du langage, la rééducation après implant cochléaire et le dépistage de la dysphagie"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Azza Adel Aziz — Professor of Phoniatrics - Faculty of Medicine - Cairo University.",
-        "ar": "د.عزه عادل عزيز — أستاذ أمراض الصوت واللغة والنطق - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Azza Adel Aziz — Professeur en Phoniatrics - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Azza Adel Aziz — Professor of Phoniatrics (Voice, Language & Speech Disorders), Faculty of Medicine, Cairo University, at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. عزة عادل عزيز — أستاذ أمراض الصوت واللغة والنطق بكلية الطب، جامعة القاهرة، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Azza Adel Aziz — Professeur de phoniatrie (troubles de la voix, du langage et de la parole), Faculté de médecine, Université du Caire, à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
@@ -6497,21 +6628,28 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University"
+        "Professor of Anesthesiology and Pain Relief, National Cancer Institute (NCI), Cairo University",
+        "Appointed Manager of Operations and Intensive Care Wing, NCI Hospital, Cairo University (2013-08-27)",
+        "Oncologic anesthesiology and perioperative care",
+        "Chronic and cancer pain relief management",
+        "Operations and intensive care wing leadership (NCI Hospital, Cairo University)"
       ],
       "ar": [
-        "أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة",
-        "حجز موعد"
+        "تخدير الأورام والرعاية المحيطة بالجراحة",
+        "علاج الآلام المزمنة وآلام الأورام",
+        "إدارة جناح العمليات والعناية المركزة بمستشفى المعهد القومي للأورام"
       ],
       "fr": [
-        "Professeur en Anesthesiology et Douleur Relief - Institut national du cancer - Université du Caire"
+        "Anesthésiologie oncologique et soins périopératoires",
+        "Prise en charge de la douleur chronique et cancéreuse",
+        "Direction du bloc opératoire et de l'unité de soins intensifs (INC, Université du Caire)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Mai Helaly — Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University.",
-        "ar": "د.مى هلالى — أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة.",
-        "fr": "Dr Mai Helaly — Professeur en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire."
+        "en": "Prof. Dr. Mai Helaly — Professor of Anesthesiology and Pain Relief, National Cancer Institute, Cairo University, at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. مي هلالي — أستاذ التخدير وعلاج الآلام المزمنة بالمعهد القومي للأورام، جامعة القاهرة، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Mai Helaly — Professeur d'anesthésiologie et de traitement de la douleur, Institut national du cancer, Université du Caire, à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
@@ -6990,23 +7128,40 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Oncology & Radiotherapy - National Cancer Institute - Cairo University"
+        "Professor of Oncology & Radiotherapy, National Cancer Institute (NCI), Cairo University",
+        "Clinical oncology and radiotherapy",
+        "Adult and pediatric tumor consultation (as listed on Dalili Medical)"
       ],
       "ar": [
-        "أستاذ الأورام والأشعة العلاجية - المعهد القومي للأورام - جامعة القاهرة",
-        "حجز موعد"
+        "علاج الأورام والأشعة العلاجية",
+        "استشارات أورام البالغين والأطفال (وفق دليل دليلي ميديكال)"
       ],
       "fr": [
-        "Professeur en Oncologie et Radiotherapy - Institut national du cancer - Université du Caire"
+        "Oncologie clinique et radiothérapie",
+        "Consultation pour tumeurs de l'adulte et de l'enfant"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Emad Ezzat Habib — Professor of Oncology & Radiotherapy - National Cancer Institute - Cairo University.",
-        "ar": "د.عماد عزت حبيب — أستاذ الأورام والأشعة العلاجية - المعهد القومي للأورام - جامعة القاهرة.",
-        "fr": "Dr Emad Ezzat Habib — Professeur en Oncologie et Radiotherapy - Institut national du cancer - Université du Caire."
+        "en": "Prof. Dr. Emad Ezzat Habib — Professor of Oncology and Radiotherapy, National Cancer Institute, Cairo University, at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. عماد عزت حبيب — أستاذ الأورام والأشعة العلاجية بالمعهد القومي للأورام، جامعة القاهرة، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Emad Ezzat Habib — Professeur d'oncologie et de radiothérapie, Institut national du cancer, Université du Caire, à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Shoubra Private Clinic",
+            "ar": "Shoubra Private Clinic",
+            "fr": "Shoubra Private Clinic"
+          },
+          "address": {
+            "en": "37 Al-Ter'aa Al-Boulakya St., Shoubra, Cairo",
+            "ar": "37 Al-Ter'aa Al-Boulakya St., Shoubra, Cairo",
+            "fr": "37 Al-Ter'aa Al-Boulakya St., Shoubra, Cairo"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -7647,21 +7802,28 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Urology - Faculty of Medicine - Cairo University"
+        "Professor of Urology, Faculty of Medicine, Cairo University",
+        "Head of Urology Department & Lead, Renal Transplantation Team, As-Salam International Hospital (Maadi)",
+        "Adult urology surgery and endourology",
+        "Renal transplantation (As-Salam International Hospital Maadi & Cairo Kidney Center)",
+        "International peer reviewer (Journal of Urology, Journal of Endourology, Current Urology, European Journal of Surgical Oncology)"
       ],
       "ar": [
-        "أستاذ جراحة المسالك البولية - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "جراحة المسالك البولية للبالغين ومناظير المسالك البولية",
+        "زراعة الكلى (مستشفى السلام الدولي بالمعادي ومركز القاهرة للكلى)",
+        "محكّم علمي دولي في مجلات المسالك البولية وجراحة الأورام"
       ],
       "fr": [
-        "Professeur en Urologie - Faculté de médecine — Université du Caire"
+        "Chirurgie urologique adulte et endourologie",
+        "Transplantation rénale (As-Salam International Hospital Maadi & Cairo Kidney Center)",
+        "Évaluateur scientifique international en urologie et oncologie chirurgicale"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Ashraf Abou Elalla — Professor of Urology - Faculty of Medicine - Cairo University.",
-        "ar": "د.اشرف ابو العلا — أستاذ جراحة المسالك البولية - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Ashraf Abou Elalla — Professeur en Urologie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Ashraf Abou Elalla — Professor of Urology, Faculty of Medicine, Cairo University, and Head of Urology & Renal Transplantation at As-Salam International Hospital (Maadi), consulting at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. أشرف أبو العلا — أستاذ جراحة المسالك البولية بكلية الطب، جامعة القاهرة، ورئيس قسم المسالك البولية وفريق زراعة الكلى بمستشفى السلام الدولي بالمعادي، واستشاري بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Ashraf Abou Elalla — Professeur d'urologie, Faculté de médecine, Université du Caire, chef du service d'urologie et de transplantation rénale à As-Salam International Hospital (Maadi), consultant à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
@@ -7774,21 +7936,28 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Pediatrics & Pediatric Pneumonology - Faculty of Medicine - Cairo University"
+        "Professor of Pediatrics & Pediatric Pulmonology, Faculty of Medicine, Cairo University",
+        "Head of Pediatric Bronchoscopy / Team Member, Chest & Pulmonary Medicine (Egypt Cancer Network / CCHE 57357)",
+        "Pediatric pulmonology (asthma, bronchitis, chronic cough, chest allergies)",
+        "Diagnostic and therapeutic pediatric bronchoscopy",
+        "Cystic fibrosis diagnosis and multidisciplinary care (University of Michigan collaboration)"
       ],
       "ar": [
-        "أستاذ طب الأطفال وأمراض صدر الأطفال - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أمراض صدر الأطفال (الربو والتهاب الشعب الهوائية والسعال المزمن وحساسية الصدر)",
+        "مناظير الشعب الهوائية التشخيصية والعلاجية للأطفال",
+        "تشخيص ورعاية التليف الكيسي بالتعاون مع جامعة ميشيغان"
       ],
       "fr": [
-        "Professeur en Pédiatriques et Pédiatrique Pneumonology - Faculté de médecine — Université du Caire"
+        "Pneumologie pédiatrique (asthme, bronchite, toux chronique, allergies respiratoires)",
+        "Bronchoscopie pédiatrique diagnostique et thérapeutique",
+        "Diagnostic et prise en charge de la mucoviscidose (collaboration avec l'Université du Michigan)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Magy Louis — Professor of Pediatrics & Pediatric Pneumonology - Faculty of Medicine - Cairo University.",
-        "ar": "د.ماجى لويس — أستاذ طب الأطفال وأمراض صدر الأطفال - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Magy Louis — Professeur en Pédiatriques et Pédiatrique Pneumonology - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Magy Louis — Professor of Pediatrics and Pediatric Pulmonology, Faculty of Medicine, Cairo University, at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. ماجي لويس — أستاذ طب الأطفال وأمراض صدر الأطفال بكلية الطب، جامعة القاهرة، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Magy Louis — Professeur de pédiatrie et pneumologie pédiatrique, Faculté de médecine, Université du Caire, à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
@@ -7871,21 +8040,28 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine - Cairo University"
+        "Professor of Medicine (since 2011) & Head of Gastroenterological Endoscopy, Cairo University (Kasr Al Ainy)",
+        "Cooperating physician for German Embassy Cairo; trusted physician for Swiss & Austrian embassies",
+        "Gastroenterology, hepatology, and diagnostic/therapeutic GI endoscopy",
+        "Infectious diseases and international academic collaboration (TU Munich residency, 1996–1998)",
+        "Guest lecturer across Fez, Tunis, Khartoum, and Dar es Salaam"
       ],
       "ar": [
-        "أستاذ الجهاز الهضمى والكبد والمناظير - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أمراض الجهاز الهضمي والكبد والمناظير التشخيصية والعلاجية",
+        "الأمراض المعدية والتعاون الأكاديمي الدولي (طبيب مقيم بمستشفى جامعة ميونخ التقنية 1996–1998)",
+        "محاضر زائر بجامعات فاس وتونس والخرطوم ودار السلام"
       ],
       "fr": [
-        "Professeur en Gastro-entérologie, Hépatologie et Endoscopie - Faculté de médecine — Université du Caire"
+        "Gastro-entérologie, hépatologie et endoscopie digestive diagnostique et thérapeutique",
+        "Maladies infectieuses et coopération académique internationale (résidence à la TU Munich, 1996–1998)",
+        "Conférencier invité à Fès, Tunis, Khartoum et Dar es Salaam"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Abd Elmeguid Kassem — Professor of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine - Cairo University.",
-        "ar": "د.عبد المجيد قاسم — أستاذ الجهاز الهضمى والكبد والمناظير - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Abd Elmeguid Kassem — Professeur en Gastro-entérologie, Hépatologie et Endoscopie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Abd Elmeguid Kassem — Professor of Gastroenterology, Hepatology and Endoscopy and Head of Gastroenterological Endoscopy, Cairo University, at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. عبد المجيد قاسم — أستاذ الجهاز الهضمي والكبد والمناظير ورئيس وحدة مناظير الجهاز الهضمي بجامعة القاهرة، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Abd Elmeguid Kassem — Professeur de gastro-entérologie, hépatologie et endoscopie et chef de l'endoscopie digestive, Université du Caire, à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
@@ -7968,21 +8144,24 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Cairo University"
+        "Professor of Plastic, Reconstruction, Burn & Facio-maxillary Surgery, Faculty of Medicine, Cairo University",
+        "Plastic and reconstructive surgery",
+        "Burn care and facio-maxillary surgery"
       ],
       "ar": [
-        "أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كليه الطب جامعة القاهرة",
-        "حجز موعد"
+        "جراحة التجميل والجراحة الترميمية",
+        "علاج الحروق وجراحات الفك والوجه"
       ],
       "fr": [
-        "Professeur en Plastic , Reconstruction , Burn et Fascio- maxillary Chirurgie - Faculté de médecine — Université du Caire"
+        "Chirurgie plastique et reconstructrice",
+        "Traitement des brûlures et chirurgie maxillo-faciale"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Salah Abdelghany — Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.صلاح عبد الغنى — أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كلية الطب جامعة القاهرة.",
-        "fr": "Dr Salah Abdelghany — Professeur en Plastic , Reconstruction , Burn et Fascio- maxillary Chirurgie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Salah Abdelghany — Professor of Plastic, Reconstruction, Burn and Facio-maxillary Surgery, Faculty of Medicine, Cairo University, at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. صلاح عبد الغني — أستاذ جراحة التجميل وعلاج الحروق وجراحات الفك بكلية الطب، جامعة القاهرة، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Salah Abdelghany — Professeur de chirurgie plastique, reconstructrice, des brûlures et maxillo-faciale, Faculté de médecine, Université du Caire, à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
@@ -8095,21 +8274,24 @@
     },
     "bioLines": {
       "en": [
-        "Assistant Professor of Endodontics - Faculty of Dentistry - Cairo University"
+        "Assistant Professor of Endodontics, Faculty of Dentistry, Cairo University",
+        "Root canal treatment and endodontics",
+        "Published research in regenerative endodontics, vital pulp therapy, dental lasers, and postoperative pain management"
       ],
       "ar": [
-        "أستاذ مساعد بقسم علاج الجذور - كليه طب الأسنان - جامعة القاهرة",
-        "حجز موعد"
+        "علاج الجذور والأقنية العصبية للأسنان",
+        "أبحاث منشورة في علاج الجذور التجديدي والحفاظ على لب السن وليزر الأسنان وإدارة الألم بعد العلاج"
       ],
       "fr": [
-        "Professeur assistant en Endodontie - Faculté de médecine dentaire - Université du Caire"
+        "Traitement endodontique (canaux radiculaires)",
+        "Travaux de recherche sur l'endodontie régénérative, la thérapie pulpaire vitale, les lasers et la douleur postopératoire"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Asst. Prof. Dr. Dina Ahmed Morsy — Assistant Professor of Endodontics - Faculty of Dentistry - Cairo University.",
-        "ar": "د.دينا احمد مرسى — أستاذ مساعد بقسم علاج الجذور - كليه طب الأسنان - جامعة القاهرة.",
-        "fr": "Dr Dina Ahmed Morsy — Professeur assistant en Endodontie - Faculté de médecine dentaire - Université du Caire."
+        "en": "Asst. Prof. Dr. Dina Ahmed Morsy — Assistant Professor of Endodontics, Faculty of Dentistry, Cairo University, at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.م.د. دينا أحمد مرسي — أستاذ مساعد بقسم علاج الجذور بكلية طب الأسنان، جامعة القاهرة، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Asst Dr Dina Ahmed Morsy — Professeur assistant d'endodontie, Faculté de médecine dentaire, Université du Caire, à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
@@ -8655,21 +8837,27 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Oncosurgery - National Cancer Institute - Cairo University"
+        "Professor of Oncologic Surgery, National Cancer Institute (NCI), Cairo University",
+        "Adult surgical oncology (excluding brain tumors)",
+        "Advanced laparoscopic tumor surgery",
+        "Breast, colorectal, hepatobiliary, head and neck, and soft-tissue sarcoma surgery"
       ],
       "ar": [
-        "أستاذ جراحة الأورام - المعهد القومي للاورام - جامعة القاهرة",
-        "حجز موعد"
+        "جراحة أورام البالغين (عدا أورام المخ)",
+        "جراحات الأورام المتقدمة بالمنظار",
+        "جراحات أورام الثدي والقولون والمستقيم والكبد والقنوات المرارية والرأس والرقبة والساركوما"
       ],
       "fr": [
-        "Professeur en Oncosurgery - Institut national du cancer - Université du Caire"
+        "Chirurgie oncologique de l'adulte (hors tumeurs cérébrales)",
+        "Chirurgie tumorale laparoscopique avancée",
+        "Chirurgie du sein, colorectale, hépato-biliaire, tête et cou et des sarcomes des tissus mous"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Sherif Ismail Mamoun — Professor of Oncologic Surgery - National Cancer Institute - Cairo University.",
-        "ar": "د.شريف اسماعيل مأمون — أستاذ جراحة الأورام - المعهد القومي للاورام - جامعة القاهرة.",
-        "fr": "Dr Sherif Ismail Mamoun — Professeur en Oncosurgery - Institut national du cancer - Université du Caire."
+        "en": "Prof. Dr. Sherif Ismail Mamoun — Professor of Oncologic Surgery, National Cancer Institute, Cairo University, at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. شريف إسماعيل مأمون — أستاذ جراحة الأورام بالمعهد القومي للأورام، جامعة القاهرة، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Sherif Ismail Mamoun — Professeur de chirurgie oncologique, Institut national du cancer, Université du Caire, à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
@@ -9469,21 +9657,24 @@
     },
     "bioLines": {
       "en": [
-        "Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University"
+        "Professor of General, Laparoscopic & Oncologic Surgery, Faculty of Medicine, Cairo University (Kasr Al Ainy)",
+        "General, laparoscopic, and oncologic surgery",
+        "Bariatric and metabolic surgery research (laparoscopic sleeve gastrectomy & one-anastomosis gastric bypass)"
       ],
       "ar": [
-        "أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "الجراحة العامة وجراحة المناظير وجراحة الأورام",
+        "أبحاث جراحات السمنة والأيض (تكميم المعدة بالمنظار وتحويل المسار المصغر)"
       ],
       "fr": [
-        "Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire"
+        "Chirurgie générale, laparoscopique et oncologique",
+        "Travaux en chirurgie bariatrique et métabolique (sleeve gastrectomie et bypass gastrique à une anastomose)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Hani Mourice Sabry — Professor of General, Laparoscopic & Oncologic Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.هانى موريس صبرى — أستاذ الجراحة العامة، جراحة المناظير والأورام - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Hani Mourice Sabry — Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Hani Mourice Sabry — Professor of General, Laparoscopic and Oncologic Surgery, Faculty of Medicine, Cairo University, at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. هاني موريس صبري — أستاذ الجراحة العامة وجراحة المناظير والأورام بكلية الطب، جامعة القاهرة، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Hani Mourice Sabry — Professeur de chirurgie générale, laparoscopique et oncologique, Faculté de médecine, Université du Caire, à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
@@ -9581,21 +9772,28 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Rheumatology & Immunology - Cairo University"
+        "Professor of Rheumatology & Immunology, Faculty of Medicine, Cairo University (Internal Medicine Dept & Vasculitis Clinic)",
+        "Member of the American College of Rheumatology (ACR)",
+        "Systemic lupus erythematosus (SLE), rheumatoid arthritis, vasculitis, and autoimmune connective tissue diseases",
+        "Macrovascular vascular lab assessment (Doppler technique)",
+        "Microvascular assessment (laser scanner, pulse wave velocity, capillaroscopy)"
       ],
       "ar": [
-        "أستاذ الأمراض الروماتيزميه والمناعة - بجامعة القاهره",
-        "حجز موعد"
+        "الذئبة الحمراء والتهاب المفاصل الروماتويدي والتهاب الأوعية الدموية وأمراض النسيج الضام المناعية",
+        "فحوصات الأوعية الدموية الكبرى (الدوبلر)",
+        "فحوصات الأوعية الدموية الدقيقة (المسح بالليزر وسرعة موجة النبض ومناظير الشعيرات الدموية)"
       ],
       "fr": [
-        "Professeur en Rhumatologie et Immunologie - Université du Caire"
+        "Lupus érythémateux disséminé, polyarthrite rhumatoïde, vascularites et maladies auto-immunes du tissu conjonctif",
+        "Explorations macrovasculaires (écho-Doppler)",
+        "Explorations microvasculaires (laser scanner, vitesse d'onde de pouls, capillaroscopie)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Mary Wadie — Professor of Rheumatology & Immunology - Cairo University.",
-        "ar": "د.مارى وديع — أستاذ الأمراض الروماتيزميه والمناعة - بجامعة القاهره.",
-        "fr": "Dr Mary Wadie — Professeur en Rhumatologie et Immunologie - Université du Caire."
+        "en": "Prof. Dr. Mary Wadie — Professor of Rheumatology and Immunology, Faculty of Medicine, Cairo University, at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. ماري وديع — أستاذ الأمراض الروماتيزمية والمناعة بكلية الطب، جامعة القاهرة، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Mary Wadie — Professeur de rhumatologie et d'immunologie, Faculté de médecine, Université du Caire, à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
@@ -9693,23 +9891,54 @@
     },
     "bioLines": {
       "en": [
-        "Assistant Professor of Internal Medicine & Clinical Hematology - Faculty of Medicine - Cairo University"
+        "Assistant Professor of Internal Medicine & Clinical Hematology, Faculty of Medicine, Cairo University",
+        "Fellow of the Royal College of Physicians (FRCP, UK)",
+        "Adult internal medicine and clinical hematology",
+        "Diagnosis and management of blood disorders"
       ],
       "ar": [
-        "أستاذ مساعد الأمراض الباطنة وأمراض الدم - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أمراض الباطنة العامة وأمراض الدم الإكلينيكية للبالغين",
+        "تشخيص وعلاج اضطرابات وأمراض الدم"
       ],
       "fr": [
-        "Professeur assistant en Médecine interne et Clinique Hématologie - Faculté de médecine — Université du Caire"
+        "Médecine interne de l'adulte et hématologie clinique",
+        "Diagnostic et prise en charge des affections hématologiques"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Asst. Prof. Dr. Maha Farouk Youssef — Assistant Professor of Internal Medicine & Clinical Hematology - Faculty of Medicine - Cairo University.",
-        "ar": "د.مها فاروق يوسف — أستاذ مساعد الأمراض الباطنة وأمراض الدم - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Maha Farouk Youssef — Professeur assistant en Médecine interne et Clinique Hématologie - Faculté de médecine — Université du Caire."
+        "en": "Asst. Prof. Dr. Maha Farouk Youssef — Assistant Professor of Internal Medicine and Clinical Hematology, Faculty of Medicine, Cairo University, and FRCP (UK), at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.م.د. مها فاروق يوسف — أستاذ مساعد الأمراض الباطنة وأمراض الدم الإكلينيكية بكلية الطب، جامعة القاهرة، وزميلة الكلية الملكية للأطباء ببريطانيا، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Asst Dr Maha Farouk Youssef — Professeur assistant de médecine interne et d'hématologie clinique, Faculté de médecine, Université du Caire, et FRCP (Royaume-Uni), à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Agouza Private Clinic",
+            "ar": "Agouza Private Clinic",
+            "fr": "Agouza Private Clinic"
+          },
+          "address": {
+            "en": "13 Salem Salem St., El Agouza, Giza",
+            "ar": "13 Salem Salem St., El Agouza, Giza",
+            "fr": "13 Salem Salem St., El Agouza, Giza"
+          },
+          "phone": "+201044437797"
+        },
+        {
+          "label": {
+            "en": "Cairo Medical Center (CMC), New Cairo",
+            "ar": "Cairo Medical Center (CMC), New Cairo",
+            "fr": "Cairo Medical Center (CMC), New Cairo"
+          },
+          "address": {
+            "en": "Cairo Medical Center (CMC), 3rd Floor, Room 328, behind Air Force Hospital, Northern 90th St., New Cairo",
+            "ar": "Cairo Medical Center (CMC), 3rd Floor, Room 328, behind Air Force Hospital, Northern 90th St., New Cairo",
+            "fr": "Cairo Medical Center (CMC), 3rd Floor, Room 328, behind Air Force Hospital, Northern 90th St., New Cairo"
+          },
+          "phone": "+201044437797"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -9805,23 +10034,41 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Neurosurgery &Spinal Surgery - Faculty of Medicine - Cairo University"
+        "Professor of Neurosurgery & Spinal Surgery, Faculty of Medicine, Cairo University (Kasr Al Ainy)",
+        "Represented Cairo University at Neurosurgery Conference in Kuwait (2012-12-13)",
+        "Adult neurosurgery and brain surgery",
+        "Complex spinal surgery and spinal cord disorders"
       ],
       "ar": [
-        "أستاذ جراحة المخ و الأعصاب والعمود الفقري - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "جراحة المخ والأعصاب للبالغين",
+        "جراحات العمود الفقري المعقدة واضطرابات الحبل الشوكي"
       ],
       "fr": [
-        "Professeur en NeChirurgie urologique &Spinal Chirurgie - Faculté de médecine — Université du Caire"
+        "Neurochirurgie de l'adulte et chirurgie cérébrale",
+        "Chirurgie rachidienne complexe et pathologies de la moelle épinière"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Tarek Elfar — Professor of Neurosurgery &Spinal Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.طارق الفار — أستاذ جراحة المخ و الأعصاب والعمود الفقري - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Tarek Elfar — Professeur en NeChirurgie urologique &Chirurgie du rachis - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Tarek Elfar — Professor of Neurosurgery and Spinal Surgery, Faculty of Medicine, Cairo University, at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. طارق الفار — أستاذ جراحة المخ والأعصاب والعمود الفقري بكلية الطب، جامعة القاهرة، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Tarek Elfar — Professeur de neurochirurgie et de chirurgie du rachis, Faculté de médecine, Université du Caire, à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Mohandessin Private Clinic (Cairo Medical Tower)",
+            "ar": "Mohandessin Private Clinic (Cairo Medical Tower)",
+            "fr": "Mohandessin Private Clinic (Cairo Medical Tower)"
+          },
+          "address": {
+            "en": "55 Abdel Moneim Riad St., Cairo Medical Tower, Floor 4, Flat 407, Mohandeseen, Giza",
+            "ar": "55 Abdel Moneim Riad St., Cairo Medical Tower, Floor 4, Flat 407, Mohandeseen, Giza",
+            "fr": "55 Abdel Moneim Riad St., Cairo Medical Tower, Floor 4, Flat 407, Mohandeseen, Giza"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -10552,21 +10799,24 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Pediatric and Pediatric Nephrology - Faculty of Medicine - Cairo University"
+        "Professor of Pediatrics & Pediatric Nephrology, Faculty of Medicine, Cairo University",
+        "General pediatrics",
+        "Pediatric kidney diseases and nephrology care"
       ],
       "ar": [
-        "أستاذ طب الأطفال وأمراض كلي الأطفال - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "طب الأطفال العام",
+        "أمراض كلى الأطفال والرعاية الكلوية للأطفال"
       ],
       "fr": [
-        "Professeur en Pédiatrique et Pédiatrique Néphrologie - Faculté de médecine — Université du Caire"
+        "Pédiatrie générale",
+        "Maladies rénales et néphrologie pédiatrique"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Emad Emil Ghobrial — Professor of Pediatric and Pediatric Nephrology - Faculty of Medicine - Cairo University.",
-        "ar": "د.عماد اميل غبريال — أستاذ طب الأطفال وأمراض كلي الأطفال - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Emad Emil Ghobrial — Professeur en Pédiatrique et Pédiatrique Néphrologie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Emad Emil Ghobrial — Professor of Pediatrics and Pediatric Nephrology, Faculty of Medicine, Cairo University, at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. عماد إميل غبريال — أستاذ طب الأطفال وأمراض كلى الأطفال بكلية الطب، جامعة القاهرة، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Emad Emil Ghobrial — Professeur de pédiatrie et de néphrologie pédiatrique, Faculté de médecine, Université du Caire, à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
@@ -10873,21 +11123,24 @@
     },
     "bioLines": {
       "en": [
-        "Assistant Professor of Pediatrics & Pediatric Pulmonology - Faculty of Medicine - Cairo University"
+        "Assistant Professor of Pediatrics & Pediatric Pulmonology, Faculty of Medicine, Cairo University",
+        "Pediatrics and pediatric pulmonology",
+        "Pediatric respiratory conditions and sleep-related studies"
       ],
       "ar": [
-        "أستاذ مساعد طب الأطفال وأمراض صدر الأطفال - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "طب الأطفال وأمراض صدر الأطفال",
+        "أمراض الجهاز التنفسي لدى الأطفال ودراسات النوم المرتبطة بها"
       ],
       "fr": [
-        "Professeur assistant en Pédiatriques et Pédiatrique Pneumologie - Faculté de médecine — Université du Caire"
+        "Pédiatrie et pneumologie pédiatrique",
+        "Affections respiratoires pédiatriques et études liées au sommeil"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Asst. Prof. Dr. Nevine Ramzy Elbaroudy — Assistant Professor of Pediatrics & Pediatric Pulmonology - Faculty of Medicine - Cairo University.",
-        "ar": "د.نيفين رمزى البارودى — أستاذ مساعد طب الأطفال وأمراض صدر الأطفال - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Nevine Ramzy Elbaroudy — Professeur assistant en Pédiatriques et Pédiatrique Pneumologie - Faculté de médecine — Université du Caire."
+        "en": "Asst. Prof. Dr. Nevine Ramzy Elbaroudy — Assistant Professor of Pediatrics and Pediatric Pulmonology, Faculty of Medicine, Cairo University, at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.م.د. نيفين رمزي البارودي — أستاذ مساعد طب الأطفال وأمراض صدر الأطفال بكلية الطب، جامعة القاهرة، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Asst Dr Nevine Ramzy Elbaroudy — Professeur assistant de pédiatrie et de pneumologie pédiatrique, Faculté de médecine, Université du Caire, à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
@@ -10970,23 +11223,44 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Vascular & Endovascular Surgery - Faculty of Medicine - Cairo University"
+        "Professor of Vascular Surgery, Kasr Al Einy, Cairo University (since 2002)",
+        "Fellow of the Royal College of Surgeons in Dublin, Ireland (FRCS)",
+        "Surgical and endovascular management of peripheral arterial and venous disease",
+        "Varicose vein treatments",
+        "Diabetic foot care"
       ],
       "ar": [
-        "أستاذ جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "العلاج الجراحي والتداخلي لأمراض الشرايين والأوردة الطرفية",
+        "علاج دوالي الساقين",
+        "رعاية وعلاج القدم السكري"
       ],
       "fr": [
-        "Professeur en Vasculaire et Endovascular Chirurgie - Faculté de médecine — Université du Caire"
+        "Prise en charge chirurgicale et endovasculaire des maladies artérielles et veineuses périphériques",
+        "Traitement des varices",
+        "Soins du pied diabétique"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Mohamed Hosny — Professor of Vascular & Endovascular Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.محمد حسني — أستاذ جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Mohamed Hosny — Professeur en Vasculaire et Endovascular Chirurgie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Mohamed Hosny — Professor of Vascular and Endovascular Surgery, Kasr Al Einy, Cairo University, and FRCS (Dublin), at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. محمد حسني — أستاذ جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية بقصر العيني، جامعة القاهرة، وزميل الكلية الملكية للجراحين بدبلن، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Mohamed Hosny — Professeur de chirurgie vasculaire et endovasculaire, Kasr Al Einy, Université du Caire, et FRCS (Dublin), à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Oasis Clinics (Sheikh Zayed Branch)",
+            "ar": "Oasis Clinics (Sheikh Zayed Branch)",
+            "fr": "Oasis Clinics (Sheikh Zayed Branch)"
+          },
+          "address": {
+            "en": "Sheikh Zayed, Giza, Egypt",
+            "ar": "Sheikh Zayed, Giza, Egypt",
+            "fr": "Sheikh Zayed, Giza, Egypt"
+          },
+          "phone": "+20 1004000777"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -11067,23 +11341,44 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Diabetology & Endocrinology - Faculty of Medicine - Cairo University"
+        "Professor of Internal Medicine, Diabetes & Endocrinology, Kasr Al-Ainy School of Medicine, Cairo University",
+        "Consultant, Oasis Clinics (Sheikh Zayed Branch)",
+        "Diabetes mellitus and long-term metabolic disease management",
+        "Thyroid disorders",
+        "Hormonal imbalances and endocrine care"
       ],
       "ar": [
-        "أستاذ أمراض السكر والغدد الصماء - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "مرض السكري والإدارة طويلة الأمد لأمراض الأيض والتمثيل الغذائي",
+        "اضطرابات الغدة الدرقية",
+        "الاختلالات الهرمونية وأمراض الغدد الصماء"
       ],
       "fr": [
-        "Professeur en Diabetology et Endocrinologie - Faculté de médecine — Université du Caire"
+        "Diabète et prise en charge au long cours des maladies métaboliques",
+        "Troubles thyroïdiens",
+        "Déséquilibres hormonaux et endocrinologie"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Heba Kamal Sedrak — Professor of Diabetology & Endocrinology - Faculty of Medicine - Cairo University.",
-        "ar": "د.هبه كمال سدراك — أستاذ أمراض السكر والغدد الصماء - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Heba Kamal Sedrak — Professeur en Diabetology et Endocrinologie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Heba Kamal Sedrak — Professor of Internal Medicine, Diabetes and Endocrinology, Kasr Al-Ainy School of Medicine, Cairo University, at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. هبة كمال سدراك — أستاذ الأمراض الباطنة والسكر والغدد الصماء بكلية طب قصر العيني، جامعة القاهرة، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Heba Kamal Sedrak — Professeur de médecine interne, diabétologie et endocrinologie, Faculté de médecine Kasr Al-Ainy, Université du Caire, à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Oasis Clinics (Sheikh Zayed Branch)",
+            "ar": "Oasis Clinics (Sheikh Zayed Branch)",
+            "fr": "Oasis Clinics (Sheikh Zayed Branch)"
+          },
+          "address": {
+            "en": "Sheikh Zayed, Giza, Egypt",
+            "ar": "Sheikh Zayed, Giza, Egypt",
+            "fr": "Sheikh Zayed, Giza, Egypt"
+          },
+          "phone": "+20 1004000777"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -12340,27 +12635,61 @@
         "ar": "أ.د.",
         "fr": "Pr Dr"
       },
-      "university": ""
+      "university": "Menoufia University"
     },
     "bioLines": {
       "en": [
-        "Professor of Cardiothoracic Surgery - Faculty of Medicine - Al-Monoufia University"
+        "Professor & Head of Cardiothoracic Surgery Department, Faculty of Medicine, Menoufia University",
+        "FRCS(CTS)Eng; UK training (Southampton, Harefield, Essex Cardiothoracic Centre, Royal Brompton) & Italy fellowship under Prof. Antonio M. Calafiore",
+        "Minimally invasive / endoscopic-assisted cardiac surgery",
+        "Heart valve repair and replacement (mitral, tricuspid, aortic in selected cases)",
+        "Coronary artery bypass grafting (CABG), ASD closure, and atrial tumor removal (~350 cases/year per clinic bio)"
       ],
       "ar": [
-        "أستاذ جراحة القلب والصدر - كليه الطب - جامعة المنوفية",
-        "حجز موعد"
+        "جراحة القلب بالتدخل الجراحي المحدود وبمساعدة المنظار",
+        "إصلاح واستبدال صمامات القلب (الميترالي وثلاثي الشرفات والأورطي في حالات مختارة)",
+        "جراحة توصيل الشرايين التاجية وإغلاق ثقوب الأذين وإزالة أورام الأذين (نحو 350 حالة سنويًا وفق السيرة الرسمية للعيادة)"
       ],
       "fr": [
-        "Professeur en Cardiothoracique Chirurgie - Faculté de médecine - Al-Monoufia University"
+        "Chirurgie cardiaque mini-invasive et assistée par endoscopie",
+        "Réparation et remplacement valvulaire (mitral, tricuspide, aortique dans des cas sélectionnés)",
+        "Pontage coronarien (CABG), fermeture de CIA et résection de tumeurs atriales (~350 cas/an selon la biographie de la clinique)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Rafik Soliman — Professor of Cardiothoracic Surgery - Faculty of Medicine - Al-Monoufia University.",
-        "ar": "د.رفيق سليمان — أستاذ جراحة القلب والصدر - كلية الطب - جامعة المنوفية.",
-        "fr": "Dr Rafik Soliman — Professeur en Cardiothoracique Chirurgie - Faculté de médecine - Al-Monoufia University."
+        "en": "Prof. Dr. Rafik Soliman — Professor and Head of Cardiothoracic Surgery, Menoufia University, and FRCS(CTS)Eng, at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. رفيق سليمان — أستاذ ورئيس قسم جراحة القلب والصدر بكلية الطب، جامعة المنوفية، وزميل الكلية الملكية للجراحين بإنجلترا، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Rafik Soliman — Professeur et chef du service de chirurgie cardiothoracique, Université de Menoufia, et FRCS(CTS)Eng, à l'hôpital Alsalam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Heliopolis Clinic",
+            "ar": "Heliopolis Clinic",
+            "fr": "Heliopolis Clinic"
+          },
+          "address": {
+            "en": "102B Al-Merghany Street, Heliopolis, Cairo",
+            "ar": "102B Al-Merghany Street, Heliopolis, Cairo",
+            "fr": "102B Al-Merghany Street, Heliopolis, Cairo"
+          },
+          "phone": "+20 102 855 0436"
+        },
+        {
+          "label": {
+            "en": "Mohandessin Clinic",
+            "ar": "Mohandessin Clinic",
+            "fr": "Mohandessin Clinic"
+          },
+          "address": {
+            "en": "24 Shehab Street, Platinum Mall, 5th Floor, entrance from Aden Street, Mohandessin, Giza",
+            "ar": "24 Shehab Street, Platinum Mall, 5th Floor, entrance from Aden Street, Mohandessin, Giza",
+            "fr": "24 Shehab Street, Platinum Mall, 5th Floor, entrance from Aden Street, Mohandessin, Giza"
+          },
+          "phone": "+20 155 538 9593"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -14258,25 +14587,32 @@
         "ar": "أ.د.",
         "fr": "Pr Dr"
       },
-      "university": "Cairo University"
+      "university": "Cairo University (MD/PhD) / October 6 University (Professor appointment)"
     },
     "bioLines": {
       "en": [
-        "Professor of Obstetrics & Gynecology - Faculty of Medicine - Cairo university"
+        "Professor & Consultant of Obstetrics & Gynecology, Faculty of Medicine, October 6 University",
+        "MD & PhD graduate, Faculty of Medicine, Cairo University",
+        "Obstetrics, gynecology, and infertility",
+        "Sexual and reproductive health",
+        "Published randomized clinical trials in obstetrics and gynecologic surgery (ORCID 0000-0002-5372-5721)"
       ],
       "ar": [
-        "أستاذ أمراض النساء والتوليد - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أمراض النساء والتوليد وعلاج العقم",
+        "الصحة الجنسية والإنجابية",
+        "تجارب سريرية محكمة منشورة في التوليد وجراحة النساء"
       ],
       "fr": [
-        "Professeur en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire"
+        "Obstétrique, gynécologie et infertilité",
+        "Santé sexuelle et reproductive",
+        "Essais cliniques randomisés publiés en obstétrique et chirurgie gynécologique"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Haitham Mohamed Atef Torky — Professor of Obstetrics & Gynecology - Faculty of Medicine - Cairo university.",
-        "ar": "د.هيثم محمد عاطف تركى — أستاذ أمراض النساء والتوليد - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Haitham Mohamed Atef Torky — Professeur en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Haitham Mohamed Atef Torky — Professor and Consultant of Obstetrics and Gynecology (MD/PhD, Cairo University; Professor, October 6 University), at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. هيثم محمد عاطف تركي — أستاذ واستشاري أمراض النساء والتوليد (ماجستير ودكتوراه جامعة القاهرة؛ أستاذ بجامعة 6 أكتوبر)، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Haitham Mohamed Atef Torky — Professeur et consultant en gynécologie-obstétrique (MD/PhD, Université du Caire ; Professeur, Université du 6 Octobre), à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
@@ -14359,21 +14695,24 @@
     },
     "bioLines": {
       "en": [
-        "Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University"
+        "Professor of General, Laparoscopic & Oncologic Surgery, Faculty of Medicine, Cairo University",
+        "General and laparoscopic surgery",
+        "Surgical oncology (tumor surgery)"
       ],
       "ar": [
-        "أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "الجراحة العامة وجراحة المناظير",
+        "جراحة الأورام"
       ],
       "fr": [
-        "Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire"
+        "Chirurgie générale et laparoscopique",
+        "Chirurgie oncologique (tumeurs)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Nader Makram Milad — Professor of General, Laparoscopic & Oncologic Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.نادر مكرم ميلاد — أستاذ الجراحة العامة، جراحة المناظير والأورام - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Nader Makram Milad — Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Nader Makram Milad — Professor of General, Laparoscopic and Oncologic Surgery, Faculty of Medicine, Cairo University, at Alsalam Hospital, Mohandessin.",
+        "ar": "أ.د. نادر مكرم ميلاد — أستاذ الجراحة العامة وجراحة المناظير والأورام بكلية الطب، جامعة القاهرة، في مستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Nader Makram Milad — Professeur de chirurgie générale, laparoscopique et oncologique, Faculté de médecine, Université du Caire, à l'hôpital Alsalam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [

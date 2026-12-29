@@ -2,13 +2,43 @@ import type { ReactNode } from "react";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
-import { Cairo, Fraunces, Inter } from "next/font/google";
+import {
+  Alexandria,
+  Amiri,
+  Fraunces,
+  IBM_Plex_Sans_Arabic,
+  Inter,
+  Plus_Jakarta_Sans,
+} from "next/font/google";
 import { IconifyInit } from "@/components/IconifyInit";
 import { isRtlLocale, routing } from "@/i18n/routing";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const fraunces = Fraunces({ subsets: ["latin"], variable: "--font-display", weight: ["400", "500", "600", "700"] });
-const cairo = Cairo({ subsets: ["arabic", "latin"], variable: "--font-cairo" });
+const plusJakarta = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  variable: "--font-heading-latin",
+  weight: ["500", "600", "700"],
+});
+const fraunces = Fraunces({
+  subsets: ["latin"],
+  variable: "--font-display-latin",
+  weight: ["500", "600", "700"],
+});
+const ibmArabic = IBM_Plex_Sans_Arabic({
+  subsets: ["arabic", "latin"],
+  variable: "--font-body-ar",
+  weight: ["400", "500", "600", "700"],
+});
+const alexandria = Alexandria({
+  subsets: ["arabic", "latin"],
+  variable: "--font-heading-ar",
+  weight: ["500", "600", "700"],
+});
+const amiri = Amiri({
+  subsets: ["arabic", "latin"],
+  variable: "--font-display-ar",
+  weight: ["400", "700"],
+});
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -36,7 +66,7 @@ export default async function LocaleLayout({
       lang={locale}
       dir={dir}
       suppressHydrationWarning
-      className={`${inter.variable} ${fraunces.variable} ${cairo.variable}`}
+      className={`${inter.variable} ${plusJakarta.variable} ${fraunces.variable} ${ibmArabic.variable} ${alexandria.variable} ${amiri.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />

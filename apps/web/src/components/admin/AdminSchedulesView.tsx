@@ -124,7 +124,7 @@ export function AdminSchedulesView({ clinics, services, doctors }: AdminSchedule
     dialogRef.current?.showModal();
   };
 
-  const onSubmitBooking = form.handleSubmit((values) => {
+  const submitBookingValues = (values: QuickBookValues) => {
     const [shiftId, startTime, endTime] = values.slotKey.split("|");
     const shift = state.shifts.find((s) => s.id === shiftId);
     const res = createBooking({
@@ -148,7 +148,7 @@ export function AdminSchedulesView({ clinics, services, doctors }: AdminSchedule
       kind: "ok",
       msg: `Booked ${res.appointment.referenceCode} for ${res.appointment.patientName} (${res.appointment.date} ${res.appointment.startTime}).`,
     });
-  });
+  };
 
   const handleReschedule = (id: string, d: string, st: string, et: string) => {
     const res = rescheduleBooking(id, d, st, et);
@@ -334,7 +334,7 @@ export function AdminSchedulesView({ clinics, services, doctors }: AdminSchedule
             </button>
           </div>
 
-          <form onSubmit={onSubmitBooking} className="space-y-4">
+          <form onSubmit={(e) => void form.handleSubmit(submitBookingValues)(e)} className="space-y-4">
             <label className="block text-xs">
               <span className="mb-1 block font-semibold text-slate-700 dark:text-slate-300">Physician</span>
               <select

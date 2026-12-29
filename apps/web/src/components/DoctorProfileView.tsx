@@ -9,6 +9,7 @@ import { Link } from "@/i18n/navigation";
 import { copyTextSafely } from "@/lib/clipboard";
 import { motionTokens, springs } from "@/lib/motion-tokens";
 import { BackToTop } from "./BackToTop";
+import { LanguageMenu } from "./LanguageMenu";
 import { ScrollProgressRail } from "./ScrollProgressRail";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -136,22 +137,7 @@ export function DoctorProfileView({
             </span>
           </Link>
           <div className="flex items-center gap-2">
-            <div className="flex items-center rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs font-semibold dark:border-slate-700 dark:bg-slate-800">
-              {(["en", "ar", "fr"] as const).map((loc) => (
-                <Link
-                  key={loc}
-                  href={`/doctors/${doctor.docCd}`}
-                  locale={loc}
-                  className={`min-h-8 rounded-md px-2.5 py-1.5 ${
-                    locale === loc
-                      ? "bg-white text-teal-800 shadow-xs dark:bg-slate-950 dark:text-teal-300"
-                      : "text-slate-600 hover:text-slate-950 dark:text-slate-300 dark:hover:text-white"
-                  }`}
-                >
-                  {loc === "ar" ? "ع" : loc.toUpperCase()}
-                </Link>
-              ))}
-            </div>
+            <LanguageMenu locale={locale} />
             <ThemeToggle locale={locale} />
             <a
               href={`tel:${hotline}`}
@@ -212,7 +198,7 @@ export function DoctorProfileView({
                   )}
                 </div>
 
-                <h1 className="text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl dark:text-white">
+                <h1 className="font-display text-2xl font-semibold tracking-tight text-slate-950 md:text-4xl dark:text-white">
                   {doctorName}
                 </h1>
                 <p className="mt-2 text-sm leading-relaxed text-slate-600 md:text-base dark:text-slate-300">

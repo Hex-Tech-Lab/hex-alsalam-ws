@@ -20,6 +20,7 @@ import { copyTextSafely } from "@/lib/clipboard";
 import { motionTokens, springs } from "@/lib/motion-tokens";
 import { BackToTop } from "./BackToTop";
 import { HeritageScrollTimeline } from "./HeritageScrollTimeline";
+import { LanguageMenu } from "./LanguageMenu";
 import { OrgStructureTree } from "./OrgStructureTree";
 import { RollingCounter } from "./RollingCounter";
 import { ScrollProgressRail } from "./ScrollProgressRail";
@@ -374,22 +375,7 @@ export function HospitalPortal({
           </nav>
 
           <div className="flex items-center gap-2">
-            <div className="flex items-center rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs font-semibold dark:border-slate-700 dark:bg-slate-800">
-              {(["en", "ar", "fr"] as const).map((loc) => (
-                <Link
-                  key={loc}
-                  href="/"
-                  locale={loc}
-                  className={`min-h-8 rounded-md px-2.5 py-1.5 ${
-                    locale === loc
-                      ? "bg-white text-teal-800 shadow-xs dark:bg-slate-950 dark:text-teal-300"
-                      : "text-slate-600 hover:text-slate-950 dark:text-slate-300 dark:hover:text-white"
-                  }`}
-                >
-                  {loc === "ar" ? "ع" : loc.toUpperCase()}
-                </Link>
-              ))}
-            </div>
+            <LanguageMenu locale={locale} />
 
             <ThemeToggle locale={locale} />
 
@@ -542,13 +528,13 @@ export function HospitalPortal({
       <section id="departments" className="mx-auto max-w-7xl px-5 py-16">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <h2 className="font-display text-2xl font-semibold tracking-tight text-slate-950 md:text-4xl dark:text-white">
+            <h2 className="font-heading text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl dark:text-white">
               {labels.departments.title}
             </h2>
             <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-300">{labels.departments.subtitle}</p>
           </div>
 
-          <div className="flex flex-wrap items-center gap-3">
+          <div className="flex w-full min-w-0 max-w-full flex-wrap items-center gap-3 sm:w-auto">
             <div className="relative flex rounded-xl border border-slate-200 bg-white p-1 dark:border-slate-700 dark:bg-[#0f1d2e]">
               {(
                 [
@@ -578,14 +564,14 @@ export function HospitalPortal({
                 );
               })}
             </div>
-            <div className="flex items-center gap-2">
+            <div className="flex w-full min-w-0 items-center gap-2 sm:w-auto">
               <input
                 value={depQuery}
                 onChange={(e) => setDepQuery(e.target.value)}
                 placeholder={labels.departments.filterPlaceholder}
-                className="min-h-11 rounded-xl border border-slate-300 bg-white px-3.5 text-sm text-slate-900 outline-none focus:border-teal-600 dark:border-slate-700 dark:bg-[#0f1d2e] dark:text-white dark:placeholder:text-slate-400 dark:focus:border-teal-400"
+                className="min-h-11 w-0 min-w-0 flex-1 rounded-xl border border-slate-300 bg-white px-3.5 text-sm text-slate-900 outline-none focus:border-teal-600 sm:w-56 sm:flex-none dark:border-slate-700 dark:bg-[#0f1d2e] dark:text-white dark:placeholder:text-slate-400 dark:focus:border-teal-400"
               />
-              <span className="tag-rect tag-slate tabular-nums">
+              <span className="tag-rect tag-slate shrink-0 tabular-nums">
                 {filteredDeps.length} / {activeDepTotal}
               </span>
             </div>
@@ -661,7 +647,7 @@ export function HospitalPortal({
         <div className="mx-auto max-w-7xl px-5">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <h2 className="font-display text-2xl font-semibold tracking-tight text-slate-950 md:text-4xl dark:text-white">
+              <h2 className="font-heading text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl dark:text-white">
                 {labels.doctors.title}
               </h2>
               <p className="mt-1.5 max-w-2xl text-sm text-slate-600 dark:text-slate-300">
@@ -851,7 +837,7 @@ export function HospitalPortal({
         <section id="lab-prep" className="mx-auto max-w-7xl px-5 py-16">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <h2 className="font-display text-2xl font-semibold tracking-tight text-slate-950 md:text-4xl dark:text-white">
+              <h2 className="font-heading text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl dark:text-white">
                 {labels.labPrep.title}
               </h2>
               <p className="mt-1.5 max-w-2xl text-sm text-slate-600 dark:text-slate-300">
@@ -999,7 +985,7 @@ export function HospitalPortal({
       <section id="org" className="border-t border-slate-200 bg-white py-16 dark:border-slate-800 dark:bg-[#0b1624]">
         <div className="mx-auto max-w-5xl px-5">
           <div className="mb-8">
-            <h2 className="font-display text-2xl font-semibold tracking-tight text-slate-950 md:text-4xl dark:text-white">
+            <h2 className="font-heading text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl dark:text-white">
               {labels.org.title}
             </h2>
             <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-300">{labels.org.subtitle}</p>
@@ -1020,7 +1006,7 @@ export function HospitalPortal({
         <div className="mx-auto max-w-7xl px-5">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <h2 className="font-display text-2xl font-semibold tracking-tight text-slate-950 md:text-4xl dark:text-white">
+              <h2 className="font-heading text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl dark:text-white">
                 {labels.insurance.title}
               </h2>
               <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-300">{labels.insurance.subtitle}</p>
@@ -1083,7 +1069,7 @@ export function HospitalPortal({
       <section id="faqs" className="mx-auto max-w-7xl px-5 py-16">
         <div className="grid gap-10 lg:grid-cols-2">
           <div>
-            <h2 className="text-2xl font-semibold tracking-tight text-slate-950 dark:text-white">
+            <h2 className="font-heading text-2xl font-semibold tracking-tight text-slate-950 dark:text-white">
               {labels.about.title}
             </h2>
             <div className="mt-4 space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
@@ -1094,7 +1080,7 @@ export function HospitalPortal({
           </div>
 
           <div>
-            <h2 className="text-2xl font-semibold tracking-tight text-slate-950 dark:text-white">
+            <h2 className="font-heading text-2xl font-semibold tracking-tight text-slate-950 dark:text-white">
               {labels.about.faqsTitle}
             </h2>
             <div className="mt-4 space-y-3">
@@ -1126,7 +1112,7 @@ export function HospitalPortal({
       <section id="contact" className="border-t border-slate-200 bg-slate-100 py-16 text-slate-950 dark:border-slate-800 dark:bg-slate-950 dark:text-white">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-[1fr_1.1fr]">
           <div>
-            <h2 className="text-2xl font-semibold md:text-3xl">{labels.about.contactTitle}</h2>
+            <h2 className="font-heading text-2xl font-semibold md:text-3xl">{labels.about.contactTitle}</h2>
             <p className="mt-2 max-w-md text-sm leading-relaxed text-slate-600 dark:text-slate-300">
               {labels.about.contactSubtitle}
             </p>

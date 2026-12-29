@@ -43,7 +43,7 @@ export function HeritageScrollTimeline({
         <div className="lg:sticky lg:top-28 lg:self-start">
           <motion.div style={reduce ? undefined : { y: headingY }}>
             <span className="tag-rect tag-teal">1982 — 2026</span>
-            <h2 className="font-display mt-4 text-3xl font-semibold tracking-tight text-slate-950 md:text-4xl dark:text-white">
+            <h2 className="font-heading mt-4 text-3xl font-semibold tracking-tight text-slate-950 md:text-4xl dark:text-white">
               {title}
             </h2>
             <p className="mt-3 max-w-md text-sm leading-relaxed text-slate-600 dark:text-slate-300">
@@ -92,7 +92,7 @@ export function HeritageScrollTimeline({
                 <span className="font-mono text-xs font-semibold tracking-wider text-teal-800 dark:text-teal-300">
                   {m.year}
                 </span>
-                <h3 className="font-display mt-2 text-xl font-semibold text-slate-950 dark:text-white">
+                <h3 className="font-heading mt-2 text-lg font-semibold text-slate-950 dark:text-white">
                   {pickText(m.title, locale)}
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">

@@ -7,16 +7,32 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme inline {
-  --font-sans: var(--font-inter), var(--font-cairo), system-ui, -apple-system, sans-serif;
-  --font-display: var(--font-display), var(--font-cairo), Georgia, serif;
+  --font-sans: var(--font-inter), var(--font-body-ar), system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-display-latin), var(--font-display-ar), Georgia, serif;
+  --font-heading: var(--font-heading-latin), var(--font-heading-ar), system-ui, sans-serif;
 }
 
+/* Three-tier editorial typography: Hero H1 != Section Headings H2/H3 != Body */
 .font-display {
-  font-family: var(--font-display), var(--font-cairo), Georgia, serif;
+  font-family: var(--font-display-latin), var(--font-display-ar), Georgia, serif;
+}
+
+.font-heading {
+  font-family: var(--font-heading-latin), var(--font-heading-ar), system-ui, sans-serif;
+}
+
+html[lang="ar"] body {
+  font-family: var(--font-body-ar), system-ui, sans-serif;
 }
 
 html[lang="ar"] .font-display {
-  font-family: var(--font-cairo), system-ui, sans-serif;
+  font-family: var(--font-display-ar), Georgia, serif;
+  line-height: 1.32;
+}
+
+html[lang="ar"] .font-heading {
+  font-family: var(--font-heading-ar), var(--font-body-ar), system-ui, sans-serif;
+  line-height: 1.35;
 }
 
 /* Schedule-X brand & dark theme tuning */
