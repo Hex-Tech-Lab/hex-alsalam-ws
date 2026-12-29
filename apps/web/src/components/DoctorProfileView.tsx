@@ -6,6 +6,7 @@ import { pickList, pickText } from "@hex-alsalam/domain";
 import { Icon } from "@iconify/react";
 import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "@/i18n/navigation";
+import { copyTextSafely } from "@/lib/clipboard";
 import { motionTokens, springs } from "@/lib/motion-tokens";
 import { BackToTop } from "./BackToTop";
 import { ScrollProgressRail } from "./ScrollProgressRail";
@@ -22,6 +23,7 @@ interface DoctorProfileViewProps {
   departments: Department[];
   orgPositions: OrgPosition[];
   hotline: string;
+  email: string;
   brandName: string;
   locale: Locale;
   labels: {
@@ -47,6 +49,10 @@ interface DoctorProfileViewProps {
     submit: string;
     confirmTitle: string;
     confirmBody: string;
+    sendEmail: string;
+    copyDetails: string;
+    copiedDetails: string;
+    copyFailed: string;
     callNow: string;
     badgeMedicalDirector: string;
   };
@@ -57,6 +63,7 @@ export function DoctorProfileView({
   departments,
   orgPositions,
   hotline,
+  email,
   brandName,
   locale,
   labels,
@@ -80,23 +87,47 @@ export function DoctorProfileView({
   const [patientPhone, setPatientPhone] = useState("");
   const [notes, setNotes] = useState("");
   const [submitted, setSubmitted] = useState(false);
+  const [copyState, setCopyState] = useState<"idle" | "copied" | "failed">("idle");
   const dialogRef = useRef<HTMLDialogElement>(null);
 
   const openBooking = (slotText: string) => {
     setSelectedSlot(slotText);
     setSubmitted(false);
+    setCopyState("idle");
     dialogRef.current?.showModal();
   };
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!patientName.trim() || !patientPhone.trim()) return;
+    setCopyState("idle");
     setSubmitted(true);
   };
 
+  const doctorName = pickText(doctor.name, locale);
+  const requestBody = [
+    `Doctor: ${doctorName}`,
+    `Preferred slot: ${selectedSlot}`,
+    `Patient name: ${patientName.trim()}`,
+    `Phone: ${patientPhone.trim()}`,
+    notes.trim() ? `Notes: ${notes.trim()}` : "",
+  ]
+    .filter(Boolean)
+    .join("\n");
+
+  const mailtoHref = `mailto:${email}?subject=${encodeURIComponent(
+    `Appointment Request — ${doctorName}`
+  )}&body=${encodeURIComponent(requestBody)}`;
+
+  const handleCopyRequest = async () => {
+    const ok = await copyTextSafely(requestBody);
+    setCopyState(ok ? "copied" : "failed");
+    if (ok) window.setTimeout(() => setCopyState("idle"), 2000);
+  };
+
   return (
-    <div className="min-h-screen bg-slate-50">
-      <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
+    <div className="min-h-screen bg-slate-50 dark:bg-[#07111c]">
+      <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur-md dark:border-slate-800 dark:bg-[#0b1624]/95">
         <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-5 py-3">
           <Link href="/" className="flex shrink-0 items-center" aria-label={brandName}>
             <span className="brand-logo-wrap inline-flex items-center">
@@ -105,26 +136,26 @@ export function DoctorProfileView({
             </span>
           </Link>
           <div className="flex items-center gap-2">
-            <div className="flex items-center rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs font-semibold">
+            <div className="flex items-center rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs font-semibold dark:border-slate-700 dark:bg-slate-800">
               {(["en", "ar", "fr"] as const).map((loc) => (
                 <Link
                   key={loc}
                   href={`/doctors/${doctor.docCd}`}
                   locale={loc}
-                  className={`min-h-8 rounded-md px-2.5 py-1.5 transition ${
+                  className={`min-h-8 rounded-md px-2.5 py-1.5 ${
                     locale === loc
-                      ? "bg-white text-teal-800 shadow-xs"
-                      : "text-slate-600 hover:text-slate-950"
+                      ? "bg-white text-teal-800 shadow-xs dark:bg-slate-950 dark:text-teal-300"
+                      : "text-slate-600 hover:text-slate-950 dark:text-slate-300 dark:hover:text-white"
                   }`}
                 >
                   {loc === "ar" ? "ع" : loc.toUpperCase()}
                 </Link>
               ))}
             </div>
-            <ThemeToggle />
+            <ThemeToggle locale={locale} />
             <a
               href={`tel:${hotline}`}
-              className="inline-flex min-h-9 items-center gap-1.5 rounded-lg bg-teal-700 px-3.5 text-xs font-semibold text-white transition hover:bg-teal-800"
+              className="inline-flex min-h-9 items-center gap-1.5 rounded-lg bg-teal-700 px-3.5 text-xs font-semibold text-white hover:bg-teal-800 dark:bg-teal-500 dark:text-teal-950 dark:hover:bg-teal-400"
             >
               <Icon icon="lucide:phone-call" width={14} height={14} />
               {hotline}
@@ -137,7 +168,7 @@ export function DoctorProfileView({
       <main className="mx-auto max-w-5xl px-5 py-8 md:py-12">
         <Link
           href="/#doctors"
-          className="mb-6 inline-flex min-h-10 items-center gap-2 text-sm font-medium text-teal-800 hover:text-teal-950"
+          className="mb-6 inline-flex min-h-10 items-center gap-2 text-sm font-medium text-teal-800 hover:text-teal-950 dark:text-teal-300 dark:hover:text-teal-200"
         >
           <Icon icon={locale === "ar" ? "lucide:arrow-right" : "lucide:arrow-left"} width={16} height={16} />
           {labels.backToDirectory}
@@ -147,20 +178,20 @@ export function DoctorProfileView({
           initial={{ opacity: 1, y: reduce ? 0 : motionTokens.distance.sm }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: motionTokens.duration.normal, ease: motionTokens.easing.smooth }}
-          className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs"
+          className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs dark:border-slate-800 dark:bg-[#0f1d2e]"
         >
           <div className="grid gap-6 p-6 md:grid-cols-[192px_1fr] md:p-8">
             <div className="flex flex-col items-center md:items-start">
-              <div className="h-48 w-48 overflow-hidden rounded-2xl border border-slate-200 bg-slate-100">
+              <div className="h-48 w-48 overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 dark:border-slate-700 dark:bg-slate-900">
                 {doctor.hasRealPhoto && doctor.imageUrl ? (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img
                     src={doctor.imageUrl}
-                    alt={pickText(doctor.name, locale)}
+                    alt={doctorName}
                     className="h-full w-full object-cover object-top"
                   />
                 ) : (
-                  <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-teal-50 to-slate-100 text-teal-700">
+                  <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-teal-50 to-slate-100 text-teal-700 dark:from-[#0c2b33] dark:to-slate-900 dark:text-teal-300">
                     <Icon icon="lucide:stethoscope" width={54} height={54} />
                   </div>
                 )}
@@ -181,18 +212,18 @@ export function DoctorProfileView({
                   )}
                 </div>
 
-                <h1 className="text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl">
-                  {pickText(doctor.name, locale)}
+                <h1 className="text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl dark:text-white">
+                  {doctorName}
                 </h1>
-                <p className="mt-2 text-sm leading-relaxed text-slate-600 md:text-base">
+                <p className="mt-2 text-sm leading-relaxed text-slate-600 md:text-base dark:text-slate-300">
                   {pickText(doctor.title, locale)}
                 </p>
 
                 {orgPositions.length > 0 && (
-                  <div className="mt-4 rounded-xl border border-teal-200 bg-teal-50/70 p-3.5">
-                    <p className="text-xs font-semibold text-teal-800">{labels.orgRoleTitle}</p>
+                  <div className="mt-4 rounded-xl border border-teal-200 bg-teal-50/70 p-3.5 dark:border-teal-800 dark:bg-[#0c2b33]">
+                    <p className="text-xs font-semibold text-teal-800 dark:text-teal-300">{labels.orgRoleTitle}</p>
                     {orgPositions.map((pos) => (
-                      <p key={pos.id} className="mt-1 text-sm font-medium text-slate-900">
+                      <p key={pos.id} className="mt-1 text-sm font-medium text-slate-900 dark:text-white">
                         {pickText(pos.title, locale)} · {pickText(pos.unit, locale)}
                       </p>
                     ))}
@@ -203,7 +234,7 @@ export function DoctorProfileView({
               <div className="mt-6 flex flex-wrap items-center gap-3">
                 <a
                   href={`tel:${hotline}`}
-                  className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-teal-700 px-5 text-sm font-semibold text-white transition hover:bg-teal-800"
+                  className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-teal-700 px-5 text-sm font-semibold text-white hover:bg-teal-800 dark:bg-teal-500 dark:text-teal-950 dark:hover:bg-teal-400"
                 >
                   <Icon icon="lucide:phone-call" width={16} height={16} />
                   {labels.callNow}
@@ -212,7 +243,7 @@ export function DoctorProfileView({
                   <button
                     type="button"
                     onClick={() => openBooking(dataRows[0].join(" · "))}
-                    className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 text-sm font-semibold text-slate-800 transition hover:border-teal-600 hover:text-teal-900"
+                    className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 text-sm font-semibold text-slate-800 hover:border-teal-600 hover:text-teal-900 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-teal-400 dark:hover:text-teal-200"
                   >
                     <Icon icon="lucide:calendar-check" width={16} height={16} />
                     {labels.bookingTitle}
@@ -223,12 +254,11 @@ export function DoctorProfileView({
           </div>
         </motion.section>
 
-        {/* Standardized 6-part bio & schedule grid */}
         <div className="mt-6 grid gap-6 lg:grid-cols-[1.15fr_1fr]">
           <div className="space-y-6">
-            <section className="rounded-2xl border border-slate-200 bg-white p-6">
-              <h2 className="text-lg font-semibold text-slate-950">{labels.scheduleTitle}</h2>
-              <p className="mt-1 text-sm text-slate-500">{labels.scheduleSubtitle}</p>
+            <section className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-[#0f1d2e]">
+              <h2 className="text-lg font-semibold text-slate-950 dark:text-white">{labels.scheduleTitle}</h2>
+              <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{labels.scheduleSubtitle}</p>
 
               {dataRows.length > 0 ? (
                 <div className="mt-5 grid gap-3 sm:grid-cols-2">
@@ -242,12 +272,12 @@ export function DoctorProfileView({
                         whileTap={reduce ? undefined : { scale: motionTokens.scale.press }}
                         transition={springs.snappy}
                         onClick={() => openBooking(slotText)}
-                        className="flex min-h-16 flex-col items-start justify-center rounded-xl border border-slate-200 bg-slate-50 p-4 text-start transition-colors hover:border-teal-500 hover:bg-teal-50/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700"
+                        className="flex min-h-16 flex-col items-start justify-center rounded-xl border border-slate-200 bg-slate-50 p-4 text-start hover:border-teal-500 hover:bg-teal-50/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-700 dark:border-slate-700 dark:bg-[#0a1624] dark:hover:border-teal-400 dark:hover:bg-[#0c2b33]"
                       >
-                        <span className="text-sm font-semibold text-slate-900">
+                        <span className="text-sm font-semibold text-slate-900 dark:text-white">
                           {row[0] ?? slotText}
                         </span>
-                        <span className="mt-1 inline-flex items-center gap-1.5 text-xs font-medium text-teal-800">
+                        <span className="mt-1 inline-flex items-center gap-1.5 text-xs font-medium text-teal-800 dark:text-teal-300">
                           <Icon icon="lucide:clock" width={13} height={13} />
                           {row.slice(1).join(" – ") || headerRow.join(" / ")}
                         </span>
@@ -256,30 +286,30 @@ export function DoctorProfileView({
                   })}
                 </div>
               ) : (
-                <div className="mt-4 rounded-xl border border-dashed border-slate-300 bg-slate-50 p-4 text-sm text-slate-600">
+                <div className="mt-4 rounded-xl border border-dashed border-slate-300 bg-slate-50 p-4 text-sm text-slate-600 dark:border-slate-700 dark:bg-[#0a1624] dark:text-slate-300">
                   {labels.noSchedule}
                 </div>
               )}
             </section>
 
             {doctor.structuredBio?.summary && (
-              <section className="rounded-2xl border border-slate-200 bg-white p-6">
-                <h2 className="text-lg font-semibold text-slate-950">{labels.summaryTitle}</h2>
-                <p className="mt-2.5 text-sm leading-relaxed text-slate-700">
+              <section className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-[#0f1d2e]">
+                <h2 className="text-lg font-semibold text-slate-950 dark:text-white">{labels.summaryTitle}</h2>
+                <p className="mt-2.5 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                   {pickText(doctor.structuredBio.summary, locale)}
                 </p>
 
                 {bioLines.length > 0 && (
                   <>
-                    <h3 className="mt-5 text-sm font-semibold text-slate-900">{labels.focusTitle}</h3>
-                    <ul className="mt-2 space-y-2 text-sm text-slate-700">
+                    <h3 className="mt-5 text-sm font-semibold text-slate-900 dark:text-white">{labels.focusTitle}</h3>
+                    <ul className="mt-2 space-y-2 text-sm text-slate-700 dark:text-slate-300">
                       {bioLines.map((line, i) => (
                         <li key={i} className="flex items-start gap-2">
                           <Icon
                             icon="lucide:check-circle-2"
                             width={15}
                             height={15}
-                            className="mt-0.5 shrink-0 text-teal-700"
+                            className="mt-0.5 shrink-0 text-teal-700 dark:text-teal-300"
                           />
                           <span>{line}</span>
                         </li>
@@ -293,27 +323,27 @@ export function DoctorProfileView({
 
           <div className="space-y-6">
             {creds && (
-              <section className="rounded-2xl border border-slate-200 bg-white p-6">
-                <h2 className="text-lg font-semibold text-slate-950">{labels.credentialsTitle}</h2>
-                <dl className="mt-4 divide-y divide-slate-100 text-sm">
+              <section className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-[#0f1d2e]">
+                <h2 className="text-lg font-semibold text-slate-950 dark:text-white">{labels.credentialsTitle}</h2>
+                <dl className="mt-4 divide-y divide-slate-100 text-sm dark:divide-slate-800">
                   <div className="flex justify-between gap-4 py-2.5">
-                    <dt className="text-slate-500">{labels.rankLabel}</dt>
-                    <dd className="font-medium text-slate-900">{pickText(creds.rankLabel, locale)}</dd>
+                    <dt className="text-slate-500 dark:text-slate-400">{labels.rankLabel}</dt>
+                    <dd className="font-medium text-slate-900 dark:text-white">{pickText(creds.rankLabel, locale)}</dd>
                   </div>
                   <div className="flex justify-between gap-4 py-2.5">
-                    <dt className="text-slate-500">{labels.degreeLabel}</dt>
-                    <dd className="font-medium text-slate-900">{pickText(creds.degreeLabel, locale)}</dd>
+                    <dt className="text-slate-500 dark:text-slate-400">{labels.degreeLabel}</dt>
+                    <dd className="font-medium text-slate-900 dark:text-white">{pickText(creds.degreeLabel, locale)}</dd>
                   </div>
                   {creds.university && (
                     <div className="flex justify-between gap-4 py-2.5">
-                      <dt className="text-slate-500">{labels.universityLabel}</dt>
-                      <dd className="text-end font-medium text-slate-900">{creds.university}</dd>
+                      <dt className="text-slate-500 dark:text-slate-400">{labels.universityLabel}</dt>
+                      <dd className="text-end font-medium text-slate-900 dark:text-white">{creds.university}</dd>
                     </div>
                   )}
                   {doctor.structuredBio?.languages && (
                     <div className="flex justify-between gap-4 py-2.5">
-                      <dt className="text-slate-500">{labels.languagesLabel}</dt>
-                      <dd className="font-medium text-slate-900">
+                      <dt className="text-slate-500 dark:text-slate-400">{labels.languagesLabel}</dt>
+                      <dd className="font-medium text-slate-900 dark:text-white">
                         {doctor.structuredBio.languages.join(" · ")}
                       </dd>
                     </div>
@@ -323,16 +353,16 @@ export function DoctorProfileView({
             )}
 
             {departments.length > 0 && (
-              <section className="rounded-2xl border border-slate-200 bg-white p-6">
-                <h2 className="text-lg font-semibold text-slate-950">{labels.affiliationsTitle}</h2>
+              <section className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-[#0f1d2e]">
+                <h2 className="text-lg font-semibold text-slate-950 dark:text-white">{labels.affiliationsTitle}</h2>
                 <div className="mt-4 flex flex-wrap gap-2">
                   {departments.map((dept) => (
                     <Link
                       key={dept.depCd}
                       href={`/departments/${dept.depCd}`}
-                      className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-teal-950 transition hover:border-teal-500 hover:bg-teal-50"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-teal-950 hover:border-teal-500 hover:bg-teal-50 dark:border-slate-700 dark:bg-[#0a1624] dark:text-teal-200 dark:hover:border-teal-400 dark:hover:bg-[#0c2b33]"
                     >
-                      <Icon icon="lucide:hospital" width={14} height={14} className="text-teal-700" />
+                      <Icon icon="lucide:hospital" width={14} height={14} className="text-teal-700 dark:text-teal-300" />
                       {pickText(dept.title, locale)}
                     </Link>
                   ))}
@@ -342,17 +372,17 @@ export function DoctorProfileView({
 
             {doctor.structuredBio?.externalClinics &&
               doctor.structuredBio.externalClinics.length > 0 && (
-                <section className="rounded-2xl border border-slate-200 bg-white p-6">
-                  <h2 className="text-lg font-semibold text-slate-950">{labels.privateClinicsTitle}</h2>
+                <section className="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-[#0f1d2e]">
+                  <h2 className="text-lg font-semibold text-slate-950 dark:text-white">{labels.privateClinicsTitle}</h2>
                   <div className="mt-4 space-y-3">
                     {doctor.structuredBio.externalClinics.map((cl, i) => (
-                      <div key={i} className="rounded-xl border border-slate-100 bg-slate-50 p-3.5 text-sm">
-                        <p className="font-semibold text-slate-900">{pickText(cl.label, locale)}</p>
-                        <p className="mt-1 text-xs text-slate-600">{pickText(cl.address, locale)}</p>
+                      <div key={i} className="rounded-xl border border-slate-100 bg-slate-50 p-3.5 text-sm dark:border-slate-800 dark:bg-[#0a1624]">
+                        <p className="font-semibold text-slate-900 dark:text-white">{pickText(cl.label, locale)}</p>
+                        <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">{pickText(cl.address, locale)}</p>
                         {cl.phone && (
                           <a
                             href={`tel:${cl.phone.replace(/[^0-9+]/g, "")}`}
-                            className="mt-1.5 inline-flex items-center gap-1 text-xs font-semibold text-teal-700 hover:text-teal-900"
+                            className="mt-1.5 inline-flex items-center gap-1 text-xs font-semibold text-teal-700 hover:text-teal-900 dark:text-teal-300 dark:hover:text-teal-200"
                           >
                             <Icon icon="lucide:phone" width={12} height={12} />
                             {cl.phone}
@@ -370,21 +400,21 @@ export function DoctorProfileView({
       <dialog
         ref={dialogRef}
         aria-labelledby="booking-dialog-title"
-        className="m-auto w-full max-w-md rounded-2xl border border-slate-200 bg-white p-0 shadow-2xl backdrop:bg-slate-950/50 backdrop:backdrop-blur-sm"
+        className="m-auto w-full max-w-md rounded-2xl border border-slate-200 bg-white p-0 shadow-2xl backdrop:bg-slate-950/60 backdrop:backdrop-blur-sm dark:border-slate-700 dark:bg-[#0f1d2e]"
       >
         <div className="p-6">
           <div className="flex items-start justify-between gap-4">
             <div>
-              <h2 id="booking-dialog-title" className="text-lg font-semibold text-slate-950">
+              <h2 id="booking-dialog-title" className="text-lg font-semibold text-slate-950 dark:text-white">
                 {submitted ? labels.confirmTitle : labels.bookingTitle}
               </h2>
-              <p className="mt-0.5 text-xs text-slate-500">{pickText(doctor.name, locale)}</p>
+              <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">{doctorName}</p>
             </div>
             <button
               type="button"
               onClick={() => dialogRef.current?.close()}
               aria-label="Close"
-              className="flex h-9 w-9 items-center justify-center rounded-lg text-slate-500 hover:bg-slate-100"
+              className="flex h-9 w-9 items-center justify-center rounded-lg text-slate-500 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
             >
               <Icon icon="lucide:x" width={18} height={18} />
             </button>
@@ -396,61 +426,80 @@ export function DoctorProfileView({
                 initial={{ opacity: 0, scale: reduce ? 1 : 0.96 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={springs.snappy}
-                className="rounded-xl border border-teal-200 bg-teal-50 p-4 text-sm text-teal-950"
+                className="rounded-xl border border-teal-200 bg-teal-50 p-4 text-sm text-teal-950 dark:border-teal-800 dark:bg-[#0c2b33] dark:text-teal-50"
               >
-                <div className="mb-2 flex h-9 w-9 items-center justify-center rounded-lg bg-teal-700 text-white">
-                  <Icon icon="lucide:check" width={18} height={18} />
+                <div className="mb-2 flex h-9 w-9 items-center justify-center rounded-lg bg-teal-700 text-white dark:bg-teal-500 dark:text-teal-950">
+                  <Icon icon="lucide:mail-plus" width={18} height={18} />
                 </div>
                 <p className="font-semibold">{selectedSlot}</p>
-                <p className="mt-1 text-xs leading-relaxed text-teal-900">{labels.confirmBody}</p>
+                <p className="mt-1 text-xs leading-relaxed text-teal-900 dark:text-teal-100">{labels.confirmBody}</p>
               </motion.div>
-              <div className="flex justify-end">
+              <div className="flex flex-wrap gap-2">
                 <a
-                  href={`tel:${hotline}`}
-                  className="inline-flex min-h-10 items-center gap-2 rounded-xl bg-teal-700 px-4 text-sm font-semibold text-white hover:bg-teal-800"
+                  href={mailtoHref}
+                  className="inline-flex min-h-10 flex-1 items-center justify-center gap-2 rounded-xl bg-teal-700 px-4 text-xs font-semibold text-white hover:bg-teal-800 dark:bg-teal-500 dark:text-teal-950 dark:hover:bg-teal-400"
                 >
-                  <Icon icon="lucide:phone-call" width={15} height={15} />
-                  {labels.callNow}
+                  <Icon icon="lucide:mail" width={15} height={15} />
+                  {labels.sendEmail}
                 </a>
+                <button
+                  type="button"
+                  onClick={handleCopyRequest}
+                  className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-xl border border-slate-300 bg-white px-4 text-xs font-semibold text-slate-800 hover:border-teal-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
+                >
+                  <Icon icon={copyState === "copied" ? "lucide:check" : "lucide:copy"} width={14} height={14} />
+                  {copyState === "copied"
+                    ? labels.copiedDetails
+                    : copyState === "failed"
+                      ? labels.copyFailed
+                      : labels.copyDetails}
+                </button>
               </div>
+              <a
+                href={`tel:${hotline}`}
+                className="inline-flex min-h-10 w-full items-center justify-center gap-2 rounded-xl border border-slate-300 bg-slate-50 px-4 text-xs font-semibold text-teal-950 hover:border-teal-500 dark:border-slate-700 dark:bg-slate-800 dark:text-teal-200"
+              >
+                <Icon icon="lucide:phone-call" width={15} height={15} />
+                {labels.callNow}
+              </a>
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="mt-5 space-y-4">
-              <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs text-slate-700">
+              <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs text-slate-700 dark:border-slate-700 dark:bg-[#0a1624] dark:text-slate-200">
                 <span className="font-semibold">{labels.selectedSlot}: </span>
                 {selectedSlot}
               </div>
               <label className="block text-sm">
-                <span className="mb-1 block font-medium text-slate-700">{labels.patientName}</span>
+                <span className="mb-1 block font-medium text-slate-700 dark:text-slate-200">{labels.patientName}</span>
                 <input
                   required
                   value={patientName}
                   onChange={(e) => setPatientName(e.target.value)}
-                  className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm outline-none focus:border-teal-600"
+                  className="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 outline-none focus:border-teal-600 dark:border-slate-700 dark:bg-[#0a1624] dark:text-white dark:focus:border-teal-400"
                 />
               </label>
               <label className="block text-sm">
-                <span className="mb-1 block font-medium text-slate-700">{labels.patientPhone}</span>
+                <span className="mb-1 block font-medium text-slate-700 dark:text-slate-200">{labels.patientPhone}</span>
                 <input
                   required
                   type="tel"
                   value={patientPhone}
                   onChange={(e) => setPatientPhone(e.target.value)}
-                  className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm outline-none focus:border-teal-600"
+                  className="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 outline-none focus:border-teal-600 dark:border-slate-700 dark:bg-[#0a1624] dark:text-white dark:focus:border-teal-400"
                 />
               </label>
               <label className="block text-sm">
-                <span className="mb-1 block font-medium text-slate-700">{labels.notes}</span>
+                <span className="mb-1 block font-medium text-slate-700 dark:text-slate-200">{labels.notes}</span>
                 <textarea
                   rows={2}
                   value={notes}
                   onChange={(e) => setNotes(e.target.value)}
-                  className="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm outline-none focus:border-teal-600"
+                  className="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm text-slate-900 outline-none focus:border-teal-600 dark:border-slate-700 dark:bg-[#0a1624] dark:text-white dark:focus:border-teal-400"
                 />
               </label>
               <button
                 type="submit"
-                className="min-h-11 w-full rounded-xl bg-teal-700 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-teal-800"
+                className="min-h-11 w-full rounded-xl bg-teal-700 px-4 py-2.5 text-sm font-semibold text-white hover:bg-teal-800 dark:bg-teal-500 dark:text-teal-950 dark:hover:bg-teal-400"
               >
                 {labels.submit}
               </button>

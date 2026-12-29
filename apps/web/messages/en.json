@@ -90,8 +90,12 @@
     "patientPhone": "Mobile number",
     "notes": "Reason for visit (optional)",
     "submit": "Send Appointment Request",
-    "confirmTitle": "Request received",
-    "confirmBody": "Thank you. Our reception team confirms appointments directly — call 15745 if your visit is urgent or same-day.",
+    "confirmTitle": "Request ready to send",
+    "confirmBody": "This request has not been sent automatically yet. Send it via email below, copy the details, or call 15745 directly so reception can confirm your slot.",
+    "sendEmail": "Open Email Draft",
+    "copyDetails": "Copy Request",
+    "copiedDetails": "Copied",
+    "copyFailed": "Copy unavailable — please call 15745",
     "callNow": "Call 15745"
   },
   "labPrep": {
@@ -143,8 +147,12 @@
     "topicGeneral": "General Question",
     "formMessage": "Message",
     "formSubmit": "Send Message",
-    "formSuccessTitle": "Message received",
-    "formSuccessBody": "Thank you for contacting Al Salam Hospital. For urgent medical needs or same-day bookings, call 15745 anytime.",
+    "formSuccessTitle": "Message ready to send",
+    "formSuccessBody": "This form does not transmit automatically yet. Use the email button below, copy your message, or call 15745 anytime.",
+    "sendEmail": "Open Email Draft",
+    "copyDetails": "Copy Message",
+    "copiedDetails": "Copied",
+    "copyFailed": "Copy unavailable — please call 15745",
     "footerRights": "© 2026 Al Salam Hospital — Mohandessin. All rights reserved."
   }
 }

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Al Salam Hospital — Pass 4 Audit, Fixes &amp; Next-Step Roadmap</title>
+<style>
+  :root { color-scheme: light dark; --bg: #f8fafc; --card: #ffffff; --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --accent: #0f766e; --accent-soft: #ccfbf1; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #07111c; --card: #0f1d2e; --ink: #f1f5f9; --muted: #94a3b8; --line: #1f334d; --accent: #5eead4; --accent-soft: #0d3a3a; } }
+  body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; }
+  main { max-width: 1040px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.85rem; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 32px 0 12px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+  .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin: 12px 0; }
+  ul { margin: 8px 0 0; padding-left: 20px; }
+  li { margin: 6px 0; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; font-size: 0.9rem; }
+  th, td { border-bottom: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+  th { background: var(--accent-soft); color: var(--ink); font-weight: 600; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85em; background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Al Salam Hospital — Pass 4 Audit, Fixes &amp; Next-Step Roadmap</h1>
+  <p class="meta">Date: 2026-12-29 (Cairo EET) &middot; Live: <a href="https://alsalam.getvintel.com" style="color:var(--accent)">https://alsalam.getvintel.com</a></p>
+
+  <h2>1. Fixes Completed in Pass 4</h2>
+  <div class="card">
+    <ul>
+      <li>Full-screen Light/Dark theme parity: replaced <code>!important</code> dark overrides with Tailwind v4 semantic <code>dark:</code> classes across Header, Hero, Quick Strip, Clinics &amp; Services, Doctors Directory, Lab Prep, Org Tree, Insurance logos (white logo stage in dark mode), History, About/FAQs, Contact, Dialogs, and Mobile Emergency Bar.</li>
+      <li>Localized <code>ThemeToggle</code> labels (EN/AR/FR), <code>aria-pressed</code>, and cross-tab sync.</li>
+      <li>Truthful form outcomes: static Appointment and Contact forms no longer claim automatic delivery. They display honest &ldquo;ready to send&rdquo; drafts with pre-filled <code>mailto:info@alsalamhospital.org</code>, safe clipboard fallback, and one-tap call <code>15745</code>.</li>
+      <li>Shared <code>copyTextSafely</code> helper with legacy textarea fallback and honest error feedback.</li>
+      <li>Multilingual data polish: cleaned 267 EN/AR/FR spelling/literal translation defects and populated factual EN/AR/FR descriptions for departments <code>121</code>, <code>122</code>, and <code>45</code>.</li>
+      <li>Automated scan: added <code>pnpm audit:artas</code> (<code>scripts/artas-scan.mjs</code>) covering ARTAS V05/V10/V19/V20, tabnabbing, insecure HTTP, raw HTML allowlist, dark-mode <code>!important</code> checks, internal copy leaks, and truthful form copy.</li>
+    </ul>
+  </div>
+
+  <h2>2. Automated Check Results</h2>
+  <div class="card">
+    <ul>
+      <li><code>pnpm audit:artas</code>: 26 files scanned, 0 findings.</li>
+      <li><code>impeccable detect.mjs</code>: <code>[]</code> (after fixing <code>dark:text-teal-950</code> on teal buttons).</li>
+      <li>Cloudflare Pages <code>Git Provider</code>: currently <code>No</code> (requires one-time dashboard GitHub App authorization for ~30s automatic deploys).</li>
+    </ul>
+  </div>
+
+  <h2>3. Next-Step Options (3 Side-by-Side &times; 6 Criteria)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Criterion</th>
+        <th>Option A: Live Backend &amp; Booking (Recommended)</th>
+        <th>Option B: Patient Utility &amp; PWA Pack</th>
+        <th>Option C: Directory Enrichment &amp; CMS</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Scope</td>
+        <td>Neon Postgres (<code>schema.ts</code> ready) + Worker API + Upstash Redis/QStash for real bookings, contact delivery, and rate limiting.</td>
+        <td>Offline PWA manifest + service worker (15745 card, saved Lab Prep checklist, map), WhatsApp deep-links, printable schedules.</td>
+        <td>Verified CV enrichment for remaining 199 doctors, native FR/AR medical review, and staff schedule editor.</td>
+      </tr>
+      <tr>
+        <td>Patient Value</td>
+        <td>High: real confirmed reception tickets with instant acknowledgment.</td>
+        <td>High: fast repeat mobile access and offline emergency info.</td>
+        <td>Medium-High: richer bios and continuously fresh clinic hours.</td>
+      </tr>
+      <tr>
+        <td>Cost &amp; ExpanPress Risk</td>
+        <td>$0&ndash;$5/mo (existing CF Workers Paid + $50 Upstash credit + Neon free). Zero Vercel/ExpanPress risk.</td>
+        <td>$0 extra; static Cloudflare Pages only. Zero Vercel/ExpanPress risk.</td>
+        <td>$0&ndash;$10/mo optional DB/CMS. Zero Vercel/ExpanPress risk.</td>
+      </tr>
+      <tr>
+        <td>Complexity / Effort</td>
+        <td>Medium-High (API, validation, email/queue, spam defense).</td>
+        <td>Low-Medium (1&ndash;2 days, frontend only).</td>
+        <td>Medium (verified public research + human approval).</td>
+      </tr>
+      <tr>
+        <td>Security &amp; Privacy</td>
+        <td>Requires PII hygiene, rate limits, Turnstile anti-spam, audit logs.</td>
+        <td>Minimal surface; checklist stays strictly on device.</td>
+        <td>Low risk; strict source provenance (zero invented credentials).</td>
+      </tr>
+      <tr>
+        <td>Prerequisite</td>
+        <td>Confirm hospital notification channel &amp; Neon project.</td>
+        <td>None &mdash; can ship immediately after Pass 4.</td>
+        <td>Official HR/physician CVs or approved public profiles.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>4. Additional Research-Backed Enhancements</h2>
+  <div class="card">
+    <ul>
+      <li>Symptom-to-Specialty Triage Chips (client-side guidance, non-diagnostic, surfacing 15745 for red flags).</li>
+      <li>Insurance Eligibility Matrix across all 78 partners (outpatient, inpatient, prior approval notes).</li>
+      <li>Structured SEO (<code>schema.org/Hospital</code>, <code>schema.org/Physician</code> JSON-LD, <code>sitemap.xml</code>, <code>robots.txt</code>).</li>
+      <li>WCAG 2.2 AA Dynamic Font Scaler (<code>A- / A+</code>) alongside Dark/Light toggle.</li>
+      <li>Expo Mobile App (<code>apps/mobile/</code>) sharing <code>@hex-alsalam/domain</code> once backend API is live.</li>
+    </ul>
+  </div>
+</main>
+</body>
+</html>

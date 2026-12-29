@@ -45,7 +45,7 @@
       "summary": {
         "en": "Dr. Mohamed Elsayed — Ultrasound and Doppler Specialist.",
         "ar": "د.محمد محمد السيد — أخصائي أشعة و الموجات فوق صوتية والدوبلر.",
-        "fr": "Dr Mohamed Elsayed — Échographie et Doppler Spécialiste."
+        "fr": "Dr Mohamed Elsayed — Spécialiste en échographie et Doppler."
       },
       "externalClinics": [],
       "languages": [
@@ -185,9 +185,9 @@
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Mohsen Barsoum — Professor of Oncology & Radiatherapy - National Canser Institute - Cairo University.",
-        "ar": "د.محسن برسوم — أستاذ علاج الآورام والأشعة العلاجية - المعهد القومي للأورام - جامعة القاهرة.",
-        "fr": "Dr Mohsen Barsoum — Professeur en Oncologie et Radiatherapy - National Canser Institute - Université du Caire."
+        "en": "Prof. Dr. Mohsen Barsoum — Professor of Oncology & Radiotherapy - National Cancer Institute - Cairo University.",
+        "ar": "د.محسن برسوم — أستاذ علاج الأورام والأشعة العلاجية - المعهد القومي للأورام - جامعة القاهرة.",
+        "fr": "Dr Mohsen Barsoum — Professeur en Oncologie et Radiothérapie - Institut national du cancer - Université du Caire."
       },
       "externalClinics": [],
       "languages": [
@@ -396,7 +396,7 @@
       "summary": {
         "en": "Dr. Nagy Said — Oral & Dental Surgeon.",
         "ar": "د.ناجى سعيد — أخصائي جراحة الفم والأسنان.",
-        "fr": "Dr Nagy Said — Oral et Dentaire Chirurgien."
+        "fr": "Dr Nagy Said — Chirurgien bucco-dentaire."
       },
       "externalClinics": [],
       "languages": [
@@ -537,7 +537,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Ahmed Morsy — Professor of Urology - Faculty of Medicine - Cairo University.",
-        "ar": "د.احمد مرسى — أستاذ جراحة المسالك البولية - كليه الطب - جامعة القاهرة.",
+        "ar": "د.احمد مرسى — أستاذ جراحة المسالك البولية - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Ahmed Morsy — Professeur en Urologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -649,7 +649,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Hussein Abou Taleb — Professor of Urology - Faculty of Medicine - Zagazig University.",
-        "ar": "د.حسين ابو طالب — أستاذ جراحة المسالك البولية - كليه الطب - جامعة الزقازيق.",
+        "ar": "د.حسين ابو طالب — أستاذ جراحة المسالك البولية - كلية الطب - جامعة الزقازيق.",
         "fr": "Dr Hussein Abou Taleb — Professeur en Urologie - Faculté de médecine — Université de Zagazig."
       },
       "externalClinics": [],
@@ -747,7 +747,7 @@
       "summary": {
         "en": "Dr. Hazem Badie Saba — Oral & Dental Surgeon.",
         "ar": "د.حازم بديع سابا — أخصائي جراحة الفم والأسنان.",
-        "fr": "Dr Hazem Badie Saba — Oral et Dentaire Chirurgien."
+        "fr": "Dr Hazem Badie Saba — Chirurgien bucco-dentaire."
       },
       "externalClinics": [],
       "languages": [
@@ -999,9 +999,9 @@
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Mounir Azmy Rizk Allah — General & Oncosurgeon.",
+        "en": "Dr. Mounir Azmy Rizk Allah — General & Surgical Oncologist.",
         "ar": "د.منير عزمى رزق الله — استشاري الجراحة العامة و جراحة الأورام.",
-        "fr": "Dr Mounir Azmy Rizk Allah — Général et OncoChirurgien."
+        "fr": "Dr Mounir Azmy Rizk Allah — Chirurgien généraliste et oncologue."
       },
       "externalClinics": [],
       "languages": [
@@ -1113,7 +1113,7 @@
       "summary": {
         "en": "Prof. Dr. Magdy Ramzy Iskander — Professor of Anesthesiology and Pain Relief - National cancer Institute - Cairo University.",
         "ar": "د.مجدى رمزى اسكندر — أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للأورام - جامعة القاهرة.",
-        "fr": "Dr Magdy Ramzy Iskander — Professeur en Anesthesiology et Douleur Relief - Institut national du cancer - Université du Caire."
+        "fr": "Dr Magdy Ramzy Iskander — Professeur en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire."
       },
       "externalClinics": [],
       "languages": [
@@ -1223,9 +1223,9 @@
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Michel Aziz — Consultant of Obstetrics, Gynecosurgery & Gynecological Oncology.",
+        "en": "Dr. Michel Aziz — Consultant of Obstetrics, Gynecologic Surgery & Gynecological Oncology.",
         "ar": "د.ميشيل عزيز — استشاري أمراض النساء والتوليد، وأمراض الأورام النسائية.",
-        "fr": "Dr Michel Aziz — Consultant en Obstétrique, Gynecosurgery et Gynecological Oncologie."
+        "fr": "Dr Michel Aziz — Consultant en Obstétrique, Chirurgie gynécologique et Oncologie gynécologique."
       },
       "externalClinics": [],
       "languages": [
@@ -1350,9 +1350,9 @@
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Omar Sorour — Professor of Neurosugery & Spinal Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.عمر سرور — أستاذ جراحة المخ و الأعصاب والعمود الفقري - كليه الطب - جامعة القاهرة.",
-        "fr": "Dr Omar Sorour — Professeur en Neurosugery et Spinal Chirurgie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Omar Sorour — Professor of Neurosurgery & Spinal Surgery - Faculty of Medicine - Cairo University.",
+        "ar": "د.عمر سرور — أستاذ جراحة المخ و الأعصاب والعمود الفقري - كلية الطب - جامعة القاهرة.",
+        "fr": "Dr Omar Sorour — Professeur en Neurochirurgie et Chirurgie du rachis - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
       "languages": [
@@ -1561,7 +1561,7 @@
       "summary": {
         "en": "Dr. Mohamed Shalaby — Consultant of Echocardiography.",
         "ar": "د.محمد شلبى — استشاري موجات صوتية للقلب.",
-        "fr": "Dr Mohamed Shalaby — Consultant en Echocardiography."
+        "fr": "Dr Mohamed Shalaby — Consultant en Échocardiographie."
       },
       "externalClinics": [],
       "languages": [
@@ -1671,9 +1671,9 @@
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Emad Shenouda Naguib — Consultant Radiologist - Head of Rediology Department.",
-        "ar": "د.عماد شنوده نجيب — استشاري الأشعة - رئيش قسم الأشعة.",
-        "fr": "Dr Emad Shenouda Naguib — Consultant Radiologue - Chef de Rediology Service."
+        "en": "Dr. Emad Shenouda Naguib — Consultant Radiologist - Head of Radiology Department.",
+        "ar": "د.عماد شنوده نجيب — استشاري الأشعة - رئيس قسم الأشعة.",
+        "fr": "Dr Emad Shenouda Naguib — Consultant Radiologue - Chef du service de radiologie."
       },
       "externalClinics": [],
       "languages": [
@@ -1975,8 +1975,8 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Sherif Adly Raafat — Professor of Otolaryngology, Head & Neck Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.شريف عدلى رأفت — أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كليه الطب - جامعة القاهرة.",
-        "fr": "Dr Sherif Adly Raafat — Professeur en ORL (Oto-rhino-laryngologie), Tête et cou Chirurgie - Faculté de médecine — Université du Caire."
+        "ar": "د.شريف عدلى رأفت — أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كلية الطب - جامعة القاهرة.",
+        "fr": "Dr Sherif Adly Raafat — Professeur en ORL (Oto-rhino-laryngologie), Chirurgie de la tête et du cou - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
       "languages": [
@@ -2117,8 +2117,8 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Atef Abdelaziz Hanna — Professor of Orthopedic, Trauma & Consultant of Pediatric Orthopedic surgery - Faculty of Medicine - Cairo university.",
-        "ar": "د.عاطف عبد العزيز حنا — أستاذ جراحة العظام والكسور - استشاري جراحة عظام الأطفال - كليه الطب - جامعة القاهرة.",
-        "fr": "Dr Atef Abdelaziz Hanna — Professeur en Orthopedic, Traumatologie et Consultant en Pédiatrique Chirurgie orthopédique - Faculté de médecine — Université du Caire."
+        "ar": "د.عاطف عبد العزيز حنا — أستاذ جراحة العظام والكسور - استشاري جراحة عظام الأطفال - كلية الطب - جامعة القاهرة.",
+        "fr": "Dr Atef Abdelaziz Hanna — Professeur en Orthopédie, Traumatologie et Consultant en Chirurgie orthopédique pédiatrique - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
       "languages": [
@@ -2230,7 +2230,7 @@
       "summary": {
         "en": "Dr. Samir Fanous — Consultant of Orthopedic, Trauma & Sport injury.",
         "ar": "د.سمير فانوس — استشاري جراحة العظام والكسور واصابات الملاعب.",
-        "fr": "Dr Samir Fanous — Consultant en Orthopedic, Traumatologie et Sport Traumatisme."
+        "fr": "Dr Samir Fanous — Consultant en Orthopédie, Traumatologie et Traumatologie du sport."
       },
       "externalClinics": [],
       "languages": [
@@ -2468,7 +2468,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Karim Adly Raafat — Professor of Ophthalmology - Faculty of Medicine - Cairo university.",
-        "ar": "د.كريم عدلى رأفت — أستاذ الرمد وجراحة العيون - كليه الطب - جامعة القاهرة.",
+        "ar": "د.كريم عدلى رأفت — أستاذ الرمد وجراحة العيون - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Karim Adly Raafat — Professeur en Ophtalmologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -2595,7 +2595,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Sameh Bahgat — Professor of Internal Medicine - Faculty of Medicine - Banha University.",
-        "ar": "د.سامح بهجت — أستاذ أمراض الباطنة و الكبد - كليه الطب - جامعة بنها.",
+        "ar": "د.سامح بهجت — أستاذ أمراض الباطنة و الكبد - كلية الطب - جامعة بنها.",
         "fr": "Dr Sameh Bahgat — Professeur en Médecine interne - Faculté de médecine - Banha University."
       },
       "externalClinics": [],
@@ -2722,7 +2722,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Hazem Bebawi — Professor of Internal Medicine & Rheumatology - Faculty of Medicine - Cairo University.",
-        "ar": "د.حازم بيباوى — أستاذ أمراض الباطنة و الروماتيزم - كليه الطب - جامعة القاهرة.",
+        "ar": "د.حازم بيباوى — أستاذ أمراض الباطنة و الروماتيزم - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Hazem Bebawi — Professeur en Médecine interne et Rhumatologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -2819,7 +2819,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Adel Mohamed Zaki — Professor of Cardiology - Faculty of Medicine - Cairo University.",
-        "ar": "د.عادل محمد زكى — أستاذ أمراض القلب - كليه الطب - جامعة القاهرة.",
+        "ar": "د.عادل محمد زكى — أستاذ أمراض القلب - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Adel Mohamed Zaki — Professeur en Cardiologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -2931,7 +2931,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Maged Zekry — Professor of Cardiothoracic Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.ماجد ذكرى — أستاذ جراحة القلب والصدر - كليه الطب - جامعة القاهرة.",
+        "ar": "د.ماجد ذكرى — أستاذ جراحة القلب والصدر - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Maged Zekry — Professeur en Cardiothoracique Chirurgie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -3028,7 +3028,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Wahid Doss — Professor of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine - Cairo University.",
-        "ar": "د.وحيد دوس — أستاذ الجهاز الهضمى والكبد والمناظير - كليه الطب - جامعة القاهرة.",
+        "ar": "د.وحيد دوس — أستاذ الجهاز الهضمى والكبد والمناظير - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Wahid Doss — Professeur en Gastro-entérologie, Hépatologie et Endoscopie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -3124,8 +3124,8 @@
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Antoine Halibian — Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.انطون هالبيان — أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة.",
+        "en": "Prof. Dr. Antoine Halibian — Professor of General, Laparoscopic & Oncologic Surgery - Faculty of Medicine - Cairo University.",
+        "ar": "د.انطون هالبيان — أستاذ الجراحة العامة، جراحة المناظير والأورام - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Antoine Halibian — Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -3251,7 +3251,7 @@
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Nessim Guirguis — Consultant of General, Laparoscopic & Oncosurgery.",
+        "en": "Dr. Nessim Guirguis — Consultant of General, Laparoscopic & Oncologic Surgery.",
         "ar": "د.نسيم جرجس — استشاري الجراحة العامة، جراحة المناظير والأورام.",
         "fr": "Dr Nessim Guirguis — Consultant en Général, Laparoscopique et Oncosurgery."
       },
@@ -3572,7 +3572,7 @@
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Maher William — Consultant of General, Laparoscopic & Oncosurgery.",
+        "en": "Dr. Maher William — Consultant of General, Laparoscopic & Oncologic Surgery.",
         "ar": "د.ماهر وليم — استشاري الجراحة العامة، جراحة المناظير والأورام.",
         "fr": "Dr Maher William — Consultant en Général, Laparoscopique et Oncosurgery."
       },
@@ -3783,7 +3783,7 @@
       "summary": {
         "en": "Dr. Maher Helmy — Orthopedic & Trauma Surgeon.",
         "ar": "د.ماهر حلمى — جراح العظام والكسور.",
-        "fr": "Dr Maher Helmy — Orthopedic et Traumatologie Chirurgien."
+        "fr": "Dr Maher Helmy — Orthopédie et Traumatologie Chirurgien."
       },
       "externalClinics": [],
       "languages": [
@@ -4006,7 +4006,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Sameh Bakhoum — Professor of Cardiology - Faculty of Medicine - Cairo University.",
-        "ar": "د.سامح باخوم — أستاذ أمراض القلب - كليه الطب - جامعة القاهرة.",
+        "ar": "د.سامح باخوم — أستاذ أمراض القلب - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Sameh Bakhoum — Professeur en Cardiologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -4561,7 +4561,7 @@
       "summary": {
         "en": "Dr. Karim Nashat Abdelmalek — Oral & Dental Surgeon.",
         "ar": "د.كريم نشأت عبد الملك — أخصائي جراحة الفم والأسنان.",
-        "fr": "Dr Karim Nashat Abdelmalek — Oral et Dentaire Chirurgien."
+        "fr": "Dr Karim Nashat Abdelmalek — Chirurgien bucco-dentaire."
       },
       "externalClinics": [],
       "languages": [
@@ -4687,7 +4687,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Hani Neametalla — Consultant of Cardiology - Faculty of Medicine - Paris University.",
-        "ar": "د.هانى نعمة الله — استشاري أمراض القلب - كليه الطب - جامعة باريس.",
+        "ar": "د.هانى نعمة الله — استشاري أمراض القلب - كلية الطب - جامعة باريس.",
         "fr": "Dr Hani Neametalla — Consultant en Cardiologie - Faculté de médecine - Paris University."
       },
       "externalClinics": [],
@@ -4926,7 +4926,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Ashraf Wadee Andraos — Professor of Cardiology & Cardio Physiology - Faculty of Medicine - Cairo University.",
-        "ar": "د.اشرف وديع اندراوس — أستاذ أمراض القلب وعلم وظائف القلب - كليه الطب - جامعة القاهرة.",
+        "ar": "د.اشرف وديع اندراوس — أستاذ أمراض القلب وعلم وظائف القلب - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Ashraf Wadee Andraos — Professeur en Cardiologie et Cardio Physiology - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -5150,7 +5150,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Iman Fathy Iskander — Professor of Pediatrics & Neonatology - Faculty of Medicine - Cairo University.",
-        "ar": "د.ايمان فتحى اسكندر — أستاذ طب الأطفال و حديثي الولادة - كليه الطب - جامعة القاهرة.",
+        "ar": "د.ايمان فتحى اسكندر — أستاذ طب الأطفال و حديثي الولادة - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Iman Fathy Iskander — Professeur en Pédiatriques et Néonatologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -5688,7 +5688,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Mohamed Medhat Elkomy — Professor of Dermatology - Faculty of Medicine - Cairo University.",
-        "ar": "د.محمد مدحت الكومى — أستاذ أمراض الجلدية - كليه الطب - جامعة القاهرة.",
+        "ar": "د.محمد مدحت الكومى — أستاذ أمراض الجلدية - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Mohamed Medhat Elkomy — Professeur en Dermatologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -6053,8 +6053,8 @@
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. George Abdelfady — Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.جورج عبد الفادى — أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة.",
+        "en": "Prof. Dr. George Abdelfady — Professor of General, Laparoscopic & Oncologic Surgery - Faculty of Medicine - Cairo University.",
+        "ar": "د.جورج عبد الفادى — أستاذ الجراحة العامة، جراحة المناظير والأورام - كلية الطب - جامعة القاهرة.",
         "fr": "Dr George Abdelfady — Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -6181,7 +6181,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Azza Adel Aziz — Professor of Phoniatrics - Faculty of Medicine - Cairo University.",
-        "ar": "د.عزه عادل عزيز — أستاذ أمراض الصوت واللغة والنطق - كليه الطب - جامعة القاهرة.",
+        "ar": "د.عزه عادل عزيز — أستاذ أمراض الصوت واللغة والنطق - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Azza Adel Aziz — Professeur en Phoniatrics - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -6294,7 +6294,7 @@
       "summary": {
         "en": "Prof. Dr. Mai Helaly — Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University.",
         "ar": "د.مى هلالى — أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة.",
-        "fr": "Dr Mai Helaly — Professeur en Anesthesiology et Douleur Relief - Institut national du cancer - Université du Caire."
+        "fr": "Dr Mai Helaly — Professeur en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire."
       },
       "externalClinics": [],
       "languages": [
@@ -6503,7 +6503,7 @@
       "summary": {
         "en": "Dr. Ramez Halim — Orthopedic & Trauma Surgeon.",
         "ar": "د.رامز حليم — جراح العظام والكسور.",
-        "fr": "Dr Ramez Halim — Orthopedic et Traumatologie Chirurgien."
+        "fr": "Dr Ramez Halim — Orthopédie et Traumatologie Chirurgien."
       },
       "externalClinics": [],
       "languages": [
@@ -6996,7 +6996,7 @@
       "summary": {
         "en": "Dr. Emad Samuel Sawiris — Consultant of Orthopedic & Trauma Surgery and chairman of the Orthopaedic Advisiory Committee - Teaching Hospitals and Instituttes.",
         "ar": "د.عماد صموئيل ساويرس — استشاري جراحة العظام والمفاصل ورئيس اللجنة الاستشارية لجراحة العظام - المستشفيات والمعاهد التعليمية.",
-        "fr": "Dr Emad Samuel Sawiris — Consultant en Orthopedic et Traumatologie Chirurgie et chairman de the Orthopaedic Advisiory Committee - Teaching Hospitals et Instituttes."
+        "fr": "Dr Emad Samuel Sawiris — Consultant en Orthopédie et Traumatologie Chirurgie et chairman de the Orthopaedic Advisiory Committee - Teaching Hospitals et Instituttes."
       },
       "externalClinics": [],
       "languages": [
@@ -7205,7 +7205,7 @@
       "summary": {
         "en": "Dr. Walid Fouad Elhoshy — Consultant of Neurosurgery &Spinal Surgery.",
         "ar": "د.وليد فؤاد الحوشى — استشاري جراحة المخ و الأعصاب والعمود الفقري.",
-        "fr": "Dr Walid Fouad Elhoshy — Consultant en NeChirurgie urologique &Spinal Chirurgie."
+        "fr": "Dr Walid Fouad Elhoshy — Consultant en NeChirurgie urologique &Chirurgie du rachis."
       },
       "externalClinics": [],
       "languages": [
@@ -7443,7 +7443,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Ashraf Abou Elalla — Professor of Urology - Faculty of Medicine - Cairo University.",
-        "ar": "د.اشرف ابو العلا — أستاذ جراحة المسالك البولية - كليه الطب - جامعة القاهرة.",
+        "ar": "د.اشرف ابو العلا — أستاذ جراحة المسالك البولية - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Ashraf Abou Elalla — Professeur en Urologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -7570,7 +7570,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Magy Louis — Professor of Pediatrics & Pediatric Pneumonology - Faculty of Medicine - Cairo University.",
-        "ar": "د.ماجى لويس — أستاذ طب الأطفال وأمراض صدر الأطفال - كليه الطب - جامعة القاهرة.",
+        "ar": "د.ماجى لويس — أستاذ طب الأطفال وأمراض صدر الأطفال - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Magy Louis — Professeur en Pédiatriques et Pédiatrique Pneumonology - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -7667,7 +7667,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Abd Elmeguid Kassem — Professor of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine - Cairo University.",
-        "ar": "د.عبد المجيد قاسم — أستاذ الجهاز الهضمى والكبد والمناظير - كليه الطب - جامعة القاهرة.",
+        "ar": "د.عبد المجيد قاسم — أستاذ الجهاز الهضمى والكبد والمناظير - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Abd Elmeguid Kassem — Professeur en Gastro-entérologie, Hépatologie et Endoscopie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -7764,7 +7764,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Salah Abdelghany — Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.صلاح عبد الغنى — أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كليه الطب جامعة القاهرة.",
+        "ar": "د.صلاح عبد الغنى — أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كلية الطب جامعة القاهرة.",
         "fr": "Dr Salah Abdelghany — Professeur en Plastic , Reconstruction , Burn et Fascio- maxillary Chirurgie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -8116,7 +8116,7 @@
       "summary": {
         "en": "Dr. Samy Albert — Consultant of Orthopedic & Trauma Surgery.",
         "ar": "د.سامى البير — استشاري جراحة العظام والكسور.",
-        "fr": "Dr Samy Albert — Consultant en Orthopedic et Traumatologie Chirurgie."
+        "fr": "Dr Samy Albert — Consultant en Orthopédie et Traumatologie Chirurgie."
       },
       "externalClinics": [],
       "languages": [
@@ -8450,7 +8450,7 @@
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Sherif Ismail Mamoun — Professor of Oncosurgery - National Cancer Institute - Cairo University.",
+        "en": "Prof. Dr. Sherif Ismail Mamoun — Professor of Oncologic Surgery - National Cancer Institute - Cairo University.",
         "ar": "د.شريف اسماعيل مأمون — أستاذ جراحة الأورام - المعهد القومي للاورام - جامعة القاهرة.",
         "fr": "Dr Sherif Ismail Mamoun — Professeur en Oncosurgery - Institut national du cancer - Université du Caire."
       },
@@ -8705,7 +8705,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Amr Abdelbary — Lecturer of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine –Beni Suef University.",
-        "ar": "د.عمرو عبد البارى — مدرس الجهاز الهضمى والكبد والمناطير - كليه الطب – جامعة بني سويف.",
+        "ar": "د.عمرو عبد البارى — مدرس الجهاز الهضمى والكبد والمناطير - كلية الطب – جامعة بني سويف.",
         "fr": "Dr Amr Abdelbary — Maître de conférences en Gastro-entérologie, Hépatologie et Endoscopie - Faculté de médecine –Beni Suef University."
       },
       "externalClinics": [],
@@ -9137,9 +9137,9 @@
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Ashraf Ghobrial — General, Laparoscopic & Oncosurgeon.",
+        "en": "Dr. Ashraf Ghobrial — General, Laparoscopic & Surgical Oncologist.",
         "ar": "د.اشرف غبريال — جراح عام وجراح المناظير والأورام.",
-        "fr": "Dr Ashraf Ghobrial — Général, Laparoscopique et OncoChirurgien."
+        "fr": "Dr Ashraf Ghobrial — Général, Laparoscopique et Chirurgien oncologue."
       },
       "externalClinics": [],
       "languages": [
@@ -9264,8 +9264,8 @@
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Hani Mourice Sabry — Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.هانى موريس صبرى — أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة.",
+        "en": "Prof. Dr. Hani Mourice Sabry — Professor of General, Laparoscopic & Oncologic Surgery - Faculty of Medicine - Cairo University.",
+        "ar": "د.هانى موريس صبرى — أستاذ الجراحة العامة، جراحة المناظير والأورام - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Hani Mourice Sabry — Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -9489,7 +9489,7 @@
     "structuredBio": {
       "summary": {
         "en": "Asst. Prof. Dr. Maha Farouk Youssef — Assistant Professor of Internal Medicine & Clinical Hematology - Faculty of Medicine - Cairo University.",
-        "ar": "د.مها فاروق يوسف — أستاذ مساعد الأمراض الباطنة وأمراض الدم - كليه الطب - جامعة القاهرة.",
+        "ar": "د.مها فاروق يوسف — أستاذ مساعد الأمراض الباطنة وأمراض الدم - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Maha Farouk Youssef — Professeur assistant en Médecine interne et Clinique Hématologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -9601,8 +9601,8 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Tarek Elfar — Professor of Neurosurgery &Spinal Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.طارق الفار — أستاذ جراحة المخ و الأعصاب والعمود الفقري - كليه الطب - جامعة القاهرة.",
-        "fr": "Dr Tarek Elfar — Professeur en NeChirurgie urologique &Spinal Chirurgie - Faculté de médecine — Université du Caire."
+        "ar": "د.طارق الفار — أستاذ جراحة المخ و الأعصاب والعمود الفقري - كلية الطب - جامعة القاهرة.",
+        "fr": "Dr Tarek Elfar — Professeur en NeChirurgie urologique &Chirurgie du rachis - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
       "languages": [
@@ -9714,7 +9714,7 @@
       "summary": {
         "en": "Dr. Saleh Refaat Saleh — Orthopedic & Trauma Surgeon.",
         "ar": "د.صالح رفعت صالح — جراح العظام والكسور.",
-        "fr": "Dr Saleh Refaat Saleh — Orthopedic et Traumatologie Chirurgien."
+        "fr": "Dr Saleh Refaat Saleh — Orthopédie et Traumatologie Chirurgien."
       },
       "externalClinics": [],
       "languages": [
@@ -10348,7 +10348,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Emad Emil Ghobrial — Professor of Pediatric and Pediatric Nephrology - Faculty of Medicine - Cairo University.",
-        "ar": "د.عماد اميل غبريال — أستاذ طب الأطفال وأمراض كلي الأطفال - كليه الطب - جامعة القاهرة.",
+        "ar": "د.عماد اميل غبريال — أستاذ طب الأطفال وأمراض كلي الأطفال - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Emad Emil Ghobrial — Professeur en Pédiatrique et Pédiatrique Néphrologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -10446,7 +10446,7 @@
       "summary": {
         "en": "Dr. Fady Nabil Youssef Sabry — Consultant of Orthopedic & Trauma Surgery.",
         "ar": "د.فادى نبيل يوسف — استشاري جراحة العظام والكسور.",
-        "fr": "Dr Fady Nabil Youssef Sabry — Consultant en Orthopedic et Traumatologie Chirurgie."
+        "fr": "Dr Fady Nabil Youssef Sabry — Consultant en Orthopédie et Traumatologie Chirurgie."
       },
       "externalClinics": [],
       "languages": [
@@ -10558,7 +10558,7 @@
       "summary": {
         "en": "Dr. Baher Atef Kaissar — Consultant of Orthopedic & Trauma Surgery.",
         "ar": "د.باهر عاطف قيصر — استشاري جراحة العظام والكسور.",
-        "fr": "Dr Baher Atef Kaissar — Consultant en Orthopedic et Traumatologie Chirurgie."
+        "fr": "Dr Baher Atef Kaissar — Consultant en Orthopédie et Traumatologie Chirurgie."
       },
       "externalClinics": [],
       "languages": [
@@ -10669,7 +10669,7 @@
     "structuredBio": {
       "summary": {
         "en": "Asst. Prof. Dr. Nevine Ramzy Elbaroudy — Assistant Professor of Pediatrics & Pediatric Pulmonology - Faculty of Medicine - Cairo University.",
-        "ar": "د.نيفين رمزى البارودى — أستاذ مساعد طب الأطفال وأمراض صدر الأطفال - كليه الطب - جامعة القاهرة.",
+        "ar": "د.نيفين رمزى البارودى — أستاذ مساعد طب الأطفال وأمراض صدر الأطفال - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Nevine Ramzy Elbaroudy — Professeur assistant en Pédiatriques et Pédiatrique Pneumologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -10766,7 +10766,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Mohamed Hosny — Professor of Vascular & Endovascular Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.محمد حسني — أستاذ جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية - كليه الطب - جامعة القاهرة.",
+        "ar": "د.محمد حسني — أستاذ جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Mohamed Hosny — Professeur en Vasculaire et Endovascular Chirurgie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -10863,7 +10863,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Heba Kamal Sedrak — Professor of Diabetology & Endocrinology - Faculty of Medicine - Cairo University.",
-        "ar": "د.هبه كمال سدراك — أستاذ أمراض السكر والغدد الصماء - كليه الطب - جامعة القاهرة.",
+        "ar": "د.هبه كمال سدراك — أستاذ أمراض السكر والغدد الصماء - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Heba Kamal Sedrak — Professeur en Diabetology et Endocrinologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -11184,7 +11184,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Sherif Ramzy Elbaroudy — Lecturer of Pediatrics & Pediatric Hepatology - Faculty of Medicine - Cairo University.",
-        "ar": "د.شريف رمزى البارودى — مدرس طب الأطفال وأمراض الكبد للأطفال - كليه الطب - جامعة القاهرة.",
+        "ar": "د.شريف رمزى البارودى — مدرس طب الأطفال وأمراض الكبد للأطفال - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Sherif Ramzy Elbaroudy — Maître de conférences en Pédiatriques et Pédiatrique Hépatologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -11648,7 +11648,7 @@
       "summary": {
         "en": "Dr. Ayman Maher — Consultant of Orthopedic & Trauma Surgery.",
         "ar": "د.ايمن ماهر — استشاري جراحة العظام والكسور.",
-        "fr": "Dr Ayman Maher — Consultant en Orthopedic et Traumatologie Chirurgie."
+        "fr": "Dr Ayman Maher — Consultant en Orthopédie et Traumatologie Chirurgie."
       },
       "externalClinics": [],
       "languages": [
@@ -11902,7 +11902,7 @@
       "summary": {
         "en": "Dr. Ramy Rafik — Oral & Dental Surgeon.",
         "ar": "د.رامى رفيق — أخصائي جراحة الفم والأسنان.",
-        "fr": "Dr Ramy Rafik — Oral et Dentaire Chirurgien."
+        "fr": "Dr Ramy Rafik — Chirurgien bucco-dentaire."
       },
       "externalClinics": [],
       "languages": [
@@ -12013,7 +12013,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Karim Elmahdawy — Lecturer of Neurology - Faculty of Medicine - Cairo University.",
-        "ar": "د.كريم المهداوى — مدرس أمراض المخ والأعصاب - كليه الطب - جامعة القاهرة.",
+        "ar": "د.كريم المهداوى — مدرس أمراض المخ والأعصاب - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Karim Elmahdawy — Maître de conférences en Neurologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -12140,7 +12140,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Rafik Soliman — Professor of Cardiothoracic Surgery - Faculty of Medicine - Al-Monoufia University.",
-        "ar": "د.رفيق سليمان — أستاذ جراحة القلب والصدر - كليه الطب - جامعة المنوفية.",
+        "ar": "د.رفيق سليمان — أستاذ جراحة القلب والصدر - كلية الطب - جامعة المنوفية.",
         "fr": "Dr Rafik Soliman — Professeur en Cardiothoracique Chirurgie - Faculté de médecine - Al-Monoufia University."
       },
       "externalClinics": [],
@@ -13722,7 +13722,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Ahmed Balboul — Lecturer of Vasscular & Endovascular Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.احمد بلبول — مدرس جراحة الاوعية الدموية وجراحة الأوعية الدموية التداخلية - كليه الطب - جامعة القاهرة.",
+        "ar": "د.احمد بلبول — مدرس جراحة الاوعية الدموية وجراحة الأوعية الدموية التداخلية - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Ahmed Balboul — Maître de conférences en Vasscular et Endovascular Chirurgie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -13819,7 +13819,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mina Gamil — Lecturer of Vascular & Endovascular Surgery - Faculty of medicine - Ain Shams University.",
-        "ar": "د.مينا جميل — مدرس جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخليه - كليه الطب - جامعة عين شمس.",
+        "ar": "د.مينا جميل — مدرس جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخليه - كلية الطب - جامعة عين شمس.",
         "fr": "Dr Mina Gamil — Maître de conférences en Vasculaire et Endovascular Chirurgie - Faculté de médecine — Université Ain Shams."
       },
       "externalClinics": [],
@@ -13931,7 +13931,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Refaat Nashed Behman — Lecturer of Otolaryngology - Faculty of Medicine - Cairo University.",
-        "ar": "د.رفعت ناشد بهمان — مدرس جراحة الأنف والأذن والحنجرة - كليه الطب - جامعة القاهرة.",
+        "ar": "د.رفعت ناشد بهمان — مدرس جراحة الأنف والأذن والحنجرة - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Refaat Nashed Behman — Maître de conférences en ORL (Oto-rhino-laryngologie) - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -14058,7 +14058,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Haitham Mohamed Atef Torky — Professor of Obstetrics & Gynecology - Faculty of Medicine - Cairo university.",
-        "ar": "د.هيثم محمد عاطف تركى — أستاذ أمراض النساء والتوليد - كليه الطب - جامعة القاهرة.",
+        "ar": "د.هيثم محمد عاطف تركى — أستاذ أمراض النساء والتوليد - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Haitham Mohamed Atef Torky — Professeur en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -14154,8 +14154,8 @@
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Nader Makram Milad — Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.نادر مكرم ميلاد — أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة.",
+        "en": "Prof. Dr. Nader Makram Milad — Professor of General, Laparoscopic & Oncologic Surgery - Faculty of Medicine - Cairo University.",
+        "ar": "د.نادر مكرم ميلاد — أستاذ الجراحة العامة، جراحة المناظير والأورام - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Nader Makram Milad — Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -14266,8 +14266,8 @@
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Sameh Adel Aziz — Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.سامح عادل عزيز — أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة.",
+        "en": "Prof. Dr. Sameh Adel Aziz — Professor of General, Laparoscopic & Oncologic Surgery - Faculty of Medicine - Cairo University.",
+        "ar": "د.سامح عادل عزيز — أستاذ الجراحة العامة، جراحة المناظير والأورام - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Sameh Adel Aziz — Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -14363,9 +14363,9 @@
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Mina Mounir Rezk — Lecturer of Neurosugery & Spinal Surgery - Faculty of Medicine - Ain Shams University.",
-        "ar": "د.مينا منير — مدرس جراحة المخ والاعصاب والعمود الفقري - كليه الطب - جامعة عين شمس.",
-        "fr": "Dr Mina Mounir Rezk — Maître de conférences en Neurosugery et Spinal Chirurgie - Faculté de médecine — Université Ain Shams."
+        "en": "Dr. Mina Mounir Rezk — Lecturer of Neurosurgery & Spinal Surgery - Faculty of Medicine - Ain Shams University.",
+        "ar": "د.مينا منير — مدرس جراحة المخ والاعصاب والعمود الفقري - كلية الطب - جامعة عين شمس.",
+        "fr": "Dr Mina Mounir Rezk — Maître de conférences en Neurochirurgie et Chirurgie du rachis - Faculté de médecine — Université Ain Shams."
       },
       "externalClinics": [],
       "languages": [
@@ -14603,7 +14603,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Nehal Mahmoud Basiouny — Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University.",
-        "ar": "د.نهال محمود بسيونى — مدرس أمراض النساء والتوليد - كليه الطب - جامعة القاهرة.",
+        "ar": "د.نهال محمود بسيونى — مدرس أمراض النساء والتوليد - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Nehal Mahmoud Basiouny — Maître de conférences en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -14730,7 +14730,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mahmoud Ahmed — Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University.",
-        "ar": "د.محمود احمد — مدرس أمراض النساء والتوليد - كليه الطب - جامعة القاهرة.",
+        "ar": "د.محمود احمد — مدرس أمراض النساء والتوليد - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Mahmoud Ahmed — Maître de conférences en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -14827,7 +14827,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Nadia Mohamed Helmy — Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University.",
-        "ar": "د.ناديه محمد حلمى — مدرس أمراض النساء والتوليد - كليه الطب - جامعه القاهرة.",
+        "ar": "د.ناديه محمد حلمى — مدرس أمراض النساء والتوليد - كلية الطب - جامعه القاهرة.",
         "fr": "Dr Nadia Mohamed Helmy — Maître de conférences en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -14939,7 +14939,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mina Safwat — Lecturer of Urology - Faculty of Medicine - Misr University for Science and Technology.",
-        "ar": "د.مينا صفوت — مدرس جراحة المسالك البولية - كليه الطب - جامعة مصر للعلوم والتكنولوجيا.",
+        "ar": "د.مينا صفوت — مدرس جراحة المسالك البولية - كلية الطب - جامعة مصر للعلوم والتكنولوجيا.",
         "fr": "Dr Mina Safwat — Maître de conférences en Urologie - Faculté de médecine - Misr University pour Science et Technology."
       },
       "externalClinics": [],
@@ -15246,7 +15246,7 @@
       "summary": {
         "en": "Prof. Dr. Emad Gergis Saleh — Professor of Anesthesiology and Pain Relief - National cancer Institute - Cairo University.",
         "ar": "د.عماد جرجس — أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة.",
-        "fr": "Dr Emad Gergis Saleh — Professeur en Anesthesiology et Douleur Relief - Institut national du cancer - Université du Caire."
+        "fr": "Dr Emad Gergis Saleh — Professeur en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire."
       },
       "externalClinics": [],
       "languages": [
@@ -15440,7 +15440,7 @@
       "summary": {
         "en": "Asst. Prof. Dr. Rafaat Mahfouz — Assistant Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University.",
         "ar": "د.رأفت محفوظ — أستاذ مساعد التخدير وعلاج الالام المزمنة - المعهد القومي للأورام - جامعة القاهرة.",
-        "fr": "Dr Rafaat Mahfouz — Professeur assistant en Anesthesiology et Douleur Relief - Institut national du cancer - Université du Caire."
+        "fr": "Dr Rafaat Mahfouz — Professeur assistant en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire."
       },
       "externalClinics": [],
       "languages": [
@@ -15536,7 +15536,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. May Shoeib — Lecturer & Consultant of Dermatology - Faculty of Medicine - Al-Monoufia University.",
-        "ar": "د.مى شعيب — مدرس واستشاري الأمراض الجلدية - كليه الطب - جامعة المنوفية.",
+        "ar": "د.مى شعيب — مدرس واستشاري الأمراض الجلدية - كلية الطب - جامعة المنوفية.",
         "fr": "Dr May Shoeib — Maître de conférences et Consultant en Dermatologie - Faculté de médecine - Al-Monoufia University."
       },
       "externalClinics": [],
@@ -15648,7 +15648,7 @@
     "structuredBio": {
       "summary": {
         "en": "Asst. Prof. Dr. Adel Said Elantably — Assistant Professor of Otolaryngology - Faculty of Medicine - Cairo University.",
-        "ar": "د.عادل سعيد العنتبلى — أستاذ مساعد جراحة الأنف والأذن والحنجرة - كليه الطب - جامعة القاهرة.",
+        "ar": "د.عادل سعيد العنتبلى — أستاذ مساعد جراحة الأنف والأذن والحنجرة - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Adel Said Elantably — Professeur assistant en ORL (Oto-rhino-laryngologie) - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -15969,7 +15969,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Ayman Emil Eskander — Professor of Pediatrics - Consultant of Pediatric Gastroenterology & Pediatric Endoscopy - Faculty of Medicine - Cairo University.",
-        "ar": "د.ايمن اميل اسكندر — أستاذ طب الأطفال واستشاري الجهاز الهضمي و مناظير أطفال - كليه الطب - جامعة القاهرة.",
+        "ar": "د.ايمن اميل اسكندر — أستاذ طب الأطفال واستشاري الجهاز الهضمي و مناظير أطفال - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Ayman Emil Eskander — Professeur en Pédiatriques - Consultant en Pédiatrique Gastro-entérologie et Pédiatrique Endoscopie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -16163,8 +16163,8 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mina Sameh Zaki — Lecturer of Orthopaedic Surgery & Consultant of Spinal Surgery - Faculty of Medicine - Ain Shams University.",
-        "ar": "د.مينا سامح ذكى — مدرس جراحة العظام - استشاري جراحة العمود الفقري - كليه الطب - جامعة عين شمس.",
-        "fr": "Dr Mina Sameh Zaki — Maître de conférences en Orthopaedic Chirurgie et Consultant en Spinal Chirurgie - Faculté de médecine — Université Ain Shams."
+        "ar": "د.مينا سامح ذكى — مدرس جراحة العظام - استشاري جراحة العمود الفقري - كلية الطب - جامعة عين شمس.",
+        "fr": "Dr Mina Sameh Zaki — Maître de conférences en Orthopaedic Chirurgie et Consultant en Chirurgie du rachis - Faculté de médecine — Université Ain Shams."
       },
       "externalClinics": [],
       "languages": [
@@ -16261,7 +16261,7 @@
       "summary": {
         "en": "Prof. Dr. Hossam Zarif — Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University.",
         "ar": "د.حسام ظريف — أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة.",
-        "fr": "Dr Hossam Zarif — Professeur en Anesthesiology et Douleur Relief - Institut national du cancer - Université du Caire."
+        "fr": "Dr Hossam Zarif — Professeur en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire."
       },
       "externalClinics": [],
       "languages": [
@@ -16469,7 +16469,7 @@
     "structuredBio": {
       "summary": {
         "en": "Asst. Prof. Dr. Christine Alfons — Assistant Professor of Internal Medicine - Faculty of Medicine - Ain Shams University.",
-        "ar": "د.كريستين الفونس — أستاذ مساعد أمراض الباطنة - كليه الطب - جامعة عين شمس.",
+        "ar": "د.كريستين الفونس — أستاذ مساعد أمراض الباطنة - كلية الطب - جامعة عين شمس.",
         "fr": "Dr Christine Alfons — Professeur assistant en Médecine interne - Faculté de médecine — Université Ain Shams."
       },
       "externalClinics": [],
@@ -16581,7 +16581,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mohamed Kenawy — Lecturer of Pediatric Surgery -Faculty of Medicine - Cairo University.",
-        "ar": "د.محمد قناوى — مدرس جراحة أطفال - كليه الطب - جامعة القاهرة.",
+        "ar": "د.محمد قناوى — مدرس جراحة أطفال - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Mohamed Kenawy — Maître de conférences en Pédiatrique Chirurgie -Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -16693,7 +16693,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Andrew Gamal Boulos — Lecturer of Orthopaedic & Consultant of Hand and Microsurgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.اندرو جمال بولس — مدرس جراحة العظام - استشاري جراحة اليد والجراحات الميكروسكوبية - كليه الطب - جامعة القاهرة.",
+        "ar": "د.اندرو جمال بولس — مدرس جراحة العظام - استشاري جراحة اليد والجراحات الميكروسكوبية - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Andrew Gamal Boulos — Maître de conférences en Orthopaedic et Consultant en Main et Microsurgery - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -16805,7 +16805,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Hanaa Rady — Professor of Pediatrics - Faculty of Medicine - Cairo University.",
-        "ar": "د.هناء راضى — أستاذ طب الأطفال - كليه الطب - جامعة القاهرة.",
+        "ar": "د.هناء راضى — أستاذ طب الأطفال - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Hanaa Rady — Professeur en Pédiatriques - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -17156,7 +17156,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Mohamed Shabana — Professor of Audiology & Vestibular Medicine - Faculty of Medicine - Cairo University.",
-        "ar": "د.محمد شبانه — أستاذ السمعيات والطب الدهليزي - كليه الطب - جامعة القاهرة.",
+        "ar": "د.محمد شبانه — أستاذ السمعيات والطب الدهليزي - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Mohamed Shabana — Professeur en Audiologie et Vestibular Médecine - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -17298,7 +17298,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Rania Hegazy — Professor of Pediatric Cardiology & Consultant of Pediatric - Faculty of Medicine - Cairo University.",
-        "ar": "د.رانيا حجازى — أستاذ طب أطفال واستشاري قلب الأطفال - كليه الطب - جامعة القاهرة.",
+        "ar": "د.رانيا حجازى — أستاذ طب أطفال واستشاري قلب الأطفال - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Rania Hegazy — Professeur en Pédiatrique Cardiologie et Consultant en Pédiatrique - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -17395,8 +17395,8 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. John Fathy — Lecturer of Orthopaedic & Consultant of Pediatric Orthopedic - Faculty of Medicine - Ain Shams University.",
-        "ar": "د.جون فتحى — مدرس جراحة العظام - استشاري جراحة عظام الأطفال - كليه الطب - جامعة عين شمس.",
-        "fr": "Dr John Fathy — Maître de conférences en Orthopaedic et Consultant en Pédiatrique Orthopedic - Faculté de médecine — Université Ain Shams."
+        "ar": "د.جون فتحى — مدرس جراحة العظام - استشاري جراحة عظام الأطفال - كلية الطب - جامعة عين شمس.",
+        "fr": "Dr John Fathy — Maître de conférences en Orthopaedic et Consultant en Pédiatrique Orthopédie - Faculté de médecine — Université Ain Shams."
       },
       "externalClinics": [],
       "languages": [
@@ -17895,7 +17895,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Rasha Abd ElKader — Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.رشا عبد القادر — أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كليه الطب جامعة القاهرة.",
+        "ar": "د.رشا عبد القادر — أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كلية الطب جامعة القاهرة.",
         "fr": "Dr Rasha Abd ElKader — Professeur en Plastic , Reconstruction , Burn et Fascio- maxillary Chirurgie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -18119,7 +18119,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Steven Emil — Lecturer of Neurology - Faculty of Medicine - Ain Shams University.",
-        "ar": "د.ستيفن اميل — مدرس أمراض المخ والأعصاب - كليه الطب – جامعة عين شمس.",
+        "ar": "د.ستيفن اميل — مدرس أمراض المخ والأعصاب - كلية الطب – جامعة عين شمس.",
         "fr": "Dr Steven Emil — Maître de conférences en Neurologie - Faculté de médecine — Université Ain Shams."
       },
       "externalClinics": [],
@@ -19330,7 +19330,7 @@
       "summary": {
         "en": "Dr. Mahmoud Elshennawy — Ultrasound and Doppler Specialist.",
         "ar": "د.محمود الشناوى — أخصائي أشعة و الموجات فوق صوتية والدوبلر.",
-        "fr": "Dr Mahmoud Elshennawy — Échographie et Doppler Spécialiste."
+        "fr": "Dr Mahmoud Elshennawy — Spécialiste en échographie et Doppler."
       },
       "externalClinics": [],
       "languages": [
@@ -20943,7 +20943,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mariana Victor — Lecturer of Internal Medicine - Faculty of Medicine - Cairo university.",
-        "ar": "د.ماريانا فيكتور — مدرس أمراض الباطنة - كليه الطب - جامعة القاهرة.",
+        "ar": "د.ماريانا فيكتور — مدرس أمراض الباطنة - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Mariana Victor — Maître de conférences en Médecine interne - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -21167,7 +21167,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Ashraf Maher — Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Ain Shams University.",
-        "ar": "د.اشرف ماهر — أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كليه الطب جامعه عين شمس.",
+        "ar": "د.اشرف ماهر — أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كلية الطب جامعه عين شمس.",
         "fr": "Dr Ashraf Maher — Professeur en Plastic , Reconstruction , Burn et Fascio- maxillary Chirurgie - Faculté de médecine — Université Ain Shams."
       },
       "externalClinics": [],
@@ -21362,7 +21362,7 @@
       "summary": {
         "en": "Dr. Verina Atef — Oral & Dental Surgeon.",
         "ar": "د.فيرينا عاطف — أخصائي جراحة الفم والأسنان.",
-        "fr": "Dr Verina Atef — Oral et Dentaire Chirurgien."
+        "fr": "Dr Verina Atef — Chirurgien bucco-dentaire."
       },
       "externalClinics": [],
       "languages": [
@@ -21473,7 +21473,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Osama Kuzman — Lecturer of Internal Medicine & Clinical Hematology - Faculty of Medicine - Cairo University.",
-        "ar": "د.اسامه قزمان — دكتوراه أمراض الباطنه وأمراض الدم - كليه الطب - جامعة القاهرة.",
+        "ar": "د.اسامه قزمان — دكتوراه أمراض الباطنه وأمراض الدم - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Osama Kuzman — Maître de conférences en Médecine interne et Clinique Hématologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -21891,7 +21891,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mona Ahmed Aslan — Lecturer of Internal Medicine & Clinical Hematology - Faculty of Medicine - Tanta University.",
-        "ar": "د.منى احمد اصلان — دكتوراه أمراض الباطنه وأمراض الدم - كليه الطب - جامعة طنطا.",
+        "ar": "د.منى احمد اصلان — دكتوراه أمراض الباطنه وأمراض الدم - كلية الطب - جامعة طنطا.",
         "fr": "Dr Mona Ahmed Aslan — Maître de conférences en Médecine interne et Clinique Hématologie - Faculté de médecine — Université de Tanta."
       },
       "externalClinics": [],
@@ -21989,7 +21989,7 @@
       "summary": {
         "en": "Prof. Dr. Hesham Ahmed Fathy — Professor of Otolaryngology, Head & Neck Surgery - Faculty of Medicine - Cairo University.",
         "ar": "د.هشام احمد فتحى — أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Hesham Ahmed Fathy — Professeur en ORL (Oto-rhino-laryngologie), Tête et cou Chirurgie - Faculté de médecine — Université du Caire."
+        "fr": "Dr Hesham Ahmed Fathy — Professeur en ORL (Oto-rhino-laryngologie), Chirurgie de la tête et du cou - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
       "languages": [
@@ -22100,7 +22100,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mai Ahmed Samir — Lecturer & Consultant of Dermatology - Faculty of Medicine - Zagazig University.",
-        "ar": "د.مى احمد سمير — مدرس واستشاري الأمراض الجلدية - كليه الطب - جامعة الزقازيق.",
+        "ar": "د.مى احمد سمير — مدرس واستشاري الأمراض الجلدية - كلية الطب - جامعة الزقازيق.",
         "fr": "Dr Mai Ahmed Samir — Maître de conférences et Consultant en Dermatologie - Faculté de médecine — Université de Zagazig."
       },
       "externalClinics": [],
@@ -22212,7 +22212,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Nehal Hamdy Elsaid — Professor of Diabetology & Endocrinology - Faculty of Medicine - Cairo University.",
-        "ar": "د.نهال حمدى السعيد — أستاذ أمراض السكر والغدد الصماء - كليه الطب - جامعة القاهرة.",
+        "ar": "د.نهال حمدى السعيد — أستاذ أمراض السكر والغدد الصماء - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Nehal Hamdy Elsaid — Professeur en Diabetology et Endocrinologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],

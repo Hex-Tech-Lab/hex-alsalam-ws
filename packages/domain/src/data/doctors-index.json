@@ -9,7 +9,7 @@
     "title": {
       "en": "Ultrasound and Doppler Specialist",
       "ar": "أخصائي أشعة و الموجات فوق صوتية والدوبلر",
-      "fr": "Échographie et Doppler Spécialiste"
+      "fr": "Spécialiste en échographie et Doppler"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "hasRealPhoto": false,
@@ -47,9 +47,9 @@
       "fr": "Dr Mohsen Barsoum"
     },
     "title": {
-      "en": "Professor of Oncology & Radiatherapy - National Canser Institute - Cairo University",
-      "ar": "أستاذ علاج الآورام والأشعة العلاجية - المعهد القومي للأورام - جامعة القاهرة",
-      "fr": "Professeur en Oncologie et Radiatherapy - National Canser Institute - Université du Caire"
+      "en": "Professor of Oncology & Radiotherapy - National Cancer Institute - Cairo University",
+      "ar": "أستاذ علاج الأورام والأشعة العلاجية - المعهد القومي للأورام - جامعة القاهرة",
+      "fr": "Professeur en Oncologie et Radiothérapie - Institut national du cancer - Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "hasRealPhoto": false,
@@ -133,7 +133,7 @@
     "title": {
       "en": "Oral & Dental Surgeon",
       "ar": "أخصائي جراحة الفم والأسنان",
-      "fr": "Oral et Dentaire Chirurgien"
+      "fr": "Chirurgien bucco-dentaire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/46.webp",
     "hasRealPhoto": true,
@@ -172,7 +172,7 @@
     },
     "title": {
       "en": "Professor of Urology - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ جراحة المسالك البولية - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ جراحة المسالك البولية - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Urologie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/63.webp",
@@ -214,7 +214,7 @@
     },
     "title": {
       "en": "Professor of Urology - Faculty of Medicine - Zagazig University",
-      "ar": "أستاذ جراحة المسالك البولية - كليه الطب - جامعة الزقازيق",
+      "ar": "أستاذ جراحة المسالك البولية - كلية الطب - جامعة الزقازيق",
       "fr": "Professeur en Urologie - Faculté de médecine — Université de Zagazig"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/64.webp",
@@ -257,7 +257,7 @@
     "title": {
       "en": "Oral & Dental Surgeon",
       "ar": "أخصائي جراحة الفم والأسنان",
-      "fr": "Oral et Dentaire Chirurgien"
+      "fr": "Chirurgien bucco-dentaire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/66.webp",
     "hasRealPhoto": true,
@@ -335,9 +335,9 @@
       "fr": "Dr Mounir Azmy Rizk Allah"
     },
     "title": {
-      "en": "General & Oncosurgeon",
+      "en": "General & Surgical Oncologist",
       "ar": "استشاري الجراحة العامة و جراحة الأورام",
-      "fr": "Général et OncoChirurgien"
+      "fr": "Chirurgien généraliste et oncologue"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/80.webp",
     "hasRealPhoto": true,
@@ -379,7 +379,7 @@
     "title": {
       "en": "Professor of Anesthesiology and Pain Relief - National cancer Institute - Cairo University",
       "ar": "أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للأورام - جامعة القاهرة",
-      "fr": "Professeur en Anesthesiology et Douleur Relief - Institut national du cancer - Université du Caire"
+      "fr": "Professeur en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/85.webp",
     "hasRealPhoto": true,
@@ -419,9 +419,9 @@
       "fr": "Dr Michel Aziz"
     },
     "title": {
-      "en": "Consultant of Obstetrics, Gynecosurgery & Gynecological Oncology",
+      "en": "Consultant of Obstetrics, Gynecologic Surgery & Gynecological Oncology",
       "ar": "استشاري أمراض النساء والتوليد، وأمراض الأورام النسائية",
-      "fr": "Consultant en Obstétrique, Gynecosurgery et Gynecological Oncologie"
+      "fr": "Consultant en Obstétrique, Chirurgie gynécologique et Oncologie gynécologique"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/109.webp",
     "hasRealPhoto": true,
@@ -461,9 +461,9 @@
       "fr": "Dr Omar Sorour"
     },
     "title": {
-      "en": "Professor of Neurosugery & Spinal Surgery - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ جراحة المخ و الأعصاب والعمود الفقري - كليه الطب - جامعة القاهرة",
-      "fr": "Professeur en Neurosugery et Spinal Chirurgie - Faculté de médecine — Université du Caire"
+      "en": "Professor of Neurosurgery & Spinal Surgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ جراحة المخ و الأعصاب والعمود الفقري - كلية الطب - جامعة القاهرة",
+      "fr": "Professeur en Neurochirurgie et Chirurgie du rachis - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/124.webp",
     "hasRealPhoto": true,
@@ -545,7 +545,7 @@
     "title": {
       "en": "Consultant of Echocardiography",
       "ar": "استشاري موجات صوتية للقلب",
-      "fr": "Consultant en Echocardiography"
+      "fr": "Consultant en Échocardiographie"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/147.webp",
     "hasRealPhoto": true,
@@ -583,9 +583,9 @@
       "fr": "Dr Emad Shenouda Naguib"
     },
     "title": {
-      "en": "Consultant Radiologist - Head of Rediology Department",
-      "ar": "استشاري الأشعة - رئيش قسم الأشعة",
-      "fr": "Consultant Radiologue - Chef de Rediology Service"
+      "en": "Consultant Radiologist - Head of Radiology Department",
+      "ar": "استشاري الأشعة - رئيس قسم الأشعة",
+      "fr": "Consultant Radiologue - Chef du service de radiologie"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/148.webp",
     "hasRealPhoto": true,
@@ -708,8 +708,8 @@
     },
     "title": {
       "en": "Professor of Otolaryngology, Head & Neck Surgery - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كليه الطب - جامعة القاهرة",
-      "fr": "Professeur en ORL (Oto-rhino-laryngologie), Tête et cou Chirurgie - Faculté de médecine — Université du Caire"
+      "ar": "أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كلية الطب - جامعة القاهرة",
+      "fr": "Professeur en ORL (Oto-rhino-laryngologie), Chirurgie de la tête et du cou - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/155.webp",
     "hasRealPhoto": true,
@@ -750,8 +750,8 @@
     },
     "title": {
       "en": "Professor of Orthopedic, Trauma & Consultant of Pediatric Orthopedic surgery - Faculty of Medicine - Cairo university",
-      "ar": "أستاذ جراحة العظام والكسور - استشاري جراحة عظام الأطفال - كليه الطب - جامعة القاهرة",
-      "fr": "Professeur en Orthopedic, Traumatologie et Consultant en Pédiatrique Chirurgie orthopédique - Faculté de médecine — Université du Caire"
+      "ar": "أستاذ جراحة العظام والكسور - استشاري جراحة عظام الأطفال - كلية الطب - جامعة القاهرة",
+      "fr": "Professeur en Orthopédie, Traumatologie et Consultant en Chirurgie orthopédique pédiatrique - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/160.webp",
     "hasRealPhoto": true,
@@ -793,7 +793,7 @@
     "title": {
       "en": "Consultant of Orthopedic, Trauma & Sport injury",
       "ar": "استشاري جراحة العظام والكسور واصابات الملاعب",
-      "fr": "Consultant en Orthopedic, Traumatologie et Sport Traumatisme"
+      "fr": "Consultant en Orthopédie, Traumatologie et Traumatologie du sport"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/161.webp",
     "hasRealPhoto": true,
@@ -876,7 +876,7 @@
     },
     "title": {
       "en": "Professor of Ophthalmology - Faculty of Medicine - Cairo university",
-      "ar": "أستاذ الرمد وجراحة العيون - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ الرمد وجراحة العيون - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Ophtalmologie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/177.webp",
@@ -918,7 +918,7 @@
     },
     "title": {
       "en": "Professor of Internal Medicine - Faculty of Medicine - Banha University",
-      "ar": "أستاذ أمراض الباطنة و الكبد - كليه الطب - جامعة بنها",
+      "ar": "أستاذ أمراض الباطنة و الكبد - كلية الطب - جامعة بنها",
       "fr": "Professeur en Médecine interne - Faculté de médecine - Banha University"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/178.webp",
@@ -960,7 +960,7 @@
     },
     "title": {
       "en": "Professor of Internal Medicine & Rheumatology - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ أمراض الباطنة و الروماتيزم - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ أمراض الباطنة و الروماتيزم - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Médecine interne et Rhumatologie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -1002,7 +1002,7 @@
     },
     "title": {
       "en": "Professor of Cardiology - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ أمراض القلب - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ أمراض القلب - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Cardiologie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/182.webp",
@@ -1044,7 +1044,7 @@
     },
     "title": {
       "en": "Professor of Cardiothoracic Surgery - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ جراحة القلب والصدر - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ جراحة القلب والصدر - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Cardiothoracique Chirurgie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/196.webp",
@@ -1086,7 +1086,7 @@
     },
     "title": {
       "en": "Professor of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ الجهاز الهضمى والكبد والمناظير - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ الجهاز الهضمى والكبد والمناظير - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Gastro-entérologie, Hépatologie et Endoscopie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -1127,8 +1127,8 @@
       "fr": "Dr Antoine Halibian"
     },
     "title": {
-      "en": "Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة",
+      "en": "Professor of General, Laparoscopic & Oncologic Surgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ الجراحة العامة، جراحة المناظير والأورام - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/200.webp",
@@ -1169,7 +1169,7 @@
       "fr": "Dr Nessim Guirguis"
     },
     "title": {
-      "en": "Consultant of General, Laparoscopic & Oncosurgery",
+      "en": "Consultant of General, Laparoscopic & Oncologic Surgery",
       "ar": "استشاري الجراحة العامة، جراحة المناظير والأورام",
       "fr": "Consultant en Général, Laparoscopique et Oncosurgery"
     },
@@ -1295,7 +1295,7 @@
       "fr": "Dr Maher William"
     },
     "title": {
-      "en": "Consultant of General, Laparoscopic & Oncosurgery",
+      "en": "Consultant of General, Laparoscopic & Oncologic Surgery",
       "ar": "استشاري الجراحة العامة، جراحة المناظير والأورام",
       "fr": "Consultant en Général, Laparoscopique et Oncosurgery"
     },
@@ -1381,7 +1381,7 @@
     "title": {
       "en": "Orthopedic & Trauma Surgeon",
       "ar": "جراح العظام والكسور",
-      "fr": "Orthopedic et Traumatologie Chirurgien"
+      "fr": "Orthopédie et Traumatologie Chirurgien"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/215.webp",
     "hasRealPhoto": true,
@@ -1464,7 +1464,7 @@
     },
     "title": {
       "en": "Professor of Cardiology - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ أمراض القلب - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ أمراض القلب - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Cardiologie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/226.webp",
@@ -1631,7 +1631,7 @@
     "title": {
       "en": "Oral & Dental Surgeon",
       "ar": "أخصائي جراحة الفم والأسنان",
-      "fr": "Oral et Dentaire Chirurgien"
+      "fr": "Chirurgien bucco-dentaire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/247.webp",
     "hasRealPhoto": true,
@@ -1670,7 +1670,7 @@
     },
     "title": {
       "en": "Consultant of Cardiology - Faculty of Medicine - Paris University",
-      "ar": "استشاري أمراض القلب - كليه الطب - جامعة باريس",
+      "ar": "استشاري أمراض القلب - كلية الطب - جامعة باريس",
       "fr": "Consultant en Cardiologie - Faculté de médecine - Paris University"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -1755,7 +1755,7 @@
     },
     "title": {
       "en": "Professor of Cardiology & Cardio Physiology - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ أمراض القلب وعلم وظائف القلب - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ أمراض القلب وعلم وظائف القلب - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Cardiologie et Cardio Physiology - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/272.webp",
@@ -1839,7 +1839,7 @@
     },
     "title": {
       "en": "Professor of Pediatrics & Neonatology - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ طب الأطفال و حديثي الولادة - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ طب الأطفال و حديثي الولادة - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Pédiatriques et Néonatologie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/275.webp",
@@ -2005,7 +2005,7 @@
     },
     "title": {
       "en": "Professor of Dermatology - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ أمراض الجلدية - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ أمراض الجلدية - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Dermatologie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/295.webp",
@@ -2130,8 +2130,8 @@
       "fr": "Dr George Abdelfady"
     },
     "title": {
-      "en": "Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة",
+      "en": "Professor of General, Laparoscopic & Oncologic Surgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ الجراحة العامة، جراحة المناظير والأورام - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/302.webp",
@@ -2173,7 +2173,7 @@
     },
     "title": {
       "en": "Professor of Phoniatrics - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ أمراض الصوت واللغة والنطق - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ أمراض الصوت واللغة والنطق - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Phoniatrics - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/304.webp",
@@ -2214,7 +2214,7 @@
     "title": {
       "en": "Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University",
       "ar": "أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة",
-      "fr": "Professeur en Anesthesiology et Douleur Relief - Institut national du cancer - Université du Caire"
+      "fr": "Professeur en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/316.webp",
     "hasRealPhoto": true,
@@ -2298,7 +2298,7 @@
     "title": {
       "en": "Orthopedic & Trauma Surgeon",
       "ar": "جراح العظام والكسور",
-      "fr": "Orthopedic et Traumatologie Chirurgien"
+      "fr": "Orthopédie et Traumatologie Chirurgien"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/319.webp",
     "hasRealPhoto": true,
@@ -2466,7 +2466,7 @@
     "title": {
       "en": "Consultant of Orthopedic & Trauma Surgery and chairman of the Orthopaedic Advisiory Committee - Teaching Hospitals and Instituttes",
       "ar": "استشاري جراحة العظام والمفاصل ورئيس اللجنة الاستشارية لجراحة العظام - المستشفيات والمعاهد التعليمية",
-      "fr": "Consultant en Orthopedic et Traumatologie Chirurgie et chairman de the Orthopaedic Advisiory Committee - Teaching Hospitals et Instituttes"
+      "fr": "Consultant en Orthopédie et Traumatologie Chirurgie et chairman de the Orthopaedic Advisiory Committee - Teaching Hospitals et Instituttes"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/328.webp",
     "hasRealPhoto": true,
@@ -2548,7 +2548,7 @@
     "title": {
       "en": "Consultant of Neurosurgery &Spinal Surgery",
       "ar": "استشاري جراحة المخ و الأعصاب والعمود الفقري",
-      "fr": "Consultant en NeChirurgie urologique &Spinal Chirurgie"
+      "fr": "Consultant en NeChirurgie urologique &Chirurgie du rachis"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/353.webp",
     "hasRealPhoto": true,
@@ -2631,7 +2631,7 @@
     },
     "title": {
       "en": "Professor of Urology - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ جراحة المسالك البولية - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ جراحة المسالك البولية - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Urologie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/359.webp",
@@ -2673,7 +2673,7 @@
     },
     "title": {
       "en": "Professor of Pediatrics & Pediatric Pneumonology - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ طب الأطفال وأمراض صدر الأطفال - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ طب الأطفال وأمراض صدر الأطفال - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Pédiatriques et Pédiatrique Pneumonology - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/363.webp",
@@ -2715,7 +2715,7 @@
     },
     "title": {
       "en": "Professor of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ الجهاز الهضمى والكبد والمناظير - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ الجهاز الهضمى والكبد والمناظير - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Gastro-entérologie, Hépatologie et Endoscopie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -2757,7 +2757,7 @@
     },
     "title": {
       "en": "Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كليه الطب جامعة القاهرة",
+      "ar": "أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كلية الطب جامعة القاهرة",
       "fr": "Professeur en Plastic , Reconstruction , Burn et Fascio- maxillary Chirurgie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/367.webp",
@@ -2882,7 +2882,7 @@
     "title": {
       "en": "Consultant of Orthopedic & Trauma Surgery",
       "ar": "استشاري جراحة العظام والكسور",
-      "fr": "Consultant en Orthopedic et Traumatologie Chirurgie"
+      "fr": "Consultant en Orthopédie et Traumatologie Chirurgie"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/398.webp",
     "hasRealPhoto": true,
@@ -3006,7 +3006,7 @@
       "fr": "Dr Sherif Ismail Mamoun"
     },
     "title": {
-      "en": "Professor of Oncosurgery - National Cancer Institute - Cairo University",
+      "en": "Professor of Oncologic Surgery - National Cancer Institute - Cairo University",
       "ar": "أستاذ جراحة الأورام - المعهد القومي للاورام - جامعة القاهرة",
       "fr": "Professeur en Oncosurgery - Institut national du cancer - Université du Caire"
     },
@@ -3091,7 +3091,7 @@
     },
     "title": {
       "en": "Lecturer of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine –Beni Suef University",
-      "ar": "مدرس الجهاز الهضمى والكبد والمناطير - كليه الطب – جامعة بني سويف",
+      "ar": "مدرس الجهاز الهضمى والكبد والمناطير - كلية الطب – جامعة بني سويف",
       "fr": "Maître de conférences en Gastro-entérologie, Hépatologie et Endoscopie - Faculté de médecine –Beni Suef University"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -3258,9 +3258,9 @@
       "fr": "Dr Ashraf Ghobrial"
     },
     "title": {
-      "en": "General, Laparoscopic & Oncosurgeon",
+      "en": "General, Laparoscopic & Surgical Oncologist",
       "ar": "جراح عام وجراح المناظير والأورام",
-      "fr": "Général, Laparoscopique et OncoChirurgien"
+      "fr": "Général, Laparoscopique et Chirurgien oncologue"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/451.webp",
     "hasRealPhoto": true,
@@ -3300,8 +3300,8 @@
       "fr": "Dr Hani Mourice Sabry"
     },
     "title": {
-      "en": "Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة",
+      "en": "Professor of General, Laparoscopic & Oncologic Surgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ الجراحة العامة، جراحة المناظير والأورام - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/456.webp",
@@ -3385,7 +3385,7 @@
     },
     "title": {
       "en": "Assistant Professor of Internal Medicine & Clinical Hematology - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ مساعد الأمراض الباطنة وأمراض الدم - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ مساعد الأمراض الباطنة وأمراض الدم - كلية الطب - جامعة القاهرة",
       "fr": "Professeur assistant en Médecine interne et Clinique Hématologie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/503.webp",
@@ -3427,8 +3427,8 @@
     },
     "title": {
       "en": "Professor of Neurosurgery &Spinal Surgery - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ جراحة المخ و الأعصاب والعمود الفقري - كليه الطب - جامعة القاهرة",
-      "fr": "Professeur en NeChirurgie urologique &Spinal Chirurgie - Faculté de médecine — Université du Caire"
+      "ar": "أستاذ جراحة المخ و الأعصاب والعمود الفقري - كلية الطب - جامعة القاهرة",
+      "fr": "Professeur en NeChirurgie urologique &Chirurgie du rachis - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/504.webp",
     "hasRealPhoto": true,
@@ -3470,7 +3470,7 @@
     "title": {
       "en": "Orthopedic & Trauma Surgeon",
       "ar": "جراح العظام والكسور",
-      "fr": "Orthopedic et Traumatologie Chirurgien"
+      "fr": "Orthopédie et Traumatologie Chirurgien"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/505.webp",
     "hasRealPhoto": true,
@@ -3679,7 +3679,7 @@
     },
     "title": {
       "en": "Professor of Pediatric and Pediatric Nephrology - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ طب الأطفال وأمراض كلي الأطفال - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ طب الأطفال وأمراض كلي الأطفال - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Pédiatrique et Pédiatrique Néphrologie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/511.webp",
@@ -3722,7 +3722,7 @@
     "title": {
       "en": "Consultant of Orthopedic & Trauma Surgery",
       "ar": "استشاري جراحة العظام والكسور",
-      "fr": "Consultant en Orthopedic et Traumatologie Chirurgie"
+      "fr": "Consultant en Orthopédie et Traumatologie Chirurgie"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/512.webp",
     "hasRealPhoto": true,
@@ -3764,7 +3764,7 @@
     "title": {
       "en": "Consultant of Orthopedic & Trauma Surgery",
       "ar": "استشاري جراحة العظام والكسور",
-      "fr": "Consultant en Orthopedic et Traumatologie Chirurgie"
+      "fr": "Consultant en Orthopédie et Traumatologie Chirurgie"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/513.webp",
     "hasRealPhoto": true,
@@ -3805,7 +3805,7 @@
     },
     "title": {
       "en": "Assistant Professor of Pediatrics & Pediatric Pulmonology - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ مساعد طب الأطفال وأمراض صدر الأطفال - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ مساعد طب الأطفال وأمراض صدر الأطفال - كلية الطب - جامعة القاهرة",
       "fr": "Professeur assistant en Pédiatriques et Pédiatrique Pneumologie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/514.webp",
@@ -3847,7 +3847,7 @@
     },
     "title": {
       "en": "Professor of Vascular & Endovascular Surgery - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Vasculaire et Endovascular Chirurgie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -3889,7 +3889,7 @@
     },
     "title": {
       "en": "Professor of Diabetology & Endocrinology - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ أمراض السكر والغدد الصماء - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ أمراض السكر والغدد الصماء - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Diabetology et Endocrinologie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/522.webp",
@@ -4015,7 +4015,7 @@
     },
     "title": {
       "en": "Lecturer of Pediatrics & Pediatric Hepatology - Faculty of Medicine - Cairo University",
-      "ar": "مدرس طب الأطفال وأمراض الكبد للأطفال - كليه الطب - جامعة القاهرة",
+      "ar": "مدرس طب الأطفال وأمراض الكبد للأطفال - كلية الطب - جامعة القاهرة",
       "fr": "Maître de conférences en Pédiatriques et Pédiatrique Hépatologie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/529.webp",
@@ -4184,7 +4184,7 @@
     "title": {
       "en": "Consultant of Orthopedic & Trauma Surgery",
       "ar": "استشاري جراحة العظام والكسور",
-      "fr": "Consultant en Orthopedic et Traumatologie Chirurgie"
+      "fr": "Consultant en Orthopédie et Traumatologie Chirurgie"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/546.webp",
     "hasRealPhoto": true,
@@ -4268,7 +4268,7 @@
     "title": {
       "en": "Oral & Dental Surgeon",
       "ar": "أخصائي جراحة الفم والأسنان",
-      "fr": "Oral et Dentaire Chirurgien"
+      "fr": "Chirurgien bucco-dentaire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/549.webp",
     "hasRealPhoto": true,
@@ -4307,7 +4307,7 @@
     },
     "title": {
       "en": "Lecturer of Neurology - Faculty of Medicine - Cairo University",
-      "ar": "مدرس أمراض المخ والأعصاب - كليه الطب - جامعة القاهرة",
+      "ar": "مدرس أمراض المخ والأعصاب - كلية الطب - جامعة القاهرة",
       "fr": "Maître de conférences en Neurologie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -4349,7 +4349,7 @@
     },
     "title": {
       "en": "Professor of Cardiothoracic Surgery - Faculty of Medicine - Al-Monoufia University",
-      "ar": "أستاذ جراحة القلب والصدر - كليه الطب - جامعة المنوفية",
+      "ar": "أستاذ جراحة القلب والصدر - كلية الطب - جامعة المنوفية",
       "fr": "Professeur en Cardiothoracique Chirurgie - Faculté de médecine - Al-Monoufia University"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -5015,7 +5015,7 @@
     },
     "title": {
       "en": "Lecturer of Vasscular & Endovascular Surgery - Faculty of Medicine - Cairo University",
-      "ar": "مدرس جراحة الاوعية الدموية وجراحة الأوعية الدموية التداخلية - كليه الطب - جامعة القاهرة",
+      "ar": "مدرس جراحة الاوعية الدموية وجراحة الأوعية الدموية التداخلية - كلية الطب - جامعة القاهرة",
       "fr": "Maître de conférences en Vasscular et Endovascular Chirurgie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/656.webp",
@@ -5057,7 +5057,7 @@
     },
     "title": {
       "en": "Lecturer of Vascular & Endovascular Surgery - Faculty of medicine - Ain Shams University",
-      "ar": "مدرس جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخليه - كليه الطب - جامعة عين شمس",
+      "ar": "مدرس جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخليه - كلية الطب - جامعة عين شمس",
       "fr": "Maître de conférences en Vasculaire et Endovascular Chirurgie - Faculté de médecine — Université Ain Shams"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/658.webp",
@@ -5099,7 +5099,7 @@
     },
     "title": {
       "en": "Lecturer of Otolaryngology - Faculty of Medicine - Cairo University",
-      "ar": "مدرس جراحة الأنف والأذن والحنجرة - كليه الطب - جامعة القاهرة",
+      "ar": "مدرس جراحة الأنف والأذن والحنجرة - كلية الطب - جامعة القاهرة",
       "fr": "Maître de conférences en ORL (Oto-rhino-laryngologie) - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/659.webp",
@@ -5141,7 +5141,7 @@
     },
     "title": {
       "en": "Professor of Obstetrics & Gynecology - Faculty of Medicine - Cairo university",
-      "ar": "أستاذ أمراض النساء والتوليد - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ أمراض النساء والتوليد - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -5182,8 +5182,8 @@
       "fr": "Dr Nader Makram Milad"
     },
     "title": {
-      "en": "Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة",
+      "en": "Professor of General, Laparoscopic & Oncologic Surgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ الجراحة العامة، جراحة المناظير والأورام - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/664.webp",
@@ -5224,8 +5224,8 @@
       "fr": "Dr Sameh Adel Aziz"
     },
     "title": {
-      "en": "Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة",
+      "en": "Professor of General, Laparoscopic & Oncologic Surgery - Faculty of Medicine - Cairo University",
+      "ar": "أستاذ الجراحة العامة، جراحة المناظير والأورام - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -5266,9 +5266,9 @@
       "fr": "Dr Mina Mounir Rezk"
     },
     "title": {
-      "en": "Lecturer of Neurosugery & Spinal Surgery - Faculty of Medicine - Ain Shams University",
-      "ar": "مدرس جراحة المخ والاعصاب والعمود الفقري - كليه الطب - جامعة عين شمس",
-      "fr": "Maître de conférences en Neurosugery et Spinal Chirurgie - Faculté de médecine — Université Ain Shams"
+      "en": "Lecturer of Neurosurgery & Spinal Surgery - Faculty of Medicine - Ain Shams University",
+      "ar": "مدرس جراحة المخ والاعصاب والعمود الفقري - كلية الطب - جامعة عين شمس",
+      "fr": "Maître de conférences en Neurochirurgie et Chirurgie du rachis - Faculté de médecine — Université Ain Shams"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/667.webp",
     "hasRealPhoto": true,
@@ -5351,7 +5351,7 @@
     },
     "title": {
       "en": "Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University",
-      "ar": "مدرس أمراض النساء والتوليد - كليه الطب - جامعة القاهرة",
+      "ar": "مدرس أمراض النساء والتوليد - كلية الطب - جامعة القاهرة",
       "fr": "Maître de conférences en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/674.webp",
@@ -5393,7 +5393,7 @@
     },
     "title": {
       "en": "Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University",
-      "ar": "مدرس أمراض النساء والتوليد - كليه الطب - جامعة القاهرة",
+      "ar": "مدرس أمراض النساء والتوليد - كلية الطب - جامعة القاهرة",
       "fr": "Maître de conférences en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/676.webp",
@@ -5435,7 +5435,7 @@
     },
     "title": {
       "en": "Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University",
-      "ar": "مدرس أمراض النساء والتوليد - كليه الطب - جامعه القاهرة",
+      "ar": "مدرس أمراض النساء والتوليد - كلية الطب - جامعه القاهرة",
       "fr": "Maître de conférences en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/680.webp",
@@ -5477,7 +5477,7 @@
     },
     "title": {
       "en": "Lecturer of Urology - Faculty of Medicine - Misr University for Science and Technology",
-      "ar": "مدرس جراحة المسالك البولية - كليه الطب - جامعة مصر للعلوم والتكنولوجيا",
+      "ar": "مدرس جراحة المسالك البولية - كلية الطب - جامعة مصر للعلوم والتكنولوجيا",
       "fr": "Maître de conférences en Urologie - Faculté de médecine - Misr University pour Science et Technology"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/683.webp",
@@ -5604,7 +5604,7 @@
     "title": {
       "en": "Professor of Anesthesiology and Pain Relief - National cancer Institute - Cairo University",
       "ar": "أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة",
-      "fr": "Professeur en Anesthesiology et Douleur Relief - Institut national du cancer - Université du Caire"
+      "fr": "Professeur en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/688.webp",
     "hasRealPhoto": true,
@@ -5686,7 +5686,7 @@
     "title": {
       "en": "Assistant Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University",
       "ar": "أستاذ مساعد التخدير وعلاج الالام المزمنة - المعهد القومي للأورام - جامعة القاهرة",
-      "fr": "Professeur assistant en Anesthesiology et Douleur Relief - Institut national du cancer - Université du Caire"
+      "fr": "Professeur assistant en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "hasRealPhoto": false,
@@ -5727,7 +5727,7 @@
     },
     "title": {
       "en": "Lecturer & Consultant of Dermatology - Faculty of Medicine - Al-Monoufia University",
-      "ar": "مدرس واستشاري الأمراض الجلدية - كليه الطب - جامعة المنوفية",
+      "ar": "مدرس واستشاري الأمراض الجلدية - كلية الطب - جامعة المنوفية",
       "fr": "Maître de conférences et Consultant en Dermatologie - Faculté de médecine - Al-Monoufia University"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/691.webp",
@@ -5769,7 +5769,7 @@
     },
     "title": {
       "en": "Assistant Professor of Otolaryngology - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ مساعد جراحة الأنف والأذن والحنجرة - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ مساعد جراحة الأنف والأذن والحنجرة - كلية الطب - جامعة القاهرة",
       "fr": "Professeur assistant en ORL (Oto-rhino-laryngologie) - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -5895,7 +5895,7 @@
     },
     "title": {
       "en": "Professor of Pediatrics - Consultant of Pediatric Gastroenterology & Pediatric Endoscopy - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ طب الأطفال واستشاري الجهاز الهضمي و مناظير أطفال - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ طب الأطفال واستشاري الجهاز الهضمي و مناظير أطفال - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Pédiatriques - Consultant en Pédiatrique Gastro-entérologie et Pédiatrique Endoscopie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/696.webp",
@@ -5979,8 +5979,8 @@
     },
     "title": {
       "en": "Lecturer of Orthopaedic Surgery & Consultant of Spinal Surgery - Faculty of Medicine - Ain Shams University",
-      "ar": "مدرس جراحة العظام - استشاري جراحة العمود الفقري - كليه الطب - جامعة عين شمس",
-      "fr": "Maître de conférences en Orthopaedic Chirurgie et Consultant en Spinal Chirurgie - Faculté de médecine — Université Ain Shams"
+      "ar": "مدرس جراحة العظام - استشاري جراحة العمود الفقري - كلية الطب - جامعة عين شمس",
+      "fr": "Maître de conférences en Orthopaedic Chirurgie et Consultant en Chirurgie du rachis - Faculté de médecine — Université Ain Shams"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "hasRealPhoto": false,
@@ -6022,7 +6022,7 @@
     "title": {
       "en": "Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University",
       "ar": "أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة",
-      "fr": "Professeur en Anesthesiology et Douleur Relief - Institut national du cancer - Université du Caire"
+      "fr": "Professeur en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/701.webp",
     "hasRealPhoto": true,
@@ -6105,7 +6105,7 @@
     },
     "title": {
       "en": "Assistant Professor of Internal Medicine - Faculty of Medicine - Ain Shams University",
-      "ar": "أستاذ مساعد أمراض الباطنة - كليه الطب - جامعة عين شمس",
+      "ar": "أستاذ مساعد أمراض الباطنة - كلية الطب - جامعة عين شمس",
       "fr": "Professeur assistant en Médecine interne - Faculté de médecine — Université Ain Shams"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/705.webp",
@@ -6147,7 +6147,7 @@
     },
     "title": {
       "en": "Lecturer of Pediatric Surgery -Faculty of Medicine - Cairo University",
-      "ar": "مدرس جراحة أطفال - كليه الطب - جامعة القاهرة",
+      "ar": "مدرس جراحة أطفال - كلية الطب - جامعة القاهرة",
       "fr": "Maître de conférences en Pédiatrique Chirurgie -Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/708.webp",
@@ -6189,7 +6189,7 @@
     },
     "title": {
       "en": "Lecturer of Orthopaedic & Consultant of Hand and Microsurgery - Faculty of Medicine - Cairo University",
-      "ar": "مدرس جراحة العظام - استشاري جراحة اليد والجراحات الميكروسكوبية - كليه الطب - جامعة القاهرة",
+      "ar": "مدرس جراحة العظام - استشاري جراحة اليد والجراحات الميكروسكوبية - كلية الطب - جامعة القاهرة",
       "fr": "Maître de conférences en Orthopaedic et Consultant en Main et Microsurgery - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/709.webp",
@@ -6231,7 +6231,7 @@
     },
     "title": {
       "en": "Professor of Pediatrics - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ طب الأطفال - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ طب الأطفال - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Pédiatriques - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/710.webp",
@@ -6357,7 +6357,7 @@
     },
     "title": {
       "en": "Professor of Audiology & Vestibular Medicine - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ السمعيات والطب الدهليزي - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ السمعيات والطب الدهليزي - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Audiologie et Vestibular Médecine - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -6397,7 +6397,7 @@
     },
     "title": {
       "en": "Professor of Pediatric Cardiology & Consultant of Pediatric - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ طب أطفال واستشاري قلب الأطفال - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ طب أطفال واستشاري قلب الأطفال - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Pédiatrique Cardiologie et Consultant en Pédiatrique - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -6439,8 +6439,8 @@
     },
     "title": {
       "en": "Lecturer of Orthopaedic & Consultant of Pediatric Orthopedic - Faculty of Medicine - Ain Shams University",
-      "ar": "مدرس جراحة العظام - استشاري جراحة عظام الأطفال - كليه الطب - جامعة عين شمس",
-      "fr": "Maître de conférences en Orthopaedic et Consultant en Pédiatrique Orthopedic - Faculté de médecine — Université Ain Shams"
+      "ar": "مدرس جراحة العظام - استشاري جراحة عظام الأطفال - كلية الطب - جامعة عين شمس",
+      "fr": "Maître de conférences en Orthopaedic et Consultant en Pédiatrique Orthopédie - Faculté de médecine — Université Ain Shams"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/720.webp",
     "hasRealPhoto": true,
@@ -6649,7 +6649,7 @@
     },
     "title": {
       "en": "Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كليه الطب جامعة القاهرة",
+      "ar": "أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كلية الطب جامعة القاهرة",
       "fr": "Professeur en Plastic , Reconstruction , Burn et Fascio- maxillary Chirurgie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/730.webp",
@@ -6731,7 +6731,7 @@
     },
     "title": {
       "en": "Lecturer of Neurology - Faculty of Medicine - Ain Shams University",
-      "ar": "مدرس أمراض المخ والأعصاب - كليه الطب – جامعة عين شمس",
+      "ar": "مدرس أمراض المخ والأعصاب - كلية الطب – جامعة عين شمس",
       "fr": "Maître de conférences en Neurologie - Faculté de médecine — Université Ain Shams"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/734.webp",
@@ -7150,7 +7150,7 @@
     "title": {
       "en": "Ultrasound and Doppler Specialist",
       "ar": "أخصائي أشعة و الموجات فوق صوتية والدوبلر",
-      "fr": "Échographie et Doppler Spécialiste"
+      "fr": "Spécialiste en échographie et Doppler"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/745.webp",
     "hasRealPhoto": true,
@@ -7629,7 +7629,7 @@
     },
     "title": {
       "en": "Lecturer of Internal Medicine - Faculty of Medicine - Cairo university",
-      "ar": "مدرس أمراض الباطنة - كليه الطب - جامعة القاهرة",
+      "ar": "مدرس أمراض الباطنة - كلية الطب - جامعة القاهرة",
       "fr": "Maître de conférences en Médecine interne - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -7713,7 +7713,7 @@
     },
     "title": {
       "en": "Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Ain Shams University",
-      "ar": "أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كليه الطب جامعه عين شمس",
+      "ar": "أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كلية الطب جامعه عين شمس",
       "fr": "Professeur en Plastic , Reconstruction , Burn et Fascio- maxillary Chirurgie - Faculté de médecine — Université Ain Shams"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/765.webp",
@@ -7798,7 +7798,7 @@
     "title": {
       "en": "Oral & Dental Surgeon",
       "ar": "أخصائي جراحة الفم والأسنان",
-      "fr": "Oral et Dentaire Chirurgien"
+      "fr": "Chirurgien bucco-dentaire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/775.webp",
     "hasRealPhoto": true,
@@ -7837,7 +7837,7 @@
     },
     "title": {
       "en": "Lecturer of Internal Medicine & Clinical Hematology - Faculty of Medicine - Cairo University",
-      "ar": "دكتوراه أمراض الباطنه وأمراض الدم - كليه الطب - جامعة القاهرة",
+      "ar": "دكتوراه أمراض الباطنه وأمراض الدم - كلية الطب - جامعة القاهرة",
       "fr": "Maître de conférences en Médecine interne et Clinique Hématologie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/776.webp",
@@ -8005,7 +8005,7 @@
     },
     "title": {
       "en": "Lecturer of Internal Medicine & Clinical Hematology - Faculty of Medicine - Tanta University",
-      "ar": "دكتوراه أمراض الباطنه وأمراض الدم - كليه الطب - جامعة طنطا",
+      "ar": "دكتوراه أمراض الباطنه وأمراض الدم - كلية الطب - جامعة طنطا",
       "fr": "Maître de conférences en Médecine interne et Clinique Hématologie - Faculté de médecine — Université de Tanta"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -8048,7 +8048,7 @@
     "title": {
       "en": "Professor of Otolaryngology, Head & Neck Surgery - Faculty of Medicine - Cairo University",
       "ar": "أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كلية الطب - جامعة القاهرة",
-      "fr": "Professeur en ORL (Oto-rhino-laryngologie), Tête et cou Chirurgie - Faculté de médecine — Université du Caire"
+      "fr": "Professeur en ORL (Oto-rhino-laryngologie), Chirurgie de la tête et du cou - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "hasRealPhoto": false,
@@ -8089,7 +8089,7 @@
     },
     "title": {
       "en": "Lecturer & Consultant of Dermatology - Faculty of Medicine - Zagazig University",
-      "ar": "مدرس واستشاري الأمراض الجلدية - كليه الطب - جامعة الزقازيق",
+      "ar": "مدرس واستشاري الأمراض الجلدية - كلية الطب - جامعة الزقازيق",
       "fr": "Maître de conférences et Consultant en Dermatologie - Faculté de médecine — Université de Zagazig"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -8131,7 +8131,7 @@
     },
     "title": {
       "en": "Professor of Diabetology & Endocrinology - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ أمراض السكر والغدد الصماء - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ أمراض السكر والغدد الصماء - كلية الطب - جامعة القاهرة",
       "fr": "Professeur en Diabetology et Endocrinologie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",

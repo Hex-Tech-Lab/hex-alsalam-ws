@@ -57,7 +57,7 @@
     },
     "summary": {
       "en": "The ENT department in Alsalam Hospital provides the latest diagnostics and management of Ear, Nose and Throat diseases under the supervision of highly qualified University professors and senior Consultants. The ENT clinic provides the following services: In addition to our clinic",
-      "ar": "تقدم عيادة الأذن والأنف والحنجرة كافة الخدمات التالية: - كما يقوم فريق العمل بإجراء العمليات الجراحية التالية: مدرس جراحة الأنف والأذن والحنجرة - كليه الطب - جامعة القاهرة أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كليه الطب - جامعة القاهرة",
+      "ar": "تقدم عيادة الأذن والأنف والحنجرة كافة الخدمات التالية: - كما يقوم فريق العمل بإجراء العمليات الجراحية التالية: مدرس جراحة الأنف والأذن والحنجرة - كلية الطب - جامعة القاهرة أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كلية الطب - جامعة القاهرة",
       "fr": "ORL (Oto-rhino-laryngologie)"
     },
     "sourceUrl": {
@@ -109,7 +109,7 @@
     },
     "summary": {
       "en": "The Ophthalmology Department in Alsalam hospital is run under the supervision of University Professors and Ophthalmology consultants of the armed forces The Ophthalmology clinic provides the following services: Consultant of Ophthalmology Professor of Ophthalmology - Faculty of M",
-      "ar": "استشاري الرمد وجراحة العيون أستاذ الرمد وجراحة العيون - كليه الطب - جامعة القاهرة",
+      "ar": "استشاري الرمد وجراحة العيون أستاذ الرمد وجراحة العيون - كلية الطب - جامعة القاهرة",
       "fr": "Ophtalmologie"
     },
     "sourceUrl": {
@@ -142,12 +142,12 @@
     "type": "clinic",
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/5_1.webp",
     "title": {
-      "en": "General Surgery & Oncosurgery",
+      "en": "General Surgery & Oncologic Surgery",
       "ar": "الجراحة العامة وجراحة الأورام",
       "fr": "Chirurgie générale et Chirurgie oncologique"
     },
     "summary": {
-      "en": "Alsalam hospital General Surgery & Oncosurgery Departments are dedicated to provide comprehensive and compassionate care to patients with a wide range of surgical needs. Our team of highly skilled surgeons is committed to delivering the highest quality of care to our patients in ",
+      "en": "Alsalam hospital General Surgery & Oncologic Surgery Departments are dedicated to provide comprehensive and compassionate care to patients with a wide range of surgical needs. Our team of highly skilled surgeons is committed to delivering the highest quality of care to our patients in",
       "ar": "يقدم قسم الجراحة العامة مجموعة واسعة من الخدمات الجراحية، بما في ذلك العمليات الجراحية المفتوحة والعمليات الجراحية بالمنظار لحالات مثل الفتق وأمراض المرارة والتهاب الزائدة الدودية وانسداد الأمعاء. كما نقدم أيضًا العلاج الجراحي لسرطان الثدي وسرطان الغدة الدرقية والأورام الخبيثة ال",
       "fr": "Chirurgie générale et Oncosurgery"
     },
@@ -402,7 +402,7 @@
     },
     "summary": {
       "en": "The urology department at Alsalam hospital presents the latest techniques in diagnosis and management of renal problems such as urinary tract infections, kidney stones, prostate disorders, bladder pathology and urinary incontinence for all age groups. This is done under the super",
-      "ar": "أستاذ جراحة المسالك البولية - كليه الطب - جامعة القاهرة أستاذ جراحة المسالك البولية - كليه الطب - جامعة الزقازيق مدرس جراحة المسالك البولية - كليه الطب - جامعة مصر للعلوم والتكنولوجيا",
+      "ar": "أستاذ جراحة المسالك البولية - كلية الطب - جامعة القاهرة أستاذ جراحة المسالك البولية - كلية الطب - جامعة الزقازيق مدرس جراحة المسالك البولية - كلية الطب - جامعة مصر للعلوم والتكنولوجيا",
       "fr": "Urologie"
     },
     "sourceUrl": {
@@ -443,7 +443,7 @@
       "fr": "Pédiatrie"
     },
     "summary": {
-      "en": "The Pediatric department cooperates with the department of Obstetrics and Gynecology in order to provide all postnatal facilities especially for premature babies. The Neonatal Intensive care unit is under the care of qualified Professors and Consultants and skilled nurses and is ",
+      "en": "The Pediatric department cooperates with the department of Obstetrics and Gynecology in order to provide all postnatal facilities especially for premature babies. The Neonatal Intensive care unit is under the care of qualified Professors and Consultants and skilled nurses and is",
       "ar": "يقوم القسم بالتعاون مع قسم امراض النساء والتوليد بتقديم كافه خدمات ما بعد الولادة في قسم الحضانات والاطفال المبتسرين يقوده فريق من اكفأ الاطباء والتمريض مجهز بكافه الاجهزة الحديثة (اجهزه تنفس صناعي ـ علاج ضوئي قياس ومتابعه الصفراء). كما يوجد عيادات تخصصيه للأطفال حتي سن 18 سنه تق",
       "fr": "Pédiatriques"
     },
@@ -603,7 +603,7 @@
     },
     "summary": {
       "en": "At Alsalam hospital Chest Departments, we offer a wide range of services to address various respiratory and chest-related conditions. Our specialists are trained in diagnosing and treating conditions such as asthma, chronic obstructive pulmonary disease (COPD), pneumonia, bronchi",
-      "ar": "في أقسام الصدر بمستشفى السلام، نقدم مجموعة واسعة من الخدمات لمعالجة مختلف أمراض الجهاز التنفسي والصدر. تم تدريب المتخصصين لدينا على تشخيص وعلاج حالات مثل الربو ومرض الانسداد الرئوي المزمن (COPD) والالتهاب الرئوي والتهاب الشعب الهوائية وسرطان الرئة وانقطاع التنفس أثناء النوم. نحن ",
+      "ar": "في أقسام الصدر بمستشفى السلام، نقدم مجموعة واسعة من الخدمات لمعالجة مختلف أمراض الجهاز التنفسي والصدر. تم تدريب المتخصصين لدينا على تشخيص وعلاج حالات مثل الربو ومرض الانسداد الرئوي المزمن (COPD) والالتهاب الرئوي والتهاب الشعب الهوائية وسرطان الرئة وانقطاع التنفس أثناء النوم. نحن",
       "fr": "Chest"
     },
     "sourceUrl": {
@@ -929,7 +929,7 @@
       "fr": "Chirurgie plastique et reconstructrice"
     },
     "summary": {
-      "en": "Alsalam Hospital Plastic Surgery Department is a leading center for aesthetic and reconstructive surgery. Our team of highly skilled and experienced Professors of Plastic surgery are dedicated to provide comprehensive and advanced care in a patient-centered environment. We offer ",
+      "en": "Alsalam Hospital Plastic Surgery Department is a leading center for aesthetic and reconstructive surgery. Our team of highly skilled and experienced Professors of Plastic surgery are dedicated to provide comprehensive and advanced care in a patient-centered environment. We offer",
       "ar": "عد قسم الجراحة التجميلية بمستشفى السلام مركزًا رائدًا في الجراحة التجميلية والترميمية. فريقنا من أساتذة جراحة التجميل ذوي المهارات العالية والخبرة ملتزمون بتوفير رعاية شاملة ومتقدمة في بيئة تتمحور حول المريض. في قسم جراحة التجميل بمستشفى السلام، نقدم مجموعة واسعة من الإجراءات الج",
       "fr": "Chirurgie plastique et reconstructrice"
     },
@@ -1034,7 +1034,7 @@
       "fr": "Médecine interne"
     },
     "summary": {
-      "en": "Al Salam Hospital Internal Medicine Department is staffed with highly skilled and experienced internists who are committed to delivering exceptional care and promoting overall health and well-being. We offer a wide range of services to diagnose, treat, and manage various medical ",
+      "en": "Al Salam Hospital Internal Medicine Department is staffed with highly skilled and experienced internists who are committed to delivering exceptional care and promoting overall health and well-being. We offer a wide range of services to diagnose, treat, and manage various medical",
       "ar": "نقدم بقسم أمراض الباطنة مجموعة واسعة من الخدمات لتشخيص وعلاج وإدارة الحالات الطبية المختلفة. مثل مرض السكري وارتفاع ضغط الدم وأمراض القلب واضطرابات الجهاز التنفسي وأمراض الجهاز الهضمي والمزيد. كما نقدم أيضًا الرعاية الوقائية والفحوصات الصحية والتطعيمات لمساعدة مرضانا في الحفاظ عل",
       "fr": "Médecine interne"
     },
@@ -1184,12 +1184,12 @@
     "title": {
       "en": "Spinal Surgery",
       "ar": "جراحة العمود الفقري",
-      "fr": "Spinal Chirurgie"
+      "fr": "Chirurgie du rachis"
     },
     "summary": {
       "en": "The Alsalam Hospital Spinal Surgery Department is a specialized unit dedicated to providing comprehensive care for patients with spinal disorders. Our department is staffed with highly skilled and experienced spinal surgeons who specialize in the diagnosis and treatment of a wide",
       "ar": "قسم جراحة العمود الفقري بمستشفى السلام هو وحدة متخصصة مخصصة لتقديم رعاية شاملة للمرضى الذين يعانون من اضطرابات العمود الفقري. يضم قسمنا استشاريين جراحة العمود الفقري ذوي المهارات العالية والخبرة والمتخصصين في تشخيص وعلاج مجموعة واسعة من حالات العمود الفقري. جراحة العمود الفقري تق",
-      "fr": "Spinal Chirurgie"
+      "fr": "Chirurgie du rachis"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=63",
@@ -1279,7 +1279,7 @@
     },
     "summary": {
       "en": "Lecturer of Orthopaedic & Consultant of Hand and Microsurgery - Faculty of Medicine - Cairo University",
-      "ar": "مدرس جراحة العظام - استشاري جراحة اليد والجراحات الميكروسكوبية - كليه الطب - جامعة القاهرة",
+      "ar": "مدرس جراحة العظام - استشاري جراحة اليد والجراحات الميكروسكوبية - كلية الطب - جامعة القاهرة",
       "fr": "Main et Microsurgery"
     },
     "sourceUrl": {
@@ -1308,12 +1308,12 @@
     "title": {
       "en": "Neurosurgery & Spinal Surgery",
       "ar": "جراحة المخ والأعصاب والعمود الفقري",
-      "fr": "NeChirurgie urologique et Spinal Chirurgie"
+      "fr": "NeChirurgie urologique et Chirurgie du rachis"
     },
     "summary": {
-      "en": "Consultant of Neurosurgery Lecturer of Neurosugery & Spinal Surgery - Faculty of Medicine - Ain Shams University Professor of Neurosugery & Spinal Surgery - Faculty of Medicine - Cairo University Professor of Neurosurgery &Spinal Surgery - Faculty of Medicine - Cairo University",
-      "ar": "استشاري المخ والاعصاب أستاذ جراحة المخ و الأعصاب والعمود الفقري - كليه الطب - جامعة القاهرة استشاري جراح المخ والاعصاب - دكتوراه بجامعه القاهره مدرس جراحة المخ والاعصاب والعمود الفقري - كليه الطب - جامعة عين شمس",
-      "fr": "NeChirurgie urologique et Spinal Chirurgie"
+      "en": "Consultant of Neurosurgery Lecturer of Neurosurgery & Spinal Surgery - Faculty of Medicine - Ain Shams University Professor of Neurosurgery & Spinal Surgery - Faculty of Medicine - Cairo University Professor of Neurosurgery &Spinal Surgery - Faculty of Medicine - Cairo University",
+      "ar": "استشاري المخ والاعصاب أستاذ جراحة المخ و الأعصاب والعمود الفقري - كلية الطب - جامعة القاهرة استشاري جراح المخ والاعصاب - دكتوراه بجامعه القاهره مدرس جراحة المخ والاعصاب والعمود الفقري - كلية الطب - جامعة عين شمس",
+      "fr": "NeChirurgie urologique et Chirurgie du rachis"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=92",
@@ -1395,7 +1395,7 @@
     },
     "summary": {
       "en": "Professor of Pediatrics - Consultant of Pediatric Gastroenterology & Pediatric Endoscopy - Faculty of Medicine - Cairo University",
-      "ar": "أستاذ طب الأطفال واستشاري الجهاز الهضمي و مناظير أطفال - كليه الطب - جامعة القاهرة",
+      "ar": "أستاذ طب الأطفال واستشاري الجهاز الهضمي و مناظير أطفال - كلية الطب - جامعة القاهرة",
       "fr": "Pédiatrique Gastro-entérologie et Endoscopie"
     },
     "sourceUrl": {
@@ -1604,12 +1604,12 @@
     "title": {
       "en": "Pediatric Cardiology & Echocardiography",
       "ar": "أمراض قلب الأطفال وفحص موجات صوتية على قلب الأطفال",
-      "fr": "Pédiatrique Cardiologie et Echocardiography"
+      "fr": "Pédiatrique Cardiologie et Échocardiographie"
     },
     "summary": {
       "en": "Pediatric Cardiology Consultant in National Heart Institute ECAVI board member Professor of Pediatric Cardiology & Consultant of Pediatric - Faculty of Medicine - Cairo University",
-      "ar": "البورد الاوروبي للموجات الصوتية لعيوب القلب الخلقية زميل قلب الأطفال في معهد القلب أستاذ طب أطفال واستشاري قلب الأطفال - كليه الطب - جامعة القاهرة",
-      "fr": "Pédiatrique Cardiologie et Echocardiography"
+      "ar": "البورد الاوروبي للموجات الصوتية لعيوب القلب الخلقية زميل قلب الأطفال في معهد القلب أستاذ طب أطفال واستشاري قلب الأطفال - كلية الطب - جامعة القاهرة",
+      "fr": "Pédiatrique Cardiologie et Échocardiographie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=111",
@@ -1644,7 +1644,7 @@
     },
     "summary": {
       "en": "Lecturer of Orthopaedic & Consultant of Pediatric Orthopedic - Faculty of Medicine - Ain Shams University",
-      "ar": "مدرس جراحة العظام - استشاري جراحة عظام الأطفال - كليه الطب - جامعة عين شمس",
+      "ar": "مدرس جراحة العظام - استشاري جراحة عظام الأطفال - كلية الطب - جامعة عين شمس",
       "fr": "Pédiatrique Orthopaedics"
     },
     "sourceUrl": {
@@ -1742,23 +1742,27 @@
     "title": {
       "en": "Pulmonary Function",
       "ar": "وظائف التنفس",
-      "fr": "Pulmonaire Function"
+      "fr": "Explorations fonctionnelles respiratoires"
     },
     "summary": {
-      "en": "",
-      "ar": "أخصائي الأمراض الصدرية",
-      "fr": "Pulmonaire Function"
+      "en": "Spirometry and pulmonary function testing to evaluate lung capacity, airway obstruction, and respiratory performance.",
+      "ar": "اختبارات قياس كفاءة ووظائف الرئة لتقييم السعة التنفسية واكتشاف أمراض الشعب الهوائية.",
+      "fr": "Tests de spirométrie et explorations fonctionnelles respiratoires pour évaluer la capacité pulmonaire et les voies aériennes."
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=121",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=121"
     },
     "description": {
-      "en": [],
-      "ar": [
-        "أخصائي الأمراض الصدرية"
+      "en": [
+        "Spirometry and pulmonary function testing to evaluate lung capacity, airway obstruction, and respiratory performance."
       ],
-      "fr": []
+      "ar": [
+        "اختبارات قياس كفاءة ووظائف الرئة لتقييم السعة التنفسية واكتشاف أمراض الشعب الهوائية."
+      ],
+      "fr": [
+        "Tests de spirométrie et explorations fonctionnelles respiratoires pour évaluer la capacité pulmonaire et les voies aériennes."
+      ]
     },
     "linkedDocCds": [
       284
@@ -1770,22 +1774,28 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Dep/122_1.webp",
     "title": {
       "en": "Fever and Infectious Diseases",
-      "ar": "الحميات والامراض المعديه",
-      "fr": "Fever et Maladies infectieuses"
+      "ar": "الحميات والأمراض المعدية",
+      "fr": "Fièvres et maladies infectieuses"
     },
     "summary": {
-      "en": "",
-      "ar": "",
-      "fr": "Fever et Maladies infectieuses"
+      "en": "Diagnosis and management of acute fevers, viral and bacterial infections, and tropical or infectious diseases.",
+      "ar": "تشخيص وعلاج حالات الحميات الحادة والعدوى الفيروسية والبكتيرية والأمراض المعدية.",
+      "fr": "Diagnostic et prise en charge des fièvres aiguës, infections virales ou bactériennes et maladies infectieuses."
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=122",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=122"
     },
     "description": {
-      "en": [],
-      "ar": [],
-      "fr": []
+      "en": [
+        "Diagnosis and management of acute fevers, viral and bacterial infections, and tropical or infectious diseases."
+      ],
+      "ar": [
+        "تشخيص وعلاج حالات الحميات الحادة والعدوى الفيروسية والبكتيرية والأمراض المعدية."
+      ],
+      "fr": [
+        "Diagnostic et prise en charge des fièvres aiguës, infections virales ou bactériennes et maladies infectieuses."
+      ]
     },
     "linkedDocCds": []
   },
@@ -2115,12 +2125,12 @@
     "title": {
       "en": "Echocardiography",
       "ar": "موجات فوق صوتية على القلب",
-      "fr": "Echocardiography"
+      "fr": "Échocardiographie"
     },
     "summary": {
       "en": "Echogradiography (T.T.E) Stress Echo (Dobutamine) Professor of Cardiology & Cardio Physiology - Faculty of Medicine - Cairo University Pediatric Cardiology Consultant in National Heart Institute ECAVI board member",
       "ar": "موجات صوتيه علي القلب موجات صوتيه علي القلب عن طريق المريء (منظار علي القلب) رسم قلب بالمجهود الدوائي (الدوبيوتامين) البورد الاوروبي للموجات الصوتية لعيوب القلب الخلقية زميل قلب الأطفال في معهد القلب",
-      "fr": "Echocardiography"
+      "fr": "Échocardiographie"
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=41",
@@ -2171,21 +2181,27 @@
     "title": {
       "en": "CT Scan",
       "ar": "الأشعة المقطعية",
-      "fr": "Scanner (TDM) Scan"
+      "fr": "Scanner (TDM)"
     },
     "summary": {
-      "en": "",
-      "ar": "",
-      "fr": "Scanner (TDM) Scan"
+      "en": "High-resolution computed tomography (CT) imaging available 24/7 for rapid, accurate diagnosis across body regions.",
+      "ar": "تصوير بالأشعة المقطعية عالية الدقة على مدار 24 ساعة لتشخيص سريع ودقيق لمختلف أجهزة الجسم.",
+      "fr": "Imagerie par tomodensitométrie (scanner TDM) haute résolution disponible 24h/24 pour un diagnostic rapide et précis."
     },
     "sourceUrl": {
       "en": "https://www.alsalamhospital.org/Depart_One?Lang=en&Dep_Cd=45",
       "ar": "https://www.alsalamhospital.org/Depart_One?Lang=ar&Dep_Cd=45"
     },
     "description": {
-      "en": [],
-      "ar": [],
-      "fr": []
+      "en": [
+        "High-resolution computed tomography (CT) imaging available 24/7 for rapid, accurate diagnosis across body regions."
+      ],
+      "ar": [
+        "تصوير بالأشعة المقطعية عالية الدقة على مدار 24 ساعة لتشخيص سريع ودقيق لمختلف أجهزة الجسم."
+      ],
+      "fr": [
+        "Imagerie par tomodensitométrie (scanner TDM) haute résolution disponible 24h/24 pour un diagnostic rapide et précis."
+      ]
     },
     "linkedDocCds": []
   },

@@ -90,8 +90,12 @@
     "patientPhone": "Téléphone",
     "notes": "Motif de la visite (optionnel)",
     "submit": "Envoyer la demande",
-    "confirmTitle": "Demande reçue",
-    "confirmBody": "Merci. Notre accueil confirme les rendez-vous directement — appelez le 15745 pour une urgence ou le jour même.",
+    "confirmTitle": "Demande prête à être envoyée",
+    "confirmBody": "Cette demande n'est pas encore envoyée automatiquement. Ouvrez le brouillon e-mail ci-dessous, copiez les détails ou appelez directement le 15745 pour confirmer votre créneau.",
+    "sendEmail": "Ouvrir un brouillon e-mail",
+    "copyDetails": "Copier la demande",
+    "copiedDetails": "Copié",
+    "copyFailed": "Copie indisponible — appelez le 15745",
     "callNow": "Appeler le 15745"
   },
   "labPrep": {
@@ -143,8 +147,12 @@
     "topicGeneral": "Question générale",
     "formMessage": "Message",
     "formSubmit": "Envoyer le message",
-    "formSuccessTitle": "Message reçu",
-    "formSuccessBody": "Merci d'avoir contacté l'Hôpital Al Salam. Pour toute urgence, appelez le 15745.",
+    "formSuccessTitle": "Message prêt à être envoyé",
+    "formSuccessBody": "Ce formulaire n'est pas encore transmis automatiquement. Utilisez le bouton e-mail ci-dessous, copiez votre message ou appelez le 15745.",
+    "sendEmail": "Ouvrir un brouillon e-mail",
+    "copyDetails": "Copier le message",
+    "copiedDetails": "Copié",
+    "copyFailed": "Copie indisponible — appelez le 15745",
     "footerRights": "© 2026 Hôpital Al Salam — Mohandessin. Tous droits réservés."
   }
 }

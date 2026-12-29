@@ -40,6 +40,7 @@ export default async function DoctorProfilePage({
       departments={departments}
       orgPositions={orgPositions}
       hotline={site.hotline}
+      email={site.email}
       brandName={t("brand.name")}
       locale={locale}
       labels={{
@@ -65,6 +66,10 @@ export default async function DoctorProfilePage({
         submit: t("profile.submit"),
         confirmTitle: t("profile.confirmTitle"),
         confirmBody: t("profile.confirmBody"),
+        sendEmail: t("profile.sendEmail"),
+        copyDetails: t("profile.copyDetails"),
+        copiedDetails: t("profile.copiedDetails"),
+        copyFailed: t("profile.copyFailed"),
         callNow: t("profile.callNow"),
         badgeMedicalDirector: t("doctors.badgeMedicalDirector"),
       }}

@@ -152,6 +152,10 @@ export default async function LocaleHomePage({
           formSubmit: t("about.formSubmit"),
           formSuccessTitle: t("about.formSuccessTitle"),
           formSuccessBody: t("about.formSuccessBody"),
+          sendEmail: t("about.sendEmail"),
+          copyDetails: t("about.copyDetails"),
+          copiedDetails: t("about.copiedDetails"),
+          copyFailed: t("about.copyFailed"),
           footerRights: t("about.footerRights"),
         },
       }}

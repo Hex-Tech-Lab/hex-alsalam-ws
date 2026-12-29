@@ -35,7 +35,7 @@ export function BackToTop({ label = "Back to top" }: { label?: string }) {
           exit={{ opacity: 0, y: reduce ? 0 : motionTokens.distance.sm, scale: reduce ? 1 : 0.92 }}
           transition={springs.snappy}
           whileTap={reduce ? undefined : { scale: motionTokens.scale.press }}
-          className="fixed bottom-20 end-5 z-40 flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 bg-white/95 text-teal-800 shadow-lg backdrop-blur-md transition hover:border-teal-500 hover:bg-teal-50 md:bottom-6 print:hidden"
+          className="fixed bottom-20 end-5 z-40 flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 bg-white/95 text-teal-800 shadow-lg backdrop-blur-md hover:border-teal-500 hover:bg-teal-50 md:bottom-6 print:hidden dark:border-slate-700 dark:bg-[#0f1d2e]/95 dark:text-teal-300 dark:hover:border-teal-400 dark:hover:bg-teal-950"
         >
           <Icon icon="lucide:arrow-up" width={18} height={18} />
         </motion.button>
