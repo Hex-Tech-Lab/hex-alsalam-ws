@@ -1,0 +1,14 @@
+docs/agent_ledger.jsonl
+  h_cdd764b4030252 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dce7d19cf9d486a4bba94ab8f82d67fb9230ef30",
+  "prompts": {},
+  "humans": {
+    "h_cdd764b4030252": {
+      "author": "CCW <104952356+TechHypeXP@users.noreply.github.com>"
+    }
+  }
+}
