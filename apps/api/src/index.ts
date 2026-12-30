@@ -165,8 +165,15 @@ app.post("/api/bookings", async (c) => {
       .returning();
     created = row;
   } catch (err) {
-    const msg = err instanceof Error ? err.message : "";
-    if (msg.includes("appointments_active_slot_idx") || msg.includes("unique")) {
+    const e = err as { code?: string; message?: string; cause?: { code?: string; message?: string; constraint?: string } };
+    const code = e?.code ?? e?.cause?.code;
+    const detail = `${e?.message ?? ""} ${e?.cause?.message ?? ""} ${e?.cause?.constraint ?? ""}`;
+    if (
+      code === "23505" ||
+      detail.includes("appointments_active_slot_idx") ||
+      detail.toLowerCase().includes("duplicate key") ||
+      detail.toLowerCase().includes("unique")
+    ) {
       return c.json({ error: "That slot is already reserved. Please pick another time." }, 409);
     }
     throw err;
