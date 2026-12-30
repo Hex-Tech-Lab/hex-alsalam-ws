@@ -1,0 +1,18 @@
+docs/agent_ledger.jsonl
+  h_cdd764b4030252 27
+docs/for_sharing/pass10-skills-gate-report.html
+  h_cdd764b4030252 1-88
+docs/for_sharing/pass10-skills-gate-report.md
+  h_cdd764b4030252 1-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ae07c3b325d798d2e3f3fe790b9bdca5cfada719",
+  "prompts": {},
+  "humans": {
+    "h_cdd764b4030252": {
+      "author": "CCW <104952356+TechHypeXP@users.noreply.github.com>"
+    }
+  }
+}
