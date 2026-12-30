@@ -1,0 +1,18 @@
+apps/api/src/seed.ts
+  h_cdd764b4030252 1-202
+docs/agent_ledger.jsonl
+  h_cdd764b4030252 28
+packages/domain/drizzle.config.ts
+  h_cdd764b4030252 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "97db01fd861bc0833fdbbb21301b19017ae7a6bf",
+  "prompts": {},
+  "humans": {
+    "h_cdd764b4030252": {
+      "author": "CCW <104952356+TechHypeXP@users.noreply.github.com>"
+    }
+  }
+}
