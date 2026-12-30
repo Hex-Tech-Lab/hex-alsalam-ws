@@ -1,0 +1,25 @@
+{
+  "name": "@hex-alsalam/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "type-check": "tsc --noEmit",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@hex-alsalam/domain": "workspace:*",
+    "@neondatabase/serverless": "1.0.2",
+    "@upstash/qstash": "2.11.0",
+    "@upstash/ratelimit": "2.0.8",
+    "@upstash/redis": "1.38.0",
+    "drizzle-orm": "0.45.4",
+    "hono": "5.0.6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260101.0",
+    "typescript": "6.0.3"
+  }
+}

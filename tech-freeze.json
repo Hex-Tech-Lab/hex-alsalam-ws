@@ -42,7 +42,12 @@
     "sonner": "2.0.8",
     "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.66.1",
-    "sharp": "0.35.6"
+    "sharp": "0.35.6",
+    "hono": "5.0.6",
+    "@neondatabase/serverless": "1.0.2",
+    "@upstash/redis": "1.38.0",
+    "@upstash/qstash": "2.11.0",
+    "@upstash/ratelimit": "2.0.8"
   },
   "upstash_parity_refs_hex_diva_expan": {
     "@upstash/redis": "1.38.0",

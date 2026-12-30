@@ -1,0 +1,14 @@
+name = "hex-alsalam-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+ALLOWED_ORIGIN = "https://alsalam.getvintel.com"
+BOOKING_NOTIFY_EMAIL = "kellybakri@gmail.com"
+# Set secrets via `wrangler secret put <NAME>`:
+# - DATABASE_URL          (Neon Postgres pooled connection string)
+# - UPSTASH_REDIS_REST_URL
+# - UPSTASH_REDIS_REST_TOKEN
+# - QSTASH_TOKEN
+# - ADMIN_API_KEY

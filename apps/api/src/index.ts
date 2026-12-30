@@ -1,0 +1,201 @@
+import { Hono } from "hono";
+import { cors } from "hono/cors";
+import { neon } from "@neondatabase/serverless";
+import { drizzle } from "drizzle-orm/neon-http";
+import { and, eq } from "drizzle-orm";
+import { Ratelimit } from "@upstash/ratelimit";
+import { Redis } from "@upstash/redis";
+import { Client as QStashClient } from "@upstash/qstash";
+import * as schema from "@hex-alsalam/domain/schema";
+import {
+  CreateBookingInputSchema,
+  DoctorShiftSchema,
+  makeReferenceCode,
+} from "@hex-alsalam/domain/scheduling";
+
+interface Env {
+  DATABASE_URL?: string;
+  UPSTASH_REDIS_REST_URL?: string;
+  UPSTASH_REDIS_REST_TOKEN?: string;
+  QSTASH_TOKEN?: string;
+  ADMIN_API_KEY?: string;
+  ALLOWED_ORIGIN: string;
+  BOOKING_NOTIFY_EMAIL: string;
+}
+
+const app = new Hono<{ Bindings: Env }>();
+
+app.use(
+  "/api/*",
+  cors({
+    origin: (origin, c) => {
+      const allowed = new Set([
+        c.env.ALLOWED_ORIGIN,
+        "https://hex-alsalam-ws.pages.dev",
+        "http://localhost:3000",
+      ]);
+      return origin && allowed.has(origin) ? origin : c.env.ALLOWED_ORIGIN;
+    },
+    allowMethods: ["GET", "POST", "PATCH", "DELETE", "OPTIONS"],
+    allowHeaders: ["Content-Type", "X-Admin-Key"],
+  })
+);
+
+function getDb(env: Env) {
+  if (!env.DATABASE_URL) {
+    throw new Error("DATABASE_URL is not configured");
+  }
+  return drizzle(neon(env.DATABASE_URL), { schema });
+}
+
+function getRateLimiter(env: Env) {
+  if (!env.UPSTASH_REDIS_REST_URL || !env.UPSTASH_REDIS_REST_TOKEN) return null;
+  const redis = new Redis({
+    url: env.UPSTASH_REDIS_REST_URL,
+    token: env.UPSTASH_REDIS_REST_TOKEN,
+  });
+  return new Ratelimit({
+    redis,
+    limiter: Ratelimit.slidingWindow(10, "1 m"),
+    prefix: "alsalam:rl",
+  });
+}
+
+function requireAdmin(authHeader: string | undefined, env: Env): boolean {
+  return Boolean(env.ADMIN_API_KEY && authHeader === env.ADMIN_API_KEY);
+}
+
+app.get("/api/health", (c) =>
+  c.json({
+    ok: true,
+    service: "hex-alsalam-api",
+    dbConfigured: Boolean(c.env.DATABASE_URL),
+    redisConfigured: Boolean(c.env.UPSTASH_REDIS_REST_URL && c.env.UPSTASH_REDIS_REST_TOKEN),
+    qstashConfigured: Boolean(c.env.QSTASH_TOKEN),
+  })
+);
+
+app.get("/api/schedules/:docCd", async (c) => {
+  const docCd = Number(c.req.param("docCd"));
+  if (!Number.isInteger(docCd) || docCd < 0) {
+    return c.json({ error: "Invalid docCd" }, 400);
+  }
+  if (!c.env.DATABASE_URL) {
+    return c.json({ error: "DATABASE_URL not configured", code: 503 }, 503);
+  }
+  const db = getDb(c.env);
+  const shifts = await db
+    .select()
+    .from(schema.doctorSchedules)
+    .where(and(eq(schema.doctorSchedules.docCd, docCd), eq(schema.doctorSchedules.active, true)));
+  return c.json({ docCd, shifts });
+});
+
+app.post("/api/bookings", async (c) => {
+  const rl = getRateLimiter(c.env);
+  if (rl) {
+    const ip = c.req.header("CF-Connecting-IP") ?? "unknown";
+    const { success } = await rl.limit(ip);
+    if (!success) return c.json({ error: "Too many booking requests" }, 429);
+  }
+
+  let body: unknown;
+  try {
+    body = await c.req.json();
+  } catch {
+    return c.json({ error: "Invalid JSON body" }, 400);
+  }
+
+  const parsed = CreateBookingInputSchema.safeParse(body);
+  if (!parsed.success) {
+    return c.json({ error: "Validation failed", issues: parsed.error.issues }, 422);
+  }
+
+  if (!c.env.DATABASE_URL) {
+    return c.json({ error: "DATABASE_URL not configured", code: 503 }, 503);
+  }
+
+  const input = parsed.data;
+  const db = getDb(c.env);
+  const id = crypto.randomUUID();
+  const seedNum = Math.floor(Math.random() * 9000) + input.docCd;
+  const referenceCode = makeReferenceCode(input.date, seedNum);
+
+  const [created] = await db
+    .insert(schema.appointments)
+    .values({
+      id,
+      referenceCode,
+      docCd: input.docCd,
+      depCd: input.depCd ?? undefined,
+      shiftId: input.shiftId ?? undefined,
+      date: input.date,
+      startTime: input.startTime,
+      endTime: input.endTime,
+      patientName: input.patientName,
+      patientPhone: input.patientPhone,
+      notes: input.notes ?? "",
+      source: input.source,
+      status: "pending",
+    })
+    .returning();
+
+  await db.insert(schema.bookingAuditLog).values({
+    id: crypto.randomUUID(),
+    appointmentId: created.id,
+    action: "created",
+    summary: `Booking ${referenceCode} created via ${input.source} for Doc ${input.docCd} on ${input.date} ${input.startTime}`,
+  });
+
+  if (c.env.QSTASH_TOKEN) {
+    const qstash = new QStashClient({ token: c.env.QSTASH_TOKEN });
+    await qstash.publishJSON({
+      url: `${new URL(c.req.url).origin}/api/webhooks/booking-created`,
+      body: { appointmentId: created.id, referenceCode, notify: c.env.BOOKING_NOTIFY_EMAIL },
+    });
+  }
+
+  return c.json({ appointment: created }, 201);
+});
+
+app.post("/api/admin/shifts", async (c) => {
+  if (!requireAdmin(c.req.header("X-Admin-Key"), c.env)) {
+    return c.json({ error: "Unauthorized" }, 401);
+  }
+  if (!c.env.DATABASE_URL) {
+    return c.json({ error: "DATABASE_URL not configured", code: 503 }, 503);
+  }
+  let body: unknown;
+  try {
+    body = await c.req.json();
+  } catch {
+    return c.json({ error: "Invalid JSON body" }, 400);
+  }
+  const shiftId = crypto.randomUUID();
+  const parsed = DoctorShiftSchema.safeParse(
+    typeof body === "object" && body !== null ? { id: shiftId, ...body } : body
+  );
+  if (!parsed.success) {
+    return c.json({ error: "Invalid shift payload", issues: parsed.error.issues }, 422);
+  }
+  const db = getDb(c.env);
+  const [inserted] = await db
+    .insert(schema.doctorSchedules)
+    .values({
+      id: parsed.data.id,
+      docCd: parsed.data.docCd,
+      depCd: parsed.data.depCd ?? undefined,
+      weekday: parsed.data.weekday,
+      startTime: parsed.data.startTime,
+      endTime: parsed.data.endTime,
+      slotMinutes: parsed.data.slotMinutes,
+      bufferMinutes: parsed.data.bufferMinutes,
+      roomLabel: parsed.data.roomLabel,
+      maxOverbook: parsed.data.maxOverbook,
+      active: parsed.data.active,
+    })
+    .returning();
+  return c.json({ shift: inserted }, 201);
+});
+
+export default app;

@@ -1,7 +1,31 @@
+import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Locale } from "@hex-alsalam/domain";
 import { jsonHospitalRepository } from "@hex-alsalam/domain";
 import { HospitalPortal } from "@/components/HospitalPortal";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale: rawLocale } = await params;
+  const locale = (rawLocale === "ar" || rawLocale === "fr" ? rawLocale : "en") as Locale;
+  const t = await getTranslations({ locale });
+  const title = t("brand.name");
+  const description = t("hero.title");
+  const img = `/og/home-${locale}.png`;
+  return {
+    title,
+    description,
+    openGraph: {
+      title,
+      description,
+      images: [{ url: img, width: 1200, height: 630, alt: title }],
+    },
+    twitter: { card: "summary_large_image", title, description, images: [img] },
+  };
+}
 
 export default async function LocaleHomePage({
   params,

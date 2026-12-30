@@ -1,9 +1,35 @@
+import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import type { Locale } from "@hex-alsalam/domain";
 import { jsonHospitalRepository } from "@hex-alsalam/domain";
+import { pickText } from "@hex-alsalam/domain/text";
 import { routing } from "@/i18n/routing";
 import { DepartmentDetailView } from "@/components/DepartmentDetailView";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string; depCd: string }>;
+}): Promise<Metadata> {
+  const { locale: rawLocale, depCd: rawDepCd } = await params;
+  const locale = (rawLocale === "ar" || rawLocale === "fr" ? rawLocale : "en") as Locale;
+  const dept = jsonHospitalRepository.getDepartment(Number(rawDepCd));
+  if (!dept) return {};
+  const title = `${pickText(dept.title, locale)} — Al Salam Hospital`;
+  const description = pickText(dept.summary, locale);
+  const img = `/og/dept-${dept.depCd}.png`;
+  return {
+    title,
+    description,
+    openGraph: {
+      title,
+      description,
+      images: [{ url: img, width: 1200, height: 630, alt: title }],
+    },
+    twitter: { card: "summary_large_image", title, description, images: [img] },
+  };
+}
 
 export function generateStaticParams() {
   const departments = jsonHospitalRepository.listDepartments();

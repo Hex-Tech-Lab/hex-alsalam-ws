@@ -8,6 +8,7 @@ import { Link } from "@/i18n/navigation";
 import { motionTokens } from "@/lib/motion-tokens";
 import { BackToTop } from "./BackToTop";
 import { Breadcrumbs } from "./Breadcrumbs";
+import { DoctorMonogram } from "./DoctorMonogram";
 import { LanguageMenu } from "./LanguageMenu";
 import { ScrollProgressRail } from "./ScrollProgressRail";
 import { ThemeToggle } from "./ThemeToggle";
@@ -166,9 +167,7 @@ export function DepartmentDetailView({
                           className="h-full w-full object-cover object-top"
                         />
                       ) : (
-                        <div className="flex h-full w-full items-center justify-center text-teal-700 dark:text-teal-300">
-                          <Icon icon="lucide:user-round" width={24} height={24} />
-                        </div>
+                        <DoctorMonogram docCd={doc.docCd} name={pickText(doc.name, locale)} locale={locale} size="sm" />
                       )}
                     </div>
                     <div className="min-w-0 flex-1">

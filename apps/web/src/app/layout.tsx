@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://alsalam.getvintel.com"),
   title: "Al Salam Hospital — Mohandessin",
   icons: {
     icon: [

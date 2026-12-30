@@ -219,13 +219,13 @@ export function OrgStructureTree({ nodes, locale, labels }: OrgStructureTreeProp
   return (
     <div>
       {/* Interactive zoom/pan diagram (desktop & tablet; print hides canvas) */}
-      <div className="hidden h-[440px] w-full overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 md:block print:hidden dark:border-slate-800 dark:bg-[#07111c]">
+      <div className="hidden h-[500px] w-full overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 md:block print:hidden dark:border-slate-800 dark:bg-[#07111c]">
         <ReactFlow
           nodes={flowNodes}
           edges={flowEdges}
           nodeTypes={NODE_TYPES}
           fitView
-          fitViewOptions={{ padding: 0.25 }}
+          fitViewOptions={{ padding: 0.3 }}
           preventScrolling={false}
           zoomOnScroll={false}
           nodesDraggable={false}

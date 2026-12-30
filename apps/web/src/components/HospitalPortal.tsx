@@ -23,6 +23,7 @@ import { motionTokens, springs } from "@/lib/motion-tokens";
 import { createMultilingualFuse } from "@/lib/multilingual-search";
 import { BackToTop } from "./BackToTop";
 import { CommandPalette } from "./CommandPalette";
+import { DoctorMonogram } from "./DoctorMonogram";
 import { FastingTimer } from "./FastingTimer";
 import { LanguageMenu } from "./LanguageMenu";
 import { LazySection } from "./LazySection";
@@ -519,14 +520,14 @@ export function HospitalPortal({
             </span>
           </a>
 
-          <nav className="hidden items-center gap-5 text-sm font-medium text-slate-600 xl:flex dark:text-slate-300">
-            <a href="#departments" className="hover:text-teal-800 dark:hover:text-teal-300">{labels.nav.departments}</a>
-            <a href="#doctors" className="hover:text-teal-800 dark:hover:text-teal-300">{labels.nav.doctors}</a>
-            <a href="#lab-prep" className="hover:text-teal-800 dark:hover:text-teal-300">{labels.nav.labPrep}</a>
-            <a href="#org" className="hover:text-teal-800 dark:hover:text-teal-300">{labels.nav.org}</a>
-            <a href="#insurance" className="hover:text-teal-800 dark:hover:text-teal-300">{labels.nav.insurance}</a>
-            <a href="#history" className="hover:text-teal-800 dark:hover:text-teal-300">{labels.nav.history}</a>
-            <a href="#contact" className="hover:text-teal-800 dark:hover:text-teal-300">{labels.nav.contact}</a>
+          <nav className="hidden items-center gap-4 text-[13px] font-medium text-slate-600 xl:flex dark:text-slate-300">
+            <a href="#departments" className="whitespace-nowrap hover:text-teal-800 dark:hover:text-teal-300">{labels.nav.departments}</a>
+            <a href="#doctors" className="whitespace-nowrap hover:text-teal-800 dark:hover:text-teal-300">{labels.nav.doctors}</a>
+            <a href="#lab-prep" className="whitespace-nowrap hover:text-teal-800 dark:hover:text-teal-300">{labels.nav.labPrep}</a>
+            <a href="#org" className="whitespace-nowrap hover:text-teal-800 dark:hover:text-teal-300">{labels.nav.org}</a>
+            <a href="#insurance" className="whitespace-nowrap hover:text-teal-800 dark:hover:text-teal-300">{labels.nav.insurance}</a>
+            <a href="#history" className="whitespace-nowrap hover:text-teal-800 dark:hover:text-teal-300">{labels.nav.history}</a>
+            <a href="#contact" className="whitespace-nowrap hover:text-teal-800 dark:hover:text-teal-300">{labels.nav.contact}</a>
           </nav>
 
           <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
@@ -923,9 +924,7 @@ export function HospitalPortal({
                             className="h-full w-full object-cover object-top"
                           />
                         ) : (
-                          <div className="flex h-full w-full items-center justify-center bg-teal-50 text-teal-700 dark:bg-[#0c2b33] dark:text-teal-300">
-                            <Icon icon="lucide:user-round" width={26} height={26} />
-                          </div>
+                          <DoctorMonogram docCd={doc.docCd} name={pickText(doc.name, locale)} locale={locale} size="md" />
                         )}
                       </div>
                       <div className="min-w-0 flex-1">

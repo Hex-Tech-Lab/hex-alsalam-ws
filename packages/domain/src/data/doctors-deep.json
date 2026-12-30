@@ -297,27 +297,50 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Dermatology & Andrology"
+        "Consultant and Head of the Dermatology, Venereology & Andrology Department — Al Salam Hospital, Mohandessin",
+        "Full name: Dr. Kamal Sharobim Amin",
+        "Clinical focus: dermatology, venereology, andrology, cosmetic dermatology, laser treatments, and male infertility"
       ],
       "ar": [
-        "استشاري الأمراض الجلدية، التناسلية و أمراض الذكورة",
-        "حجز موعد"
+        "استشاري ورئيس قسم الأمراض الجلدية والتناسلية وأمراض الذكورة — مستشفى السلام، المهندسين",
+        "الاسم الكامل: د. كمال شاروبيم أمين",
+        "مجالات التخصص: الأمراض الجلدية والتناسلية، أمراض الذكورة وعقم الرجال، التجميل، والليزر"
       ],
       "fr": [
-        "Consultant en Dermatologie et andrologie"
+        "Consultant et chef du service de dermatologie, vénérologie et andrologie — Hôpital Al Salam, Mohandessin",
+        "Nom complet : Dr Kamal Sharobim Amin",
+        "Domaines cliniques : dermatologie, vénérologie, andrologie, dermatologie esthétique, laser et infertilité masculine"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Kamal Sharoubime — Consultant of Dermatology & Andrology.",
-        "ar": "د. كمال شاروبيم — استشاري الأمراض الجلدية، التناسلية و أمراض الذكورة.",
-        "fr": "Dr Kamal Sharoubime — Consultant en Dermatologie et andrologie."
+        "en": "Dr. Kamal Sharoubime (Kamal Sharobim Amin) — Consultant and Head of the Dermatology, Venereology & Andrology Department at Al Salam Hospital — Mohandessin.",
+        "ar": "د. كمال شاروبيم أمين — استشاري ورئيس قسم الأمراض الجلدية والتناسلية وأمراض الذكورة بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Kamal Sharoubime (Kamal Sharobim Amin) — Consultant et chef du service de dermatologie, vénérologie et andrologie à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Ataba, Downtown Cairo",
+            "ar": "العيادة الخاصة — العتبة، وسط البلد",
+            "fr": "Cabinet privé — Ataba, Centre-ville du Caire"
+          },
+          "address": {
+            "en": "49 Abdel Aziz St., Ataba Square, Downtown, Cairo",
+            "ar": "49 شارع عبد العزيز، ميدان العتبة، وسط البلد، القاهرة",
+            "fr": "49 rue Abdel Aziz, place Ataba, Centre-ville, Le Caire"
+          },
+          "phone": "0223902252 / 0223950577"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -916,27 +939,33 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Ultrasound"
+        "Consultant of Ultrasound — Al Salam Hospital, Mohandessin",
+        "Clinical focus: diagnostic ultrasound imaging"
       ],
       "ar": [
-        "استشاري الموجات فوق صوتية",
-        "حجز موعد"
+        "استشاري الموجات فوق الصوتية — مستشفى السلام، المهندسين",
+        "مجالات التخصص: الفحوصات التشخيصية بالموجات فوق الصوتية"
       ],
       "fr": [
-        "Consultant en Échographie"
+        "Consultant en échographie — Hôpital Al Salam, Mohandessin",
+        "Domaines cliniques : imagerie échographique diagnostique"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Raouf H. Sadek — Consultant of Ultrasound.",
-        "ar": "د. روؤف صادق — استشاري الموجات فوق صوتية.",
-        "fr": "Dr Raouf H. Sadek — Consultant en Échographie."
+        "en": "Dr. Raouf H. Sadek — Consultant of Ultrasound at Al Salam Hospital — Mohandessin.",
+        "ar": "د. رؤوف صادق — استشاري الموجات فوق الصوتية بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Raouf H. Sadek — Consultant en échographie à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -1305,27 +1334,47 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Obstetrics, Gynecosurgery & Gynecological Oncology"
+        "Consultant of Obstetrics, Gynecologic Surgery & Gynecological Oncology — Al Salam Hospital, Mohandessin",
+        "Clinical focus: uterine, cervical, and ovarian oncology surgery, breast oncology surgery, assisted reproduction (ICSI), recurrent miscarriage, and advanced gynecologic endoscopy"
       ],
       "ar": [
-        "استشاري أمراض النساء والتوليد، وأمراض الأورام النسائية",
-        "حجز موعد"
+        "استشاري أمراض النساء والتوليد وجراحة النساء والأورام النسائية — مستشفى السلام، المهندسين",
+        "مجالات التخصص: جراحات أورام الرحم وعنق الرحم والمبيض والثدي، الحقن المجهري وتأخر الإنجاب، الإجهاض المتكرر، ومناظير النساء المتقدمة"
       ],
       "fr": [
-        "Consultant en Obstétrique, Gynecosurgery et Gynecological Oncologie"
+        "Consultant en obstétrique, chirurgie gynécologique et oncologie gynécologique — Hôpital Al Salam, Mohandessin",
+        "Domaines cliniques : chirurgie oncologique utérine, cervicale, ovarienne et mammaire, procréation médicalement assistée (ICSI), fausses couches récurrentes et endoscopie gynécologique avancée"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Michel Aziz — Consultant of Obstetrics, Gynecologic Surgery & Gynecological Oncology.",
-        "ar": "د. ميشيل عزيز — استشاري أمراض النساء والتوليد، وأمراض الأورام النسائية.",
-        "fr": "Dr Michel Aziz — Consultant en Obstétrique, Chirurgie gynécologique et Oncologie gynécologique."
+        "en": "Dr. Michel Aziz — Consultant of Obstetrics, Gynecologic Surgery & Gynecological Oncology at Al Salam Hospital — Mohandessin.",
+        "ar": "د. ميشيل عزيز — استشاري أمراض النساء والتوليد وجراحة النساء والأورام النسائية بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Michel Aziz — Consultant en obstétrique, chirurgie gynécologique et oncologie gynécologique à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Zamalek",
+            "ar": "العيادة الخاصة — الزمالك",
+            "fr": "Cabinet privé — Zamalek"
+          },
+          "address": {
+            "en": "14 Shagaret El Dor St. (in front of Zamalek Theatre), Zamalek, Cairo",
+            "ar": "14 شارع شجرة الدر (أمام مسرح الزمالك)، الزمالك، القاهرة",
+            "fr": "14 rue Shagaret El Dor (face au théâtre de Zamalek), Zamalek, Le Caire"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -1561,27 +1610,33 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Ultrasound"
+        "Consultant of Ultrasound — Ultrasound Department, Al Salam Hospital, Mohandessin",
+        "Clinical focus: diagnostic ultrasound imaging"
       ],
       "ar": [
-        "استشاري الموجات فوق صوتية",
-        "حجز موعد"
+        "استشاري الموجات فوق الصوتية — قسم الموجات فوق الصوتية، مستشفى السلام، المهندسين",
+        "مجالات التخصص: الفحوصات التشخيصية بالموجات فوق الصوتية"
       ],
       "fr": [
-        "Consultant en Échographie"
+        "Consultante en échographie — Service d'échographie, Hôpital Al Salam, Mohandessin",
+        "Domaines cliniques : imagerie échographique diagnostique"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Shahira Azmy — Consultant of Ultrasound.",
-        "ar": "د. شهيره عزمي — استشاري الموجات فوق صوتية.",
-        "fr": "Dr Shahira Azmy — Consultant en Échographie."
+        "en": "Dr. Shahira Azmy — Consultant of Ultrasound at Al Salam Hospital — Mohandessin.",
+        "ar": "د. شهيرة عزمي — استشاري الموجات فوق الصوتية بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Shahira Azmy — Consultante en échographie à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -1658,27 +1713,33 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Echocardiography"
+        "Consultant of Echocardiography — Al Salam Hospital, Mohandessin",
+        "Clinical focus: diagnostic echocardiography and cardiac ultrasound imaging"
       ],
       "ar": [
-        "استشاري موجات صوتية للقلب",
-        "حجز موعد"
+        "استشاري الموجات الصوتية للقلب — مستشفى السلام، المهندسين",
+        "مجالات التخصص: الموجات فوق الصوتية التشخيصية للقلب (الإيكو)"
       ],
       "fr": [
-        "Consultant en Echocardiography"
+        "Consultant en échocardiographie — Hôpital Al Salam, Mohandessin",
+        "Domaines cliniques : échocardiographie diagnostique et imagerie cardiaque par ultrasons"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Mohamed Shalaby — Consultant of Echocardiography.",
-        "ar": "د. محمد شلبي — استشاري موجات صوتية للقلب.",
-        "fr": "Dr Mohamed Shalaby — Consultant en Échocardiographie."
+        "en": "Dr. Mohamed Shalaby — Consultant of Echocardiography at Al Salam Hospital — Mohandessin.",
+        "ar": "د. محمد شلبي — استشاري الموجات الصوتية للقلب بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Mohamed Shalaby — Consultant en échocardiographie à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -1841,27 +1902,50 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Cardiology - National Heart Institute"
+        "Consultant of Cardiology — National Heart Institute (Imbaba, Giza)",
+        "Full name: Dr. Charles Boushra Megally Khalil",
+        "Clinical focus: adult cardiology and cardiovascular diseases"
       ],
       "ar": [
-        "استشاري أمراض القلب - معهد القلب القومي",
-        "حجز موعد"
+        "استشاري أمراض القلب — معهد القلب القومي (إمبابة، الجيزة)",
+        "الاسم الكامل: د. شارل بشرى مجلي خليل",
+        "مجالات التخصص: أمراض القلب والأوعية الدموية"
       ],
       "fr": [
-        "Consultant en Cardiologie - Institut national du cœur"
+        "Consultant en cardiologie — Institut national du cœur (Imbaba, Gizeh)",
+        "Nom complet : Dr Charles Boushra Megally Khalil",
+        "Domaines cliniques : cardiologie adulte et maladies cardiovasculaires"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Charles Boushra Megally — Consultant of Cardiology - National Heart Institute.",
-        "ar": "د. شارل بشرى مجلى — استشاري أمراض القلب - معهد القلب القومي.",
-        "fr": "Dr Charles Boushra Megally — Consultant en Cardiologie - Institut national du cœur."
+        "en": "Dr. Charles Boushra Megally — Consultant of Cardiology at the National Heart Institute and Al Salam Hospital — Mohandessin.",
+        "ar": "د. شارل بشرى مجلي خليل — استشاري أمراض القلب بمعهد القلب القومي وبمستشفى السلام بالمهندسين.",
+        "fr": "Dr Charles Boushra Megally — Consultant en cardiologie à l'Institut national du cœur et à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Cardiovascular Center — Mohandessin",
+            "ar": "مركز القلب والأوعية الدموية — المهندسين",
+            "fr": "Centre cardiovasculaire — Mohandessin"
+          },
+          "address": {
+            "en": "24 Shehab St., Mohandessin, Giza",
+            "ar": "24 شارع شهاب، المهندسين، الجيزة",
+            "fr": "24 rue Shehab, Mohandessin, Gizeh"
+          },
+          "phone": "0233386916 / 0233386915"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -1953,27 +2037,39 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Internal Medicine & Nephrology"
+        "Consultant of Internal Medicine, Nephrology, Diabetes & Endocrinology — Al Salam Hospital, Mohandessin",
+        "Full name: Dr. Maher Asaad Philobbos",
+        "Notable prior role: personal physician to the late Pope Shenouda III",
+        "Clinical focus: internal medicine, kidney diseases, diabetes, and endocrine disorders"
       ],
       "ar": [
-        "استشاري أمراض الباطنة و الكلى",
-        "حجز موعد"
+        "استشاري الأمراض الباطنة والكلى والسكر والغدد الصماء — مستشفى السلام، المهندسين",
+        "الاسم الكامل: د. ماهر أسعد فيلبس",
+        "دور بارز سابق: الطبيب الخاص للراحل البابا شنودة الثالث",
+        "مجالات التخصص: الأمراض الباطنة، أمراض الكلى، السكر، والغدد الصماء"
       ],
       "fr": [
-        "Consultant en Médecine interne et Néphrologie"
+        "Consultant en médecine interne, néphrologie, diabétologie et endocrinologie — Hôpital Al Salam, Mohandessin",
+        "Nom complet : Dr Maher Asaad Philobbos",
+        "Rôle notable antérieur : médecin personnel de feu le pape Chenouda III",
+        "Domaines cliniques : médecine interne, maladies rénales, diabète et endocrinologie"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Maher Asaad — Consultant of Internal Medicine & Nephrology.",
-        "ar": "د. ماهر أسعد — استشاري أمراض الباطنة و الكلى.",
-        "fr": "Dr Maher Asaad — Consultant en Médecine interne et Néphrologie."
+        "en": "Dr. Maher Asaad (Maher Asaad Philobbos) — Consultant of Internal Medicine, Nephrology, Diabetes & Endocrinology at Al Salam Hospital — Mohandessin.",
+        "ar": "د. ماهر أسعد فيلبس — استشاري الأمراض الباطنة والكلى والسكر والغدد الصماء بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Maher Asaad (Maher Asaad Philobbos) — Consultant en médecine interne, néphrologie, diabétologie et endocrinologie à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -2354,27 +2450,47 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Orthopedic, Trauma & Sport injury"
+        "Consultant of Orthopedic Surgery, Trauma & Sports Injuries — Al Salam Hospital, Mohandessin",
+        "Clinical focus: orthopedic surgery, trauma and fractures, joint reconstruction, arthroscopic surgery, and sports injuries"
       ],
       "ar": [
-        "استشاري جراحة العظام والكسور واصابات الملاعب",
-        "حجز موعد"
+        "استشاري جراحة العظام والكسور وإصابات الملاعب — مستشفى السلام، المهندسين",
+        "مجالات التخصص: جراحة العظام، الكسور، جراحات المفاصل، المناظير الجراحية، وإصابات الملاعب"
       ],
       "fr": [
-        "Consultant en Orthopedic, Traumatologie et Sport Traumatisme"
+        "Consultant en chirurgie orthopédique, traumatologie et traumatologie du sport — Hôpital Al Salam, Mohandessin",
+        "Domaines cliniques : chirurgie orthopédique, traumatologie et fractures, reconstruction articulaire, arthroscopie et lésions sportives"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Samir Fanous — Consultant of Orthopedic, Trauma & Sport injury.",
-        "ar": "د. سمير فانوس — استشاري جراحة العظام والكسور واصابات الملاعب.",
-        "fr": "Dr Samir Fanous — Consultant en Orthopédie, Traumatologie et Traumatologie du sport."
+        "en": "Dr. Samir Fanous — Consultant of Orthopedic Surgery, Trauma & Sports Injuries at Al Salam Hospital — Mohandessin.",
+        "ar": "د. سمير فانوس — استشاري جراحة العظام والكسور وإصابات الملاعب بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Samir Fanous — Consultant en chirurgie orthopédique, traumatologie et traumatologie du sport à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Downtown Cairo",
+            "ar": "العيادة الخاصة — وسط البلد",
+            "fr": "Cabinet privé — Centre-ville du Caire"
+          },
+          "address": {
+            "en": "18 Mahmoud Bassiouny St., Downtown, Cairo",
+            "ar": "18 شارع محمود بسيوني، وسط البلد، القاهرة",
+            "fr": "18 rue Mahmoud Bassiouny, Centre-ville, Le Caire"
+          },
+          "phone": "0225780657 / 0225754623"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -2466,27 +2582,33 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Ophthalmology"
+        "Consultant of Ophthalmology — Al Salam Hospital, Mohandessin",
+        "Clinical focus: general ophthalmology and eye surgery"
       ],
       "ar": [
-        "استشاري الرمد وجراحة العيون",
-        "حجز موعد"
+        "استشاري طب وجراحة العيون (الرمد) — مستشفى السلام، المهندسين",
+        "مجالات التخصص: طب وجراحة العيون"
       ],
       "fr": [
-        "Consultant en Ophtalmologie"
+        "Consultante en ophtalmologie — Hôpital Al Salam, Mohandessin",
+        "Domaines cliniques : ophtalmologie générale et chirurgie oculaire"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Shadia Ibrahim Abdelsayed — Consultant of Ophthalmology.",
-        "ar": "د. شاديه إبراهيم عبد السيد — استشاري الرمد وجراحة العيون.",
-        "fr": "Dr Shadia Ibrahim Abdelsayed — Consultant en Ophtalmologie."
+        "en": "Dr. Shadia Ibrahim Abdelsayed — Consultant of Ophthalmology at Al Salam Hospital — Mohandessin.",
+        "ar": "د. شادية إبراهيم عبد السيد — استشاري طب وجراحة العيون بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Shadia Ibrahim Abdelsayed — Consultante en ophtalmologie à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -3498,27 +3620,33 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of General, Laparoscopic & Oncosurgery"
+        "Consultant of General, Laparoscopic & Oncologic Surgery — Al Salam Hospital, Mohandessin",
+        "Clinical focus: general surgery, laparoscopic procedures, hernias, gallbladder, breast and thyroid oncology surgery"
       ],
       "ar": [
-        "استشاري الجراحة العامة، جراحة المناظير والأورام",
-        "حجز موعد"
+        "استشاري الجراحة العامة وجراحة المناظير والأورام — مستشفى السلام، المهندسين",
+        "مجالات التخصص: الجراحة العامة، جراحة المناظير، عمليات الفتق والمرارة، وجراحة أورام الثدي والغدة الدرقية"
       ],
       "fr": [
-        "Consultant en Général, Laparoscopique et Oncosurgery"
+        "Consultant en chirurgie générale, laparoscopique et oncologique — Hôpital Al Salam, Mohandessin",
+        "Domaines cliniques : chirurgie générale, chirurgie laparoscopique, hernies, vésicule biliaire et chirurgie oncologique du sein et de la thyroïde"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Nessim Guirguis — Consultant of General, Laparoscopic & Oncologic Surgery.",
-        "ar": "د. نسيم جرجس — استشاري الجراحة العامة، جراحة المناظير والأورام.",
-        "fr": "Dr Nessim Guirguis — Consultant en Général, Laparoscopique et Oncosurgery."
+        "en": "Dr. Nessim Guirguis — Consultant of General, Laparoscopic & Oncologic Surgery at Al Salam Hospital — Mohandessin.",
+        "ar": "د. نسيم جرجس — استشاري الجراحة العامة وجراحة المناظير والأورام بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Nessim Guirguis — Consultant en chirurgie générale, laparoscopique et oncologique à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -3621,31 +3749,70 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University"
     },
     "bioLines": {
       "en": [
-        "Consultant of Internal Medicine & Nephrology"
+        "Head of the Renal & Dialysis Unit and Board Member (since 2014) — Al Salam Hospital, Mohandessin",
+        "MBBCh, Kasr Al-Ainy Faculty of Medicine, Cairo University (1983); MSc in General Medicine (1990); MRCP (UK, 1994); FRCPEdin (2004); MRCP PACES examiner since 2004",
+        "Postgraduate renal training in the UK (St. James's University Hospital, Leeds; Manor Hospital, Walsall; Wessex Renal & Transplant Unit, Portsmouth) and former Head of Internal Medicine & Renal Dept., Al-Mowasat Hospital, Dammam",
+        "Consultant of Kidney Transplantation at As-Salam International Hospital (Maadi) and supervising consultant at Hope Renal Unit (Anglo-American Hospital, Zamalek)"
       ],
       "ar": [
-        "استشاري أمراض الباطنة و الكلى",
-        "حجز موعد"
+        "رئيس وحدة الكلى والغسيل الكلوي وعضو مجلس الإدارة (منذ 2014) — مستشفى السلام، المهندسين",
+        "بكالوريوس الطب والجراحة، كلية طب قصر العيني، جامعة القاهرة (1983)؛ ماجستير الأمراض الباطنة (1990)؛ عضوية الكلية الملكية للأطباء ببريطانيا (MRCP، 1994)؛ زمالة الكلية الملكية للأطباء بإدنبرة (FRCPEdin، 2004)؛ ممتحن سريري لـ MRCP (PACES) منذ 2004",
+        "تدريب تخصصي متقدم في المملكة المتحدة (مستشفى سانت جيمس الجامعي في ليدز، مستشفى مانور في والسال، ووحدة ويسيكس للكلى وزراعة الكلى في بورتسموث)، ورئيس قسم الباطنة والكلى سابقاً بمستشفى المواساة بالدمام",
+        "استشاري زراعة الكلى بمستشفى السلام الدولي بالمعادي واستشاري مشرف بوحدة هوب للكلى (المستشفى الأنجلو أمريكي بالزمالك)"
       ],
       "fr": [
-        "Consultant en Médecine interne et Néphrologie"
+        "Chef de l'unité de néphrologie et de dialyse et membre du conseil d'administration (depuis 2014) — Hôpital Al Salam, Mohandessin",
+        "Diplôme de médecine, Faculté de médecine Kasr Al-Ainy, Université du Caire (1983) ; MSc en médecine générale (1990) ; MRCP (Royaume-Uni, 1994) ; FRCPEdin (2004) ; examinateur MRCP PACES depuis 2004",
+        "Formation spécialisée au Royaume-Uni (St. James's University Hospital, Leeds ; Manor Hospital, Walsall ; Wessex Renal & Transplant Unit, Portsmouth) et ancien chef du service de médecine interne et néphrologie, Al-Mowasat Hospital, Dammam",
+        "Consultant en transplantation rénale à l'Hôpital international As-Salam (Maadi) et consultant superviseur à l'unité rénale Hope (Hôpital anglo-américain, Zamalek)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Hani Edward — Consultant of Internal Medicine & Nephrology.",
-        "ar": "د. هاني ادوارد — استشاري أمراض الباطنة و الكلى.",
-        "fr": "Dr Hani Edward — Consultant en Médecine interne et Néphrologie."
+        "en": "Dr. Hany Edward Yassa — Consultant of Internal Medicine & Nephrology, Head of the Renal & Dialysis Unit at Al Salam Hospital — Mohandessin, and FRCPEdin fellow.",
+        "ar": "د. هاني إدوارد يسى — استشاري الأمراض الباطنة والكلى ورئيس وحدة الكلى والغسيل الكلوي بمستشفى السلام بالمهندسين، وزميل الكلية الملكية للأطباء بإدنبرة.",
+        "fr": "Dr Hany Edward Yassa — Consultant en médecine interne et néphrologie, chef de l'unité de néphrologie et de dialyse à l'Hôpital Al Salam — Mohandessin, et membre FRCPEdin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Al Safa Medical Tower, Mohandessin",
+            "ar": "العيادة الخاصة — برج الصفا الطبي، المهندسين",
+            "fr": "Cabinet privé — Tour médicale Al Safa, Mohandessin"
+          },
+          "address": {
+            "en": "Al Safa Medical Tower, 1 El Hegaz Square, 6th Floor, Mohandessin, Giza",
+            "ar": "برج الصفا الطبي، 1 ميدان الحجاز، الدور السادس، المهندسين، الجيزة",
+            "fr": "Tour médicale Al Safa, 1 place El Hegaz, 6e étage, Mohandessin, Gizeh"
+          },
+          "phone": ""
+        },
+        {
+          "label": {
+            "en": "Hope Renal Unit — Anglo-American Hospital",
+            "ar": "وحدة هوب للكلى — المستشفى الأنجلو أمريكي",
+            "fr": "Unité rénale Hope — Hôpital anglo-américain"
+          },
+          "address": {
+            "en": "Anglo-American Hospital Premises, Zamalek, Cairo",
+            "ar": "مقر المستشفى الأنجلو أمريكي، الزمالك، القاهرة",
+            "fr": "Site de l'Hôpital anglo-américain, Zamalek, Le Caire"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -3722,27 +3889,50 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Pulmonology"
+        "Consultant and Head of the Pulmonology Department at Al-Hayat Hospital; Consultant of Pulmonology at Al Salam Hospital, Mohandessin",
+        "Full name: Dr. Shahir Farag Selim; Member/Fellow of the Royal College of Physicians (UK)",
+        "Clinical focus: asthma, chest allergy, COPD, respiratory critical care, pulmonary function tests, skin prick allergy testing, and sleep studies"
       ],
       "ar": [
-        "استشاري الأمراض الصدرية",
-        "حجز موعد"
+        "استشاري ورئيس قسم الأمراض الصدرية بمستشفى الحياة؛ استشاري الأمراض الصدرية بمستشفى السلام، المهندسين",
+        "الاسم الكامل: د. شهير فرج سليم؛ عضو وزميل الكلية الملكية للأطباء ببريطانيا",
+        "مجالات التخصص: الربو وحساسية الصدر، السدة الرئوية المزمنة، الرعاية الحرجة للتنفس، وظائف التنفس، اختبارات الحساسية، وتخطيط النوم"
       ],
       "fr": [
-        "Consultant en Pneumologie"
+        "Consultant et chef du service de pneumologie à l'Hôpital Al-Hayat ; consultant en pneumologie à l'Hôpital Al Salam, Mohandessin",
+        "Nom complet : Dr Shahir Farag Selim ; membre du Royal College of Physicians (Royaume-Uni)",
+        "Domaines cliniques : asthme, allergie respiratoire, BPCO, soins intensifs respiratoires, épreuves fonctionnelles respiratoires, tests allergologiques cutanés et études du sommeil"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Shahir Farag — Consultant of Pulmonology.",
-        "ar": "د. شهير فرج — استشاري الأمراض الصدرية.",
-        "fr": "Dr Shahir Farag — Consultant en Pneumologie."
+        "en": "Dr. Shahir Farag (Shahir Farag Selim) — Consultant of Pulmonology at Al Salam Hospital — Mohandessin, Head of Pulmonology at Al-Hayat Hospital, and RCP (UK) member/fellow.",
+        "ar": "د. شهير فرج سليم — استشاري الأمراض الصدرية بمستشفى السلام بالمهندسين ورئيس قسم الصدر بمستشفى الحياة وعضو وزميل الكلية الملكية البريطانية للأطباء.",
+        "fr": "Dr Shahir Farag (Shahir Farag Selim) — Consultant en pneumologie à l'Hôpital Al Salam — Mohandessin, chef du service de pneumologie à l'Hôpital Al-Hayat et membre du RCP (Royaume-Uni)."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Ard El-Golf, Heliopolis",
+            "ar": "العيادة الخاصة — أرض الجولف، مصر الجديدة",
+            "fr": "Cabinet privé — Ard El-Golf, Héliopolis"
+          },
+          "address": {
+            "en": "8 Abdullah Draz St., Ard El-Golf, Heliopolis, Cairo",
+            "ar": "8 شارع عبد الله دراز، أرض الجولف، مصر الجديدة، القاهرة",
+            "fr": "8 rue Abdullah Draz, Ard El-Golf, Héliopolis, Le Caire"
+          },
+          "phone": "0224147062"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -3819,27 +4009,33 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of General, Laparoscopic & Oncosurgery"
+        "Consultant of General, Laparoscopic & Oncologic Surgery — Al Salam Hospital, Mohandessin",
+        "Clinical focus: general surgery, laparoscopic surgery, and oncologic surgery"
       ],
       "ar": [
-        "استشاري الجراحة العامة، جراحة المناظير والأورام",
-        "حجز موعد"
+        "استشاري الجراحة العامة وجراحة المناظير والأورام — مستشفى السلام، المهندسين",
+        "مجالات التخصص: الجراحة العامة، جراحة المناظير، وجراحة الأورام"
       ],
       "fr": [
-        "Consultant en Général, Laparoscopique et Oncosurgery"
+        "Consultant en chirurgie générale, laparoscopique et oncologique — Hôpital Al Salam, Mohandessin",
+        "Domaines cliniques : chirurgie générale, chirurgie laparoscopique et chirurgie oncologique"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Maher William — Consultant of General, Laparoscopic & Oncologic Surgery.",
-        "ar": "د. ماهر وليم — استشاري الجراحة العامة، جراحة المناظير والأورام.",
-        "fr": "Dr Maher William — Consultant en Général, Laparoscopique et Oncosurgery."
+        "en": "Dr. Maher William — Consultant of General, Laparoscopic & Oncologic Surgery at Al Salam Hospital — Mohandessin.",
+        "ar": "د. ماهر وليم — استشاري الجراحة العامة وجراحة المناظير والأورام بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Maher William — Consultant en chirurgie générale, laparoscopique et oncologique à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -3931,27 +4127,50 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Rheumatology & Rehabilitation Medicine"
+        "Consultant of Rheumatology & Rehabilitation Medicine — Al Salam Hospital, Mohandessin",
+        "Full name: Dr. Nadia Nakhla Mankarious Youssef",
+        "Clinical focus: autoimmune rheumatic diseases, rheumatoid arthritis, systemic lupus erythematosus (SLE), osteoarthritis, spondylitis, and immune vasculitis"
       ],
       "ar": [
-        "استشاري الأمراض الروماتيزمية والتأهيل",
-        "حجز موعد"
+        "استشاري الأمراض الروماتيزمية والتأهيل — مستشفى السلام، المهندسين",
+        "الاسم الكامل: د. نادية نخلة منقريوس يوسف",
+        "مجالات التخصص: الروماتيزم المناعي، التهاب المفاصل الروماتويدي، الذئبة الحمراء، خشونة المفاصل، تيبس العمود الفقري، والتهابات الأوعية الدموية المناعية"
       ],
       "fr": [
-        "Consultant en Rhumatologie et rééducation Médecine"
+        "Consultante en rhumatologie et médecine de rééducation — Hôpital Al Salam, Mohandessin",
+        "Nom complet : Dr Nadia Nakhla Mankarious Youssef",
+        "Domaines cliniques : maladies rhumatismales auto-immunes, polyarthrite rhumatoïde, lupus érythémateux disséminé, arthrose, spondylarthrite et vascularites auto-immunes"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Nadia Nakhla — Consultant of Rheumatology & Rehabilitation Medicine.",
-        "ar": "د. ناديه نخله — استشاري الأمراض الروماتيزمية والتأهيل.",
-        "fr": "Dr Nadia Nakhla — Consultant en Rhumatologie et rééducation Médecine."
+        "en": "Dr. Nadia Nakhla (Nadia Nakhla Mankarious Youssef) — Consultant of Rheumatology & Rehabilitation Medicine at Al Salam Hospital — Mohandessin.",
+        "ar": "د. نادية نخلة منقريوس يوسف — استشاري الأمراض الروماتيزمية والتأهيل بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Nadia Nakhla (Nadia Nakhla Mankarious Youssef) — Consultante en rhumatologie et médecine de rééducation à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Shubra",
+            "ar": "العيادة الخاصة — شبرا",
+            "fr": "Cabinet privé — Choubra"
+          },
+          "address": {
+            "en": "249 Shubra St. (El-Khalafawy Station), Shubra, Cairo",
+            "ar": "249 شارع شبرا (محطة الخلفاوي)، شبرا، القاهرة",
+            "fr": "249 rue Choubra (station El-Khalafawy), Choubra, Le Caire"
+          },
+          "phone": "01223980235 / 0222023319"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -4140,27 +4359,47 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Vascular & Endovascular Surgery"
+        "Consultant of Vascular & Endovascular Surgery — Al Salam Hospital, Mohandessin",
+        "Clinical focus: endovascular treatment of peripheral arterial occlusive disease, diabetic foot care, varicose veins (laser, radiofrequency, foam sclerotherapy), deep vein thrombosis (DVT), and venous ulcers"
       ],
       "ar": [
-        "استشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية",
-        "حجز موعد"
+        "استشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية — مستشفى السلام، المهندسين",
+        "مجالات التخصص: العلاج التداخلي لانسداد الشرايين الطرفية، علاج القدم السكري، علاج الدوالي بالليزر والتردد الحراري والحقن، جلطة الأوردة العميقة، وقرح الأوردة"
       ],
       "fr": [
-        "Consultant en Vasculaire et Endovascular Chirurgie"
+        "Consultant en chirurgie vasculaire et endovasculaire — Hôpital Al Salam, Mohandessin",
+        "Domaines cliniques : traitement endovasculaire de l'artériopathie oblitérante des membres inférieurs, pied diabétique, varices (laser, radiofréquence, sclérothérapie à la mousse), thrombose veineuse profonde et ulcères veineux"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Maged Leon — Consultant of Vascular & Endovascular Surgery.",
-        "ar": "د. ماجد ليون — استشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية.",
-        "fr": "Dr Maged Leon — Consultant en Vasculaire et Endovascular Chirurgie."
+        "en": "Dr. Maged Leon — Consultant of Vascular & Endovascular Surgery at Al Salam Hospital — Mohandessin.",
+        "ar": "د. ماجد ليون — استشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Maged Leon — Consultant en chirurgie vasculaire et endovasculaire à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Golfmed Healthcare Clinics — Eterna Healthcare City, New Cairo",
+            "ar": "عيادات جولفميد للرعاية الصحية — مدينة إيترنا، القاهرة الجديدة",
+            "fr": "Cliniques Golfmed Healthcare — Eterna Healthcare City, Nouveau Caire"
+          },
+          "address": {
+            "en": "Unit 14, Ground Floor, Capita Building, Mivida Compound, 2 South 90th St., New Cairo",
+            "ar": "الوحدة 14، الدور الأرضي، مبنى كابيتا، كمبوند ميفيدا، 2 شارع التسعين الجنوبي، القاهرة الجديدة",
+            "fr": "Unité 14, rez-de-chaussée, immeuble Capita, résidence Mivida, 2 rue du 90e Sud, Nouveau Caire"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -4554,27 +4793,50 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Pediatrics - National Research Centre"
+        "Consultant of Pediatrics — National Research Centre (NRC)",
+        "Full name: Dr. Adel Naguib Hanna Girgis",
+        "Clinical focus: general pediatrics, neonatology, pediatric hematology, nutrition, gastroenterology, allergy, and immunology"
       ],
       "ar": [
-        "استشاري طب الأطفال - المعهد القومي للبحوث",
-        "حجز موعد"
+        "استشاري طب الأطفال — المركز القومي للبحوث",
+        "الاسم الكامل: د. عادل نجيب حنا جرجس",
+        "مجالات التخصص: طب الأطفال وحديثي الولادة، أمراض دم الأطفال، التغذية، الجهاز الهضمي، الحساسية والمناعة"
       ],
       "fr": [
-        "Consultant en Pédiatriques - Centre national de recherche"
+        "Consultant en pédiatrie — Centre national de recherche (NRC)",
+        "Nom complet : Dr Adel Naguib Hanna Girgis",
+        "Domaines cliniques : pédiatrie générale, néonatologie, hématologie pédiatrique, nutrition, gastro-entérologie, allergologie et immunologie"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Adel Naguib — Consultant of Pediatrics - National Research Centre.",
-        "ar": "د. عادل نجيب — استشاري طب الأطفال - المعهد القومي للبحوث.",
-        "fr": "Dr Adel Naguib — Consultant en Pédiatriques - Centre national de recherche."
+        "en": "Dr. Adel Naguib (Adel Naguib Hanna Girgis) — Consultant of Pediatrics at the National Research Centre and Al Salam Hospital — Mohandessin.",
+        "ar": "د. عادل نجيب حنا جرجس — استشاري طب الأطفال بالمركز القومي للبحوث وبمستشفى السلام بالمهندسين.",
+        "fr": "Dr Adel Naguib (Adel Naguib Hanna Girgis) — Consultant en pédiatrie au Centre national de recherche et à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Mohandessin",
+            "ar": "العيادة الخاصة — المهندسين",
+            "fr": "Cabinet privé — Mohandessin"
+          },
+          "address": {
+            "en": "25 Wadi El Nil St., Mohandessin, Giza",
+            "ar": "25 شارع وادي النيل، المهندسين، الجيزة",
+            "fr": "25 rue Wadi El Nil, Mohandessin, Gizeh"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -4696,27 +4958,33 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Ultrasound, Doppler and Interventional Sonography"
+        "Consultant of Ultrasound, Doppler and Interventional Sonography — Al Salam Hospital, Mohandessin",
+        "Clinical focus: diagnostic ultrasound, vascular Doppler, and ultrasound-guided interventional procedures"
       ],
       "ar": [
-        "استشاري الموجات فوق صوتية والدوبلر والأشعة التداخليه",
-        "حجز موعد"
+        "استشاري الموجات فوق الصوتية والدوبلر والأشعة التداخلية — مستشفى السلام، المهندسين",
+        "مجالات التخصص: الموجات فوق الصوتية التشخيصية، الدوبلر، والأشعة التداخلية الموجهة بالسونار"
       ],
       "fr": [
-        "Consultant en Échographie, Doppler et Interventionnel Sonography"
+        "Consultant en échographie, Doppler et échographie interventionnelle — Hôpital Al Salam, Mohandessin",
+        "Domaines cliniques : échographie diagnostique, Doppler vasculaire et gestes interventionnels guidés par échographie"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Emad Ramsis — Consultant of Ultrasound, Doppler and Interventional Sonography.",
-        "ar": "د. عماد رمسيس — استشاري الموجات فوق صوتية والدوبلر والأشعة التداخليه.",
-        "fr": "Dr Emad Ramsis — Consultant en Échographie, Doppler et Interventionnel Sonography."
+        "en": "Dr. Emad Ramsis — Consultant of Ultrasound, Doppler and Interventional Sonography at Al Salam Hospital — Mohandessin.",
+        "ar": "د. عماد رمسيس — استشاري الموجات فوق الصوتية والدوبلر والأشعة التداخلية بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Emad Ramsis — Consultant en échographie, Doppler et échographie interventionnelle à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -5053,27 +5321,63 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Otolaryngology"
+        "Consultant of Otolaryngology (ENT, adults and pediatrics) — Al Salam Hospital, Mohandessin and Al-Hayat Hospital, Korba",
+        "Fellow of the Royal College of Surgeons (FRCS) of Edinburgh / England",
+        "Clinical focus: endoscopic sinus surgery, laryngeal endoscopy and phonosurgery, snoring treatment, and audiology/balance disorders"
       ],
       "ar": [
-        "استشاري جراحة الأنف والأذن والحنجرة",
-        "حجز موعد"
+        "استشاري جراحة الأنف والأذن والحنجرة (للكبار والأطفال) — مستشفى السلام بالمهندسين ومستشفى الحياة بالكوربة",
+        "زميل كلية الجراحين الملكية بإنجلترا / إدنبرة (FRCS)",
+        "مجالات التخصص: مناظير الجيوب الأنفية والحنجرة، جراحات الصوت، علاج الشخير، والسمعيات وتوازن الأذن"
       ],
       "fr": [
-        "Consultant en ORL (Oto-rhino-laryngologie)"
+        "Consultant en oto-rhino-laryngologie (ORL, adultes et enfants) — Hôpital Al Salam, Mohandessin et Hôpital Al-Hayat, Korba",
+        "Membre du Royal College of Surgeons (FRCS) d'Édimbourg / d'Angleterre",
+        "Domaines cliniques : chirurgie endoscopique des sinus, endoscopie laryngée et phonochirurgie, traitement du ronflement, audiologie et troubles de l'équilibre"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Sherif Magdy Amin — Consultant of Otolaryngology.",
-        "ar": "د. شريف مجدي أمين — استشاري جراحة الأنف والأذن والحنجرة.",
-        "fr": "Dr Sherif Magdy Amin — Consultant en ORL (Oto-rhino-laryngologie)."
+        "en": "Dr. Sherif Magdy Amin — Consultant of Otolaryngology (ENT) and FRCS fellow, practicing at Al Salam Hospital — Mohandessin and Al-Hayat Hospital.",
+        "ar": "د. شريف مجدي أمين — استشاري جراحة الأنف والأذن والحنجرة وزميل كلية الجراحين الملكية، بمستشفى السلام بالمهندسين ومستشفى الحياة.",
+        "fr": "Dr Sherif Magdy Amin — Consultant en oto-rhino-laryngologie (ORL) et membre du FRCS, exerçant à l'Hôpital Al Salam — Mohandessin et à l'Hôpital Al-Hayat."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Heliopolis (Korba)",
+            "ar": "العيادة الخاصة — مصر الجديدة (الكوربة)",
+            "fr": "Cabinet privé — Héliopolis (Korba)"
+          },
+          "address": {
+            "en": "17 Mamalik St., El-Montaza, Heliopolis, Cairo",
+            "ar": "17 شارع المماليك، المنتزه، مصر الجديدة، القاهرة",
+            "fr": "17 rue Mamalik, El-Montaza, Héliopolis, Le Caire"
+          },
+          "phone": "0222585009 / 01008888081"
+        },
+        {
+          "label": {
+            "en": "Oasis Clinics — New Cairo",
+            "ar": "عيادات أواسيس — القاهرة الجديدة",
+            "fr": "Cliniques Oasis — Nouveau Caire"
+          },
+          "address": {
+            "en": "First of Sokhna Rd., Gate 3, B1, New Cairo",
+            "ar": "أول طريق السخنة، بوابة 3، مبنى B1، القاهرة الجديدة",
+            "fr": "Début de la route de Sokhna, porte 3, bâtiment B1, Nouveau Caire"
+          },
+          "phone": "01508888770"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -5305,31 +5609,60 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University"
     },
     "bioLines": {
       "en": [
-        "Consultant of Cardiovascular Medicine"
+        "Assistant Professor of Cardiovascular Medicine — Faculty of Medicine, Cairo University (Kasr Al-Ainy)",
+        "MD in Cardiovascular Medicine; Member of the Royal College of Physicians (MRCP), London, UK",
+        "Director of the Chronic Total Occlusion (CTO) Program & Consultant of Interventional Cardiology, Al Nas Hospital; Consultant at Dar Al Fouad Hospital (Nasr City)",
+        "Former Consultant at Aswan Heart Centre (Magdi Yacoub Heart Foundation) and former CCU Director at Dar Al Fouad Hospital (Nasr City)",
+        "Clinical focus: complex coronary interventions, chronic total occlusion (CTO), calcified coronary lesions, stenting, echocardiography, and ECG"
       ],
       "ar": [
-        "استشاري أمراض القلب والأوعية الدمويه",
-        "حجز موعد"
+        "أستاذ مساعد أمراض القلب والأوعية الدموية — كلية الطب، جامعة القاهرة (قصر العيني)",
+        "دكتوراه أمراض القلب والأوعية الدموية (MD)؛ عضوية الكلية الملكية للأطباء بلندن (MRCP)",
+        "مدير برنامج انسدادات الشرايين التاجية المزمنة (CTO) واستشاري القسطرة التداخلية بمستشفى الناس؛ استشاري بمستشفى دار الفؤاد (مدينة نصر)",
+        "استشاري سابق بمركز أسوان للقلب (مؤسسة مجدي يعقوب) ومدير سابق للرعاية المركزة للقلب بمستشفى دار الفؤاد (مدينة نصر)",
+        "مجالات التخصص: القسطرة التداخلية المعقدة للشرايين التاجية، الانسدادات المزمنة (CTO)، تكلسات الشرايين، الدعامات، الإيكو، ورسم القلب"
       ],
       "fr": [
-        "Consultant en Médecine cardiovasculaire"
+        "Professeur assistant de médecine cardiovasculaire — Faculté de médecine, Université du Caire (Kasr Al-Ainy)",
+        "Doctorat (MD) en médecine cardiovasculaire ; membre du Royal College of Physicians (MRCP), Londres, Royaume-Uni",
+        "Directeur du programme d'occlusion coronaire chronique totale (CTO) et consultant en cardiologie interventionnelle à l'Hôpital Al Nas ; consultant à l'Hôpital Dar Al Fouad (Nasr City)",
+        "Ancien consultant au Centre cardiaque d'Assouan (Fondation Magdi Yacoub) et ancien directeur de l'unité de soins intensifs cardiaques à l'Hôpital Dar Al Fouad (Nasr City)",
+        "Domaines cliniques : interventions coronaires complexes, occlusions chroniques totales (CTO), lésions coronaires calcifiées, pose de stents, échocardiographie et ECG"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Amir Anwar — Consultant of Cardiovascular Medicine.",
-        "ar": "د. أمير أنور — استشاري أمراض القلب والأوعية الدمويه.",
-        "fr": "Dr Amir Anwar — Consultant en Médecine cardiovasculaire."
+        "en": "Asst. Prof. Dr. Amir Anwar (Amir Anwar Shaker Semaan) — Assistant Professor of Cardiovascular Medicine at Cairo University, MRCP (London), and Director of the CTO Program at Al Nas Hospital.",
+        "ar": "أ.م.د. أمير أنور شاكر سمعان — أستاذ مساعد أمراض القلب والأوعية الدموية بجامعة القاهرة، وعضو الكلية الملكية للأطباء بلندن، ومدير برنامج الانسدادات المزمنة (CTO) بمستشفى الناس.",
+        "fr": "Pr Asst Dr Amir Anwar (Amir Anwar Shaker Semaan) — Professeur assistant de médecine cardiovasculaire à l'Université du Caire, membre MRCP (Londres) et directeur du programme CTO à l'Hôpital Al Nas."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Nasr City",
+            "ar": "العيادة الخاصة — مدينة نصر",
+            "fr": "Cabinet privé — Nasr City"
+          },
+          "address": {
+            "en": "7 Saudi Company Buildings, Al Nozha St. (in front of Air Defense House), 5th Floor, Nasr City, Cairo",
+            "ar": "7 عمارات الشركة السعودية، شارع النزهة (أمام دار الدفاع الجوي)، الدور الخامس، مدينة نصر، القاهرة",
+            "fr": "7 immeubles Saudi Company, rue Al Nozha (face à la Maison de la défense aérienne), 5e étage, Nasr City, Le Caire"
+          },
+          "phone": "+20 120 039 6360"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -5557,27 +5890,47 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Oral Surgeon & Dental Implantologist"
+        "Consultant of Oral Surgery & Dental Implantology — Al Salam Hospital, Mohandessin",
+        "Clinical focus: standard and immediate dental implants, oral and maxillofacial surgery, bone grafting for implants, and ceramic/zirconia dental prosthetics"
       ],
       "ar": [
-        "استشاري جراحة الفم وزراعة الأسنان",
-        "حجز موعد"
+        "استشاري جراحة الفم وزراعة الأسنان — مستشفى السلام، المهندسين",
+        "مجالات التخصص: زراعة الأسنان العادية والفورية، جراحات الفم والوجه والفكين، ترقيع العظام للزراعة، والتركيبات الخزفية والزيركون للأسنان"
       ],
       "fr": [
-        "Consultant en Chirurgien buccal et implantologue"
+        "Consultant en chirurgie buccale et implantologie dentaire — Hôpital Al Salam, Mohandessin",
+        "Domaines cliniques : implants dentaires standards et immédiats, chirurgie buccale et maxillo-faciale, greffes osseuses implantaires et prothèses dentaires en céramique et zircone"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Abd Alsalam Mousa — Consultant of Oral Surgeon & Dental Implantologist.",
-        "ar": "د. عبد السلام موسى — استشاري جراحة الفم وزراعة الأسنان.",
-        "fr": "Dr Abd Alsalam Mousa — Consultant en Chirurgien buccal et implantologue."
+        "en": "Dr. Abd Alsalam Mousa — Consultant of Oral Surgery & Dental Implantology at Al Salam Hospital — Mohandessin.",
+        "ar": "د. عبد السلام موسى — استشاري جراحة الفم وزراعة الأسنان بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Abd Alsalam Mousa — Consultant en chirurgie buccale et implantologie dentaire à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Dr. Abd Alsalam Mousa Dental Center — Gesr El Suez",
+            "ar": "مركز د. عبد السلام موسى لطب الأسنان — جسر السويس",
+            "fr": "Centre dentaire Dr Abd Alsalam Mousa — Gesr El Suez"
+          },
+          "address": {
+            "en": "138 Gesr El Suez St., El-Bostan, Heliopolis, Cairo",
+            "ar": "138 شارع جسر السويس، البستان، مصر الجديدة، القاهرة",
+            "fr": "138 rue Gesr El Suez, El-Bostan, Héliopolis, Le Caire"
+          },
+          "phone": "01286209911"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -5811,27 +6164,30 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Pediatrics"
+        "Consultant of Pediatrics — Al Salam Hospital, Mohandessin"
       ],
       "ar": [
-        "استشاري طب الأطفال",
-        "حجز موعد"
+        "استشاري طب الأطفال — مستشفى السلام بالمهندسين"
       ],
       "fr": [
-        "Consultant en Pédiatriques"
+        "Consultant en pédiatrie — Hôpital Al Salam, Mohandessin"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Maher Tadros — Consultant of Pediatrics.",
-        "ar": "د. ماهر تادرس — استشاري طب الأطفال.",
-        "fr": "Dr Maher Tadros — Consultant en Pédiatriques."
+        "en": "Dr. Maher Tadros — Consultant of Pediatrics at Al Salam Hospital — Mohandessin.",
+        "ar": "د. ماهر تادرس — استشاري طب الأطفال بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Maher Tadros — Consultant en pédiatrie à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -6116,27 +6472,47 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Dermatology - Andrology"
+        "Consultant of Dermatology, Venereology & Andrology — Al Salam Hospital, Mohandessin",
+        "Clinical focus: adult and pediatric dermatology, cosmetic dermatology and laser, genital dermatology, venereology, and male infertility / andrology"
       ],
       "ar": [
-        "استشاري الأمراض الجلدية، التناسلية و أمراض الذكورة",
-        "حجز موعد"
+        "استشاري الأمراض الجلدية والتناسلية وأمراض الذكورة — مستشفى السلام بالمهندسين",
+        "مجالات التخصص: الأمراض الجلدية للبالغين والأطفال، الجلدية التجميلية والليزر، الأمراض التناسلية، وعقم الرجال وأمراض الذكورة"
       ],
       "fr": [
-        "Consultant en Dermatologie - Andrologie"
+        "Consultant en dermatologie, vénéréologie et andrologie — Hôpital Al Salam, Mohandessin",
+        "Domaines cliniques : dermatologie adulte et pédiatrique, dermatologie esthétique et laser, vénéréologie et andrologie / infertilité masculine"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Adel Soultan — Consultant of Dermatology - Andrology.",
-        "ar": "د. عادل سلطان — استشاري الأمراض الجلدية، التناسلية و أمراض الذكورة.",
-        "fr": "Dr Adel Soultan — Consultant en Dermatologie - Andrologie."
+        "en": "Dr. Adel Soultan — Consultant of Dermatology, Venereology & Andrology at Al Salam Hospital — Mohandessin, with a private clinic in Dokki.",
+        "ar": "د. عادل سلطان — استشاري الأمراض الجلدية والتناسلية وأمراض الذكورة بمستشفى السلام بالمهندسين، وصاحب عيادة خاصة بالدقي.",
+        "fr": "Dr Adel Soultan — Consultant en dermatologie, vénéréologie et andrologie à l'Hôpital Al Salam — Mohandessin, avec cabinet privé à Dokki."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Dokki",
+            "ar": "عيادة خاصة — الدقي",
+            "fr": "Cabinet privé — Dokki"
+          },
+          "address": {
+            "en": "45 El Dokki St. (El Tahrir St.), near Dokki Square, Giza",
+            "ar": "45 شارع الدقي (ميدان الدقي)، الجيزة",
+            "fr": "45 rue El Dokki (place El Dokki), Gizeh"
+          },
+          "phone": "0237492344"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -6239,31 +6615,57 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Ain Shams University"
     },
     "bioLines": {
       "en": [
-        "Consultant of Pulmonology"
+        "Consultant of Pulmonology & Allergy — MD in Pulmonology, Ain Shams University",
+        "Fellow of the American College of Chest Physicians (ACCP)",
+        "Former Head of the Chest Unit — El Sahel Teaching Hospital",
+        "Clinical focus: adult respiratory diseases, asthma and allergy, immunology, and sleep disorders"
       ],
       "ar": [
-        "استشاري الأمراض الصدرية",
-        "حجز موعد"
+        "استشاري الأمراض الصدرية والحساسية — دكتوراه الأمراض الصدرية، جامعة عين شمس",
+        "زميل كلية أطباء الصدر الأمريكية (ACCP)",
+        "رئيس وحدة الصدر السابق — مستشفى الساحل التعليمي",
+        "مجالات التخصص: أمراض الجهاز التنفسي للبالغين، حساسية الصدر والمناعة، واضطرابات النوم"
       ],
       "fr": [
-        "Consultant en Pneumologie"
+        "Consultant en pneumologie et allergologie — Doctorat (MD) en pneumologie, Université Ain Shams",
+        "Membre de l'American College of Chest Physicians (ACCP)",
+        "Ancien chef de l'unité thoracique — Hôpital universitaire El Sahel",
+        "Domaines cliniques : pathologies respiratoires de l'adulte, asthme et allergies, immunologie et troubles du sommeil"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Moheb Wadie Alfezy — Consultant of Pulmonology.",
-        "ar": "د. محب وديع الفيزى — استشاري الأمراض الصدرية.",
-        "fr": "Dr Moheb Wadie Alfezy — Consultant en Pneumologie."
+        "en": "Dr. Moheb Wadie Alfezy — Consultant of Pulmonology & Allergy (MD, Ain Shams University), Fellow of the American College of Chest Physicians, and former Head of the Chest Unit at El Sahel Teaching Hospital.",
+        "ar": "د. محب وديع الفيزي — استشاري الأمراض الصدرية والحساسية (دكتوراه جامعة عين شمس)، زميل كلية أطباء الصدر الأمريكية، ورئيس وحدة الصدر السابق بمستشفى الساحل التعليمي.",
+        "fr": "Dr Moheb Wadie Alfezy — Consultant en pneumologie et allergologie (MD, Université Ain Shams), membre de l'ACCP et ancien chef de l'unité thoracique à l'Hôpital universitaire El Sahel."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Shubra",
+            "ar": "عيادة خاصة — شبرا",
+            "fr": "Cabinet privé — Choubra"
+          },
+          "address": {
+            "en": "129 Shubra St., Dawaran Shubra (above Banque Misr), Cairo",
+            "ar": "129 شارع شبرا، دوران شبرا، أعلى بنك مصر، القاهرة",
+            "fr": "129 rue Choubra, Dawaran Choubra (au-dessus de la Banque Misr), Le Caire"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -6752,27 +7154,47 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Neurology"
+        "Consultant of Neurology — Al Salam Hospital, Mohandessin",
+        "Full name: Dr. Hani Lewis Andraws"
       ],
       "ar": [
-        "استشاري أمراض المخ والأعصاب",
-        "حجز موعد"
+        "استشاري أمراض المخ والأعصاب — مستشفى السلام بالمهندسين",
+        "الاسم الكامل: د. هاني لويس أندراوس"
       ],
       "fr": [
-        "Consultant en Neurologie"
+        "Consultant en neurologie — Hôpital Al Salam, Mohandessin",
+        "Nom complet : Dr Hani Lewis Andraws"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Hani Lewis — Consultant of Neurology.",
-        "ar": "د. هاني لويس — استشاري أمراض المخ والأعصاب.",
-        "fr": "Dr Hani Lewis — Consultant en Neurologie."
+        "en": "Dr. Hani Lewis — Consultant of Neurology at Al Salam Hospital — Mohandessin, with a private clinic in Heliopolis, Cairo.",
+        "ar": "د. هاني لويس — استشاري أمراض المخ والأعصاب بمستشفى السلام بالمهندسين، وصاحب عيادة خاصة بمصر الجديدة.",
+        "fr": "Dr Hani Lewis — Consultant en neurologie à l'Hôpital Al Salam — Mohandessin, avec cabinet privé à Héliopolis, Le Caire."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Heliopolis",
+            "ar": "عيادة خاصة — مصر الجديدة",
+            "fr": "Cabinet privé — Héliopolis"
+          },
+          "address": {
+            "en": "21 Ismail Ramzy St., El-Gamea Square, Heliopolis, Cairo",
+            "ar": "21 شارع إسماعيل رمزي، ميدان الجامع، مصر الجديدة، القاهرة",
+            "fr": "21 rue Ismail Ramzy, place El-Gamea, Héliopolis, Le Caire"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -6991,27 +7413,47 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Ophthalmology"
+        "Consultant of Ophthalmology & Eye Surgery — Al Salam Hospital, Mohandessin",
+        "Clinical focus: phacoemulsification cataract surgery and intraocular lens implantation, LASIK / Femto-LASIK vision correction, glaucoma, diabetic retinopathy and retinal detachment, and oculoplastic eyelid surgery"
       ],
       "ar": [
-        "استشاري الرمد وجراحة العيون",
-        "حجز موعد"
+        "استشاري طب وجراحة العيون (الرمد) — مستشفى السلام بالمهندسين",
+        "مجالات التخصص: جراحات المياه البيضاء بالموجات فوق الصوتية وزرع العدسات، تصحيح الإبصار بالليزر (الليزك والفيمتوليزك)، المياه الزرقاء (الجلوكوما)، مضاعفات السكري على الشبكية وانفصال الشبكية، وتجميل الجفون"
       ],
       "fr": [
-        "Consultant en Ophtalmologie"
+        "Consultant en ophtalmologie et chirurgie oculaire — Hôpital Al Salam, Mohandessin",
+        "Domaines cliniques : chirurgie de la cataracte par phacoémulsification avec pose d'implant, chirurgie réfractive (LASIK / Femto-LASIK), glaucome, rétinopathie diabétique, décollement de rétine et chirurgie palpébrale"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Ihab Yacoub Elias — Consultant of Ophthalmology.",
-        "ar": "د. ايهاب يعقوب الياس — استشاري الرمد وجراحة العيون.",
-        "fr": "Dr Ihab Yacoub Elias — Consultant en Ophtalmologie."
+        "en": "Dr. Ihab Yacoub Elias — Consultant of Ophthalmology & Eye Surgery at Al Salam Hospital — Mohandessin, with a private clinic in Mohandessin.",
+        "ar": "د. إيهاب يعقوب إلياس — استشاري الرمد وجراحة العيون بمستشفى السلام بالمهندسين، وصاحب عيادة خاصة بالمهندسين.",
+        "fr": "Dr Ihab Yacoub Elias — Consultant en ophtalmologie et chirurgie oculaire à l'Hôpital Al Salam — Mohandessin, avec cabinet privé à Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Mohandessin",
+            "ar": "عيادة خاصة — المهندسين",
+            "fr": "Cabinet privé — Mohandessin"
+          },
+          "address": {
+            "en": "3 Salah El-Din St., off Amr St., off Syria St., Mohandessin, Giza",
+            "ar": "3 شارع صلاح الدين، متفرع من شارع عمرو، متفرع من شارع سوريا، المهندسين، الجيزة",
+            "fr": "3 rue Salah El-Din, via rue Amr et rue Syria, Mohandessin, Gizeh"
+          },
+          "phone": "0233018670"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -7258,31 +7700,54 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Ain Shams University"
     },
     "bioLines": {
       "en": [
-        "Consultant of Gastroenterology, Hepatology & Endoscopy - Police Hospitals"
+        "Consultant of Gastroenterology, Hepatology & Endoscopy — Police Hospitals",
+        "Full name: Dr. Medhat Hassan Seddik ElSahhar; MD in Internal Medicine & Gastroenterology, Ain Shams University",
+        "Leadership role: Egyptian Research Society for the Study of Liver and Gastrointestinal Diseases"
       ],
       "ar": [
-        "استشاري الجهاز الهضمى والكبد والمناظير بمستشفيات هيئه الشرطة",
-        "حجز موعد"
+        "استشاري الجهاز الهضمي والكبد والمناظير — مستشفيات هيئة الشرطة",
+        "الاسم الكامل: د. مدحت حسن صديق السحار؛ دكتوراه الباطنة والجهاز الهضمي، جامعة عين شمس",
+        "دور قيادي في الجمعية البحثية المصرية لأمراض الكبد والجهاز الهضمي"
       ],
       "fr": [
-        "Consultant en Gastro-entérologie, Hépatologie et Endoscopie - Police Hospitals"
+        "Consultant en gastro-entérologie, hépatologie et endoscopie — Hôpitaux de la Police",
+        "Nom complet : Dr Medhat Hassan Seddik ElSahhar ; Doctorat (MD) en médecine interne et gastro-entérologie, Université Ain Shams",
+        "Rôle dirigeant au sein de la Société égyptienne de recherche sur les maladies du foie et du tube digestif"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Medhat ElSahhar — Consultant of Gastroenterology, Hepatology & Endoscopy - Police Hospitals.",
-        "ar": "د. مدحت السحار — استشاري الجهاز الهضمى والكبد والمناظير بمستشفيات هيئه الشرطة.",
-        "fr": "Dr Medhat ElSahhar — Consultant en Gastro-entérologie, Hépatologie et Endoscopie - Police Hospitals."
+        "en": "Dr. Medhat ElSahhar — Consultant of Gastroenterology, Hepatology & Endoscopy at the Police Hospitals (MD, Ain Shams University), consulting at Al Salam Hospital — Mohandessin.",
+        "ar": "د. مدحت السحار — استشاري الجهاز الهضمي والكبد والمناظير بمستشفيات هيئة الشرطة (دكتوراه جامعة عين شمس)، واستشاري بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Medhat ElSahhar — Consultant en gastro-entérologie, hépatologie et endoscopie aux Hôpitaux de la Police (MD, Université Ain Shams), exerçant à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Abbasseya",
+            "ar": "عيادة خاصة — العباسية",
+            "fr": "Cabinet privé — Abbassiya"
+          },
+          "address": {
+            "en": "5 Ramses Extension St., Al-Moltaka Towers, Tower B, 8th Floor, Apt. 2 (opposite Misr Travel Tower), Abbasseya, Cairo",
+            "ar": "5 شارع امتداد رمسيس، أبراج الملتقى، برج ب، الدور الثامن، شقة 2 (أمام برج مصر للسياحة)، العباسية، القاهرة",
+            "fr": "5 rue d'extension Ramsès, tours Al-Moltaka, tour B, 8e étage, appt. 2 (face à la tour Misr Travel), Abbassiya, Le Caire"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -7370,31 +7835,57 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "El Sahel Teaching Hospital (GOTHI)"
     },
     "bioLines": {
       "en": [
-        "Consultant of Orthopedic & Trauma Surgery and chairman of the Orthopaedic Advisiory Committee - Teaching Hospitals and Instituttes"
+        "Professor & Consultant Orthopedic Surgeon — El Sahel Teaching Hospital (GOTHI), Chairman of the Orthopaedic Advisory Committee, Teaching Hospitals & Institutes",
+        "Full name: Prof. Dr. Emad Samuel Boles Saweeres; MD, FRCS, FRCS (Tr & Orth), FFSTEd — Royal College of Surgeons of Edinburgh (International Surgical Ambassador)",
+        "Scientific Council member — Arab Board in Orthopaedics and Egyptian Fellowship in Orthopaedics and Trauma (EFOT); AOTrauma 2019 \"Innovation in Education\" Award",
+        "Clinical focus: hip and knee arthroplasty, arthroscopy and sports medicine (ACL reconstruction), orthopedic biomechanics, and surgical education"
       ],
       "ar": [
-        "استشاري جراحة العظام والمفاصل ورئيس اللجنة الاستشارية لجراحة العظام - المستشفيات والمعاهد التعليمية",
-        "حجز موعد"
+        "أستاذ واستشاري جراحة العظام والمفاصل — مستشفى الساحل التعليمي، ورئيس اللجنة الاستشارية لجراحة العظام بالمستشفيات والمعاهد التعليمية",
+        "الاسم الكامل: أ.د. عماد صموئيل بولس ساويرس؛ دكتوراه (MD) وزميل كلية الجراحين الملكية بإدنبرة FRCS وFRCS (Tr & Orth) وFFSTEd (سفير جراحي دولي)",
+        "عضو المجلس العلمي للبورد العربي والزمالة المصرية لجراحة العظام والكسور (EFOT)؛ حاصل على جائزة AOTrauma لعام 2019 للابتكار في التعليم الطبي",
+        "مجالات التخصص: جراحات تغيير مفاصل الورك والركبة، المناظير وإصابات الملاعب (الرباط الصليبي)، الميكانيكا الحيوية للعظام، والتعليم الجراحي"
       ],
       "fr": [
-        "Consultant en Orthopedic et Traumatologie Chirurgie et chairman de the Orthopaedic Advisiory Committee - Teaching Hospitals et Instituttes"
+        "Professeur et consultant en chirurgie orthopédique — Hôpital universitaire El Sahel (GOTHI), président du Comité consultatif d'orthopédie des Hôpitaux et Instituts universitaires",
+        "Nom complet : Pr Dr Emad Samuel Boles Saweeres ; MD, FRCS, FRCS (Tr & Orth), FFSTEd — Royal College of Surgeons of Edinburgh (Ambassadeur chirurgical international)",
+        "Membre du Conseil scientifique de l'Arab Board en orthopédie et du Fellowship égyptien (EFOT) ; prix AOTrauma 2019 « Innovation in Education »",
+        "Domaines cliniques : arthroplastie de la hanche et du genou, arthroscopie et médecine du sport (reconstruction du LCA), biomécanique orthopédique et pédagogie chirurgicale"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Emad Samuel Sawiris — Consultant of Orthopedic & Trauma Surgery and chairman of the Orthopaedic Advisiory Committee - Teaching Hospitals and Instituttes.",
-        "ar": "د. عماد صموئيل ساويرس — استشاري جراحة العظام والمفاصل ورئيس اللجنة الاستشارية لجراحة العظام - المستشفيات والمعاهد التعليمية.",
-        "fr": "Dr Emad Samuel Sawiris — Consultant en Orthopédie et Traumatologie Chirurgie et chairman de the Orthopaedic Advisiory Committee - Teaching Hospitals et Instituttes."
+        "en": "Prof. Dr. Emad Samuel Sawiris — Professor & Consultant of Orthopedic & Trauma Surgery at El Sahel Teaching Hospital (FRCS Edinburgh), Chairman of the Orthopaedic Advisory Committee for Teaching Hospitals and Institutes.",
+        "ar": "أ.د. عماد صموئيل ساويرس — أستاذ واستشاري جراحة العظام والمفاصل بمستشفى الساحل التعليمي (زميل كلية الجراحين الملكية بإدنبرة)، ورئيس اللجنة الاستشارية لجراحة العظام بالمستشفيات والمعاهد التعليمية.",
+        "fr": "Pr Dr Emad Samuel Sawiris — Professeur et consultant en chirurgie orthopédique et traumatologique à l'Hôpital universitaire El Sahel (FRCS Édimbourg), président du Comité consultatif d'orthopédie des Hôpitaux et Instituts universitaires."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Shubra",
+            "ar": "عيادة خاصة — شبرا",
+            "fr": "Cabinet privé — Choubra"
+          },
+          "address": {
+            "en": "121 Shubra St., Good Shepherd Administrative Bldg., 7th Floor, Apt. 4, Cairo",
+            "ar": "121 شارع شبرا، مبنى الراعي الصالح الإداري، الدور السابع، شقة 4، القاهرة",
+            "fr": "121 rue Choubra, immeuble administratif du Bon Pasteur, 7e étage, appt. 4, Le Caire"
+          },
+          "phone": "0222055694"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -7467,31 +7958,54 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Hearing and Speech Institute"
     },
     "bioLines": {
       "en": [
-        "Consultant of Audiology & vestibular Medicine - Hearing and Speech Institute"
+        "Consultant & Head of Audiology and Vestibular Medicine Department — National Hearing and Speech Institute, Imbaba",
+        "Additional hospital affiliation: Farid Habib Hospital, El Obour City",
+        "Clinical focus: adult and pediatric hearing and balance disorders, early newborn hearing screening, cochlear implant follow-up, and vertigo/tinnitus evaluation"
       ],
       "ar": [
-        "استشاري السمعيات والطب الدهليزي - المعهد القومي للسمع والكلام",
-        "حجز موعد"
+        "استشاري ورئيس قسم طب السمع والاتزان (الطب الدهليزي) — المعهد القومي للسمع والكلام بإمبابة",
+        "انتساب طبي إضافي: مستشفى فريد حبيب، مدينة العبور",
+        "مجالات التخصص: اضطرابات السمع والاتزان لدى الأطفال والكبار، المسح السمعي المبكر لحديثي الولادة، متابعة حالات زراعة القوقعة، وتشخيص الدوار وطنين الأذن"
       ],
       "fr": [
-        "Consultant en Audiologie et vestibular Médecine - Hearing et Speech Institute"
+        "Consultante et cheffe du service d'audiologie et de médecine vestibulaire — Institut national de l'audition et de la parole, Imbaba",
+        "Affiliation hospitalière complémentaire : Hôpital Farid Habib, ville d'El Obour",
+        "Domaines cliniques : troubles de l'audition et de l'équilibre chez l'enfant et l'adulte, dépistage néonatal précoce, suivi d'implants cochléaires et bilan des vertiges et acouphènes"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Hoda Ishak Abou Moussa — Consultant of Audiology & vestibular Medicine - Hearing and Speech Institute.",
-        "ar": "د. هدى أبو موسى — استشاري السمعيات والطب الدهليزي - المعهد القومي للسمع والكلام.",
-        "fr": "Dr Hoda Ishak Abou Moussa — Consultant en Audiologie et vestibular Médecine - Hearing et Speech Institute."
+        "en": "Dr. Hoda Ishak Abou Moussa — Consultant & Head of Audiology and Vestibular Medicine at the National Hearing and Speech Institute, consulting at Al Salam Hospital — Mohandessin.",
+        "ar": "د. هدى إسحق أبو موسى — استشاري ورئيس قسم السمعيات والطب الدهليزي بالمعهد القومي للسمع والكلام، واستشاري بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Hoda Ishak Abou Moussa — Consultante et cheffe du service d'audiologie et de médecine vestibulaire à l'Institut national de l'audition et de la parole, exerçant à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Farid Habib Hospital",
+            "ar": "مستشفى فريد حبيب",
+            "fr": "Hôpital Farid Habib"
+          },
+          "address": {
+            "en": "El Obour City, Greater Cairo",
+            "ar": "مدينة العبور، القاهرة الكبرى",
+            "fr": "Ville d'El Obour, Grand Caire"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -7583,27 +8097,50 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Neurosurgery &Spinal Surgery"
+        "Consultant of Neurosurgery & Spinal Surgery — Member of the American Association of Neurological Surgeons (AANS)",
+        "Over 20 years of experience in complex cranial, spinal, and pediatric neurosurgical procedures",
+        "Clinical focus: microscopic and endoscopic spine surgery, spinal fusion and decompression, brain tumor microsurgery, Deep Brain Stimulation (DBS) for movement disorders, and endoscopic pituitary surgery"
       ],
       "ar": [
-        "استشاري جراحة المخ و الأعصاب والعمود الفقري",
-        "حجز موعد"
+        "استشاري جراحة المخ والأعصاب والعمود الفقري — عضو الجمعية الأمريكية لجراحي المخ والأعصاب (AANS)",
+        "خبرة تمتد لأكثر من 20 عاماً في جراحات المخ والعمود الفقري الدقيقة والمعقدة وجراحات أعصاب الأطفال",
+        "مجالات التخصص: جراحات العمود الفقري بالميكروسكوب والمنظار وتثبيت الفقرات وتوسيع القناة العصبية، استئصال أورام المخ، التحفيز العميق للدماغ (DBS)، وجراحات الغدة النخامية بالمنظار"
       ],
       "fr": [
-        "Consultant en NeChirurgie urologique &Spinal Chirurgie"
+        "Consultant en neurochirurgie et chirurgie du rachis — Membre de l'American Association of Neurological Surgeons (AANS)",
+        "Plus de 20 ans d'expérience en neurochirurgie crânienne, rachidienne et pédiatrique complexe",
+        "Domaines cliniques : chirurgie rachidienne microchirurgicale et endoscopique, arthrodèse et décompression, microchirurgie des tumeurs cérébrales, stimulation cérébrale profonde (DBS) et chirurgie hypophysaire endoscopique"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Walid Fouad Elhoshy — Consultant of Neurosurgery &Spinal Surgery.",
-        "ar": "د. وليد فؤاد الحوشى — استشاري جراحة المخ و الأعصاب والعمود الفقري.",
-        "fr": "Dr Walid Fouad Elhoshy — Consultant en NeChirurgie urologique &Chirurgie du rachis."
+        "en": "Prof. Dr. Walid Fouad Elhoshy — Consultant of Neurosurgery & Spinal Surgery and Member of the American Association of Neurological Surgeons (AANS), consulting at Al Salam Hospital — Mohandessin.",
+        "ar": "أ.د. وليد فؤاد الحوشي — استشاري جراحة المخ والأعصاب والعمود الفقري وعضو الجمعية الأمريكية لجراحي المخ والأعصاب، واستشاري بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Walid Fouad Elhoshy — Consultant en neurochirurgie et chirurgie du rachis, membre de l'AANS, exerçant à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Neuro Espitalia Hospital — 6th of October",
+            "ar": "مستشفى نيورو إسبيتاليا — 6 أكتوبر",
+            "fr": "Hôpital Neuro Espitalia — 6 Octobre"
+          },
+          "address": {
+            "en": "52 Abdel Aziz Pasha Fahmy St., Distinguished District (Hospitals Area), 6th of October City, Giza",
+            "ar": "52 شارع عبد العزيز باشا فهمي، المنطقة المتميزة (أرض المستشفيات)، مدينة 6 أكتوبر، الجيزة",
+            "fr": "52 rue Abdel Aziz Pasha Fahmy, quartier distingué (zone des hôpitaux), ville du 6 Octobre, Gizeh"
+          },
+          "phone": "15235 / 0225869777 / +201508888770"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -7695,27 +8232,50 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Obstetrics & Gynecology"
+        "Consultant of Obstetrics, Gynecology, Infertility & ICSI — Member of the Royal College of Obstetricians and Gynaecologists (MRCOG), London",
+        "Extensive clinical experience spanning approximately 25 years in Egypt and 6 years in the United Kingdom",
+        "Clinical focus: IVF/ICSI, gynecological laparoscopy, infertility management, and early detection of congenital and genetic fetal anomalies"
       ],
       "ar": [
-        "استشاري أمراض النساء والتوليد",
-        "حجز موعد"
+        "استشاري أمراض النساء والتوليد والعقم والحقن المجهري — عضو الكلية الملكية البريطانية لأطباء النساء والتوليد (MRCOG)",
+        "خبرة طبية واسعة تمتد لنحو 25 عاماً في مصر و6 سنوات في المملكة المتحدة",
+        "مجالات التخصص: الحقن المجهري وأطفال الأنابيب، جراحات المناظير النسائية، علاج تأخر الإنجاب، والكشف المبكر عن العيوب الخلقية والوراثية للجنين"
       ],
       "fr": [
-        "Consultant en Gynécologie-Obstétrique"
+        "Consultant en obstétrique, gynécologie, fertilité et ICSI — Membre du Royal College of Obstetricians and Gynaecologists (MRCOG), Londres",
+        "Vaste expérience clinique d'environ 25 ans en Égypte et 6 ans au Royaume-Uni",
+        "Domaines cliniques : FIV/ICSI, cœlioscopie gynécologique, prise en charge de l'infertilité et dépistage précoce des anomalies fœtales congénitales et génétiques"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Samy Mounir Asaad — Consultant of Obstetrics & Gynecology.",
-        "ar": "د. سامي منير أسعد — استشاري أمراض النساء والتوليد.",
-        "fr": "Dr Samy Mounir Asaad — Consultant en Gynécologie-Obstétrique."
+        "en": "Dr. Samy Mounir Asaad — Consultant of Obstetrics, Gynecology & ICSI (MRCOG, London) with UK and Egyptian clinical experience, consulting at Al Salam Hospital — Mohandessin.",
+        "ar": "د. سامي منير أسعد — استشاري أمراض النساء والتوليد والحقن المجهري (MRCOG، لندن)، واستشاري بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Samy Mounir Asaad — Consultant en obstétrique, gynécologie et ICSI (MRCOG, Londres), exerçant à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Shubra",
+            "ar": "عيادة خاصة — شبرا",
+            "fr": "Cabinet privé — Choubra"
+          },
+          "address": {
+            "en": "53 Shubra St., 6th Floor (above Raneen Mall), Shubra, Cairo",
+            "ar": "53 شارع شبرا، الدور السادس (أعلى مول رنين)، شبرا، القاهرة",
+            "fr": "53 rue Choubra, 6e étage (au-dessus du centre commercial Raneen), Choubra, Le Caire"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -8527,27 +9087,47 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Orthopedic & Trauma Surgery"
+        "Consultant of Orthopedic & Trauma Surgery — Al Salam Hospital, Mohandessin",
+        "Full name: Dr. Samy Albert Riad; additional hospital affiliation at Farid Habib Hospital, El Obour City"
       ],
       "ar": [
-        "استشاري جراحة العظام والكسور",
-        "حجز موعد"
+        "استشاري جراحة العظام والكسور — مستشفى السلام بالمهندسين",
+        "الاسم الكامل: د. سامي البير رياض؛ انتساب طبي إضافي بمستشفى فريد حبيب، مدينة العبور"
       ],
       "fr": [
-        "Consultant en Orthopedic et Traumatologie Chirurgie"
+        "Consultant en chirurgie orthopédique et traumatologique — Hôpital Al Salam, Mohandessin",
+        "Nom complet : Dr Samy Albert Riad ; affiliation hospitalière complémentaire à l'Hôpital Farid Habib, ville d'El Obour"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Samy Albert — Consultant of Orthopedic & Trauma Surgery.",
-        "ar": "د. سامي البير — استشاري جراحة العظام والكسور.",
-        "fr": "Dr Samy Albert — Consultant en Orthopédie et Traumatologie Chirurgie."
+        "en": "Dr. Samy Albert — Consultant of Orthopedic & Trauma Surgery at Al Salam Hospital — Mohandessin and Farid Habib Hospital.",
+        "ar": "د. سامي البير — استشاري جراحة العظام والكسور بمستشفى السلام بالمهندسين ومستشفى فريد حبيب.",
+        "fr": "Dr Samy Albert — Consultant en chirurgie orthopédique et traumatologique à l'Hôpital Al Salam — Mohandessin et à l'Hôpital Farid Habib."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Farid Habib Hospital",
+            "ar": "مستشفى فريد حبيب",
+            "fr": "Hôpital Farid Habib"
+          },
+          "address": {
+            "en": "El Obour City, Greater Cairo",
+            "ar": "مدينة العبور، القاهرة الكبرى",
+            "fr": "Ville d'El Obour, Grand Caire"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -8639,27 +9219,50 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Cardiology - National Heart Institute"
+        "Consultant of Cardiology — National Heart Institute, Giza/Cairo",
+        "Full name: Dr. Emmanuel Louka Aziz",
+        "Peer-reviewed clinical research co-author on early versus late intervention in high-risk non-ST-elevation myocardial infarction (JMiSR, 2022)"
       ],
       "ar": [
-        "استشاري أمراض القلب - معهد القلب القومي",
-        "حجز موعد"
+        "استشاري أمراض القلب — معهد القلب القومي",
+        "الاسم الكامل: د. عمانوئيل لوقا عزيز",
+        "باحث مشارك في دراسة سريرية محكمة حول التدخل المبكر مقابل المتأخر في حالات احتشاء عضلة القلب عالي الخطورة (JMiSR، 2022)"
       ],
       "fr": [
-        "Consultant en Cardiologie - Institut national du cœur"
+        "Consultant en cardiologie — Institut national du cœur (NHI)",
+        "Nom complet : Dr Emmanuel Louka Aziz",
+        "Co-auteur d'une étude clinique à comité de lecture sur l'intervention précoce versus tardive dans l'infarctus NSTEMI à haut risque (JMiSR, 2022)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Emmanuel Louka — Consultant of Cardiology - National Heart Institute.",
-        "ar": "د. عمانوئيل لوقا — استشاري أمراض القلب - معهد القلب القومي.",
-        "fr": "Dr Emmanuel Louka — Consultant en Cardiologie - Institut national du cœur."
+        "en": "Dr. Emmanuel Louka — Consultant of Cardiology at the National Heart Institute, consulting at Al Salam Hospital — Mohandessin.",
+        "ar": "د. عمانوئيل لوقا — استشاري أمراض القلب بمعهد القلب القومي، واستشاري بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Emmanuel Louka — Consultant en cardiologie à l'Institut national du cœur, exerçant à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Shubra",
+            "ar": "عيادة خاصة — شبرا",
+            "fr": "Cabinet privé — Choubra"
+          },
+          "address": {
+            "en": "258 Shubra St., Cairo",
+            "ar": "258 شارع شبرا، القاهرة",
+            "fr": "258 rue Choubra, Le Caire"
+          },
+          "phone": "0222008309 / 01223980309"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -8996,27 +9599,47 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Otolaryngology"
+        "Consultant of Otolaryngology (ENT) — Al Salam Hospital, Mohandessin",
+        "Clinical focus: adult and pediatric ENT care, hearing and balance disorders, and endoscopic ear, nose, and throat surgery"
       ],
       "ar": [
-        "استشاري جراحة الأنف والأذن والحنجرة",
-        "حجز موعد"
+        "استشاري جراحة الأنف والأذن والحنجرة — مستشفى السلام بالمهندسين",
+        "مجالات التخصص: أمراض الأنف والأذن والحنجرة للبالغين والأطفال، اضطرابات السمع والاتزان، ومناظير وجراحات الأنف والأذن"
       ],
       "fr": [
-        "Consultant en ORL (Oto-rhino-laryngologie)"
+        "Consultant en oto-rhino-laryngologie (ORL) — Hôpital Al Salam, Mohandessin",
+        "Domaines cliniques : ORL adulte et pédiatrique, troubles de l'audition et de l'équilibre, chirurgie endoscopique de l'oreille, du nez et de la gorge"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Emad Helmy Labib — Consultant of Otolaryngology.",
-        "ar": "د. عماد حلمي — استشاري جراحة الأنف والأذن والحنجرة.",
-        "fr": "Dr Emad Helmy Labib — Consultant en ORL (Oto-rhino-laryngologie)."
+        "en": "Dr. Emad Helmy Labib — Consultant of Otolaryngology (ENT) at Al Salam Hospital — Mohandessin, with a private clinic in El Daher, Cairo.",
+        "ar": "د. عماد حلمي لبيب — استشاري جراحة الأنف والأذن والحنجرة بمستشفى السلام بالمهندسين، وصاحب عيادة خاصة بالظاهر، القاهرة.",
+        "fr": "Dr Emad Helmy Labib — Consultant en oto-rhino-laryngologie (ORL) à l'Hôpital Al Salam — Mohandessin, avec cabinet privé à El Daher, Le Caire."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — El Daher",
+            "ar": "عيادة خاصة — الظاهر",
+            "fr": "Cabinet privé — El Daher"
+          },
+          "address": {
+            "en": "4 Fakhry Square, El Daher, Cairo",
+            "ar": "4 ميدان فخري، الظاهر، القاهرة",
+            "fr": "4 place Fakhry, El Daher, Le Caire"
+          },
+          "phone": "0225927476"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -9235,27 +9858,47 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Cardiology"
+        "Consultant of Cardiology & Vascular Diseases (PhD in Cardiology)",
+        "Clinical focus: coronary artery disease, angina pectoris, cardiovascular disorders, and women's heart health"
       ],
       "ar": [
-        "استشاري أمراض القلب",
-        "حجز موعد"
+        "استشاري أمراض القلب والأوعية الدموية (دكتوراه أمراض القلب)",
+        "مجالات التخصص: أمراض شرايين القلب، الذبحة الصدرية، أمراض القلب والأوعية الدموية، وأمراض القلب لدى النساء"
       ],
       "fr": [
-        "Consultant en Cardiologie"
+        "Consultant en cardiologie et maladies vasculaires (Doctorat en cardiologie)",
+        "Domaines cliniques : coronaropathie, angine de poitrine, maladies cardiovasculaires et cardiologie de la femme"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Rafik William Morcos — Consultant of Cardiology.",
-        "ar": "د. رفيق وليم — استشاري أمراض القلب.",
-        "fr": "Dr Rafik William Morcos — Consultant en Cardiologie."
+        "en": "Dr. Rafik William Morcos — Consultant of Cardiology & Vascular Diseases (PhD in Cardiology), consulting at Al Salam Hospital — Mohandessin.",
+        "ar": "د. رفيق وليم مرقص — استشاري أمراض القلب والأوعية الدموية (دكتوراه أمراض القلب)، واستشاري بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Rafik William Morcos — Consultant en cardiologie et maladies vasculaires (Doctorat en cardiologie), exerçant à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — El Haram",
+            "ar": "عيادة خاصة — الهرم",
+            "fr": "Cabinet privé — El Haram"
+          },
+          "address": {
+            "en": "43 Teraet El-Zomor St., El Omraneya El Sharkeya, El Haram, Giza",
+            "ar": "43 شارع ترعة الزمر، العمرانية الشرقية، الهرم، الجيزة",
+            "fr": "43 rue Teraet El-Zomor, El Omraneya El Sharkeya, El Haram, Gizeh"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -10485,31 +11128,57 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Ain Shams University"
     },
     "bioLines": {
       "en": [
-        "Consultant of Psychiatry"
+        "Consultant of Psychiatry — Full name: Dr. Shahira Samy Ibrahim Hanna",
+        "PhD in Psychiatry, Ain Shams University",
+        "Diploma in Psychiatry, University of London, UK",
+        "MSc in Neuropsychiatry, Cairo University"
       ],
       "ar": [
-        "استشاري الأمراض النفسية",
-        "حجز موعد"
+        "استشاري الطب النفسي — الاسم الكامل: د. شهيرة سامي إبراهيم حنا",
+        "دكتوراه فلسفة الطب النفسي، جامعة عين شمس",
+        "دبلوم الأمراض النفسية، جامعة لندن، المملكة المتحدة",
+        "ماجستير الأمراض النفسية والعصبية، جامعة القاهرة"
       ],
       "fr": [
-        "Consultant en Psychiatrie"
+        "Consultante en psychiatrie — Nom complet : Dr Shahira Samy Ibrahim Hanna",
+        "Doctorat (PhD) en psychiatrie, Université Ain Shams",
+        "Diplôme en psychiatrie, Université de Londres, Royaume-Uni",
+        "Master (MSc) en neuropsychiatrie, Université du Caire"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Shahira Samy — Consultant of Psychiatry.",
-        "ar": "د. شهيره سامي — استشاري الأمراض النفسية.",
-        "fr": "Dr Shahira Samy — Consultant en Psychiatrie."
+        "en": "Dr. Shahira Samy — Consultant of Psychiatry (PhD, Ain Shams University; Diploma, University of London; MSc, Cairo University), consulting at Al Salam Hospital — Mohandessin.",
+        "ar": "د. شهيرة سامي — استشاري الأمراض النفسية (دكتوراه جامعة عين شمس، دبلوم جامعة لندن، ماجستير جامعة القاهرة)، واستشاري بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Shahira Samy — Consultante en psychiatrie (PhD, Université Ain Shams ; diplôme de l'Université de Londres ; MSc, Université du Caire), exerçant à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Mohandessin",
+            "ar": "عيادة خاصة — المهندسين",
+            "fr": "Cabinet privé — Mohandessin"
+          },
+          "address": {
+            "en": "4 Jeddah St., off Syria St., Mohandessin / Dokki, Giza",
+            "ar": "4 شارع جدة، متفرع من شارع سوريا، المهندسين / الدقي، الجيزة",
+            "fr": "4 rue Jeddah, via rue Syria, Mohandessin / Dokki, Gizeh"
+          },
+          "phone": "0237497431"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -10586,27 +11255,50 @@
     },
     "bioLines": {
       "en": [
-        "Consultant of Cardiology - National Heart Institute"
+        "Consultant of Cardiology & Interventional Cardiology — National Heart Institute, Giza/Cairo",
+        "Peer-reviewed clinical research co-author on heart failure, cardiomyopathy, and cardiovascular biomarkers (PubMed-indexed)",
+        "Clinical focus: interventional cardiology, heart failure management, and cardiovascular diagnostics"
       ],
       "ar": [
-        "استشاري أمراض القلب - معهد القلب القومي",
-        "حجز موعد"
+        "استشاري أمراض القلب والقسطرة التداخلية — معهد القلب القومي",
+        "باحث مشارك في دراسات سريرية محكمة حول قصور عضلة القلب والمؤشرات الحيوية لأمراض القلب (مفهرسة في PubMed)",
+        "مجالات التخصص: قسطرة القلب التداخلية، علاج قصور عضلة القلب، وتشخيص أمراض القلب والأوعية الدموية"
       ],
       "fr": [
-        "Consultant en Cardiologie - Institut national du cœur"
+        "Consultant en cardiologie et cardiologie interventionnelle — Institut national du cœur (NHI)",
+        "Co-auteur de recherches cliniques indexées sur PubMed concernant l'insuffisance cardiaque, les cardiomyopathies et les biomarqueurs cardiovasculaires",
+        "Domaines cliniques : cardiologie interventionnelle, prise en charge de l'insuffisance cardiaque et diagnostic cardiovasculaire"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Osama Louis — Consultant of Cardiology - National Heart Institute.",
-        "ar": "د. أسامة لويس — استشاري أمراض القلب - معهد القلب القومي.",
-        "fr": "Dr Osama Louis — Consultant en Cardiologie - Institut national du cœur."
+        "en": "Dr. Osama Louis — Consultant of Cardiology & Interventional Cardiology at the National Heart Institute, consulting at Al Salam Hospital — Mohandessin.",
+        "ar": "د. أسامة لويس — استشاري أمراض القلب والقسطرة التداخلية بمعهد القلب القومي، واستشاري بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Osama Louis — Consultant en cardiologie et cardiologie interventionnelle à l'Institut national du cœur, exerçant à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "El Karma Clinics — Heliopolis",
+            "ar": "عيادات الكرمة — مصر الجديدة",
+            "fr": "Cliniques El Karma — Héliopolis"
+          },
+          "address": {
+            "en": "225 El Hegaz St., Heliopolis, Cairo",
+            "ar": "225 شارع الحجاز، مصر الجديدة، القاهرة",
+            "fr": "225 rue El Hegaz, Héliopolis, Le Caire"
+          },
+          "phone": "01095500812 / 01091133319"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -10709,31 +11401,62 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Ain Shams University"
     },
     "bioLines": {
       "en": [
-        "Consultant of Vascular & Endovascular Surgery - Dean of the Institute of Diabetes & Endocrinology"
+        "Consultant of Vascular & Endovascular Surgery — Dean of the National Institute of Diabetes & Endocrinology and Head of its Vascular Surgery & Diabetic Foot Department",
+        "PhD in Surgery, Ain Shams University; MBBCh and MSc, Faculty of Medicine, Cairo University (Kasr Al-Ainy)",
+        "Fellowship of Endovascular Intervention — University Hospital Schleswig-Holstein, Kiel Campus, Germany",
+        "Board/member affiliation: Egypt Africa Vein Lymph Association (EAVLA)",
+        "Clinical focus: diabetic foot surgery, peripheral arterial disease and endovascular catheterization, minimally invasive varicose vein treatment (laser, radiofrequency, sclerotherapy), and venous/arterial thrombosis"
       ],
       "ar": [
-        "استشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية - عميد معهد السكر والغدد الصماء",
-        "حجز موعد"
+        "استشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية — عميد المعهد القومي للسكر والغدد الصماء ورئيس قسم جراحة الأوعية الدموية والقدم السكري بالمعهد",
+        "دكتوراه الجراحة من جامعة عين شمس؛ بكالوريوس وماجستير الطب والجراحة من كلية الطب جامعة القاهرة (قصر العيني)",
+        "زمالة الأوعية الدموية التداخلية — مستشفى جامعة شلسفيغ هولشتاين، حرم كيل، ألمانيا",
+        "عضو الجمعية المصرية الإفريقية لجراحات الأوعية الدموية والأطراف (EAVLA)",
+        "مجالات التخصص: جراحة القدم السكري، انسداد الشرايين الطرفية والقسطرة التداخلية، علاج دوالي الساقين بدون جراحة (الليزر، التردد الحراري، الحقن)، وإذابة الجلطات الوريدية والشريانية"
       ],
       "fr": [
-        "Consultant en Vasculaire et Endovascular Chirurgie - Dean de the Institute de Diabétologie et Endocrinologie"
+        "Consultant en chirurgie vasculaire et endovasculaire — Doyen de l'Institut national du diabète et d'endocrinologie et chef de son service de chirurgie vasculaire et pied diabétique",
+        "Doctorat (PhD) en chirurgie, Université Ain Shams ; MBBCh et MSc, Faculté de médecine, Université du Caire (Kasr Al-Ainy)",
+        "Fellowship en intervention endovasculaire — Hôpital universitaire Schleswig-Holstein, campus de Kiel, Allemagne",
+        "Membre de l'Egypt Africa Vein Lymph Association (EAVLA)",
+        "Domaines cliniques : chirurgie du pied diabétique, artériopathie périphérique et cathétérisme endovasculaire, traitement mini-invasif des varices (laser, radiofréquence, sclérothérapie) et thromboses veineuses et artérielles"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Ihab Nabil Amin Hanna — Consultant of Vascular & Endovascular Surgery - Dean of the Institute of Diabetes & Endocrinology.",
-        "ar": "د. ايهاب نبيل أمين حنا — استشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية - عميد معهد السكر والغدد الصماء.",
-        "fr": "Dr Ihab Nabil Amin Hanna — Consultant en Vasculaire et Endovascular Chirurgie - Dean de the Institute de Diabétologie et Endocrinologie."
+        "en": "Dr. Ihab Nabil Amin Hanna — Consultant of Vascular & Endovascular Surgery, Dean of the National Institute of Diabetes & Endocrinology (PhD, Ain Shams University; Kiel Fellowship, Germany), consulting at Al Salam Hospital — Mohandessin.",
+        "ar": "د. إيهاب نبيل أمين حنا — استشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية وعميد المعهد القومي للسكر والغدد الصماء (دكتوراه جامعة عين شمس وزمالة كيل بألمانيا)، واستشاري بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Ihab Nabil Amin Hanna — Consultant en chirurgie vasculaire et endovasculaire, doyen de l'Institut national du diabète et d'endocrinologie (PhD, Université Ain Shams ; Fellowship de Kiel, Allemagne), exerçant à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "GulfMed Healthcare Clinics — New Cairo",
+            "ar": "عيادات جولفميد للرعاية الصحية — التجمع الخامس",
+            "fr": "Cliniques GulfMed Healthcare — Nouveau Caire"
+          },
+          "address": {
+            "en": "Eterna Healthcare City, Mivida Compound, 2 South 90th St., Capita Bldg., Ground Floor, Unit 14, Fifth Settlement, New Cairo",
+            "ar": "مدينة الرعاية الصحية إيترنا، كمبوند ميفيدا، 2 شارع التسعين الجنوبي، مبنى كابيتا، الدور الأرضي، الوحدة 14، التجمع الخامس، القاهرة الجديدة",
+            "fr": "Eterna Healthcare City, complexe Mivida, 2 rue du 90 Sud, immeuble Capita, rez-de-chaussée, unité 14, 5e arrondissement, Nouveau Caire"
+          },
+          "phone": "+201044437797 / +201508888770"
+        }
+      ],
       "languages": [
         "Arabic",
-        "English"
-      ]
+        "English",
+        "German"
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified",
+        "German": "inferred_education"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -10921,31 +11644,37 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University"
     },
     "bioLines": {
       "en": [
-        "Consultant of Orthopedic & Trauma Surgery"
+        "Consultant of Orthopedic & Trauma Surgery — PhD in Orthopedic & Joint Surgery, Cairo University (Kasr Al-Ainy)",
+        "Clinical focus: primary and revision joint replacement surgery, orthopedic trauma, and sports injuries"
       ],
       "ar": [
-        "استشاري جراحة العظام والكسور",
-        "حجز موعد"
+        "استشاري جراحة العظام والكسور والمفاصل — دكتوراه جراحة العظام والمفاصل، جامعة القاهرة (قصر العيني)",
+        "مجالات التخصص: جراحات تغيير المفاصل الصناعية وحالات مراجعة المفصل، الكسور، وإصابات الملاعب"
       ],
       "fr": [
-        "Consultant en Orthopedic et Traumatologie Chirurgie"
+        "Consultant en chirurgie orthopédique et traumatologique — Doctorat (PhD) en chirurgie orthopédique et articulaire, Université du Caire (Kasr Al-Ainy)",
+        "Domaines cliniques : arthroplastie primaire et chirurgie de révision prothétique, traumatologie orthopédique et traumatismes sportifs"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Fady Nabil Youssef Sabry — Consultant of Orthopedic & Trauma Surgery.",
-        "ar": "د. فادي نبيل يوسف — استشاري جراحة العظام والكسور.",
-        "fr": "Dr Fady Nabil Youssef Sabry — Consultant en Orthopédie et Traumatologie Chirurgie."
+        "en": "Dr. Fady Nabil Youssef Sabry — Consultant of Orthopedic & Trauma Surgery (PhD, Cairo University — Kasr Al-Ainy), consulting at Al Salam Hospital — Mohandessin.",
+        "ar": "د. فادي نبيل يوسف صبري — استشاري جراحة العظام والكسور (دكتوراه جامعة القاهرة — قصر العيني)، بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Fady Nabil Youssef Sabry — Consultant en chirurgie orthopédique et traumatologique (PhD, Université du Caire — Kasr Al-Ainy), exerçant à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -11033,31 +11762,70 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University"
     },
     "bioLines": {
       "en": [
-        "Consultant of Orthopedic & Trauma Surgery"
+        "Consultant of Orthopedic, Joint & Trauma Surgery — MD/PhD in Orthopedic & Joint Surgery, Faculty of Medicine, Cairo University (Kasr Al-Ainy)",
+        "Fellow of the European Board of Orthopaedics and Traumatology (FEBOT, France); Member of the Royal College of Surgeons of England (MRCS); Egyptian Fellowship in Orthopaedics & Trauma",
+        "Founder of Kaissar Clinics (El Shorouk City); affiliated consultant at El Helal Hospital",
+        "Clinical focus: hip and knee joint replacement, arthroscopy and sports injuries, spine surgery, adult trauma and fractures, and orthopedic oncology"
       ],
       "ar": [
-        "استشاري جراحة العظام والكسور",
-        "حجز موعد"
+        "استشاري جراحة العظام والمفاصل والكسور — دكتوراه جراحة العظام والمفاصل، كلية الطب، جامعة القاهرة (قصر العيني)",
+        "زميل البورد الأوروبي لجراحة العظام والمفاصل بفرنسا (FEBOT)؛ عضو الكلية الملكية للجراحين بإنجلترا (MRCS)؛ حاصل على الزمالة المصرية لجراحة العظام والكسور",
+        "مؤسس عيادات قيصر كلينيك بمدينة الشروق، واستشاري بمستشفى الهلال",
+        "مجالات التخصص: تغيير مفاصل الركبة والفخذ، المناظير وإصابات الملاعب، جراحات العمود الفقري، الكسور، وأورام العظام"
       ],
       "fr": [
-        "Consultant en Orthopedic et Traumatologie Chirurgie"
+        "Consultant en chirurgie orthopédique, articulaire et traumatologique — Doctorat (MD/PhD) en chirurgie orthopédique et articulaire, Faculté de médecine, Université du Caire (Kasr Al-Ainy)",
+        "Fellow of the European Board of Orthopaedics and Traumatology (FEBOT, France) ; membre du Royal College of Surgeons of England (MRCS) ; Fellowship égyptien d'orthopédie et traumatologie",
+        "Fondateur de Kaissar Clinics (ville d'El Shorouk) ; consultant affilié à l'Hôpital El Helal",
+        "Domaines cliniques : prothèses de hanche et de genou, arthroscopie et médecine du sport, chirurgie du rachis, traumatologie et oncologie orthopédique"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Baher Atef Kaissar — Consultant of Orthopedic & Trauma Surgery.",
-        "ar": "د. باهر عاطف قيصر — استشاري جراحة العظام والكسور.",
-        "fr": "Dr Baher Atef Kaissar — Consultant en Orthopédie et Traumatologie Chirurgie."
+        "en": "Dr. Baher Atef Kaissar — Consultant of Orthopedic & Trauma Surgery (PhD, Cairo University; MRCS England; FEBOT France) and Founder of Kaissar Clinics, consulting at Al Salam Hospital — Mohandessin.",
+        "ar": "د. باهر عاطف قيصر — استشاري جراحة العظام والكسور (دكتوراه جامعة القاهرة، MRCS إنجلترا، FEBOT فرنسا) ومؤسس قيصر كلينيك، واستشاري بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Baher Atef Kaissar — Consultant en chirurgie orthopédique et traumatologique (PhD, Université du Caire ; MRCS Angleterre ; FEBOT France) et fondateur de Kaissar Clinics, exerçant à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Kaissar Clinics — El Shorouk City",
+            "ar": "عيادات قيصر كلينيك — مدينة الشروق",
+            "fr": "Kaissar Clinics — Ville d'El Shorouk"
+          },
+          "address": {
+            "en": "Middle Road, Grand Mall (behind Total Station), El Shorouk City, Cairo",
+            "ar": "الطريق الأوسط، جراند مول (خلف محطة توتال)، مدينة الشروق، القاهرة",
+            "fr": "Route médiane, Grand Mall (derrière la station Total), ville d'El Shorouk, Le Caire"
+          },
+          "phone": "+201211114933 / +201222706426"
+        },
+        {
+          "label": {
+            "en": "Private Clinic — Heliopolis",
+            "ar": "عيادة خاصة — مصر الجديدة",
+            "fr": "Cabinet privé — Héliopolis"
+          },
+          "address": {
+            "en": "79 Abdel Aziz Fahmy St., off St. Fatima Square, Heliopolis, Cairo",
+            "ar": "79 شارع عبد العزيز فهمي، متفرع من ميدان سانت فاتيما، مصر الجديدة، القاهرة",
+            "fr": "79 rue Abdel Aziz Fahmy, près de la place Sainte-Fatima, Héliopolis, Le Caire"
+          },
+          "phone": "+20220670680"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -11832,31 +12600,62 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University"
     },
     "bioLines": {
       "en": [
-        "Consultant of Obstetrics & Gynecology"
+        "Consultant of Obstetrics, Gynecology & Fertility (IVF/ICSI) — Full name: Dr. Magued Adel Aziz Mikhail",
+        "M.B., B.Ch., Cairo University (2000); MSc & Diploma of Imperial College in Surgical Science, Imperial College London (2005)",
+        "Postgraduate studies in IVF & ICSI, University of Warwick; Fellowship in Delayed Pregnancy & IVF, King's London; Diploma in Gynecological Laparoscopic Surgery (France)",
+        "Member of the British Fertility Society, British Society for Gynaecological Endoscopy, Egyptian Society of Fertility & Sterility, and Middle East Fertility Society; 12 years UK hospital experience incl. Hammersmith and Southampton University Hospitals",
+        "Alumnus of Collège de la Sainte Famille (Jésuites), Cairo (1982–1994); fluent in Arabic, English, and French"
       ],
       "ar": [
-        "استشاري أمراض النساء والتوليد",
-        "حجز موعد"
+        "استشاري أمراض النساء والتوليد والعقم والحقن المجهري — الاسم الكامل: د. ماجد عادل عزيز ميخائيل",
+        "بكالوريوس الطب والجراحة، جامعة القاهرة (2000)؛ ماجستير ودبلوم العلوم الجراحية، إمبريال كوليدج لندن، جامعة لندن (2005)",
+        "دراسات عليا في أطفال الأنابيب والحقن المجهري من جامعة وارويك؛ زمالة تأخر الإنجاب وأطفال الأنابيب من جامعة كينجز بلندن؛ دبلوم مناظير النساء الجراحية من فرنسا",
+        "عضو الجمعية البريطانية للخصوبة والجمعية البريطانية لمناظير النساء والجمعية المصرية للخصوبة والعقم وجمعية الشرق الأوسط للخصوبة؛ خبرة 12 عاماً بالمستشفيات البريطانية (منها هامرسميث وساوثهامبتون)",
+        "خريج مدرسة العائلة المقدسة (الجيزويت) بالقاهرة (1982–1994)؛ يجيد العربية والإنجليزية والفرنسية بطلاقة"
       ],
       "fr": [
-        "Consultant en Gynécologie-Obstétrique"
+        "Consultant en obstétrique, gynécologie et fertilité (FIV/ICSI) — Nom complet : Dr Magued Adel Aziz Mikhail",
+        "M.B., B.Ch., Université du Caire (2000) ; MSc et Diploma of Imperial College en sciences chirurgicales, Imperial College London (2005)",
+        "Études post-universitaires en FIV/ICSI (Université de Warwick) ; Fellowship en infertilité et FIV (King's London) ; diplôme de chirurgie cœlioscopique gynécologique (France)",
+        "Membre de la British Fertility Society, de la BSGE, de la Société égyptienne de fertilité et de stérilité et de la Middle East Fertility Society ; 12 ans d'expérience dans les hôpitaux britanniques (dont Hammersmith et Southampton)",
+        "Ancien élève du Collège de la Sainte Famille (Jésuites), Le Caire (1982–1994) ; maîtrise courante de l'arabe, de l'anglais et du français"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Magued Adel Aziz — Consultant of Obstetrics & Gynecology.",
-        "ar": "د. ماجد عادل عزيز — استشاري أمراض النساء والتوليد.",
-        "fr": "Dr Magued Adel Aziz — Consultant en Gynécologie-Obstétrique."
+        "en": "Dr. Magued Adel Aziz — Consultant of Obstetrics, Gynecology & IVF (M.B., B.Ch., Cairo University; MSc & DIC, Imperial College London), fluent in Arabic, English, and French, consulting at Al Salam Hospital — Mohandessin.",
+        "ar": "د. ماجد عادل عزيز — استشاري أمراض النساء والتوليد والحقن المجهري (بكالوريوس جامعة القاهرة، ماجستير ودبلوم إمبريال كوليدج لندن)، يتحدث العربية والإنجليزية والفرنسية، واستشاري بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Magued Adel Aziz — Consultant en obstétrique, gynécologie et FIV (M.B., B.Ch., Université du Caire ; MSc et DIC, Imperial College London), parlant arabe, anglais et français, exerçant à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Bedaya Hospital — Dokki",
+            "ar": "مستشفى بداية — الدقي",
+            "fr": "Hôpital Bedaya — Dokki"
+          },
+          "address": {
+            "en": "2 Ahmed El-Melihy St., Vinny Square, Dokki, Giza",
+            "ar": "2 شارع أحمد المليحي، ميدان فيني، الدقي، الجيزة",
+            "fr": "2 rue Ahmed El-Melihy, place Vinny, Dokki, Gizeh"
+          },
+          "phone": "+201044437797"
+        }
+      ],
       "languages": [
         "Arabic",
-        "English"
-      ]
+        "English",
+        "French"
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified",
+        "French": "verified"
+      }
     },
     "scheduleRows": {
       "en": [

@@ -11,6 +11,7 @@ import { copyTextSafely } from "@/lib/clipboard";
 import { motionTokens, springs } from "@/lib/motion-tokens";
 import { BackToTop } from "./BackToTop";
 import { Breadcrumbs } from "./Breadcrumbs";
+import { DoctorMonogram } from "./DoctorMonogram";
 import { LanguageMenu } from "./LanguageMenu";
 import { QrCheckInCard } from "./QrCheckInCard";
 import { ScrollProgressRail } from "./ScrollProgressRail";
@@ -211,9 +212,7 @@ export function DoctorProfileView({
                     className="h-full w-full object-cover object-top"
                   />
                 ) : (
-                  <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-teal-50 to-slate-100 text-teal-700 dark:from-[#0c2b33] dark:to-slate-900 dark:text-teal-300">
-                    <Icon icon="lucide:stethoscope" width={54} height={54} />
-                  </div>
+                  <DoctorMonogram docCd={doctor.docCd} name={doctorName} locale={locale} size="lg" />
                 )}
               </div>
             </div>

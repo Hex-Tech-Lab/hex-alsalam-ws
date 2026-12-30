@@ -17,6 +17,7 @@ const freeze = JSON.parse(fs.readFileSync(freezePath, "utf8"));
 const manifests = [
   "package.json",
   "apps/web/package.json",
+  "apps/api/package.json",
   "packages/domain/package.json",
 ].filter((rel) => fs.existsSync(path.join(root, rel)));
 

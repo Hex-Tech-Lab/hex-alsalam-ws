@@ -244,7 +244,7 @@ export function CommandPalette({
                 <button
                   type="button"
                   onClick={() => setOpen(false)}
-                  className="rounded-md px-2 py-1 text-[11px] font-medium text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800"
+                  className="shrink-0 whitespace-nowrap rounded-md px-2 py-1 text-[11px] font-medium text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800"
                 >
                   {copy.hint}
                 </button>
@@ -277,7 +277,7 @@ export function CommandPalette({
                           key={item.id}
                           value={item.id}
                           onSelect={() => handleSelect(item)}
-                          className="flex cursor-pointer items-center gap-3 rounded-xl px-3 py-2.5 text-sm text-slate-900 aria-selected:bg-teal-50 aria-selected:text-teal-950 dark:text-slate-100 dark:aria-selected:bg-teal-950/60 dark:aria-selected:text-teal-100"
+                          className="flex cursor-pointer items-center gap-3 rounded-xl px-3 py-2.5 text-sm text-teal-950 aria-selected:bg-teal-50 aria-selected:text-teal-950 dark:text-teal-50 dark:aria-selected:bg-teal-950/60 dark:aria-selected:text-teal-100"
                         >
                           <Icon icon={icon} width={16} height={16} className="shrink-0 text-teal-700 dark:text-teal-300" />
                           <div className="min-w-0 flex-1">
