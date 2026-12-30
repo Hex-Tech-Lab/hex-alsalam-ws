@@ -494,6 +494,28 @@ export function DoctorProfileView({
               </motion.div>
               <div className="flex flex-wrap gap-2">
                 <a
+                  href={`https://wa.me/?text=${encodeURIComponent(
+                    `${doctorName} — ${selectedSlot}${liveRefCode ? ` (${liveRefCode})` : ""}\n${patientName} · ${patientPhone}${notes ? `\n${notes}` : ""}`
+                  )}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-10 flex-1 items-center justify-center gap-2 rounded-xl bg-emerald-700 px-4 text-xs font-semibold text-white hover:bg-emerald-800 dark:bg-emerald-500 dark:text-emerald-950 dark:hover:bg-emerald-400"
+                >
+                  <Icon icon="lucide:message-circle" width={15} height={15} />
+                  {locale === "ar" ? "واتساب" : "WhatsApp"}
+                </a>
+                <a
+                  href={`sms:?body=${encodeURIComponent(
+                    `${doctorName} — ${selectedSlot}${liveRefCode ? ` (${liveRefCode})` : ""} | ${patientName} ${patientPhone}`
+                  )}`}
+                  className="inline-flex min-h-10 flex-1 items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-4 text-xs font-semibold text-slate-900 hover:border-teal-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
+                >
+                  <Icon icon="lucide:message-square" width={15} height={15} />
+                  SMS
+                </a>
+              </div>
+              <div className="flex flex-wrap gap-2">
+                <a
                   href={mailtoHref}
                   className="inline-flex min-h-10 flex-1 items-center justify-center gap-2 rounded-xl bg-teal-700 px-4 text-xs font-semibold text-white hover:bg-teal-800 dark:bg-teal-500 dark:text-teal-950 dark:hover:bg-teal-400"
                 >

@@ -25,10 +25,12 @@ import { BackToTop } from "./BackToTop";
 import { CommandPalette } from "./CommandPalette";
 import { DoctorMonogram } from "./DoctorMonogram";
 import { FastingTimer } from "./FastingTimer";
+import { HospitalZoomShowcase } from "./HospitalZoomShowcase";
 import { LanguageMenu } from "./LanguageMenu";
 import { LazySection } from "./LazySection";
 import { RollingCounter } from "./RollingCounter";
 import { ScrollProgressRail } from "./ScrollProgressRail";
+import { SpecialtyIconTile } from "./SpecialtyIconTile";
 import { ThemeToggle } from "./ThemeToggle";
 
 const OrgStructureTree = dynamic(
@@ -220,6 +222,9 @@ export function HospitalPortal({
   const [visibleDocs, setVisibleDocs] = useState(12);
   const [insQuery, setInsQuery] = useState("");
   const [heroSearch, setHeroSearch] = useState("");
+  const [heroSearchOpen, setHeroSearchOpen] = useState(false);
+  const [showAllDeps, setShowAllDeps] = useState(false);
+  const [showAllIns, setShowAllIns] = useState(false);
   const [hotlineCopyState, setHotlineCopyState] = useState<"idle" | "copied" | "failed">("idle");
   const [msgCopyState, setMsgCopyState] = useState<"idle" | "copied" | "failed">("idle");
 
@@ -419,6 +424,41 @@ export function HospitalPortal({
     return searchContractors(insQuery);
   }, [contractors, insQuery, searchContractors]);
 
+  const searchAllDeps = useMemo(
+    () =>
+      createMultilingualFuse([...clinics, ...services], (d) => [
+        { name: "en", value: d.title.en, weight: 2 },
+        { name: "ar", value: d.title.ar, weight: 2 },
+        { name: "fr", value: d.title.fr ?? "", weight: 2 },
+        { name: "sum", value: `${d.summary.en} ${d.summary.ar}`, weight: 1 },
+      ]),
+    [clinics, services]
+  );
+
+  const heroMatches = useMemo(() => {
+    const q = heroSearch.trim();
+    if (q.length < 2) return null;
+    const ql = q.toLowerCase();
+    const matchedDocs = searchDocs(q).slice(0, 3);
+    const matchedDeps = searchAllDeps(q).slice(0, 3);
+    const matchedIns = searchContractors(q).slice(0, 3);
+    const insExact = matchedIns.some((c) => `${c.name.en} ${c.name.ar} ${c.name.fr ?? ""}`.toLowerCase().includes(ql));
+    const depExact = matchedDeps.some((d) => `${d.title.en} ${d.title.ar} ${d.title.fr ?? ""}`.toLowerCase().includes(ql));
+    return {
+      docs: matchedDocs,
+      deps: matchedDeps,
+      ins: matchedIns,
+      prioritize: insExact ? ("ins" as const) : depExact ? ("dep" as const) : ("doc" as const),
+      total: matchedDocs.length + matchedDeps.length + matchedIns.length,
+    };
+  }, [heroSearch, searchDocs, searchAllDeps, searchContractors]);
+
+  const featuredDoctors = useMemo(() => {
+    const md = doctors.filter((d) => mdSet.has(d.docCd) && d.hasRealPhoto);
+    const others = doctors.filter((d) => !mdSet.has(d.docCd) && d.hasRealPhoto && d.hasSchedule);
+    return [...md, ...others].slice(0, 3);
+  }, [doctors, mdSet]);
+
   const hasDocFilters = docQuery.trim().length > 0 || docMode !== "all" || rankFilter !== "all";
   const resetDocFilters = () => {
     setDocQuery("");
@@ -431,6 +471,23 @@ export function HospitalPortal({
     e.preventDefault();
     const q = heroSearch.trim();
     if (!q) return;
+    setHeroSearchOpen(false);
+    const mDocs = searchDocs(q);
+    const mDeps = searchAllDeps(q);
+    const mIns = searchContractors(q);
+    if (mDocs.length === 0 && mDeps.length > 0) {
+      setDepTab(mDeps[0].type);
+      setDepQuery(q);
+      setShowAllDeps(true);
+      document.getElementById("departments")?.scrollIntoView({ behavior: "smooth" });
+      return;
+    }
+    if (mDocs.length === 0 && mDeps.length === 0 && mIns.length > 0) {
+      setInsQuery(q);
+      setShowAllIns(true);
+      document.getElementById("insurance")?.scrollIntoView({ behavior: "smooth" });
+      return;
+    }
     setDocQuery(q);
     setDocMode("all");
     setRankFilter("all");
@@ -559,104 +616,265 @@ export function HospitalPortal({
       <section
         id="top"
         ref={heroRef}
-        className="relative overflow-hidden border-b border-slate-200/80 bg-gradient-to-br from-teal-50 via-white to-slate-100 text-slate-950 dark:border-slate-800 dark:from-slate-950 dark:via-[#0b1826] dark:to-teal-950 dark:text-white"
+        className="relative z-30 border-b border-slate-200/80 bg-gradient-to-br from-teal-50 via-white to-slate-100 text-slate-950 dark:border-slate-800 dark:from-slate-950 dark:via-[#0b1826] dark:to-teal-950 dark:text-white"
       >
-        <motion.div
-          aria-hidden="true"
-          style={reduce ? undefined : { y: glowOneY }}
-          className="pointer-events-none absolute -top-24 end-0 h-96 w-96 rounded-full bg-teal-400/20 blur-3xl will-change-transform dark:bg-teal-500/20"
-        />
-        <motion.div
-          aria-hidden="true"
-          style={reduce ? undefined : { y: glowTwoY }}
-          className="pointer-events-none absolute -bottom-24 start-0 h-80 w-80 rounded-full bg-cyan-300/20 blur-3xl will-change-transform dark:bg-cyan-500/15"
-        />
-
-        <div className="relative mx-auto max-w-7xl px-5 py-14 md:py-22">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
           <motion.div
-            initial={{ opacity: 1, y: reduce ? 0 : motionTokens.distance.md }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: motionTokens.duration.slow, ease: motionTokens.easing.smooth }}
-            style={
-              reduce
-                ? undefined
-                : { y: heroContentY, scale: heroContentScale, opacity: heroContentOpacity }
-            }
-            className="max-w-3xl origin-left will-change-transform rtl:origin-right"
-          >
-            <span className="inline-flex items-center gap-2 rounded-md border border-teal-200 bg-teal-50 px-3 py-1 text-xs font-medium text-teal-900 dark:border-teal-400/30 dark:bg-teal-500/10 dark:text-teal-200">
-              <span className="h-1.5 w-1.5 rounded-full bg-teal-600 dark:bg-teal-300" />
-              {labels.hero.eyebrow}
-            </span>
-            <h1 className="font-display font-hero-ar mt-5 text-4xl font-semibold leading-[1.12] tracking-tight text-slate-950 md:text-6xl dark:text-white">
-              {labels.hero.title}
-            </h1>
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 md:text-lg dark:text-slate-300">
-              {labels.hero.subtitle}
-            </p>
+            style={reduce ? undefined : { y: glowOneY }}
+            className="absolute -top-24 end-0 h-96 w-96 rounded-full bg-teal-400/20 blur-3xl will-change-transform dark:bg-teal-500/20"
+          />
+          <motion.div
+            style={reduce ? undefined : { y: glowTwoY }}
+            className="absolute -bottom-24 start-0 h-80 w-80 rounded-full bg-cyan-300/20 blur-3xl will-change-transform dark:bg-cyan-500/15"
+          />
+        </div>
 
-            <div className="mt-8 flex flex-col gap-3 md:flex-row md:items-center">
-              <form
-                onSubmit={handleHeroSearch}
-                className="flex flex-1 max-w-xl items-center gap-2 rounded-2xl border border-slate-300 bg-white/90 p-2 shadow-sm backdrop-blur-md dark:border-white/15 dark:bg-white/10"
-              >
-                <Icon icon="lucide:search" width={18} height={18} className="ms-2 shrink-0 text-teal-700 dark:text-teal-200" />
-                <input
-                  value={heroSearch}
-                  onChange={(e) => setHeroSearch(e.target.value)}
-                  placeholder={labels.hero.searchPlaceholder}
-                  className="w-full min-w-0 bg-transparent px-2 py-2 text-sm text-slate-950 placeholder:text-slate-500 focus:outline-none dark:text-white dark:placeholder:text-slate-300"
-                />
-                <button
-                  type="submit"
-                  className="min-h-10 shrink-0 rounded-xl bg-teal-700 px-4 text-sm font-semibold text-white hover:bg-teal-800 dark:bg-teal-400 dark:text-teal-950 dark:hover:bg-teal-300"
+        <div className="relative mx-auto max-w-7xl px-5 py-10 md:py-16">
+          <div className="grid items-center gap-8 lg:grid-cols-[1.12fr_0.88fr] lg:gap-12">
+            <motion.div
+              initial={{ opacity: 1, y: reduce ? 0 : motionTokens.distance.md }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: motionTokens.duration.slow, ease: motionTokens.easing.smooth }}
+              style={
+                reduce
+                  ? undefined
+                  : { y: heroContentY, scale: heroContentScale, opacity: heroContentOpacity }
+              }
+              className="origin-left will-change-transform rtl:origin-right"
+            >
+              <span className="inline-flex items-center gap-2 rounded-md border border-teal-200 bg-teal-50 px-3 py-1 text-xs font-medium text-teal-900 dark:border-teal-400/30 dark:bg-teal-500/10 dark:text-teal-200">
+                <span className="h-1.5 w-1.5 rounded-full bg-teal-600 dark:bg-teal-300" />
+                {labels.hero.eyebrow}
+              </span>
+              <h1 className="font-display font-hero-ar mt-4 text-4xl font-semibold leading-[1.1] tracking-tight text-slate-950 md:text-5xl xl:text-6xl dark:text-white">
+                {labels.hero.title}
+              </h1>
+              <p className="mt-4 max-w-xl text-base leading-relaxed text-slate-600 md:text-lg dark:text-slate-300">
+                {labels.hero.subtitle}
+              </p>
+
+              <div className="relative mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
+                <div className="relative flex-1 max-w-xl">
+                  <form
+                    onSubmit={handleHeroSearch}
+                    className="flex items-center gap-2 rounded-2xl border border-slate-300 bg-white/95 p-1.5 shadow-sm backdrop-blur-md focus-within:border-teal-600 dark:border-white/15 dark:bg-white/10 dark:focus-within:border-teal-400"
+                  >
+                    <Icon icon="lucide:search" width={18} height={18} className="ms-2.5 shrink-0 text-teal-700 dark:text-teal-200" />
+                    <input
+                      value={heroSearch}
+                      onFocus={() => setHeroSearchOpen(true)}
+                      onBlur={() => window.setTimeout(() => setHeroSearchOpen(false), 180)}
+                      onKeyDown={(e) => {
+                        if (e.key === "Escape") setHeroSearchOpen(false);
+                      }}
+                      onChange={(e) => {
+                        setHeroSearch(e.target.value);
+                        setHeroSearchOpen(true);
+                      }}
+                      placeholder={labels.hero.searchPlaceholder}
+                      className="w-full min-w-0 bg-transparent px-1.5 py-2 text-sm text-slate-950 placeholder:text-slate-500 focus:outline-none dark:text-white dark:placeholder:text-slate-300"
+                    />
+                    <button
+                      type="submit"
+                      className="min-h-10 shrink-0 rounded-xl bg-teal-700 px-4 text-sm font-semibold text-white hover:bg-teal-800 dark:bg-teal-400 dark:text-teal-950 dark:hover:bg-teal-300"
+                    >
+                      {labels.hero.ctaDoctors}
+                    </button>
+                  </form>
+
+                  {/* Unified Live Multi-Facet Dropdown (Doctors + Clinics/Services + Insurance) */}
+                  {heroSearchOpen && heroMatches && (
+                    <div className="absolute inset-x-0 top-[calc(100%+8px)] z-50 max-h-96 overflow-y-auto rounded-2xl border border-slate-200 bg-white p-2 shadow-xl dark:border-slate-700 dark:bg-[#0f1d2e]">
+                      {heroMatches.total === 0 ? (
+                        <p className="px-3 py-4 text-center text-xs text-slate-500 dark:text-slate-400">
+                          {labels.doctors.noResults}
+                        </p>
+                      ) : (
+                        <div className="flex flex-col gap-2">
+                          {heroMatches.ins.length > 0 && (
+                            <div className={heroMatches.prioritize === "ins" ? "order-1" : "order-3 border-t border-slate-100 pt-2 dark:border-slate-800"}>
+                              <p className="px-2.5 pb-1 text-[10px] font-semibold uppercase tracking-wider text-teal-800 dark:text-teal-300">
+                                {labels.nav.insurance}
+                              </p>
+                              {heroMatches.ins.map((ins) => (
+                                <button
+                                  key={ins.slug}
+                                  type="button"
+                                  onMouseDown={() => {
+                                    setHeroSearchOpen(false);
+                                    openContractor(ins);
+                                  }}
+                                  className="flex w-full items-center justify-between gap-2 rounded-xl px-2.5 py-2 text-start text-xs hover:bg-teal-50 dark:hover:bg-slate-800"
+                                >
+                                  <span className="truncate font-semibold text-slate-900 dark:text-white">
+                                    {pickText(ins.name, locale)}
+                                  </span>
+                                  <Icon icon="lucide:shield-check" width={14} height={14} className="shrink-0 text-teal-700 dark:text-teal-300" />
+                                </button>
+                              ))}
+                            </div>
+                          )}
+                          {heroMatches.deps.length > 0 && (
+                            <div className={heroMatches.prioritize === "dep" ? "order-1" : "order-2 border-t border-slate-100 pt-2 dark:border-slate-800"}>
+                              <p className="px-2.5 pb-1 text-[10px] font-semibold uppercase tracking-wider text-teal-800 dark:text-teal-300">
+                                {labels.nav.departments}
+                              </p>
+                              {heroMatches.deps.map((dep) => (
+                                <Link
+                                  key={dep.depCd}
+                                  href={`/departments/${dep.depCd}`}
+                                  className="flex items-center justify-between gap-2 rounded-xl px-2.5 py-2 text-xs hover:bg-teal-50 dark:hover:bg-slate-800"
+                                >
+                                  <span className="truncate font-semibold text-slate-900 dark:text-white">
+                                    {pickText(dep.title, locale)}
+                                  </span>
+                                  <span className="tag-rect tag-slate shrink-0">
+                                    {dep.type === "clinic" ? labels.departments.tabClinics : labels.departments.tabServices}
+                                  </span>
+                                </Link>
+                              ))}
+                            </div>
+                          )}
+                          {heroMatches.docs.length > 0 && (
+                            <div className={heroMatches.prioritize === "doc" ? "order-1" : "order-3 border-t border-slate-100 pt-2 dark:border-slate-800"}>
+                              <p className="px-2.5 pb-1 text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                                {labels.nav.doctors}
+                              </p>
+                              {heroMatches.docs.map((d) => (
+                                <Link
+                                  key={d.docCd}
+                                  href={`/doctors/${d.docCd}`}
+                                  className="flex items-center justify-between gap-2 rounded-xl px-2.5 py-2 text-xs hover:bg-teal-50 dark:hover:bg-slate-800"
+                                >
+                                  <span className="truncate font-semibold text-slate-900 dark:text-white">
+                                    {pickText(d.name, locale)}
+                                  </span>
+                                  <span className="truncate text-[11px] text-slate-500 dark:text-slate-400">
+                                    {pickText(d.title, locale)}
+                                  </span>
+                                </Link>
+                              ))}
+                            </div>
+                          )}
+                        </div>
+                      )}
+                    </div>
+                  )}
+                </div>
+
+                <a
+                  href={`tel:${site.hotline}`}
+                  className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-2xl border border-slate-300 bg-white px-5 text-sm font-semibold text-teal-950 shadow-xs hover:border-teal-500 hover:bg-teal-50 dark:border-white/25 dark:bg-white/10 dark:text-white dark:hover:bg-white/20"
                 >
-                  {labels.hero.ctaDoctors}
-                </button>
-              </form>
+                  <Icon icon="lucide:phone-call" width={16} height={16} />
+                  {labels.hero.ctaEmergency}
+                </a>
+              </div>
 
-              <a
-                href={`tel:${site.hotline}`}
-                className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-2xl border border-slate-300 bg-white px-5 text-sm font-semibold text-teal-950 shadow-xs hover:border-teal-500 hover:bg-teal-50 dark:border-white/25 dark:bg-white/10 dark:text-white dark:hover:bg-white/20"
-              >
-                <Icon icon="lucide:phone-call" width={16} height={16} />
-                {labels.hero.ctaEmergency}
-              </a>
-            </div>
-          </motion.div>
-
-          {/* Key Hospital Numbers */}
-          <motion.div
-            style={reduce ? undefined : { y: statsY }}
-            className="mt-12 grid grid-cols-2 gap-4 will-change-transform md:grid-cols-4"
-          >
-            {[
-              { value: site.stats.clinics, label: labels.hero.statClinics, icon: "lucide:stethoscope" },
-              { value: site.stats.services, label: labels.hero.statServices, icon: "lucide:microscope" },
-              { value: site.stats.doctorsIndex, label: labels.hero.statDoctors, icon: "lucide:users" },
-              { value: site.stats.contractors, label: labels.hero.statInsurance, icon: "lucide:shield-check" },
-            ].map((stat, idx) => (
+              {/* Compact 4-Metric Bar */}
               <motion.div
-                key={stat.label}
-                initial={{ opacity: 1, y: reduce ? 0 : motionTokens.distance.sm }}
-                animate={{ opacity: 1, y: 0 }}
-                whileHover={reduce ? undefined : { y: -2 }}
-                transition={{
-                  duration: motionTokens.duration.normal,
-                  delay: 0.06 + idx * 0.04,
-                  ease: motionTokens.easing.smooth,
-                }}
-                className="rounded-2xl border border-slate-200 bg-white/85 p-5 shadow-xs hover:border-teal-400 dark:border-white/10 dark:bg-white/5 dark:hover:border-teal-400/40"
+                style={reduce ? undefined : { y: statsY }}
+                className="mt-8 grid grid-cols-2 gap-3 will-change-transform sm:grid-cols-4"
               >
-                <Icon icon={stat.icon} width={20} height={20} className="text-teal-700 dark:text-teal-300" />
-                <RollingCounter
-                  value={stat.value}
-                  className="font-display mt-2.5 text-4xl font-semibold tabular-nums text-slate-950 dark:text-white"
-                />
-                <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">{stat.label}</p>
+                {[
+                  { value: site.stats.clinics, label: labels.hero.statClinics },
+                  { value: site.stats.services, label: labels.hero.statServices },
+                  { value: site.stats.doctorsIndex, label: labels.hero.statDoctors },
+                  { value: site.stats.contractors, label: labels.hero.statInsurance },
+                ].map((stat) => (
+                  <div
+                    key={stat.label}
+                    className="rounded-xl border border-slate-200/90 bg-white/80 px-3.5 py-3 shadow-xs dark:border-white/10 dark:bg-white/5"
+                  >
+                    <RollingCounter
+                      value={stat.value}
+                      className="font-display text-2xl font-semibold tabular-nums text-slate-950 md:text-3xl dark:text-white"
+                    />
+                    <p className="mt-0.5 text-[11px] leading-tight text-slate-600 dark:text-slate-300">
+                      {stat.label}
+                    </p>
+                  </div>
+                ))}
               </motion.div>
-            ))}
-          </motion.div>
+            </motion.div>
+
+            {/* Asymmetric End Column: Architectural Hospital Command Card + Featured Consultants */}
+            <motion.aside
+              initial={{ opacity: reduce ? 1 : 0.9, y: reduce ? 0 : motionTokens.distance.sm }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: motionTokens.duration.slow, delay: 0.08, ease: motionTokens.easing.smooth }}
+              className="relative overflow-hidden rounded-3xl border border-teal-500/25 bg-[#071a22] p-5 text-white shadow-xl md:p-6"
+            >
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -end-16 -top-16 h-56 w-56 rounded-full bg-teal-400/20 blur-3xl"
+              />
+              <div className="relative z-10 flex items-center justify-between gap-2 border-b border-white/10 pb-3.5">
+                <span className="inline-flex items-center gap-2 font-mono text-[11px] font-semibold uppercase tracking-wider text-emerald-300">
+                  <span className="h-2 w-2 rounded-full bg-emerald-400" />
+                  {locale === "ar" ? "الطوارئ مفتوحة الآن · 24/7" : locale === "fr" ? "Urgences ouvertes · 24h/24" : "ER Open Now · 24/7"}
+                </span>
+                <span className="font-mono text-[11px] text-slate-400">EST. 1982</span>
+              </div>
+
+              <div className="relative z-10 mt-4">
+                <p className="text-[11px] font-semibold uppercase tracking-wider text-teal-300">
+                  {locale === "ar" ? "أطباء مختارون بمواعيد متاحة" : locale === "fr" ? "Médecins à la une" : "Featured Consultants"}
+                </p>
+                <div className="mt-3 space-y-2.5">
+                  {featuredDoctors.map((doc) => (
+                    <Link
+                      key={doc.docCd}
+                      href={`/doctors/${doc.docCd}`}
+                      className="group flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.06] p-2.5 transition hover:border-teal-400/50 hover:bg-white/[0.1]"
+                    >
+                      <div className="h-12 w-12 shrink-0 overflow-hidden rounded-xl border border-white/15 bg-slate-800">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src={doc.imageUrl}
+                          alt={pickText(doc.name, locale)}
+                          className="h-full w-full object-cover object-top"
+                        />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <p className="truncate text-sm font-semibold text-white group-hover:text-teal-200">
+                          {pickText(doc.name, locale)}
+                        </p>
+                        <p className="truncate text-[11px] text-slate-300">
+                          {pickText(doc.title, locale)}
+                        </p>
+                      </div>
+                      <Icon
+                        icon={locale === "ar" ? "lucide:arrow-left" : "lucide:arrow-right"}
+                        width={15}
+                        height={15}
+                        className="shrink-0 text-teal-300 transition group-hover:translate-x-0.5"
+                      />
+                    </Link>
+                  ))}
+                </div>
+              </div>
+
+              <div className="relative z-10 mt-5 grid grid-cols-2 gap-2 border-t border-white/10 pt-4">
+                <a
+                  href="#departments"
+                  className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-xl bg-teal-400 px-3 text-xs font-semibold text-teal-950 hover:bg-teal-300"
+                >
+                  <Icon icon="lucide:hospital" width={14} height={14} />
+                  {labels.quickActions.clinics}
+                </a>
+                <a
+                  href={MAPS_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-xl border border-white/15 bg-white/10 px-3 text-xs font-semibold text-white hover:bg-white/20"
+                >
+                  <Icon icon="lucide:map-pin" width={14} height={14} />
+                  {labels.quickActions.directions}
+                </a>
+              </div>
+            </motion.aside>
+          </div>
         </div>
       </section>
 
@@ -688,7 +906,17 @@ export function HospitalPortal({
         </div>
       </section>
 
-      {/* Clinics & Diagnostic Services (ALL CLICKABLE) */}
+      {/* True Sticky Animated Zoom-Scroll Campus Showcase (desktop md+) */}
+      <HospitalZoomShowcase
+        locale={locale}
+        hotline={site.hotline}
+        clinicsCount={site.stats.clinics}
+        servicesCount={site.stats.services}
+        doctorsCount={site.stats.doctorsIndex}
+        contractorsCount={site.stats.contractors}
+      />
+
+      {/* Clinics & Diagnostic Services (ALL CLICKABLE, zero CGI hotlinks) */}
       <section id="departments" className="mx-auto max-w-7xl px-5 py-16">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
@@ -751,30 +979,18 @@ export function HospitalPortal({
             transition={{ duration: motionTokens.duration.fast, ease: motionTokens.easing.smooth }}
             className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
           >
-            {filteredDeps.map((dept) => {
+            {filteredDeps.map((dept, idx) => {
               const count = dept.linkedDocCount;
+              const hideOnMobile = !showAllDeps && !depQuery.trim() && idx >= 8;
               return (
                 <Link
                   key={dept.depCd}
                   href={`/departments/${dept.depCd}`}
-                  className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white transition hover:-translate-y-0.5 hover:border-teal-500 hover:shadow-md dark:border-slate-800 dark:bg-[#0f1d2e] dark:hover:border-teal-400"
+                  className={`group flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white transition hover:-translate-y-0.5 hover:border-teal-500 hover:shadow-md dark:border-slate-800 dark:bg-[#0f1d2e] dark:hover:border-teal-400 ${
+                    hideOnMobile ? "hidden sm:flex" : "flex"
+                  }`}
                 >
-                  <div className="relative h-36 overflow-hidden bg-slate-100 dark:bg-slate-900">
-                    {dept.imageUrl ? (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img
-                        src={dept.imageUrl}
-                        alt={pickText(dept.title, locale)}
-                        loading="lazy"
-                        decoding="async"
-                        className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
-                      />
-                    ) : (
-                      <div className="flex h-full w-full items-center justify-center text-teal-600 dark:text-teal-300">
-                        <Icon icon="lucide:hospital" width={32} height={32} />
-                      </div>
-                    )}
-                  </div>
+                  <SpecialtyIconTile titleEn={dept.title.en} type={dept.type} size="card" />
                   <div className="flex flex-1 flex-col justify-between p-4">
                     <div>
                       <h3 className="font-heading line-clamp-2 text-sm font-semibold text-slate-950 group-hover:text-teal-800 dark:text-white dark:group-hover:text-teal-300">
@@ -805,6 +1021,19 @@ export function HospitalPortal({
             )}
           </motion.div>
         </AnimatePresence>
+        {!depQuery.trim() && filteredDeps.length > 8 && (
+          <div className="mt-5 flex justify-center sm:hidden">
+            <button
+              type="button"
+              onClick={() => setShowAllDeps((v) => !v)}
+              className="min-h-10 rounded-xl border border-slate-300 bg-white px-5 text-xs font-semibold text-teal-900 dark:border-slate-700 dark:bg-[#0f1d2e] dark:text-teal-200"
+            >
+              {showAllDeps
+                ? locale === "ar" ? "عرض أقل" : locale === "fr" ? "Afficher moins" : "Show fewer"
+                : locale === "ar" ? `عرض الكل (${filteredDeps.length})` : locale === "fr" ? `Tout afficher (${filteredDeps.length})` : `Show all (${filteredDeps.length})`}
+            </button>
+          </div>
+        )}
       </section>
 
       {/* Doctors Directory (ALL 200 CLICKABLE + RANK/DEGREE TAGS) */}
@@ -1194,12 +1423,16 @@ export function HospitalPortal({
           </div>
 
           <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
-            {filteredContractors.map((c) => (
+            {filteredContractors.map((c, idx) => {
+              const hideOnMobile = !showAllIns && !insQuery.trim() && idx >= 12;
+              return (
               <button
                 key={c.slug}
                 type="button"
                 onClick={() => openContractor(c)}
-                className="flex flex-col items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white p-3 text-center transition hover:border-teal-500 hover:shadow-sm dark:border-slate-800 dark:bg-[#0f1d2e] dark:hover:border-teal-400"
+                className={`flex-col items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white p-3 text-center transition hover:border-teal-500 hover:shadow-sm dark:border-slate-800 dark:bg-[#0f1d2e] dark:hover:border-teal-400 ${
+                  hideOnMobile ? "hidden sm:flex" : "flex"
+                }`}
               >
                 <span className="flex h-14 w-full items-center justify-center rounded-lg bg-white p-1.5">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -1215,13 +1448,27 @@ export function HospitalPortal({
                   {pickText(c.name, locale)}
                 </span>
               </button>
-            ))}
+              );
+            })}
             {filteredContractors.length === 0 && (
               <p className="col-span-full py-10 text-center text-sm text-slate-500 dark:text-slate-400">
                 {labels.insurance.empty}
               </p>
             )}
           </div>
+          {!insQuery.trim() && filteredContractors.length > 12 && (
+            <div className="mt-5 flex justify-center sm:hidden">
+              <button
+                type="button"
+                onClick={() => setShowAllIns((v) => !v)}
+                className="min-h-10 rounded-xl border border-slate-300 bg-white px-5 text-xs font-semibold text-teal-900 dark:border-slate-700 dark:bg-[#0f1d2e] dark:text-teal-200"
+              >
+                {showAllIns
+                  ? locale === "ar" ? "عرض أقل" : locale === "fr" ? "Afficher moins" : "Show fewer"
+                  : locale === "ar" ? `عرض الكل (${filteredContractors.length})` : locale === "fr" ? `Tout afficher (${filteredContractors.length})` : `Show all (${filteredContractors.length})`}
+              </button>
+            </div>
+          )}
         </div>
       </section>
 
@@ -1338,6 +1585,26 @@ export function HospitalPortal({
                   {labels.about.formSuccessBody}
                 </p>
                 <div className="flex flex-wrap gap-2">
+                  <a
+                    href={`https://wa.me/?text=${encodeURIComponent(
+                      `${contactTopicLabel}\n${contactName} · ${contactPhone}\n${contactMessage}`
+                    )}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-10 items-center gap-2 rounded-xl bg-emerald-700 px-4 text-xs font-semibold text-white hover:bg-emerald-800 dark:bg-emerald-500 dark:text-emerald-950 dark:hover:bg-emerald-400"
+                  >
+                    <Icon icon="lucide:message-circle" width={15} height={15} />
+                    {locale === "ar" ? "واتساب" : "WhatsApp"}
+                  </a>
+                  <a
+                    href={`sms:?body=${encodeURIComponent(
+                      `${contactTopicLabel} | ${contactName} ${contactPhone}: ${contactMessage}`
+                    )}`}
+                    className="inline-flex min-h-10 items-center gap-2 rounded-xl border border-slate-300 bg-slate-50 px-4 text-xs font-semibold text-slate-800 hover:border-teal-500 dark:border-white/25 dark:bg-transparent dark:text-white dark:hover:bg-white/10"
+                  >
+                    <Icon icon="lucide:message-square" width={15} height={15} />
+                    SMS
+                  </a>
                   <a
                     href={contactMailtoHref}
                     className="inline-flex min-h-10 items-center gap-2 rounded-xl bg-teal-700 px-4 text-xs font-semibold text-white hover:bg-teal-800 dark:bg-teal-400 dark:text-teal-950 dark:hover:bg-teal-300"
@@ -1502,16 +1769,42 @@ export function HospitalPortal({
         )}
       </dialog>
 
-      {/* Persistent Mobile Emergency Bar */}
-      <div className="fixed inset-x-0 bottom-0 z-50 border-t border-slate-200 bg-white/95 p-3 backdrop-blur-md md:hidden print:hidden dark:border-slate-800 dark:bg-[#0b1624]/95">
-        <a
-          href={`tel:${site.hotline}`}
-          className="flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-teal-700 text-sm font-semibold text-white shadow-sm dark:bg-teal-500 dark:text-teal-950"
-        >
-          <Icon icon="lucide:phone-call" width={17} height={17} />
-          {labels.hotlineLabel}: {site.hotline}
-        </a>
-      </div>
+      {/* Persistent Mobile Quick-Jump Dock */}
+      <nav
+        aria-label="Mobile quick navigation"
+        className="fixed inset-x-0 bottom-0 z-50 border-t border-slate-200 bg-white/95 px-2 py-2 backdrop-blur-md md:hidden print:hidden dark:border-slate-800 dark:bg-[#0b1624]/95"
+      >
+        <div className="grid grid-cols-4 gap-1.5">
+          <a
+            href={`tel:${site.hotline}`}
+            className="flex min-h-12 flex-col items-center justify-center gap-0.5 rounded-xl bg-teal-700 text-[10px] font-semibold text-white shadow-xs dark:bg-teal-500 dark:text-teal-950"
+          >
+            <Icon icon="lucide:phone-call" width={15} height={15} />
+            <span>{site.hotline}</span>
+          </a>
+          <a
+            href="#departments"
+            className="flex min-h-12 flex-col items-center justify-center gap-0.5 rounded-xl border border-slate-200 bg-slate-50 text-[10px] font-semibold text-slate-800 dark:border-slate-700 dark:bg-[#0f1d2e] dark:text-slate-100"
+          >
+            <Icon icon="lucide:hospital" width={15} height={15} />
+            <span className="truncate max-w-full px-1">{labels.departments.tabClinics}</span>
+          </a>
+          <a
+            href="#doctors"
+            className="flex min-h-12 flex-col items-center justify-center gap-0.5 rounded-xl border border-slate-200 bg-slate-50 text-[10px] font-semibold text-slate-800 dark:border-slate-700 dark:bg-[#0f1d2e] dark:text-slate-100"
+          >
+            <Icon icon="lucide:users" width={15} height={15} />
+            <span className="truncate max-w-full px-1">{labels.nav.doctors}</span>
+          </a>
+          <a
+            href="#insurance"
+            className="flex min-h-12 flex-col items-center justify-center gap-0.5 rounded-xl border border-slate-200 bg-slate-50 text-[10px] font-semibold text-slate-800 dark:border-slate-700 dark:bg-[#0f1d2e] dark:text-slate-100"
+          >
+            <Icon icon="lucide:shield-check" width={15} height={15} />
+            <span className="truncate max-w-full px-1">{labels.nav.insurance}</span>
+          </a>
+        </div>
+      </nav>
 
       <BackToTop label={BACK_TO_TOP_LABEL[locale]} />
     </div>

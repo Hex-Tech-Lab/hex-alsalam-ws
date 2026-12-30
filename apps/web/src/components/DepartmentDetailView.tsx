@@ -11,6 +11,7 @@ import { Breadcrumbs } from "./Breadcrumbs";
 import { DoctorMonogram } from "./DoctorMonogram";
 import { LanguageMenu } from "./LanguageMenu";
 import { ScrollProgressRail } from "./ScrollProgressRail";
+import { SpecialtyIconTile } from "./SpecialtyIconTile";
 import { ThemeToggle } from "./ThemeToggle";
 
 const BACK_TO_TOP_LABEL: Record<Locale, string> = {
@@ -102,21 +103,12 @@ export function DepartmentDetailView({
           className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs dark:border-slate-800 dark:bg-[#0f1d2e]"
         >
           <div className="grid md:grid-cols-[320px_1fr]">
-            <div className="relative h-56 bg-slate-100 md:h-auto dark:bg-slate-900">
-              {department.imageUrl ? (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img
-                  src={department.imageUrl}
-                  alt={pickText(department.title, locale)}
-                  decoding="async"
-                  fetchPriority="high"
-                  className="h-full w-full object-cover"
-                />
-              ) : (
-                <div className="flex h-full w-full items-center justify-center text-teal-700 dark:text-teal-300">
-                  <Icon icon="lucide:hospital" width={48} height={48} />
-                </div>
-              )}
+            <div className="relative h-56 md:h-auto">
+              <SpecialtyIconTile
+                titleEn={department.title.en}
+                type={department.type}
+                size="hero"
+              />
             </div>
             <div className="p-6 md:p-8">
               <span className="tag-rect tag-teal">

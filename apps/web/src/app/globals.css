@@ -95,11 +95,11 @@ html.dark body {
 
 /* Official gold wordmark tuning for crisp contrast on light and dark headers */
 .brand-logo-wrap img {
-  filter: brightness(0.76) contrast(1.22) saturate(1.12);
+  filter: brightness(0.62) contrast(1.38) saturate(1.22);
 }
 
 html.dark .brand-logo-wrap img {
-  filter: brightness(1.08) contrast(1.06);
+  filter: brightness(1.12) contrast(1.08);
 }
 
 /* Crisp slightly-rounded rectangular tags (replaces clipped full-radius pills) */
