@@ -1,0 +1,26 @@
+apps/api/src/index.ts
+  h_cdd764b4030252 402-443
+apps/web/src/components/BookingLookupCard.tsx
+  h_cdd764b4030252 1-155
+apps/web/src/components/HospitalPortal.tsx
+  h_cdd764b4030252 25,474-478,1734-1735
+apps/web/src/components/SpecialtyIconTile.tsx
+  h_cdd764b4030252 9-12,34-37,94-118,123-131
+apps/web/src/components/admin/AdminLiveSyncPanel.tsx
+  h_cdd764b4030252 8,10,34-37,48-51,65-67,126-146
+apps/web/src/lib/alsalam-api.ts
+  h_cdd764b4030252 143-248
+docs/agent_ledger.jsonl
+  h_cdd764b4030252 38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3756c237d5e24c332eb210b39575b721e09bf318",
+  "prompts": {},
+  "humans": {
+    "h_cdd764b4030252": {
+      "author": "CCW <104952356+TechHypeXP@users.noreply.github.com>"
+    }
+  }
+}
