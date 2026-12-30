@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Pass 13 Completion Report — hex-alsalam-ws</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; line-height: 1.55; max-width: 960px; margin: 0 auto; padding: 28px 20px; background: #f8fafc; color: #0f172a; }
+  h1, h2 { color: #0f766e; letter-spacing: -0.02em; }
+  .meta { font-size: 0.9rem; color: #475569; margin-bottom: 20px; }
+  .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 18px 20px; margin-bottom: 18px; }
+  ul { margin: 8px 0 0; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e2e8f0; }
+  th { color: #334155; font-weight: 600; }
+  .pass { color: #047857; font-weight: 600; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85em; background: #f1f5f9; padding: 1px 5px; border-radius: 4px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #07111c; color: #e2e8f0; }
+    .card { background: #0f1d2e; border-color: #1e293b; }
+    h1, h2 { color: #5eead4; }
+    .meta, th { color: #94a3b8; }
+    td, th { border-color: #1e293b; }
+    code { background: #1e293b; color: #e2e8f0; }
+    .pass { color: #34d399; }
+  }
+</style>
+</head>
+<body>
+<h1>Pass 13 Completion Report — hex-alsalam-ws</h1>
+<div class="meta">
+  Date: 2026-12-30 21:02 EET (<code>2026-12-30T19:02Z</code>) ·
+  Commit: <code>3576d23</code> ·
+  Live: <a href="https://alsalam.getvintel.com">https://alsalam.getvintel.com</a> (CF Pages <code>c5a43c18</code>) ·
+  API: <a href="https://hex-alsalam-api.hex-tech-lab.workers.dev">https://hex-alsalam-api.hex-tech-lab.workers.dev</a> (<code>b856af99</code>)
+</div>
+
+<div class="card">
+<h2>1. Delivered in Pass 13</h2>
+<ul>
+  <li>Bio-vs-credentials degree sweep across all 200 doctors: fixed 23 mismatched records, including <code>docCd 513</code> (Dr. Baher Atef Kaissar) updated to <code>MD_PhD</code> / <code>PhD / MRCS / FEBOT</code> / <code>دكتوراه في الطب (MRCS / FEBOT)</code>.</li>
+  <li>Normalized <code>docCd 549</code> (Dr. Ramy Rafik) <code>degreeLabel.en</code> to <code>Dental Degree (BDS)</code> to match <code>46, 247, 279, 695, 775</code>.</li>
+  <li>Added permanent Vitest degree invariant in <code>packages/domain/src/data/__tests__/repository.test.ts</code> (0 remaining mismatches).</li>
+  <li>Merged final 3 CV batches (Batch 8/9/10 = 60/60) &rarr; <strong>200/200 audited</strong> (149/200 deeply enriched via merge criteria, 178/200 multi-line bios, 10 with &gt;2 languages) and synced all 200 doctors to Neon <code>alsalam</code>.</li>
+  <li>Fixed <code>GET /</code> 404 on <code>hex-alsalam-api</code> Worker by adding a JSON endpoint index (live <code>HTTP 200</code>).</li>
+  <li>Added two-way <code>AdminLiveSyncPanel.tsx</code> on <code>/admin/schedules/</code> (<code>X-Admin-Key</code> stored in <code>sessionStorage</code> only).</li>
+  <li>Configured Upstash MCP (<code>https://mcp.upstash.com/mcp</code>), installed 13 Upstash skills via <code>pnpm dlx</code>, and created isolated Upstash team <code>hex-alsalam</code> (<code>7a6898c3-fefd-49c9-b400-e2fd7ff86305</code>, <code>copy_cc: false</code>).</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>2. Verification Evidence</h2>
+<table>
+<thead><tr><th>Check</th><th>Result</th><th>Detail</th></tr></thead>
+<tbody>
+<tr><td><code>pnpm freeze:check</code></td><td class="pass">PASS</td><td>4 manifests, 36 pins, 0 drift, 0 prereleases</td></tr>
+<tr><td><code>pnpm audit:artas</code></td><td class="pass">PASS</td><td>55 files scanned, 0 findings</td></tr>
+<tr><td><code>pnpm type-check</code></td><td class="pass">PASS</td><td>0 errors</td></tr>
+<tr><td><code>pnpm lint</code></td><td class="pass">PASS</td><td>0 errors, 0 warnings</td></tr>
+<tr><td><code>pnpm test</code> (Vitest)</td><td class="pass">PASS</td><td>3/3 files, 14/14 tests (846ms), 0 degree mismatches</td></tr>
+<tr><td><code>pnpm build</code></td><td class="pass">PASS</td><td>758/758 static pages in 20.9s</td></tr>
+<tr><td>Cloudflare Pages deploy</td><td class="pass">PASS</td><td>4545 uploaded + 313 cached (428s) &rarr; <code>c5a43c18</code></td></tr>
+<tr><td>Live Worker <code>GET /</code> &amp; <code>/api/health</code></td><td class="pass">PASS</td><td>HTTP 200; dbConfigured=true, redisConfigured=true, qstashConfigured=false</td></tr>
+<tr><td>Live Playwright route checks</td><td class="pass">PASS</td><td>513 AR PhD/MRCS/FEBOT, 506 EN French/Limoges, 577 EN Makar/Kasr, 549 EN BDS, admin live banner + panel toggle</td></tr>
+<tr><td>Live PICT pairwise matrix</td><td class="pass">PASS</td><td>25/25 PASS, 0 failures, 0 overflow, 0 console/CORS errors, scroll_restore_y=1400</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="card">
+<h2>3. Optional User Actions</h2>
+<ul>
+  <li>To enable isolated QStash email reminders (<code>kellybakri@gmail.com</code>): switch to team <code>hex-alsalam</code> (<code>7a6898c3-fefd-49c9-b400-e2fd7ff86305</code>) in Upstash Console, attach billing, and share/upload its QStash token via stdin.</li>
+  <li>Restart the CLI session once to load the newly configured <code>Neon</code> and <code>upstash</code> MCP servers.</li>
+</ul>
+</div>
+</body>
+</html>
