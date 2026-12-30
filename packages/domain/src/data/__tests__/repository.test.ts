@@ -61,4 +61,39 @@ describe("jsonHospitalRepository", () => {
       }
     }
   });
+
+  it("assigns accurate PT/Dental degrees, explicit PhD metadata, and lightweight summaries", () => {
+    for (const id of [746, 747, 748, 749, 750, 751, 752, 753, 754]) {
+      expect(jsonHospitalRepository.getDoctor(id)?.credentials?.degreeLabel.en).toBe(
+        "Physical Therapy Degree"
+      );
+    }
+    for (const id of [46, 66, 247, 279, 549, 695, 775]) {
+      expect(jsonHospitalRepository.getDoctor(id)?.credentials?.degreeLabel.en).toBe(
+        "Dental Degree (BDS)"
+      );
+    }
+    expect(jsonHospitalRepository.getDoctor(539)?.credentials?.academicDegree).toBe("MD_PhD");
+    expect(jsonHospitalRepository.getDoctor(539)?.credentials?.university).toBe("Cairo University");
+    expect(jsonHospitalRepository.getDoctor(251)?.credentials?.university).toBe("Paris University");
+    expect(jsonHospitalRepository.getDoctor(200)?.structuredBio?.languages).toEqual([
+      "Arabic",
+      "English",
+      "French",
+      "Armenian",
+    ]);
+    expect(jsonHospitalRepository.getDoctor(364)?.structuredBio?.languages).toContain("German");
+    expect(jsonHospitalRepository.getDoctor(555)?.structuredBio?.languages).toContain("Italian");
+
+    const summaries = jsonHospitalRepository.listDoctorSummaries();
+    expect(summaries).toHaveLength(200);
+    expect("bioLines" in summaries[0]).toBe(false);
+    expect("scheduleRows" in summaries[0]).toBe(false);
+    expect(typeof summaries[0].hasSchedule).toBe("boolean");
+
+    const deptSummaries = jsonHospitalRepository.listDepartmentSummaries("clinic");
+    expect(deptSummaries).toHaveLength(41);
+    expect("description" in deptSummaries[0]).toBe(false);
+    expect(typeof deptSummaries[0].linkedDocCount).toBe("number");
+  });
 });

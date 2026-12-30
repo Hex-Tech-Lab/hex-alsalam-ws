@@ -2,8 +2,10 @@ import type { HospitalRepository } from "../ports";
 import type {
   Contractor,
   Department,
+  DepartmentSummary,
   DepartmentType,
   Doctor,
+  DoctorCardSummary,
   DoctorDeepProfile,
   DoctorDepartmentMembership,
   DoctorIndexEntry,
@@ -50,6 +52,31 @@ function hydrateDoctor(entry: DoctorIndexEntry): Doctor {
   };
 }
 
+function summarizeDoctor(entry: DoctorIndexEntry): DoctorCardSummary {
+  const deep = deepById.get(entry.docCd);
+  return {
+    docCd: entry.docCd,
+    name: entry.name,
+    title: entry.title,
+    imageUrl: entry.imageUrl,
+    hasRealPhoto: entry.hasRealPhoto,
+    depGrp: entry.depGrp,
+    credentials: deep?.credentials ?? entry.credentials,
+    hasSchedule: Boolean(deep && deep.scheduleRows.en.length > 1),
+  };
+}
+
+function summarizeDepartment(dept: Department): DepartmentSummary {
+  return {
+    depCd: dept.depCd,
+    type: dept.type,
+    imageUrl: dept.imageUrl,
+    title: dept.title,
+    summary: dept.summary,
+    linkedDocCount: dept.linkedDocCds?.length ?? 0,
+  };
+}
+
 export const jsonHospitalRepository: HospitalRepository = {
   getSiteContent(): SiteContent {
     return site;
@@ -57,6 +84,10 @@ export const jsonHospitalRepository: HospitalRepository = {
 
   listDepartments(type?: DepartmentType): Department[] {
     return type ? departments.filter((d) => d.type === type) : departments;
+  },
+
+  listDepartmentSummaries(type?: DepartmentType): DepartmentSummary[] {
+    return this.listDepartments(type).map(summarizeDepartment);
   },
 
   getDepartment(depCd: number): Department | null {
@@ -70,6 +101,15 @@ export const jsonHospitalRepository: HospitalRepository = {
     return doctorsIndex
       .filter((d) => ids.has(d.docCd))
       .map(hydrateDoctor);
+  },
+
+  listDepartmentDoctorSummaries(depCd: number): DoctorCardSummary[] {
+    const ids = new Set(
+      doctorDeptEdges.filter((e) => e.depCd === depCd).map((e) => e.docCd)
+    );
+    return doctorsIndex
+      .filter((d) => ids.has(d.docCd))
+      .map(summarizeDoctor);
   },
 
   listDoctors(options): Doctor[] {
@@ -97,6 +137,19 @@ export const jsonHospitalRepository: HospitalRepository = {
         );
       })
       .map(hydrateDoctor);
+  },
+
+  listDoctorSummaries(options): DoctorCardSummary[] {
+    return this.listDoctors(options).map((doc) => ({
+      docCd: doc.docCd,
+      name: doc.name,
+      title: doc.title,
+      imageUrl: doc.imageUrl,
+      hasRealPhoto: doc.hasRealPhoto,
+      depGrp: doc.depGrp,
+      credentials: doc.credentials,
+      hasSchedule: doc.scheduleRows.en.length > 1,
+    }));
   },
 
   getDoctor(docCd: number): Doctor | null {

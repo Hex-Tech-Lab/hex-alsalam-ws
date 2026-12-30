@@ -213,8 +213,14 @@
       ],
       "languages": [
         "Arabic",
-        "English"
-      ]
+        "English",
+        "French"
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified",
+        "French": "inferred_education"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -390,9 +396,9 @@
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "Dental Degree (BDS)",
+        "ar": "بكالوريوس طب وجراحة الفم والأسنان",
+        "fr": "Diplôme de chirurgie dentaire"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -785,9 +791,9 @@
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "Dental Degree (BDS)",
+        "ar": "بكالوريوس طب وجراحة الفم والأسنان",
+        "fr": "Diplôme de chirurgie dentaire"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -3376,8 +3382,16 @@
       ],
       "languages": [
         "Arabic",
-        "English"
-      ]
+        "English",
+        "French",
+        "Armenian"
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified",
+        "French": "inferred_education",
+        "Armenian": "inferred_heritage"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -4796,9 +4810,9 @@
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "Dental Degree (BDS)",
+        "ar": "بكالوريوس طب وجراحة الفم والأسنان",
+        "fr": "Diplôme de chirurgie dentaire"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -4932,7 +4946,7 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Paris University"
     },
     "bioLines": {
       "en": [
@@ -4955,8 +4969,14 @@
       "externalClinics": [],
       "languages": [
         "Arabic",
-        "English"
-      ]
+        "English",
+        "French"
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified",
+        "French": "inferred_education"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -5524,9 +5544,9 @@
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "Dental Degree (BDS)",
+        "ar": "بكالوريوس طب وجراحة الفم والأسنان",
+        "fr": "Diplôme de chirurgie dentaire"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -8066,8 +8086,14 @@
       "externalClinics": [],
       "languages": [
         "Arabic",
-        "English"
-      ]
+        "English",
+        "German"
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified",
+        "German": "inferred_education"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -8261,9 +8287,9 @@
         "fr": "Professeur assistant"
       },
       "degreeLabel": {
-        "en": "MD / PhD",
-        "ar": "دكتوراه في الطب",
-        "fr": "Doctorat (MD / PhD)"
+        "en": "PhD (Dentistry)",
+        "ar": "دكتوراه طب وجراحة الأسنان",
+        "fr": "Doctorat en médecine dentaire"
       },
       "displayPrefix": {
         "en": "Asst. Prof. Dr.",
@@ -11932,23 +11958,23 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University"
     },
     "bioLines": {
       "en": [
@@ -12387,9 +12413,9 @@
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "Dental Degree (BDS)",
+        "ar": "بكالوريوس طب وجراحة الفم والأسنان",
+        "fr": "Diplôme de chirurgie dentaire"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -12692,8 +12718,14 @@
       ],
       "languages": [
         "Arabic",
-        "English"
-      ]
+        "English",
+        "Italian"
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified",
+        "Italian": "inferred_education"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -16402,9 +16434,9 @@
         "fr": "Spécialiste"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "Dental Degree (BDS)",
+        "ar": "بكالوريوس طب وجراحة الفم والأسنان",
+        "fr": "Diplôme de chirurgie dentaire"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -19762,9 +19794,9 @@
         "fr": "Professeur"
       },
       "degreeLabel": {
-        "en": "MD / PhD",
-        "ar": "دكتوراه في الطب",
-        "fr": "Doctorat (MD / PhD)"
+        "en": "PhD (Dentistry)",
+        "ar": "دكتوراه طب وجراحة الأسنان",
+        "fr": "Doctorat en médecine dentaire"
       },
       "displayPrefix": {
         "en": "Prof. Dr.",
@@ -19775,7 +19807,7 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Orthodonist - Faculty of Dentistry - Misr University for Science and Technology"
+        "Professor of Orthodontics - Faculty of Dentistry - Misr University for Science and Technology"
       ],
       "ar": [
         "أستاذ تقويم الأسنان - كليه طب الأسنان - جامعة مصر للعلوم والتكنولوجيا",
@@ -19787,7 +19819,7 @@
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Ahmed Basiouny — Professor of Orthodonist - Faculty of Dentistry - Misr University for Science and Technology.",
+        "en": "Prof. Dr. Ahmed Basiouny — Professor of Orthodontics - Faculty of Dentistry - Misr University for Science and Technology.",
         "ar": "د. أحمد بسيونى — أستاذ تقويم الأسنان - كلية طب الأسنان - جامعة مصر للعلوم والتكنولوجيا.",
         "fr": "Dr Ahmed Basiouny — Professeur en Orthodonist - Faculté de médecine dentaire - Misr University pour Science et Technology."
       },
@@ -19956,9 +19988,9 @@
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "Physical Therapy Degree",
+        "ar": "بكالوريوس العلاج الطبيعي",
+        "fr": "Diplôme de kinésithérapie"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -20083,9 +20115,9 @@
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "Physical Therapy Degree",
+        "ar": "بكالوريوس العلاج الطبيعي",
+        "fr": "Diplôme de kinésithérapie"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -20210,9 +20242,9 @@
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "Physical Therapy Degree",
+        "ar": "بكالوريوس العلاج الطبيعي",
+        "fr": "Diplôme de kinésithérapie"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -20337,9 +20369,9 @@
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "Physical Therapy Degree",
+        "ar": "بكالوريوس العلاج الطبيعي",
+        "fr": "Diplôme de kinésithérapie"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -20464,9 +20496,9 @@
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "Physical Therapy Degree",
+        "ar": "بكالوريوس العلاج الطبيعي",
+        "fr": "Diplôme de kinésithérapie"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -20636,9 +20668,9 @@
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "Physical Therapy Degree",
+        "ar": "بكالوريوس العلاج الطبيعي",
+        "fr": "Diplôme de kinésithérapie"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -21891,9 +21923,9 @@
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "Dental Degree (BDS)",
+        "ar": "بكالوريوس طب وجراحة الفم والأسنان",
+        "fr": "Diplôme de chirurgie dentaire"
       },
       "displayPrefix": {
         "en": "Dr.",

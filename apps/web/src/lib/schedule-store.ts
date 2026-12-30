@@ -1,16 +1,15 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useSyncExternalStore } from "react";
+import type { Department, Doctor } from "@hex-alsalam/domain/types";
 import type {
   Appointment,
   AppointmentStatus,
   CreateBookingInput,
-  Department,
-  Doctor,
   DoctorShift,
   ScheduleException,
   SchedulingState,
-} from "@hex-alsalam/domain";
+} from "@hex-alsalam/domain/scheduling";
 import {
   CreateBookingInputSchema,
   DoctorShiftSchema,
@@ -21,7 +20,7 @@ import {
   hasTimeOverlap,
   makeReferenceCode,
   seedInitialSchedulingState,
-} from "@hex-alsalam/domain";
+} from "@hex-alsalam/domain/scheduling";
 
 const STORAGE_KEY = "alsalam-scheduling-v1";
 const listeners = new Set<() => void>();

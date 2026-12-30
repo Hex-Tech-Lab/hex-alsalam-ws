@@ -1,0 +1,9 @@
+# Pairwise responsive / locale / theme / route matrix for Al Salam Hospital
+# Generated via Microsoft PICT (/usr/local/bin/pict)
+Viewport: mobile_390x844, tablet_768x1024, tablet_land_1024x768, desktop_1440x900, wide_1920x1080
+Locale: en, ar, fr
+Theme: light, dark
+Route: home, doctor_200, clinic_1, service_121, admin_schedules
+
+# Admin scheduling desk is English-only (keep non-EN routes on patient site)
+IF [Route] = "admin_schedules" THEN [Locale] = "en";

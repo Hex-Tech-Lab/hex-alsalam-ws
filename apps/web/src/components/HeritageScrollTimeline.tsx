@@ -1,8 +1,8 @@
 "use client";
 
 import { useRef } from "react";
-import type { HistoryMilestone, Locale } from "@hex-alsalam/domain";
-import { pickText } from "@hex-alsalam/domain";
+import type { HistoryMilestone, Locale } from "@hex-alsalam/domain/types";
+import { pickText } from "@hex-alsalam/domain/text";
 import { motion, useReducedMotion, useScroll, useSpring, useTransform } from "framer-motion";
 
 interface HeritageScrollTimelineProps {
@@ -34,7 +34,6 @@ export function HeritageScrollTimeline({
 
   return (
     <section
-      id="history"
       ref={sectionRef}
       className="relative border-t border-slate-200 bg-white py-20 dark:border-slate-800 dark:bg-[#0b1624]"
     >

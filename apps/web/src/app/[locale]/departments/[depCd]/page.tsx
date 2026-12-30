@@ -31,7 +31,7 @@ export default async function DepartmentDetailPage({
 
   const t = await getTranslations({ locale });
   const site = jsonHospitalRepository.getSiteContent();
-  const doctors = jsonHospitalRepository.listDepartmentDoctors(depCd);
+  const doctors = jsonHospitalRepository.listDepartmentDoctorSummaries(depCd);
 
   return (
     <DepartmentDetailView

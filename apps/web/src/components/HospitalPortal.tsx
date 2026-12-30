@@ -1,37 +1,67 @@
 "use client";
 
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import dynamic from "next/dynamic";
 import type {
   Contractor,
-  Department,
-  Doctor,
+  DepartmentSummary,
+  DoctorCardSummary,
   HistoryMilestone,
   LabPrepGuide,
   Locale,
   LocalizedFaq,
   OrgNode,
   SiteContent,
-} from "@hex-alsalam/domain";
-import { pickList, pickText } from "@hex-alsalam/domain";
+} from "@hex-alsalam/domain/types";
+import { pickList, pickText } from "@hex-alsalam/domain/text";
 import { Icon } from "@iconify/react";
 import { AnimatePresence, motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { Link } from "@/i18n/navigation";
 import { copyTextSafely } from "@/lib/clipboard";
 import { motionTokens, springs } from "@/lib/motion-tokens";
 import { BackToTop } from "./BackToTop";
-import { HeritageScrollTimeline } from "./HeritageScrollTimeline";
 import { LanguageMenu } from "./LanguageMenu";
-import { OrgStructureTree } from "./OrgStructureTree";
+import { LazySection } from "./LazySection";
 import { RollingCounter } from "./RollingCounter";
 import { ScrollProgressRail } from "./ScrollProgressRail";
 import { ThemeToggle } from "./ThemeToggle";
 
+const OrgStructureTree = dynamic(
+  () => import("./OrgStructureTree").then((m) => m.OrgStructureTree),
+  {
+    loading: () => (
+      <div className="h-64 animate-pulse rounded-2xl bg-slate-200/50 dark:bg-slate-800/50" aria-hidden="true" />
+    ),
+  }
+);
+
+const HeritageScrollTimeline = dynamic(
+  () => import("./HeritageScrollTimeline").then((m) => m.HeritageScrollTimeline),
+  {
+    loading: () => (
+      <div className="h-80 animate-pulse rounded-2xl bg-slate-200/50 dark:bg-slate-800/50" aria-hidden="true" />
+    ),
+  }
+);
+
+interface PortalPersistedState {
+  depTab?: "clinic" | "service";
+  depQuery?: string;
+  docQuery?: string;
+  docMode?: "all" | "schedules" | "photos";
+  rankFilter?: string;
+  visibleDocs?: number;
+  insQuery?: string;
+  activePrepId?: string;
+  scrollY?: number;
+}
+
 interface HospitalPortalProps {
   locale: Locale;
   site: SiteContent;
-  clinics: Department[];
-  services: Department[];
-  doctors: Doctor[];
+  clinics: DepartmentSummary[];
+  services: DepartmentSummary[];
+  doctors: DoctorCardSummary[];
   orgTree: OrgNode[];
   contractors: Contractor[];
   medicalDirectorDocCds: number[];
@@ -216,6 +246,103 @@ export function HospitalPortal({
   const [contactTopic, setContactTopic] = useState("appointment");
   const [contactMessage, setContactMessage] = useState("");
   const [contactSent, setContactSent] = useState(false);
+  const [forceLazyMount, setForceLazyMount] = useState(false);
+  const stateKey = `alsalam-portal-state-v1-${locale}`;
+  const restoredRef = useRef(false);
+
+  // Restore scroll position & filter state on reload/back navigation
+  useEffect(() => {
+    if (restoredRef.current || typeof window === "undefined") return;
+    restoredRef.current = true;
+    try {
+      const raw = window.sessionStorage.getItem(stateKey);
+      if (!raw) return;
+      const saved = JSON.parse(raw) as PortalPersistedState;
+      window.setTimeout(() => {
+        if (saved.depTab === "clinic" || saved.depTab === "service") setDepTab(saved.depTab);
+        if (typeof saved.depQuery === "string") setDepQuery(saved.depQuery);
+        if (typeof saved.docQuery === "string") setDocQuery(saved.docQuery);
+        if (saved.docMode === "all" || saved.docMode === "schedules" || saved.docMode === "photos") {
+          setDocMode(saved.docMode);
+        }
+        if (typeof saved.rankFilter === "string") setRankFilter(saved.rankFilter);
+        if (typeof saved.visibleDocs === "number" && saved.visibleDocs >= 12) {
+          setVisibleDocs(Math.min(saved.visibleDocs, 200));
+        }
+        if (typeof saved.insQuery === "string") setInsQuery(saved.insQuery);
+        if (typeof saved.activePrepId === "string" && saved.activePrepId) {
+          setActivePrepId(saved.activePrepId);
+        }
+        if (!window.location.hash && typeof saved.scrollY === "number" && saved.scrollY > 80) {
+          setForceLazyMount(true);
+          const targetY = saved.scrollY;
+          window.requestAnimationFrame(() => {
+            window.scrollTo({ top: targetY, behavior: "instant" as ScrollBehavior });
+            window.setTimeout(() => {
+              window.scrollTo({ top: targetY, behavior: "instant" as ScrollBehavior });
+            }, 180);
+          });
+        }
+      }, 0);
+    } catch {
+      // Ignore corrupt/blocked sessionStorage
+    }
+  }, [stateKey]);
+
+  // Persist filter state + scroll position continuously
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    let scrollTimer: number | null = null;
+
+    const persist = () => {
+      try {
+        const payload: PortalPersistedState = {
+          depTab,
+          depQuery,
+          docQuery,
+          docMode,
+          rankFilter,
+          visibleDocs,
+          insQuery,
+          activePrepId,
+          scrollY: Math.round(window.scrollY),
+        };
+        window.sessionStorage.setItem(stateKey, JSON.stringify(payload));
+      } catch {
+        // Ignore storage quota/privacy errors
+      }
+    };
+
+    persist();
+
+    const onScroll = () => {
+      if (scrollTimer !== null) return;
+      scrollTimer = window.setTimeout(() => {
+        scrollTimer = null;
+        persist();
+      }, 150);
+    };
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("pagehide", persist);
+    window.addEventListener("beforeunload", persist);
+    return () => {
+      if (scrollTimer !== null) window.clearTimeout(scrollTimer);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("pagehide", persist);
+      window.removeEventListener("beforeunload", persist);
+    };
+  }, [
+    stateKey,
+    depTab,
+    depQuery,
+    docQuery,
+    docMode,
+    rankFilter,
+    visibleDocs,
+    insQuery,
+    activePrepId,
+  ]);
 
   const mdSet = useMemo(() => new Set(medicalDirectorDocCds), [medicalDirectorDocCds]);
 
@@ -232,14 +359,14 @@ export function HospitalPortal({
   }, [depTab, depQuery, clinics, services]);
 
   const schedulesCount = useMemo(
-    () => doctors.filter((d) => d.scheduleRows.en.length > 1).length,
+    () => doctors.filter((d) => d.hasSchedule).length,
     [doctors]
   );
 
   const filteredDocs = useMemo(() => {
     const q = docQuery.trim().toLowerCase();
     return doctors.filter((d) => {
-      if (docMode === "schedules" && d.scheduleRows.en.length <= 1) return false;
+      if (docMode === "schedules" && !d.hasSchedule) return false;
       if (docMode === "photos" && !d.hasRealPhoto) return false;
       if (rankFilter === "professor") {
         const rk = d.credentials?.academicRank ?? "";
@@ -588,7 +715,7 @@ export function HospitalPortal({
             className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
           >
             {filteredDeps.map((dept) => {
-              const count = dept.linkedDocCds?.length ?? 0;
+              const count = dept.linkedDocCount;
               return (
                 <Link
                   key={dept.depCd}
@@ -602,6 +729,7 @@ export function HospitalPortal({
                         src={dept.imageUrl}
                         alt={pickText(dept.title, locale)}
                         loading="lazy"
+                        decoding="async"
                         className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                       />
                     ) : (
@@ -755,6 +883,7 @@ export function HospitalPortal({
                             src={doc.imageUrl}
                             alt={pickText(doc.name, locale)}
                             loading="lazy"
+                            decoding="async"
                             className="h-full w-full object-cover object-top"
                           />
                         ) : (
@@ -787,7 +916,7 @@ export function HospitalPortal({
                   </div>
 
                   <div className="mt-4 flex items-center justify-between gap-2 border-t border-slate-200/70 pt-3 dark:border-slate-800">
-                    {doc.scheduleRows.en.length > 1 && (
+                    {doc.hasSchedule && (
                       <span className="tag-rect tag-slate">
                         <Icon icon="lucide:clock" width={12} height={12} />
                         {labels.doctors.badgeSchedule}
@@ -990,14 +1119,16 @@ export function HospitalPortal({
             </h2>
             <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-300">{labels.org.subtitle}</p>
           </div>
-          <OrgStructureTree
-            nodes={orgTree}
-            locale={locale}
-            labels={{
-              medicalDirector: labels.org.medicalDirector,
-              viewProfile: labels.doctors.viewProfile,
-            }}
-          />
+          <LazySection id="org-tree" minHeight={260} forceMount={forceLazyMount}>
+            <OrgStructureTree
+              nodes={orgTree}
+              locale={locale}
+              labels={{
+                medicalDirector: labels.org.medicalDirector,
+                viewProfile: labels.doctors.viewProfile,
+              }}
+            />
+          </LazySection>
         </div>
       </section>
 
@@ -1038,6 +1169,7 @@ export function HospitalPortal({
                     src={c.logoUrl}
                     alt={pickText(c.name, locale)}
                     loading="lazy"
+                    decoding="async"
                     className="max-h-11 w-full object-contain"
                   />
                 </span>
@@ -1057,12 +1189,14 @@ export function HospitalPortal({
 
       {/* Editorial Sticky Scroll-Scrubbed Heritage Timeline (1982–2026) */}
       {history.length > 0 && (
-        <HeritageScrollTimeline
-          title={labels.history.title}
-          subtitle={labels.history.subtitle}
-          milestones={history}
-          locale={locale}
-        />
+        <LazySection id="history" minHeight={360} forceMount={forceLazyMount}>
+          <HeritageScrollTimeline
+            title={labels.history.title}
+            subtitle={labels.history.subtitle}
+            milestones={history}
+            locale={locale}
+          />
+        </LazySection>
       )}
 
       {/* About & Verified FAQs */}

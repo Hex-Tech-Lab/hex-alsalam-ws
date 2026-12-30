@@ -71,6 +71,25 @@ export function AdminShell({ active, title, subtitle, actions, children }: Admin
       </header>
 
       <main className="mx-auto max-w-[1440px] px-5 py-6 md:py-8">
+        <nav aria-label="Breadcrumb" className="mb-3 print:hidden">
+          <ol className="flex flex-wrap items-center gap-1.5 text-xs text-slate-600 dark:text-slate-400">
+            <li className="inline-flex items-center gap-1.5">
+              <Link href="/en/" className="font-medium text-teal-800 hover:underline dark:text-teal-300">
+                Al Salam Hospital
+              </Link>
+            </li>
+            <li className="inline-flex items-center gap-1.5">
+              <Icon icon="lucide:chevron-right" width={13} height={13} aria-hidden="true" className="text-slate-400" />
+              <span className="font-medium text-slate-700 dark:text-slate-300">Staff Desk</span>
+            </li>
+            <li className="inline-flex items-center gap-1.5">
+              <Icon icon="lucide:chevron-right" width={13} height={13} aria-hidden="true" className="text-slate-400" />
+              <span aria-current="page" className="font-semibold text-slate-900 dark:text-slate-100">
+                {active === "schedules" ? "Clinic Schedules" : "Manage Doctor Shifts"}
+              </span>
+            </li>
+          </ol>
+        </nav>
         <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
           <div>
             <h1 className="text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl dark:text-white">

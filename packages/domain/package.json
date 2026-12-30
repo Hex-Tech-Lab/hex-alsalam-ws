@@ -5,6 +5,9 @@
   "type": "module",
   "exports": {
     ".": "./src/index.ts",
+    "./types": "./src/types.ts",
+    "./text": "./src/i18n-text.ts",
+    "./scheduling": "./src/scheduling/index.ts",
     "./schema": "./src/db/schema.ts"
   },
   "dependencies": {

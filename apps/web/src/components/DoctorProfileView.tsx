@@ -1,14 +1,15 @@
 "use client";
 
 import { useRef, useState } from "react";
-import type { Department, Doctor, Locale, OrgPosition } from "@hex-alsalam/domain";
-import { pickList, pickText } from "@hex-alsalam/domain";
+import type { Department, Doctor, Locale, OrgPosition } from "@hex-alsalam/domain/types";
+import { pickList, pickText } from "@hex-alsalam/domain/text";
 import { Icon } from "@iconify/react";
 import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "@/i18n/navigation";
 import { copyTextSafely } from "@/lib/clipboard";
 import { motionTokens, springs } from "@/lib/motion-tokens";
 import { BackToTop } from "./BackToTop";
+import { Breadcrumbs } from "./Breadcrumbs";
 import { LanguageMenu } from "./LanguageMenu";
 import { ScrollProgressRail } from "./ScrollProgressRail";
 import { ThemeToggle } from "./ThemeToggle";
@@ -129,19 +130,19 @@ export function DoctorProfileView({
   return (
     <div className="min-h-screen bg-slate-50 dark:bg-[#07111c]">
       <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur-md dark:border-slate-800 dark:bg-[#0b1624]/95">
-        <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-5 py-3">
-          <Link href="/" className="flex shrink-0 items-center" aria-label={brandName}>
+        <div className="mx-auto flex max-w-5xl items-center justify-between gap-2 px-3 py-2.5 sm:gap-4 sm:px-5 sm:py-3">
+          <Link href="/" className="flex min-w-0 shrink items-center" aria-label={brandName}>
             <span className="brand-logo-wrap inline-flex items-center">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/brand/alsalam-logo.png" alt={brandName} className="h-9 w-auto object-contain" />
+              <img src="/brand/alsalam-logo.png" alt={brandName} className="h-7 w-auto object-contain sm:h-9" />
             </span>
           </Link>
-          <div className="flex items-center gap-2">
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
             <LanguageMenu locale={locale} />
             <ThemeToggle locale={locale} />
             <a
               href={`tel:${hotline}`}
-              className="inline-flex min-h-9 items-center gap-1.5 rounded-lg bg-teal-700 px-3.5 text-xs font-semibold text-white hover:bg-teal-800 dark:bg-teal-500 dark:text-teal-950 dark:hover:bg-teal-400"
+              className="inline-flex min-h-9 items-center gap-1 rounded-lg bg-teal-700 px-2.5 text-xs font-semibold text-white hover:bg-teal-800 sm:gap-1.5 sm:px-3.5 dark:bg-teal-500 dark:text-teal-950 dark:hover:bg-teal-400"
             >
               <Icon icon="lucide:phone-call" width={14} height={14} />
               {hotline}
@@ -152,6 +153,30 @@ export function DoctorProfileView({
       </header>
 
       <main className="mx-auto max-w-5xl px-5 py-8 md:py-12">
+        <Breadcrumbs
+          locale={locale}
+          items={[
+            { label: brandName, href: "/" },
+            {
+              label:
+                locale === "ar"
+                  ? "الأطباء"
+                  : locale === "fr"
+                    ? "Médecins"
+                    : "Doctors",
+              href: "/#doctors",
+            },
+            ...(departments[0]
+              ? [
+                  {
+                    label: pickText(departments[0].title, locale),
+                    href: `/departments/${departments[0].depCd}`,
+                  },
+                ]
+              : []),
+            { label: doctorName },
+          ]}
+        />
         <Link
           href="/#doctors"
           className="mb-6 inline-flex min-h-10 items-center gap-2 text-sm font-medium text-teal-800 hover:text-teal-950 dark:text-teal-300 dark:hover:text-teal-200"
@@ -174,6 +199,8 @@ export function DoctorProfileView({
                   <img
                     src={doctor.imageUrl}
                     alt={doctorName}
+                    decoding="async"
+                    fetchPriority="high"
                     className="h-full w-full object-cover object-top"
                   />
                 ) : (

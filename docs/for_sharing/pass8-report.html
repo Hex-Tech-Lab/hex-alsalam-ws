@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Al Salam Hospital — Pass 8 Report &amp; Pass 9 Library Picks</title>
+<style>
+  :root { color-scheme: light dark; --bg: #f8fafc; --card: #fff; --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --accent: #0f766e; --accent-bg: #f0fdfa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #07111c; --card: #0f1d2e; --ink: #f1f5f9; --muted: #94a3b8; --line: #1e293b; --accent: #2dd4bf; --accent-bg: #0c2b33; }
+  }
+  body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; background: var(--bg); color: var(--ink); margin: 0; padding: 28px 18px; line-height: 1.55; }
+  .wrap { max-width: 1080px; margin: 0 auto; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; margin-bottom: 18px; }
+  h1 { margin: 0 0 6px; font-size: 1.65rem; }
+  h2 { margin: 0 0 12px; font-size: 1.2rem; color: var(--accent); }
+  h3 { margin: 18px 0 8px; font-size: 1rem; }
+  p.meta { margin: 0; color: var(--muted); font-size: 0.9rem; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin-top: 8px; }
+  th, td { border: 1px solid var(--line); padding: 9px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--accent-bg); font-weight: 600; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.84em; background: var(--accent-bg); padding: 1px 5px; border-radius: 5px; }
+  ul { margin: 8px 0 0; padding-left: 20px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-top: 14px; }
+  .kpi { border: 1px solid var(--line); border-radius: 12px; padding: 12px; background: var(--bg); }
+  .kpi strong { display: block; font-size: 1.3rem; color: var(--accent); }
+  .kpi span { font-size: 0.8rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>Al Salam Hospital — Pass 8 Engineering Report</h1>
+    <p class="meta">Date: 2026-12-30 EET · Repo: <code>Hex-Tech-Lab/hex-alsalam-ws</code> · Live: <a href="https://alsalam.getvintel.com">alsalam.getvintel.com</a></p>
+    <div class="kpis">
+      <div class="kpi"><strong>1020 → 440 KB</strong><span>Largest JS chunk (-56.9%)</span></div>
+      <div class="kpi"><strong>810 → 426 KB</strong><span>en/index.html (-47.4%)</span></div>
+      <div class="kpi"><strong>2.0 MB</strong><span>Total JS chunks (was 3.3 MB)</span></div>
+      <div class="kpi"><strong>25 / 25 PASS</strong><span>PICT pairwise responsive</span></div>
+      <div class="kpi"><strong>y = 1400</strong><span>Exact scroll restoration</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>1. Bundle Split &amp; Smart Loading</h2>
+    <table>
+      <thead><tr><th>Metric</th><th>Pass 6</th><th>Pass 7</th><th>Pass 8</th><th>Delta vs Pass 7</th></tr></thead>
+      <tbody>
+        <tr><td>Largest JS chunk</td><td>~1020 KB + 603 KB Lucide</td><td>1020 KB</td><td>440 KB (admin only)</td><td>-580 KB (-56.9%)</td></tr>
+        <tr><td>Total JS chunks</td><td>3.3 MB</td><td>2.7 MB</td><td>2.0 MB</td><td>-0.7 MB (-25.9%)</td></tr>
+        <tr><td><code>en/index.html</code></td><td>~810 KB</td><td>810 KB</td><td>426 KB</td><td>-384 KB (-47.4%)</td></tr>
+        <tr><td><code>ar/index.html</code></td><td>~820 KB</td><td>~820 KB</td><td>437 KB</td><td>-383 KB (-46.7%)</td></tr>
+        <tr><td>Export (<code>apps/web/out</code>)</td><td>~110 MB</td><td>108 MB</td><td>102 MB</td><td>-6 MB (-5.6%)</td></tr>
+        <tr><td><code>next build</code> (758 pages)</td><td>~31s</td><td>29s</td><td>23.3s</td><td>-5.7s (-19.7%)</td></tr>
+      </tbody>
+    </table>
+    <ul>
+      <li>Subpath exports in <code>packages/domain/package.json</code> (<code>./types</code>, <code>./text</code>, <code>./scheduling</code>, <code>./schema</code>) stripped <code>doctors-deep.json</code> and <code>zod</code> out of public client bundles.</li>
+      <li><code>DoctorCardSummary</code> and <code>DepartmentSummary</code> stripped unused bios/schedules/descriptions from landing and department listing pages.</li>
+      <li><code>LazySection</code> (IntersectionObserver) + <code>next/dynamic</code> stagger-mount <code>OrgStructureTree</code> and <code>HeritageScrollTimeline</code> below the fold.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>2. Breadcrumbs, State Restoration &amp; Data Integrity</h2>
+    <ul>
+      <li>RTL-aware <code>Breadcrumbs</code> with <code>BreadcrumbList</code> JSON-LD (zero <code>dangerouslySetInnerHTML</code>) on doctor, department, and admin routes.</li>
+      <li><code>sessionStorage</code> restores active tab, filters, search terms, visible doctor count, lab prep tab, and exact <code>scrollY</code> on reload/back navigation.</li>
+      <li>39 verified credential/language fixes: PT degrees (<code>746–751</code>), Dental BDS (<code>46, 66, 247, 279, 549, 695, 775</code>), Dental PhD (<code>383, 744</code>), <code>539</code> (Cairo Univ. PhD), <code>251</code> (Paris Univ.), provenance-tagged spoken languages for <code>27, 200, 251, 364, 555</code>.</li>
+      <li>French titles follow Académie française rule (<code>Dr</code> / <code>Pr</code> without period).</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>3. Gates, Pairwise Testing &amp; SOP Honesty</h2>
+    <ul>
+      <li><code>freeze:check</code> PASS (3 manifests, 21 pins, 0 drift, 0 prereleases).</li>
+      <li><code>audit:artas</code> PASS (46 files, 0 findings; caught and fixed raw HTML in <code>Breadcrumbs.tsx</code>).</li>
+      <li><code>tsc --noEmit</code> PASS (0 errors), <code>eslint .</code> PASS (0 errors/warnings), <code>vitest run</code> PASS (10/10).</li>
+      <li>Microsoft <code>pict</code> pairwise suite caught 2 mobile overflows (<code>clinic_1</code> EN 403/390, <code>service_121</code> FR 401/390) + 1px on <code>doctor_200</code> AR; fixed sticky headers and verified <strong>25/25 PASS</strong> across <code>390 / 768 / 1024 / 1440 / 1920</code>, EN/AR/FR, light/dark.</li>
+      <li>Honest gap vs <code>hex-expan</code>: <code>~/.claude/hooks/skill-gates.sh</code> does not yet recognize <code>hex-alsalam-ws</code>; <code>hex-expan/scripts/qa-intel.ts</code> has 17 upstream <code>ts-morph 28</code> type errors so we ported clean gates first.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>4. Pass 9 Library Picks (3 Options × 6 Points)</h2>
+    <h3>4A. Command Palette (<code>Cmd+K</code>)</h3>
+    <table>
+      <thead><tr><th>Criterion</th><th>Option A: <code>cmdk</code> (Recommended)</th><th>Option B: Radix Dialog + custom list</th><th>Option C: TanStack Virtual + fuse.js</th></tr></thead>
+      <tbody>
+        <tr><td>1. Architecture &amp; Fit</td><td>Headless React 19 dialog + keyboard command list, RTL-safe</td><td>Dialog only; forces hand-rolled keyboard list state</td><td>Great fuzzy/virtual list, not a dialog primitive</td></tr>
+        <tr><td>2. Bundle / Speed</td><td>~5 KB gzipped, lazy-loaded</td><td>~10 KB + custom JS</td><td>~18 KB (overkill for 329 records)</td></tr>
+        <tr><td>3. A11y &amp; RTL</td><td>Built-in listbox, roving focus, Escape</td><td>Manual listbox ARIA</td><td>Manual combobox ARIA</td></tr>
+        <tr><td>4. License &amp; Cost</td><td>MIT ($0)</td><td>MIT ($0)</td><td>MIT / Apache-2.0 ($0)</td></tr>
+        <tr><td>5. Maintenance</td><td>Very active</td><td>Mature</td><td>Both mature</td></tr>
+        <tr><td>6. Cons / Risks</td><td>Needs dark/light token styling</td><td>More hand-rolled logic</td><td>Needs separate dialog wrapper</td></tr>
+      </tbody>
+    </table>
+
+    <h3>4B. Visual Org Chart (Dr. Sherif Fam 233 + Dept Heads)</h3>
+    <table>
+      <thead><tr><th>Criterion</th><th>Option A: <code>@xyflow/react</code> (Recommended)</th><th>Option B: Upgraded semantic CSS tree</th><th>Option C: <code>d3-org-chart</code></th></tr></thead>
+      <tbody>
+        <tr><td>1. Architecture &amp; Fit</td><td>React Flow v12: zoom, pan, minimap, interactive node drawers</td><td>Zero new dep, SSR-friendly, great print</td><td>Imperative DOM clashes with React 19</td></tr>
+        <tr><td>2. Bundle / Speed</td><td>~45 KB gzipped (lazy-loaded)</td><td>0 KB extra</td><td>~60 KB + D3 peers</td></tr>
+        <tr><td>3. A11y &amp; RTL</td><td>Keyboard node focus + ARIA controls</td><td>Native HTML tree semantics</td><td>Weak screen-reader support</td></tr>
+        <tr><td>4. License &amp; Cost</td><td>MIT ($0)</td><td>$0</td><td>MIT ($0)</td></tr>
+        <tr><td>5. Maintenance</td><td>Very active, React 19 ready</td><td>In-repo</td><td>Slower releases</td></tr>
+        <tr><td>6. Cons / Risks</td><td>Needs <code>preventScrolling={false}</code> on mobile</td><td>Less diagram interactivity</td><td>Harder TS / React 19 typing</td></tr>
+      </tbody>
+    </table>
+
+    <h3>4C. Patient Check-In QR Code</h3>
+    <table>
+      <thead><tr><th>Criterion</th><th>Option A: <code>qrcode.react</code> (Recommended)</th><th>Option B: <code>qr-code-styling</code></th><th>Option C: <code>react-qr-code</code></th></tr></thead>
+      <tbody>
+        <tr><td>1. Architecture &amp; Fit</td><td>Pure React SVG/Canvas (<code>QRCodeSVG</code>), crisp print</td><td>Branded/rounded QR with center logo</td><td>Minimal SVG QR</td></tr>
+        <tr><td>2. Bundle / Speed</td><td>~4 KB gzipped (lazy)</td><td>~24 KB gzipped</td><td>~3 KB gzipped</td></tr>
+        <tr><td>3. A11y &amp; RTL</td><td>Built-in <code>title</code> / <code>aria-label</code></td><td>Manual canvas labels</td><td>Minimal ARIA</td></tr>
+        <tr><td>4. License &amp; Cost</td><td>ISC ($0)</td><td>MIT ($0)</td><td>MIT ($0)</td></tr>
+        <tr><td>5. Maintenance</td><td>Very active, React 19 ready</td><td>Moderate</td><td>Stable, minimal</td></tr>
+        <tr><td>6. Cons / Risks</td><td>Fewer decorative shapes</td><td>Heavy for check-in code</td><td>Fewer options</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+</body>
+</html>

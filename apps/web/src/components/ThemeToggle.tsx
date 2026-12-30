@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useSyncExternalStore } from "react";
-import type { Locale } from "@hex-alsalam/domain";
+import type { Locale } from "@hex-alsalam/domain/types";
 import { Icon } from "@iconify/react";
 import { motion } from "framer-motion";
 

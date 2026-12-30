@@ -14,9 +14,9 @@ export default async function LocaleHomePage({
 
   const t = await getTranslations({ locale });
   const site = jsonHospitalRepository.getSiteContent();
-  const clinics = jsonHospitalRepository.listDepartments("clinic");
-  const services = jsonHospitalRepository.listDepartments("service");
-  const doctors = jsonHospitalRepository.listDoctors();
+  const clinics = jsonHospitalRepository.listDepartmentSummaries("clinic");
+  const services = jsonHospitalRepository.listDepartmentSummaries("service");
+  const doctors = jsonHospitalRepository.listDoctorSummaries();
   const orgTree = jsonHospitalRepository.getOrgTree();
   const contractors = jsonHospitalRepository.listContractors();
   const medicalDirectorDocCds = jsonHospitalRepository

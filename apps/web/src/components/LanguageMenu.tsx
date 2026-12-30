@@ -1,7 +1,7 @@
 "use client";
 
 import { DropdownMenu } from "@astryxdesign/core/DropdownMenu";
-import type { Locale } from "@hex-alsalam/domain";
+import type { Locale } from "@hex-alsalam/domain/types";
 import { Icon } from "@iconify/react";
 import { usePathname, useRouter } from "@/i18n/navigation";
 

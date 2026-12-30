@@ -9,6 +9,8 @@
     "lint": "pnpm --filter @hex-alsalam/web lint",
     "type-check": "pnpm -r exec tsc --noEmit",
     "test": "vitest run",
+    "test:pairwise": "uv run --with playwright python3 scripts/run-pairwise-responsive.py",
+    "freeze:check": "node scripts/verify_freeze.mjs",
     "audit:artas": "node scripts/artas-scan.mjs",
     "extract": "uv run --no-project python3 scripts/extract_alsalam.py",
     "deploy:pages": "pnpm build && WRANGLER_HIDE_BANNER=true wrangler pages deploy apps/web/out --project-name=hex-alsalam-ws"

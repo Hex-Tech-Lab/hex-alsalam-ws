@@ -1,7 +1,7 @@
 "use client";
 
-import type { Locale, OrgNode } from "@hex-alsalam/domain";
-import { pickText } from "@hex-alsalam/domain";
+import type { Locale, OrgNode } from "@hex-alsalam/domain/types";
+import { pickText } from "@hex-alsalam/domain/text";
 import { Icon } from "@iconify/react";
 import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "@/i18n/navigation";

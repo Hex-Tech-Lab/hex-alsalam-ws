@@ -15,8 +15,9 @@ import { createEventModalPlugin } from "@schedule-x/event-modal";
 import { createEventsServicePlugin } from "@schedule-x/events-service";
 import { ScheduleXCalendar, useNextCalendarApp } from "@schedule-x/react";
 import { arEG, enUS, frFR, mergeLocales, translations } from "@schedule-x/translations";
-import type { Appointment, Department, Doctor, DoctorShift } from "@hex-alsalam/domain";
-import { addDays, formatIsoDate, isoWeekday } from "@hex-alsalam/domain";
+import type { Department, Doctor } from "@hex-alsalam/domain/types";
+import type { Appointment, DoctorShift } from "@hex-alsalam/domain/scheduling";
+import { addDays, formatIsoDate, isoWeekday } from "@hex-alsalam/domain/scheduling";
 
 interface ScheduleXBoardProps {
   appointments: Appointment[];

@@ -55,6 +55,17 @@ export interface StructuredBio {
   summary: LocalizedText;
   externalClinics: ExternalClinicLocation[];
   languages: string[];
+  /** Optional provenance metadata for UI transparency / auditing. */
+  languageSources?: Record<string, "verified" | "inferred_education" | "inferred_heritage">;
+}
+
+export interface DepartmentSummary {
+  depCd: number;
+  type: DepartmentType;
+  imageUrl: string;
+  title: LocalizedText;
+  summary: LocalizedText;
+  linkedDocCount: number;
 }
 
 export interface Department {
@@ -66,6 +77,17 @@ export interface Department {
   description?: LocalizedList;
   linkedDocCds?: number[];
   sourceUrl: { en: string; ar: string };
+}
+
+export interface DoctorCardSummary {
+  docCd: number;
+  name: LocalizedText;
+  title: LocalizedText;
+  imageUrl: string;
+  hasRealPhoto: boolean;
+  depGrp: number[];
+  credentials?: DoctorCredentials;
+  hasSchedule: boolean;
 }
 
 export interface DoctorIndexEntry {
