@@ -1,0 +1,28 @@
+apps/api/src/index.ts
+  h_cdd764b4030252 29,91,93,286-293,299-300,304-326,328-454
+apps/api/src/whysms.ts
+  h_cdd764b4030252 5-8,31-33,35-42,60-67,73-76,79-86,88,93-95
+apps/web/src/components/HospitalCapabilitiesBento.tsx
+  h_cdd764b4030252 1-269
+apps/web/src/components/HospitalPortal.tsx
+  h_cdd764b4030252 28,32,464-472,931,1051,1241,1392,1400,1414-1422,1424,1552
+apps/web/src/components/LeadershipShowcase.tsx
+  h_cdd764b4030252 1-152
+docs/agent_ledger.jsonl
+  h_cdd764b4030252 37
+docs/for_sharing/lessons-for-expanpress.html
+  h_cdd764b4030252 1-76
+docs/for_sharing/lessons-for-expanpress.md
+  h_cdd764b4030252 1-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bf02cde20519af8fcd860aa636085222f96f79bd",
+  "prompts": {},
+  "humans": {
+    "h_cdd764b4030252": {
+      "author": "CCW <104952356+TechHypeXP@users.noreply.github.com>"
+    }
+  }
+}
