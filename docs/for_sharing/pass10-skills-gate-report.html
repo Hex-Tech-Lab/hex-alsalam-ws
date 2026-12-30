@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Al Salam Hospital — Pass 10+11 &amp; Skills SOP Gate Report</title>
+<style>
+  :root { color-scheme: light dark; --bg:#f8fafc; --card:#fff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --accent:#0f766e; --accent-bg:#f0fdfa; --pass:#065f46; --pass-bg:#d1fae5; --na:#475569; --na-bg:#e2e8f0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#07111c; --card:#0f1d2e; --ink:#f1f5f9; --muted:#94a3b8; --line:#1e293b; --accent:#2dd4bf; --accent-bg:#0c2b33; --pass:#6ee7b7; --pass-bg:#064e3b; --na:#cbd5e1; --na-bg:#334155; }
+  }
+  body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; background:var(--bg); color:var(--ink); margin:0; padding:28px 18px; line-height:1.5; }
+  .wrap { max-width:1100px; margin:0 auto; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px; margin-bottom:18px; overflow-x:auto; }
+  h1 { margin:0 0 6px; font-size:1.6rem; }
+  h2 { margin:0 0 10px; font-size:1.15rem; color:var(--accent); }
+  p.meta { margin:0; color:var(--muted); font-size:0.88rem; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(165px,1fr)); gap:12px; margin-top:14px; }
+  .kpi { border:1px solid var(--line); border-radius:12px; padding:12px; background:var(--bg); }
+  .kpi strong { display:block; font-size:1.25rem; color:var(--accent); }
+  .kpi span { font-size:0.78rem; color:var(--muted); }
+  table { width:100%; border-collapse:collapse; font-size:0.86rem; margin-top:8px; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:var(--accent-bg); }
+  .badge { display:inline-block; padding:2px 8px; border-radius:6px; font-size:0.72rem; font-weight:700; }
+  .pass { background:var(--pass-bg); color:var(--pass); }
+  .na { background:var(--na-bg); color:var(--na); }
+  code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:0.83em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>Pass 10 + Pass 11 &amp; Full Skills SOP Gate Report</h1>
+    <p class="meta">Date: 2026-12-30 EET · HEAD: <code>c9b51fe10cafe30ea0ccb3b8513c95c4820465ee</code> · Live: <a href="https://alsalam.getvintel.com">alsalam.getvintel.com</a></p>
+    <div class="kpis">
+      <div class="kpi"><strong>91 / 200</strong><span>Deeply enriched CVs (+10 partials = 101)</span></div>
+      <div class="kpi"><strong>253 PNGs</strong><span>Static <code>og:image</code> social cards</span></div>
+      <div class="kpi"><strong>60 / 60</strong><span>Placeholder icons → monogram avatars</span></div>
+      <div class="kpi"><strong>CLS = 0</strong><span>All 8 load &amp; reload checks</span></div>
+      <div class="kpi"><strong>25 / 25</strong><span>PICT pairwise responsive PASS</span></div>
+      <div class="kpi"><strong>15 PASS · 1 N/A</strong><span>Recorded in <code>.git/skill-gates/</code></span></div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>1. Pass 10 Highlights</h2>
+    <ul>
+      <li><code>DoctorMonogram.tsx</code> replaces all 60 empty doctor placeholders across portal, department, and profile views.</li>
+      <li>253 static <code>1200×630</code> OG cards via <code>sharp@0.35.6</code> + <code>metadataBase: https://alsalam.getvintel.com</code> (zero <code>localhost:3000</code> warnings).</li>
+      <li>Single-line <code>1440px</code> header nav, <code>Cmd+K</code> <code>Esc to close</code> <code>whitespace-nowrap</code>, <code>impeccable</code> contrast fix on <code>CommandPalette.tsx:280</code>, ReactFlow raised to <code>h-[500px]</code>.</li>
+      <li>Batch 4 + Batch 5 CV Enrichment: 40/40 verified consultants (<code>32</code> enriched, <code>8</code> strict partials; includes Dr. Magued Adel Aziz <code>530</code> <code>French: verified</code>, Dr. Ihab Nabil <code>510</code> <code>German: inferred_education</code>, Dr. Hany Edward <code>203</code> Board Member).</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>2. Pass 11 API Worker Scaffold (<code>apps/api/</code>)</h2>
+    <ul>
+      <li><code>hono@5.0.6</code> + <code>@neondatabase/serverless@1.0.2</code> + <code>drizzle-orm@0.45.4</code> + Upstash Redis/Ratelimit/QStash, sharing <code>@hex-alsalam/domain/schema</code> &amp; <code>scheduling</code>.</li>
+      <li>Strict TypeScript <code>0</code> errors; fail-closed <code>503</code> (missing DB URL), <code>401</code> (admin auth), <code>429</code> (rate limit).</li>
+      <li>Ready for Neon project <code>hex-alsalam</code> / DB <code>alsalam</code> / region <code>eu-central-1</code> ("Just Postgres for now").</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>3. Skills SOP Gate Evidence (<code>.git/skill-gates-ok</code>)</h2>
+    <table>
+      <thead><tr><th>Skill / Gate</th><th>Verdict</th><th>Evidence Summary</th></tr></thead>
+      <tbody>
+        <tr><td><code>build-graph</code></td><td><span class="badge pass">PASS</span></td><td>37 files updated, 201 nodes, 2372 edges</td></tr>
+        <tr><td><code>freeze-check</code></td><td><span class="badge pass">PASS</span></td><td>4 manifests, 36 pinned versions, 0 drift, 0 prereleases</td></tr>
+        <tr><td><code>audit-artas</code></td><td><span class="badge pass">PASS</span></td><td>53 files scanned, 0 findings</td></tr>
+        <tr><td><code>verification-before-completion</code></td><td><span class="badge pass">PASS</span></td><td><code>tsc 0</code>, <code>eslint 0</code>, <code>vitest 13/13</code>, <code>build 758/758</code> in 12.0s</td></tr>
+        <tr><td><code>pairwise</code></td><td><span class="badge pass">PASS</span></td><td>Microsoft <code>pict</code>: 25/25 PASS, <code>scroll_restore_y=1400</code></td></tr>
+        <tr><td><code>accessibility-review</code></td><td><span class="badge pass">PASS</span></td><td><code>@axe-core/playwright</code>: 0/0/0/0/0/0 patient routes (1 upstream Schedule-X note)</td></tr>
+        <tr><td><code>impeccable</code></td><td><span class="badge pass">PASS</span></td><td>Fixed <code>CommandPalette.tsx:280</code>; 1 CSS-var false positive</td></tr>
+        <tr><td><code>runtime-verification</code></td><td><span class="badge pass">PASS</span></td><td>CLS = 0 across all 8 load/reload checks; Doc 530 verified</td></tr>
+        <tr><td><code>review-delta</code></td><td><span class="badge pass">PASS</span></td><td>Zero secrets committed; contract alignment fixed in <code>apps/api/src/index.ts</code></td></tr>
+        <tr><td><code>review-duplication</code></td><td><span class="badge pass">PASS</span></td><td>Shared <code>DoctorMonogram</code>, <code>AppIcon</code>, domain Zod/Drizzle schemas</td></tr>
+        <tr><td><code>simplify</code></td><td><span class="badge pass">PASS</span></td><td>12-line <code>AppIcon</code> wrapper; single <code>sharp</code> OG script</td></tr>
+        <tr><td><code>react-best-practices</code></td><td><span class="badge pass">PASS</span></td><td>Subpath exports, lazy sections, SSR SVG icons, lazy images</td></tr>
+        <tr><td><code>web-design-guidelines</code></td><td><span class="badge pass">PASS</span></td><td>RTL/LTR mirroring, breadcrumbs + JSON-LD, single-line nav</td></tr>
+        <tr><td><code>motion-foundations</code></td><td><span class="badge pass">PASS</span></td><td><code>useReducedMotion()</code>, GPU transforms, CLS = 0</td></tr>
+        <tr><td><code>code-reviewer</code></td><td><span class="badge pass">PASS</span></td><td>Fail-closed API routes, clean TS/ESLint/Vitest</td></tr>
+        <tr><td><code>qa-intel</code></td><td><span class="badge na">N/A</span></td><td>Upstream <code>hex-expan/scripts/qa-intel.ts</code> has 17 <code>ts-morph 28</code> type errors</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+</body>
+</html>
