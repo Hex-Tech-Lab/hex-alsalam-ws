@@ -1,0 +1,41 @@
+apps/api/.env.example
+  s_39358bebae2990::t_e87379edc9145b 1-8
+apps/api/package.json
+  s_39358bebae2990::t_83b26b879a7f5e 1-25
+apps/api/tsconfig.json
+  s_39358bebae2990::t_a122a60b650011 1-13
+apps/api/wrangler.toml
+  s_39358bebae2990::t_0763577a2941c8 1-14
+apps/web/src/components/DepartmentDetailView.tsx
+  s_39358bebae2990::t_fb2cf12b72b118 11,170
+apps/web/src/components/DoctorMonogram.tsx
+  s_39358bebae2990::t_b80c22b5bbb2e7 1-53
+apps/web/src/components/DoctorProfileView.tsx
+  s_39358bebae2990::t_d18f4f77156e05 14,215
+apps/web/src/components/HospitalPortal.tsx
+  s_39358bebae2990::t_6d7d5a02c57701 26,523-530,927
+apps/web/src/components/OrgStructureTree.tsx
+  s_39358bebae2990::t_34bce8c335eeff 222,228
+pnpm-lock.yaml
+  s_39358bebae2990::t_11299b28a2e5a7 122-155,290,394-396,1231-1234,1978-1980,1984-1986,2176-2190,2397-2400,2967-2970,3118-3120,3400-3403,3513-3523,3557-3572,3936-3941,4105-4108,4267-4268,4773-4777,5346-5349,5354-5359,5530-5548,5782-5783,5883-5888,6480-6481,6640-6641,6851-6852,6986-6997,7024-7033,7476-7479,7632-7633
+scripts/verify_freeze.mjs
+  s_39358bebae2990::t_215f388433a429 20
+tech-freeze.json
+  s_39358bebae2990::t_9becdadbb1dcfa 45-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c9b51fe10cafe30ea0ccb3b8513c95c4820465ee",
+  "prompts": {},
+  "sessions": {
+    "s_39358bebae2990": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "508b5174-3df8-4a45-b918-8d4d457936b3",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "CCW <104952356+TechHypeXP@users.noreply.github.com>"
+    }
+  }
+}
