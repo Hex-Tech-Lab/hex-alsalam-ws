@@ -2,6 +2,10 @@ export interface WhySmsResult {
   success: boolean;
   status?: string;
   message?: string;
+  messageUid?: string;
+  sentAtUtc: string;
+  respondedAtUtc: string;
+  latencyMs: number;
 }
 
 const WHYSMS_BASE_URL = "https://bulk.whysms.com/api/v3";
@@ -24,8 +28,18 @@ export async function sendWhySms(
   to: string,
   message: string
 ): Promise<WhySmsResult> {
+  const startMs = Date.now();
+  const sentAtUtc = new Date(startMs).toISOString();
+
   if (!token) {
-    return { success: false, status: "unconfigured", message: "WHYSMS_API_TOKEN missing" };
+    return {
+      success: false,
+      status: "unconfigured",
+      message: "WHYSMS_API_TOKEN missing",
+      sentAtUtc,
+      respondedAtUtc: sentAtUtc,
+      latencyMs: 0,
+    };
   }
   const recipient = normalizeEgyptPhone(to);
   try {
@@ -43,20 +57,42 @@ export async function sendWhySms(
         message,
       }),
     });
-    const data = (await res.json().catch(() => ({}))) as { status?: string; message?: string };
+    const respondedMs = Date.now();
+    const respondedAtUtc = new Date(respondedMs).toISOString();
+    const data = (await res.json().catch(() => ({}))) as {
+      status?: string;
+      message?: string;
+      data?: { uid?: string; id?: string };
+    };
+    const messageUid = data.data?.uid ?? data.data?.id;
     if (!res.ok || data.status !== "success") {
       return {
         success: false,
         status: data.status ?? "error",
         message: data.message ?? `HTTP ${res.status}`,
+        messageUid,
+        sentAtUtc,
+        respondedAtUtc,
+        latencyMs: respondedMs - startMs,
       };
     }
-    return { success: true, status: data.status };
+    return {
+      success: true,
+      status: data.status,
+      messageUid,
+      sentAtUtc,
+      respondedAtUtc,
+      latencyMs: respondedMs - startMs,
+    };
   } catch (err) {
+    const respondedMs = Date.now();
     return {
       success: false,
       status: "network_error",
       message: err instanceof Error ? err.message : "Network error",
+      sentAtUtc,
+      respondedAtUtc: new Date(respondedMs).toISOString(),
+      latencyMs: respondedMs - startMs,
     };
   }
 }

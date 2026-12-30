@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Reusable Lessons for ExpanPress (from hex-alsalam-ws)</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; line-height: 1.58; max-width: 960px; margin: 0 auto; padding: 28px 20px; background: #f8fafc; color: #0f172a; }
+  h1, h2 { color: #0f766e; letter-spacing: -0.02em; }
+  .meta { font-size: 0.9rem; color: #475569; margin-bottom: 20px; }
+  .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 18px 22px; margin-bottom: 18px; }
+  ul { margin: 8px 0 0; padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85em; background: #f1f5f9; padding: 1px 5px; border-radius: 4px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #07111c; color: #e2e8f0; }
+    .card { background: #0f1d2e; border-color: #1e293b; }
+    h1, h2 { color: #5eead4; }
+    .meta { color: #94a3b8; }
+    code { background: #1e293b; color: #e2e8f0; }
+  }
+</style>
+</head>
+<body>
+<h1>Reusable Lessons for ExpanPress</h1>
+<div class="meta">Compiled 2026-12-31 01:12 EET from <code>hex-alsalam-ws</code> Passes 1–16 (UI/UX, <code>21st.dev</code>, MCP, QA, performance, isolation; excludes SMS/WhySMS).</div>
+
+<div class="card">
+<h2>1. 21st.dev Without shadcn/ui Bloat</h2>
+<ul>
+  <li>Register MCP via <code>claude mcp add --scope user --transport http 21st https://21st.dev/api/mcp</code> and mirror into shared <code>~/.gemini/config/mcp_config.json</code> (always <code>pnpm dlx @21st-dev/cli@latest</code>, never <code>npx</code>).</li>
+  <li>Run <code>login --paste</code> directly in your local terminal (avoids 120s chat round-trip timeouts and keeps PKCE codes out of logs).</li>
+  <li>Adapt downloaded TSX references directly onto <code>Tailwind v4 + Astryx + Framer Motion + AppIcon</code> — zero <code>shadcn/ui</code>, zero <code>components.json</code>, zero <code>react-icons</code>.</li>
+  <li>Budget free unlocks (2/day, reset at <code>00:00Z</code> / <code>02:00 EET</code>): free-search first, inspect live previews + install counts, schedule timers just after <code>00:00Z</code>. Reserve all 5 free Design Bug Bot reviews for ExpanPress.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>2. Visual QA Beats Automated Checks Alone</h2>
+<ul>
+  <li>Real screenshot inspection caught 5 high-impact bugs after all CI gates passed: flat empty AR hero half, ugly hotlinked CGI stock photos, regex substring collisions (<code>Dental</code> matching <code>ent</code>, <code>inFECTious</code> matching <code>ct</code>), <code>overflow-hidden</code> clipping live search dropdowns, and English badges leaking onto Arabic cards.</li>
+  <li>Audit every regex classifier across 100% of dataset records in Node before deploying, keep <code>overflow-hidden</code> strictly on background glow divs, and inspect real EN/AR desktop + mobile screenshots every pass.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>3. Zero-CLS, Bundle Speed &amp; Pairwise Testing</h2>
+<ul>
+  <li>Extract only needed icons from <code>@iconify-json/lucide</code> (<code>~21 KB</code> for 77 icons vs <code>597 KB</code> full) and pass <code>ssr</code> to <code>&lt;IconifyIcon ssr /&gt;</code> &rarr; <code>CLS = 0</code>.</li>
+  <li>Subpath domain exports + slim Summary DTOs cut largest JS chunk from <code>1,020 KB</code> &rarr; <code>440 KB</code> and HTML from <code>810 KB</code> &rarr; <code>426 KB</code>.</li>
+  <li>Microsoft <code>pict</code> pairwise matrix covers <code>viewport &times; locale &times; theme &times; route</code> in 25 live cases (~80s) and catches real mobile overflows &amp; scroll-restore regressions.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>4. Scroll Choreography &amp; Mobile-First Hierarchy</h2>
+<ul>
+  <li>Use responsive compact pagination (<code>hidden sm:flex</code> after N items + Show all toggle) and a 4-tap persistent mobile bottom quick-action dock instead of endless mobile scrolling.</li>
+  <li>Pair a sticky GPU-only Zoom-Scroll showcase on desktop (<code>hidden md:block</code>) with a compact static card on mobile and full <code>useReducedMotion()</code> compliance.</li>
+  <li>Pick utility components tied to real content (<code>Logo Marquee</code>, <code>Animated Tabs</code>, <code>Stepper</code>, <code>Accordion</code>) — skip pricing cards when no prices exist.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>5. Multi-Service Safety, Secrets &amp; Data Integrity</h2>
+<ul>
+  <li>Probe service REST endpoints directly when CLIs omit fields (<code>GET /v2/keys</code> on QStash returns <code>current</code> + <code>next</code> signing keys).</li>
+  <li>Verify 30-day usage stats before touching shared cloud resources; pipe secrets strictly via stdin; fail closed (<code>401</code>/<code>503</code>) until keys are present.</li>
+  <li>Check Drizzle <code>err.cause?.code</code> when mapping Postgres <code>23505</code> to <code>HTTP 409</code>.</li>
+  <li>Lock data bugs with permanent Vitest invariants (degree-vs-bio + unique entity IDs).</li>
+  <li>Keep <code>AGENTS.md</code>, <code>.git/skill-gates-ok</code>, <code>docs/agent_ledger.jsonl</code>, and paired <code>.md</code> + <code>.html</code> reports in <code>docs/for_sharing/</code> synced every pass.</li>
+</ul>
+</div>
+</body>
+</html>

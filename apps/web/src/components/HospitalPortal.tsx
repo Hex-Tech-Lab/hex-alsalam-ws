@@ -25,9 +25,11 @@ import { BackToTop } from "./BackToTop";
 import { CommandPalette } from "./CommandPalette";
 import { DoctorMonogram } from "./DoctorMonogram";
 import { FastingTimer } from "./FastingTimer";
+import { HospitalCapabilitiesBento } from "./HospitalCapabilitiesBento";
 import { HospitalZoomShowcase } from "./HospitalZoomShowcase";
 import { LanguageMenu } from "./LanguageMenu";
 import { LazySection } from "./LazySection";
+import { LeadershipShowcase } from "./LeadershipShowcase";
 import { RollingCounter } from "./RollingCounter";
 import { ScrollProgressRail } from "./ScrollProgressRail";
 import { SpecialtyIconTile } from "./SpecialtyIconTile";
@@ -458,6 +460,15 @@ export function HospitalPortal({
     const others = doctors.filter((d) => !mdSet.has(d.docCd) && d.hasRealPhoto && d.hasSchedule);
     return [...md, ...others].slice(0, 3);
   }, [doctors, mdSet]);
+
+  const showcaseConsultants = useMemo(() => {
+    const priority = [233, 203, 328, 513, 530, 506];
+    const byId = new Map(doctors.filter((d) => d.hasRealPhoto).map((d) => [d.docCd, d]));
+    const picked = priority.map((id) => byId.get(id)).filter((d): d is DoctorCardSummary => Boolean(d));
+    if (picked.length >= 6) return picked.slice(0, 6);
+    const extras = doctors.filter((d) => d.hasRealPhoto && !priority.includes(d.docCd)).slice(0, 6 - picked.length);
+    return [...picked, ...extras];
+  }, [doctors]);
 
   const hasDocFilters = docQuery.trim().length > 0 || docMode !== "all" || rankFilter !== "all";
   const resetDocFilters = () => {
@@ -917,7 +928,7 @@ export function HospitalPortal({
       />
 
       {/* Clinics & Diagnostic Services (ALL CLICKABLE, zero CGI hotlinks) */}
-      <section id="departments" className="mx-auto max-w-7xl px-5 py-16">
+      <section id="departments" className="mx-auto max-w-7xl scroll-mt-20 px-5 py-16">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <h2 className="font-heading text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl dark:text-white">
@@ -1037,7 +1048,7 @@ export function HospitalPortal({
       </section>
 
       {/* Doctors Directory (ALL 200 CLICKABLE + RANK/DEGREE TAGS) */}
-      <section id="doctors" className="border-y border-slate-200 bg-white py-16 dark:border-slate-800 dark:bg-[#0b1624]">
+      <section id="doctors" className="scroll-mt-20 border-y border-slate-200 bg-white py-16 dark:border-slate-800 dark:bg-[#0b1624]">
         <div className="mx-auto max-w-7xl px-5">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
@@ -1227,7 +1238,7 @@ export function HospitalPortal({
 
       {/* Lab & Diagnostic Preparation Checklist */}
       {labGuides.length > 0 && activeGuide && (
-        <section id="lab-prep" className="mx-auto max-w-7xl px-5 py-16">
+        <section id="lab-prep" className="mx-auto max-w-7xl scroll-mt-20 px-5 py-16">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <h2 className="font-heading text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl dark:text-white">
@@ -1378,7 +1389,7 @@ export function HospitalPortal({
       )}
 
       {/* Medical Leadership & Org Structure */}
-      <section id="org" className="border-t border-slate-200 bg-white py-16 dark:border-slate-800 dark:bg-[#0b1624]">
+      <section id="org" className="scroll-mt-20 border-t border-slate-200 bg-white py-16 dark:border-slate-800 dark:bg-[#0b1624]">
         <div className="mx-auto max-w-5xl px-5">
           <div className="mb-8">
             <h2 className="font-heading text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl dark:text-white">
@@ -1386,6 +1397,7 @@ export function HospitalPortal({
             </h2>
             <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-300">{labels.org.subtitle}</p>
           </div>
+          <LeadershipShowcase doctors={showcaseConsultants} locale={locale} />
           <LazySection id="org-tree" minHeight={260} forceMount={forceLazyMount}>
             <OrgStructureTree
               nodes={orgTree}
@@ -1399,8 +1411,17 @@ export function HospitalPortal({
         </div>
       </section>
 
+      {/* Capabilities Bento (21st.dev #9594 adapted to Tailwind v4 + Framer Motion) */}
+      <HospitalCapabilitiesBento
+        locale={locale}
+        clinicsCount={site.stats.clinics}
+        servicesCount={site.stats.services}
+        contractorsCount={site.stats.contractors}
+        hotline={site.hotline}
+      />
+
       {/* Insurance Contractors (ALL 78 CLICKABLE + CRISP WHITE LOGO STAGE IN DARK MODE) */}
-      <section id="insurance" className="border-t border-slate-200 bg-slate-50 py-16 dark:border-slate-800 dark:bg-[#07111c]">
+      <section id="insurance" className="scroll-mt-20 border-t border-slate-200 bg-slate-50 py-16 dark:border-slate-800 dark:bg-[#07111c]">
         <div className="mx-auto max-w-7xl px-5">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
@@ -1528,7 +1549,7 @@ export function HospitalPortal({
       </section>
 
       {/* Contact Us + Honest Draft Form (switches cleanly in Light & Dark) */}
-      <section id="contact" className="border-t border-slate-200 bg-slate-100 py-16 text-slate-950 dark:border-slate-800 dark:bg-slate-950 dark:text-white">
+      <section id="contact" className="scroll-mt-20 border-t border-slate-200 bg-slate-100 py-16 text-slate-950 dark:border-slate-800 dark:bg-slate-950 dark:text-white">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-[1fr_1.1fr]">
           <div>
             <h2 className="font-heading text-2xl font-semibold md:text-3xl">{labels.about.contactTitle}</h2>
