@@ -2,7 +2,7 @@
 
 import { useEffect, useSyncExternalStore } from "react";
 import type { Locale } from "@hex-alsalam/domain/types";
-import { Icon } from "@iconify/react";
+import { Icon } from "@/components/AppIcon";
 import { motion } from "framer-motion";
 
 const STORAGE_KEY = "alsalam-theme";

@@ -2,7 +2,7 @@
 
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { Icon } from "@iconify/react";
+import { Icon } from "@/components/AppIcon";
 import { ScrollProgressRail } from "../ScrollProgressRail";
 import { ThemeToggle } from "../ThemeToggle";
 

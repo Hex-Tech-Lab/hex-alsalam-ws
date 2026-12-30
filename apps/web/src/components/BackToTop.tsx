@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Icon } from "@iconify/react";
+import { Icon } from "@/components/AppIcon";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { motionTokens, springs } from "@/lib/motion-tokens";
 

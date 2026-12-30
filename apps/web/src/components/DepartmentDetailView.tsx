@@ -2,7 +2,7 @@
 
 import type { Department, DoctorCardSummary, Locale } from "@hex-alsalam/domain/types";
 import { pickList, pickText } from "@hex-alsalam/domain/text";
-import { Icon } from "@iconify/react";
+import { Icon } from "@/components/AppIcon";
 import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "@/i18n/navigation";
 import { motionTokens } from "@/lib/motion-tokens";

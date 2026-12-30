@@ -3,14 +3,16 @@
 import { useRef, useState } from "react";
 import type { Department, Doctor, Locale, OrgPosition } from "@hex-alsalam/domain/types";
 import { pickList, pickText } from "@hex-alsalam/domain/text";
-import { Icon } from "@iconify/react";
+import { Icon } from "@/components/AppIcon";
 import { motion, useReducedMotion } from "framer-motion";
+import { toast } from "sonner";
 import { Link } from "@/i18n/navigation";
 import { copyTextSafely } from "@/lib/clipboard";
 import { motionTokens, springs } from "@/lib/motion-tokens";
 import { BackToTop } from "./BackToTop";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { LanguageMenu } from "./LanguageMenu";
+import { QrCheckInCard } from "./QrCheckInCard";
 import { ScrollProgressRail } from "./ScrollProgressRail";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -124,7 +126,12 @@ export function DoctorProfileView({
   const handleCopyRequest = async () => {
     const ok = await copyTextSafely(requestBody);
     setCopyState(ok ? "copied" : "failed");
-    if (ok) window.setTimeout(() => setCopyState("idle"), 2000);
+    if (ok) {
+      toast.success(labels.copiedDetails);
+      window.setTimeout(() => setCopyState("idle"), 2000);
+    } else {
+      toast.error(labels.copyFailed);
+    }
   };
 
   return (
@@ -520,6 +527,17 @@ export function DoctorProfileView({
           )}
         </div>
       </dialog>
+      <section className="mx-auto max-w-5xl px-5 pb-12">
+        <div className="max-w-xs">
+          <QrCheckInCard
+            value={`https://alsalam.getvintel.com/${locale}/doctors/${doctor.docCd}/`}
+            title={doctorName}
+            subtitle={pickText(doctor.title, locale)}
+            hotline={hotline}
+            locale={locale}
+          />
+        </div>
+      </section>
       <BackToTop label={BACK_TO_TOP_LABEL[locale]} />
     </div>
   );

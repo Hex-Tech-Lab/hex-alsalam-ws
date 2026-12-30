@@ -10,6 +10,7 @@
     "type-check": "pnpm -r exec tsc --noEmit",
     "test": "vitest run",
     "test:pairwise": "uv run --with playwright python3 scripts/run-pairwise-responsive.py",
+    "test:a11y": "node scripts/run-a11y-axe.mjs",
     "freeze:check": "node scripts/verify_freeze.mjs",
     "audit:artas": "node scripts/artas-scan.mjs",
     "extract": "uv run --no-project python3 scripts/extract_alsalam.py",

@@ -4953,7 +4953,7 @@
         "Consultant of Cardiology - Faculty of Medicine - Paris University"
       ],
       "ar": [
-        "استشاري أمراض القلب - كليه الطب - جامعة باريس",
+        "استشاري أمراض القلب - كلية الطب - جامعة باريس",
         "حجز موعد"
       ],
       "fr": [
@@ -9126,7 +9126,7 @@
         "Lecturer of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine –Beni Suef University"
       ],
       "ar": [
-        "مدرس الجهاز الهضمى والكبد والمناطير - كليه الطب – جامعة بني سويف",
+        "مدرس الجهاز الهضمى والكبد والمناطير - كلية الطب – جامعة بني سويف",
         "حجز موعد"
       ],
       "fr": [
@@ -11712,7 +11712,7 @@
         "Lecturer of Pediatrics & Pediatric Hepatology - Faculty of Medicine - Cairo University"
       ],
       "ar": [
-        "مدرس طب الأطفال وأمراض الكبد للأطفال - كليه الطب - جامعة القاهرة",
+        "مدرس طب الأطفال وأمراض الكبد للأطفال - كلية الطب - جامعة القاهرة",
         "حجز موعد"
       ],
       "fr": [
@@ -12541,7 +12541,7 @@
         "Lecturer of Neurology - Faculty of Medicine - Cairo University"
       ],
       "ar": [
-        "مدرس أمراض المخ والأعصاب - كليه الطب - جامعة القاهرة",
+        "مدرس أمراض المخ والأعصاب - كلية الطب - جامعة القاهرة",
         "حجز موعد"
       ],
       "fr": [
@@ -12805,7 +12805,7 @@
         "Internist"
       ],
       "ar": [
-        "أخصائي باطنه",
+        "أخصائي باطنة",
         "حجز موعد"
       ],
       "fr": [
@@ -12815,7 +12815,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Cheristien Ezzat — Internist.",
-        "ar": "د. كريستين عزت — أخصائي باطنه.",
+        "ar": "د. كريستين عزت — أخصائي باطنة.",
         "fr": "Dr Cheristien Ezzat — Internist."
       },
       "externalClinics": [],
@@ -14290,7 +14290,7 @@
         "Lecturer of Vasscular & Endovascular Surgery - Faculty of Medicine - Cairo University"
       ],
       "ar": [
-        "مدرس جراحة الاوعية الدموية وجراحة الأوعية الدموية التداخلية - كليه الطب - جامعة القاهرة",
+        "مدرس جراحة الاوعية الدموية وجراحة الأوعية الدموية التداخلية - كلية الطب - جامعة القاهرة",
         "حجز موعد"
       ],
       "fr": [
@@ -14387,7 +14387,7 @@
         "Lecturer of Vascular & Endovascular Surgery - Faculty of medicine - Ain Shams University"
       ],
       "ar": [
-        "مدرس جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخليه - كليه الطب - جامعة عين شمس",
+        "مدرس جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخليه - كلية الطب - جامعة عين شمس",
         "حجز موعد"
       ],
       "fr": [
@@ -14499,7 +14499,7 @@
         "Lecturer of Otolaryngology - Faculty of Medicine - Cairo University"
       ],
       "ar": [
-        "مدرس جراحة الأنف والأذن والحنجرة - كليه الطب - جامعة القاهرة",
+        "مدرس جراحة الأنف والأذن والحنجرة - كلية الطب - جامعة القاهرة",
         "حجز موعد"
       ],
       "fr": [
@@ -14842,27 +14842,36 @@
     },
     "bioLines": {
       "en": [
-        "Professor of General, Laparoscopic & Oncosurgery - Faculty of Medicine - Cairo University"
+        "Professor of General, Laparoscopic & Oncologic Surgery — Faculty of Medicine, Cairo University (Kasr Al-Ainy)",
+        "Fellow of the Royal College of Surgeons (FRCS), London",
+        "Clinical focus: general, laparoscopic, hepatic, upper gastrointestinal, bariatric, and oncologic surgery"
       ],
       "ar": [
-        "أستاذ الجراحة العامة، جراحة المناظير والأورام - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أستاذ الجراحة العامة وجراحة المناظير والأورام — كلية الطب، جامعة القاهرة (قصر العيني)",
+        "زميل كلية الجراحين الملكية بلندن (FRCS)",
+        "مجالات التخصص: الجراحة العامة، جراحة المناظير، جراحات الكبد والجهاز الهضمي العلوي، جراحات السمنة، وجراحة الأورام"
       ],
       "fr": [
-        "Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire"
+        "Professeur de chirurgie générale, laparoscopique et oncologique — Faculté de médecine, Université du Caire (Kasr Al-Ainy)",
+        "Membre du Royal College of Surgeons (FRCS), Londres",
+        "Domaines cliniques : chirurgie générale, laparoscopique, hépatique, digestive haute, bariatrique et oncologique"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Sameh Adel Aziz — Professor of General, Laparoscopic & Oncologic Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د. سامح عادل عزيز — أستاذ الجراحة العامة، جراحة المناظير والأورام - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Sameh Adel Aziz — Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Sameh Adel Aziz Mikhail — Professor of General, Laparoscopic & Oncologic Surgery at Cairo University Faculty of Medicine and FRCS (London) fellow, consulting at Al Salam Hospital — Mohandessin.",
+        "ar": "أ.د. سامح عادل عزيز ميخائيل — أستاذ الجراحة العامة وجراحة المناظير والأورام بكلية الطب جامعة القاهرة وزميل كلية الجراحين الملكية بلندن، واستشاري بمستشفى السلام بالمهندسين.",
+        "fr": "Pr Dr Sameh Adel Aziz Mikhail — Professeur de chirurgie générale, laparoscopique et oncologique à la Faculté de médecine de l'Université du Caire et membre du FRCS (Londres), exerçant à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -14942,7 +14951,7 @@
         "Lecturer of Neurosugery & Spinal Surgery - Faculty of Medicine - Ain Shams University"
       ],
       "ar": [
-        "مدرس جراحة المخ والاعصاب والعمود الفقري - كليه الطب - جامعة عين شمس",
+        "مدرس جراحة المخ والاعصاب والعمود الفقري - كلية الطب - جامعة عين شمس",
         "حجز موعد"
       ],
       "fr": [
@@ -15181,7 +15190,7 @@
         "Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University"
       ],
       "ar": [
-        "مدرس أمراض النساء والتوليد - كليه الطب - جامعة القاهرة",
+        "مدرس أمراض النساء والتوليد - كلية الطب - جامعة القاهرة",
         "حجز موعد"
       ],
       "fr": [
@@ -15308,7 +15317,7 @@
         "Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University"
       ],
       "ar": [
-        "مدرس أمراض النساء والتوليد - كليه الطب - جامعة القاهرة",
+        "مدرس أمراض النساء والتوليد - كلية الطب - جامعة القاهرة",
         "حجز موعد"
       ],
       "fr": [
@@ -15405,7 +15414,7 @@
         "Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University"
       ],
       "ar": [
-        "مدرس أمراض النساء والتوليد - كليه الطب - جامعه القاهرة",
+        "مدرس أمراض النساء والتوليد - كلية الطب - جامعة القاهرة",
         "حجز موعد"
       ],
       "fr": [
@@ -15415,7 +15424,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Nadia Mohamed Helmy — Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University.",
-        "ar": "د. ناديه محمد حلمي — مدرس أمراض النساء والتوليد - كلية الطب - جامعه القاهرة.",
+        "ar": "د. ناديه محمد حلمي — مدرس أمراض النساء والتوليد - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Nadia Mohamed Helmy — Maître de conférences en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -15517,7 +15526,7 @@
         "Lecturer of Urology - Faculty of Medicine - Misr University for Science and Technology"
       ],
       "ar": [
-        "مدرس جراحة المسالك البولية - كليه الطب - جامعة مصر للعلوم والتكنولوجيا",
+        "مدرس جراحة المسالك البولية - كلية الطب - جامعة مصر للعلوم والتكنولوجيا",
         "حجز موعد"
       ],
       "fr": [
@@ -15820,27 +15829,50 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Anesthesiology and Pain Relief - National cancer Institute - Cairo University"
+        "Professor of Anesthesiology and Chronic Pain Relief — National Cancer Institute, Cairo University",
+        "MD in Pain Management (Cairo University); Fellow of Interventional Pain Practice (FIPP), Texas Tech University, USA",
+        "Clinical focus: cancer pain, spine, joint and nerve pain, post-herpetic neuralgia, and radiofrequency neurotomy"
       ],
       "ar": [
-        "أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة",
-        "حجز موعد"
+        "أستاذ التخدير وعلاج الآلام المزمنة — المعهد القومي للأورام، جامعة القاهرة",
+        "دكتوراه علاج الألم (جامعة القاهرة)؛ زميل المعهد العالمي لعلاج الألم بجامعة تكساس تك بالولايات المتحدة الأمريكية (FIPP)",
+        "مجالات التخصص: علاج آلام الأورام والعمود الفقري والمفاصل والأعصاب، آلام الحزام الناري، والتردد الحراري"
       ],
       "fr": [
-        "Professeur en Anesthesiology et Douleur Relief - Institut national du cancer - Université du Caire"
+        "Professeur d'anesthésiologie et de prise en charge de la douleur chronique — Institut national du cancer, Université du Caire",
+        "Doctorat (MD) en médecine de la douleur (Université du Caire) ; Fellow of Interventional Pain Practice (FIPP), Texas Tech University, États-Unis",
+        "Domaines cliniques : douleur cancéreuse, rachidienne, articulaire et neuropathique, névralgie post-zostérienne et radiofréquence"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Emad Gergis Saleh — Professor of Anesthesiology and Pain Relief - National cancer Institute - Cairo University.",
-        "ar": "د. عماد جرجس — أستاذ التخدير وعلاج الآلام المزمنة - المعهد القومي للاورام - جامعة القاهرة.",
-        "fr": "Dr Emad Gergis Saleh — Professeur en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire."
+        "en": "Prof. Dr. Emad Gergis Saleh — Professor of Anesthesiology and Pain Relief at the National Cancer Institute, Cairo University, and FIPP fellow (Texas Tech University, USA).",
+        "ar": "أ.د. عماد جرجس صالح — أستاذ التخدير وعلاج الآلام المزمنة بالمعهد القومي للأورام جامعة القاهرة، وزميل المعهد العالمي لعلاج الألم بجامعة تكساس تك بالولايات المتحدة الأمريكية.",
+        "fr": "Pr Dr Emad Gergis Saleh — Professeur d'anesthésiologie et de traitement de la douleur à l'Institut national du cancer de l'Université du Caire et membre FIPP (Texas Tech University, États-Unis)."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Green Clinics — Giza Square",
+            "ar": "عيادات جرين التخصصية — ميدان الجيزة",
+            "fr": "Cliniques Green — Place de Gizeh"
+          },
+          "address": {
+            "en": "Mourad Administrative Tower, Chamber of Commerce St., Giza Square, 8th Floor, Giza",
+            "ar": "برج مراد الإداري، شارع الغرفة التجارية، ميدان الجيزة، الدور الثامن، الجيزة",
+            "fr": "Tour administrative Mourad, rue de la Chambre de commerce, place de Gizeh, 8e étage, Gizeh"
+          },
+          "phone": "01205543555 / 15443"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -15913,31 +15945,54 @@
         "ar": "أ.م.د.",
         "fr": "Pr Asst Dr"
       },
-      "university": ""
+      "university": "Ain Shams University"
     },
     "bioLines": {
       "en": [
-        "Assistant Professor of Neuro- and Body Interventional Radiology"
+        "Assistant Professor of Neuro- and Body Interventional Radiology (faculty member, Department of Diagnostic Radiology, Ain Shams University)",
+        "Full name: Dr. Wessam Sherin Shokry Guergues",
+        "Clinical focus: neuro-interventional catheterization, stroke thrombectomy, uterine fibroid and prostatic artery embolization, liver/kidney tumor ablation, varicose vein treatment, and image-guided biopsies"
       ],
       "ar": [
-        "استاد مساعد الأشعة التداخليه و قسطره المخ",
-        "حجز موعد"
+        "أستاذ مساعد الأشعة التداخلية وقسطرة المخ (عضو هيئة تدريس بقسم الأشعة التشخيصية والتداخلية، كلية الطب، جامعة عين شمس)",
+        "الاسم الكامل: د. وسام شيرين شكري جرجس",
+        "مجالات التخصص: قسطرة المخ والأوعية الدموية، علاج السكتات الدماغية، قسطرة الأورام الليفية بالرحم وتضخم البروستاتا، التردد الحراري والميكروويف لأورام الكبد والكلى، علاج الدوالي، وسحب العينات بالأشعة"
       ],
       "fr": [
-        "Professeur assistant en Neurologie- et Body Radiologie interventionnelle"
+        "Professeur assistant en radiologie interventionnelle neurologique et viscérale (membre du corps enseignant, Département de radiologie diagnostique, Université Ain Shams)",
+        "Nom complet : Dr Wessam Sherin Shokry Guergues",
+        "Domaines cliniques : neuroradiologie interventionnelle, thrombectomie, embolisation des fibromes utérins et de la prostate, thermoablation hépatique et rénale, varices et biopsies guidées"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Asst. Prof. Dr. Wessam Sherin — Assistant Professor of Neuro- and Body Interventional Radiology.",
-        "ar": "د. وسام شرين — استاد مساعد الأشعة التداخليه و قسطره المخ.",
-        "fr": "Dr Wessam Sherin — Professeur assistant en Neurologie- et Body Radiologie interventionnelle."
+        "en": "Asst. Prof. Dr. Wessam Sherin — Assistant Professor of Neuro- and Body Interventional Radiology affiliated with Ain Shams University Faculty of Medicine.",
+        "ar": "أ.م.د. وسام شيرين شكري جرجس — أستاذ مساعد الأشعة التداخلية وقسطرة المخ بكلية الطب جامعة عين شمس.",
+        "fr": "Pr Asst Dr Wessam Sherin — Professeur assistant en radiologie interventionnelle neurologique et viscérale à la Faculté de médecine de l'Université Ain Shams."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Kaissar Clinics — El Shorouk City",
+            "ar": "عيادات قيصر — مدينة الشروق",
+            "fr": "Cliniques Kaissar — El Shorouk City"
+          },
+          "address": {
+            "en": "Grand Mall, Middle Road, behind Total Gas Station, El Shorouk City, Cairo",
+            "ar": "جراند مول، الطريق الأوسط، خلف محطة توتال، مدينة الشروق، القاهرة",
+            "fr": "Grand Mall, Middle Road, derrière la station Total, El Shorouk City, Le Caire"
+          },
+          "phone": "01211114933 / 01222706426"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -16014,27 +16069,49 @@
     },
     "bioLines": {
       "en": [
-        "Assistant Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University"
+        "Assistant Professor of Anesthesiology and Pain Relief — National Cancer Institute, Cairo University",
+        "MD in Pain Relief (NCI, Cairo University); Fellow of Interventional Pain Practice (FIPP), World Institute of Pain (WIP)",
+        "Active role with the World Institute of Pain (WIP) Middle East section; specializes in chronic and cancer-related pain management and thermal radiofrequency ablation"
       ],
       "ar": [
-        "أستاذ مساعد التخدير وعلاج الالام المزمنة - المعهد القومي للأورام - جامعة القاهرة",
-        "حجز موعد"
+        "أستاذ مساعد التخدير وعلاج الآلام المزمنة — المعهد القومي للأورام، جامعة القاهرة",
+        "دكتوراه التخدير وعلاج الألم (المعهد القومي للأورام، جامعة القاهرة)؛ زميل المعهد العالمي للتدخل العلاجي للألم (FIPP)",
+        "عضو نشط بلجنة الشرق الأوسط في المعهد العالمي للألم (WIP)؛ متخصص في علاج آلام الأورام والآلام المزمنة والتردد الحراري"
       ],
       "fr": [
-        "Professeur assistant en Anesthesiology et Douleur Relief - Institut national du cancer - Université du Caire"
+        "Professeur assistant d'anesthésiologie et de traitement de la douleur — Institut national du cancer, Université du Caire",
+        "Doctorat (MD) en médecine de la douleur (Institut national du cancer, Université du Caire) ; Fellow of Interventional Pain Practice (FIPP), World Institute of Pain",
+        "Actif au sein de la section Moyen-Orient du WIP ; spécialisé dans la douleur chronique et cancéreuse et la radiofréquence thermique"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Asst. Prof. Dr. Rafaat Mahfouz — Assistant Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University.",
-        "ar": "د. رأفت محفوظ — أستاذ مساعد التخدير وعلاج الآلام المزمنة - المعهد القومي للأورام - جامعة القاهرة.",
-        "fr": "Dr Rafaat Mahfouz — Professeur assistant en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire."
+        "en": "Asst. Prof. Dr. Rafaat Mahfouz Reyad — Assistant Professor of Anesthesiology and Pain Relief at the National Cancer Institute, Cairo University, and FIPP fellow (World Institute of Pain).",
+        "ar": "أ.م.د. رأفت محفوظ رياض — أستاذ مساعد التخدير وعلاج الآلام المزمنة بالمعهد القومي للأورام جامعة القاهرة، وزميل المعهد العالمي للتدخل العلاجي للألم (FIPP).",
+        "fr": "Pr Asst Dr Rafaat Mahfouz Reyad — Professeur assistant d'anesthésiologie et de traitement de la douleur à l'Institut national du cancer de l'Université du Caire et membre FIPP (World Institute of Pain)."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Dar Al Fouad Hospital — Nasr City",
+            "ar": "مستشفى دار الفؤاد — مدينة نصر",
+            "fr": "Hôpital Dar Al Fouad — Nasr City"
+          },
+          "address": {
+            "en": "Intersection of El-Nasr Rd. and Youssef Abbas St., Nasr City, Cairo",
+            "ar": "تقاطع طريق النصر مع شارع يوسف عباس، مدينة نصر، القاهرة",
+            "fr": "Intersection de la route El-Nasr et de la rue Youssef Abbas, Nasr City, Le Caire"
+          }
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -16114,7 +16191,7 @@
         "Lecturer & Consultant of Dermatology - Faculty of Medicine - Al-Monoufia University"
       ],
       "ar": [
-        "مدرس واستشاري الأمراض الجلدية - كليه الطب - جامعة المنوفية",
+        "مدرس واستشاري الأمراض الجلدية - كلية الطب - جامعة المنوفية",
         "حجز موعد"
       ],
       "fr": [
@@ -16223,27 +16300,47 @@
     },
     "bioLines": {
       "en": [
-        "Assistant Professor of Otolaryngology - Faculty of Medicine - Cairo University"
+        "Assistant Professor of Otolaryngology (ENT) — Faculty of Medicine, Cairo University (Kasr Al-Ainy)",
+        "Clinical focus: endoscopic nasal and sinus surgery, skull base surgery, middle ear microsurgery, and laryngeal surgery"
       ],
       "ar": [
-        "أستاذ مساعد جراحة الأنف والأذن والحنجرة - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أستاذ مساعد جراحة الأنف والأذن والحنجرة — كلية الطب، جامعة القاهرة (قصر العيني)",
+        "مجالات التخصص: جراحات الجيوب الأنفية بالمنظار، جراحات قاع الجمجمة، جراحات الأذن الوسطى الدقيقة، وجراحات الحنجرة"
       ],
       "fr": [
-        "Professeur assistant en ORL (Oto-rhino-laryngologie) - Faculté de médecine — Université du Caire"
+        "Professeur assistant d'oto-rhino-laryngologie (ORL) — Faculté de médecine, Université du Caire (Kasr Al-Ainy)",
+        "Domaines cliniques : chirurgie endoscopique nasale et sinusienne, chirurgie de la base du crâne, microchirurgie de l'oreille moyenne et chirurgie laryngée"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Asst. Prof. Dr. Adel Said Elantably — Assistant Professor of Otolaryngology - Faculty of Medicine - Cairo University.",
-        "ar": "د. عادل سعيد العنتبلى — أستاذ مساعد جراحة الأنف والأذن والحنجرة - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Adel Said Elantably — Professeur assistant en ORL (Oto-rhino-laryngologie) - Faculté de médecine — Université du Caire."
+        "en": "Asst. Prof. Dr. Adel Said Elantably — Assistant Professor of Otolaryngology (ENT) at Cairo University Faculty of Medicine (Kasr Al-Ainy).",
+        "ar": "أ.م.د. عادل سعيد العنتبلي — أستاذ مساعد جراحة الأنف والأذن والحنجرة بكلية الطب جامعة القاهرة (قصر العيني).",
+        "fr": "Pr Asst Dr Adel Said Elantably — Professeur assistant d'oto-rhino-laryngologie (ORL) à la Faculté de médecine de l'Université du Caire (Kasr Al-Ainy)."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — El-Manial",
+            "ar": "عيادة خاصة — المنيل",
+            "fr": "Cabinet privé — El-Manial"
+          },
+          "address": {
+            "en": "72 El-Manial St., El-Basha Square, 5th Floor, El-Manial, Cairo",
+            "ar": "72 شارع المنيل، ميدان الباشا، الدور الخامس، المنيل، القاهرة",
+            "fr": "72 rue El-Manial, place El-Basha, 5e étage, El-Manial, Le Caire"
+          },
+          "phone": "01005611331"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -16544,27 +16641,50 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Pediatrics - Consultant of Pediatric Gastroenterology & Pediatric Endoscopy - Faculty of Medicine - Cairo University"
+        "Professor of Pediatrics and Consultant of Pediatric Gastroenterology & Endoscopy — Faculty of Medicine, Cairo University",
+        "Former Head of the Pediatric Gastroenterology & Endoscopy Unit, Cairo University",
+        "Consulting at Al Salam Hospital (Mohandessin) and Air Force Specialized Hospital"
       ],
       "ar": [
-        "أستاذ طب الأطفال واستشاري الجهاز الهضمي و مناظير أطفال - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أستاذ طب الأطفال واستشاري الجهاز الهضمي ومناظير الأطفال — كلية الطب، جامعة القاهرة",
+        "رئيس وحدة الجهاز الهضمي ومناظير الأطفال سابقاً بجامعة القاهرة",
+        "استشاري بمستشفى السلام بالمهندسين والمستشفى الجوي التخصصي"
       ],
       "fr": [
-        "Professeur en Pédiatriques - Consultant en Pédiatrique Gastro-entérologie et Pédiatrique Endoscopie - Faculté de médecine — Université du Caire"
+        "Professeur de pédiatrie et consultant en gastro-entérologie et endoscopie pédiatriques — Faculté de médecine, Université du Caire",
+        "Ancien chef de l'unité de gastro-entérologie et d'endoscopie pédiatriques à l'Université du Caire",
+        "Consultant à l'Hôpital Al Salam (Mohandessin) et à l'Hôpital spécialisé des forces aériennes"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Ayman Emil Eskander — Professor of Pediatrics - Consultant of Pediatric Gastroenterology & Pediatric Endoscopy - Faculty of Medicine - Cairo University.",
-        "ar": "د. أيمن اميل إسكندر — أستاذ طب الأطفال واستشاري الجهاز الهضمي و مناظير أطفال - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Ayman Emil Eskander — Professeur en Pédiatriques - Consultant en Pédiatrique Gastro-entérologie et Pédiatrique Endoscopie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Ayman Emil Eskander — Professor of Pediatrics and Consultant of Pediatric Gastroenterology & Endoscopy at Cairo University Faculty of Medicine.",
+        "ar": "أ.د. أيمن إميل إسكندر — أستاذ طب الأطفال واستشاري الجهاز الهضمي ومناظير الأطفال بكلية الطب جامعة القاهرة.",
+        "fr": "Pr Dr Ayman Emil Eskander — Professeur de pédiatrie et consultant en gastro-entérologie et endoscopie pédiatriques à la Faculté de médecine de l'Université du Caire."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Abbasseya / Ramsis",
+            "ar": "عيادة خاصة — العباسية / رمسيس",
+            "fr": "Cabinet privé — Abbasseya / Ramsis"
+          },
+          "address": {
+            "en": "403 Ramsis St., El-Fatemeya Tower, Abbasseya (in front of El-Demerdash Hospital), Cairo",
+            "ar": "403 شارع رمسيس، برج الفاطمية، العباسية (أمام مستشفى الدمرداش)، القاهرة",
+            "fr": "403 rue Ramsis, tour El-Fatemeya, Abbasseya (face à l'hôpital El-Demerdash), Le Caire"
+          },
+          "phone": "01223412780"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -16741,7 +16861,7 @@
         "Lecturer of Orthopaedic Surgery & Consultant of Spinal Surgery - Faculty of Medicine - Ain Shams University"
       ],
       "ar": [
-        "مدرس جراحة العظام - استشاري جراحة العمود الفقري - كليه الطب - جامعة عين شمس",
+        "مدرس جراحة العظام - استشاري جراحة العمود الفقري - كلية الطب - جامعة عين شمس",
         "حجز موعد"
       ],
       "fr": [
@@ -16835,27 +16955,49 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University"
+        "Professor of Anesthesiology and Pain Relief — National Cancer Institute, Cairo University",
+        "PhD in Anesthesiology and Pain Treatment (Cairo University); Fellow of Interventional Pain Practice (FIPP), Maastricht University, Netherlands (2013)",
+        "Member of the International Council for Pain Medicine; specializes in adult and pediatric chronic pain, cancer pain, nerve blocks, and neurolysis"
       ],
       "ar": [
-        "أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة",
-        "حجز موعد"
+        "أستاذ التخدير وعلاج الآلام المزمنة — المعهد القومي للأورام، جامعة القاهرة",
+        "دكتوراه التخدير وعلاج الألم (جامعة القاهرة)؛ زميل ممارسة التدخل العلاجي للألم (FIPP)، جامعة ماسترخت، هولندا (2013)",
+        "عضو المجلس الدولي لطب الألم؛ متخصص في علاج الآلام المزمنة للكبار والأطفال، وآلام الأورام، وحقن الأعصاب"
       ],
       "fr": [
-        "Professeur en Anesthesiology et Douleur Relief - Institut national du cancer - Université du Caire"
+        "Professeur d'anesthésiologie et de traitement de la douleur — Institut national du cancer, Université du Caire",
+        "Doctorat en anesthésiologie et traitement de la douleur (Université du Caire) ; Fellow of Interventional Pain Practice (FIPP), Université de Maastricht, Pays-Bas (2013)",
+        "Membre du Conseil international de médecine de la douleur ; spécialisé dans la douleur chronique adulte et pédiatrique, la douleur cancéreuse et les blocs nerveux"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Hossam Zarif — Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University.",
-        "ar": "د. حسام ظريف — أستاذ التخدير وعلاج الآلام المزمنة - المعهد القومي للاورام - جامعة القاهرة.",
-        "fr": "Dr Hossam Zarif — Professeur en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire."
+        "en": "Prof. Dr. Hossam Zarif Ghobrial — Professor of Anesthesiology and Pain Relief at the National Cancer Institute, Cairo University, and FIPP fellow (Maastricht University, Netherlands).",
+        "ar": "أ.د. حسام ظريف غبريال — أستاذ التخدير وعلاج الآلام المزمنة بالمعهد القومي للأورام جامعة القاهرة، وزميل التدخل العلاجي للألم (FIPP) من جامعة ماسترخت بهولندا.",
+        "fr": "Pr Dr Hossam Zarif Ghobrial — Professeur d'anesthésiologie et de traitement de la douleur à l'Institut national du cancer de l'Université du Caire et membre FIPP (Université de Maastricht, Pays-Bas)."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "St. Joseph Medical Center — Heliopolis",
+            "ar": "مركز سان جوزيف الطبي — مصر الجديدة",
+            "fr": "Centre médical St Joseph — Héliopolis"
+          },
+          "address": {
+            "en": "11 Abdel Aziz Fahmy St. (toward Gesr El-Suez), Heliopolis, Cairo",
+            "ar": "11 شارع عبد العزيز فهمي (اتجاه جسر السويس)، مصر الجديدة، القاهرة",
+            "fr": "11 rue Abdel Aziz Fahmy (direction Gesr El-Suez), Héliopolis, Le Caire"
+          }
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -17044,27 +17186,36 @@
     },
     "bioLines": {
       "en": [
-        "Assistant Professor of Internal Medicine - Faculty of Medicine - Ain Shams University"
+        "Assistant Professor of Internal Medicine, Gastroenterology & Hepatology — Faculty of Medicine, Ain Shams University",
+        "Full name: Dr. Christina Alfons Anwar; holds a Diploma in Clinical Nutrition",
+        "Clinical focus: general internal medicine, gastrointestinal and liver diseases, endoscopy, and clinical nutrition"
       ],
       "ar": [
-        "أستاذ مساعد أمراض الباطنة - كليه الطب - جامعة عين شمس",
-        "حجز موعد"
+        "أستاذ مساعد أمراض الباطنة والجهاز الهضمي والكبد — كلية الطب، جامعة عين شمس",
+        "الاسم الكامل: د. كريستينا ألفونس أنور؛ حاصلة على دبلومة التغذية العلاجية",
+        "مجالات التخصص: الأمراض الباطنية العامة، أمراض الجهاز الهضمي والكبد والمناظير، والتغذية العلاجية"
       ],
       "fr": [
-        "Professeur assistant en Médecine interne - Faculté de médecine — Université Ain Shams"
+        "Professeur assistant de médecine interne, gastro-entérologie et hépatologie — Faculté de médecine, Université Ain Shams",
+        "Nom complet : Dr Christina Alfons Anwar ; titulaire d'un diplôme en nutrition clinique",
+        "Domaines cliniques : médecine interne générale, gastro-entérologie, hépatologie, endoscopie et nutrition clinique"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Asst. Prof. Dr. Christine Alfons — Assistant Professor of Internal Medicine - Faculty of Medicine - Ain Shams University.",
-        "ar": "د. كريستين الفونس — أستاذ مساعد أمراض الباطنة - كلية الطب - جامعة عين شمس.",
-        "fr": "Dr Christine Alfons — Professeur assistant en Médecine interne - Faculté de médecine — Université Ain Shams."
+        "en": "Asst. Prof. Dr. Christine Alfons (Christina Alfons Anwar) — Assistant Professor of Internal Medicine, Gastroenterology & Hepatology at Ain Shams University Faculty of Medicine.",
+        "ar": "أ.م.د. كريستينا ألفونس أنور — أستاذ مساعد أمراض الباطنة والجهاز الهضمي والكبد بكلية الطب جامعة عين شمس.",
+        "fr": "Pr Asst Dr Christine Alfons (Christina Alfons Anwar) — Professeur assistant de médecine interne, gastro-entérologie et hépatologie à la Faculté de médecine de l'Université Ain Shams."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -17159,7 +17310,7 @@
         "Lecturer of Pediatric Surgery -Faculty of Medicine - Cairo University"
       ],
       "ar": [
-        "مدرس جراحة أطفال - كليه الطب - جامعة القاهرة",
+        "مدرس جراحة أطفال - كلية الطب - جامعة القاهرة",
         "حجز موعد"
       ],
       "fr": [
@@ -17271,7 +17422,7 @@
         "Lecturer of Orthopaedic & Consultant of Hand and Microsurgery - Faculty of Medicine - Cairo University"
       ],
       "ar": [
-        "مدرس جراحة العظام - استشاري جراحة اليد والجراحات الميكروسكوبية - كليه الطب - جامعة القاهرة",
+        "مدرس جراحة العظام - استشاري جراحة اليد والجراحات الميكروسكوبية - كلية الطب - جامعة القاهرة",
         "حجز موعد"
       ],
       "fr": [
@@ -17380,27 +17531,61 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Pediatrics - Faculty of Medicine - Cairo University"
+        "Professor of Pediatrics — Faculty of Medicine, Cairo University",
+        "Head of the Pediatric Intensive Care Unit (PICU) at Abu El-Reesh El-Monira Children's Hospital",
+        "Clinical focus: pediatric and neonatal intensive care, pediatric nutrition and malnutrition management, allergy, immunology, respiratory, and GI disorders"
       ],
       "ar": [
-        "أستاذ طب الأطفال - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أستاذ طب الأطفال — كلية الطب، جامعة القاهرة",
+        "رئيس وحدة الرعاية المركزة للأطفال بمستشفى أبو الريش المنيرة الجامعي",
+        "مجالات التخصص: الرعاية المركزة للأطفال وحديثي الولادة، تغذية الأطفال وعلاج سوء التغذية، حساسية ومناعة الأطفال، وأمراض الجهاز التنفسي والهضمي"
       ],
       "fr": [
-        "Professeur en Pédiatriques - Faculté de médecine — Université du Caire"
+        "Professeur de pédiatrie — Faculté de médecine, Université du Caire",
+        "Chef de l'unité de soins intensifs pédiatriques à l'Hôpital pédiatrique universitaire Abu El-Reesh El-Monira",
+        "Domaines cliniques : réanimation pédiatrique et néonatale, nutrition pédiatrique, allergologie, immunologie, pneumologie et gastro-entérologie pédiatriques"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Hanaa Rady — Professor of Pediatrics - Faculty of Medicine - Cairo University.",
-        "ar": "د. هناء راضى — أستاذ طب الأطفال - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Hanaa Rady — Professeur en Pédiatriques - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Hanaa Ibrahim Rady — Professor of Pediatrics at Cairo University Faculty of Medicine and Head of the PICU at Abu El-Reesh El-Monira Children's Hospital.",
+        "ar": "أ.د. هناء إبراهيم راضي — أستاذ طب الأطفال بكلية الطب جامعة القاهرة ورئيس وحدة الرعاية المركزة للأطفال بمستشفى أبو الريش المنيرة الجامعي.",
+        "fr": "Pr Dr Hanaa Ibrahim Rady — Professeur de pédiatrie à la Faculté de médecine de l'Université du Caire et chef de l'unité de soins intensifs pédiatriques à l'Hôpital Abu El-Reesh El-Monira."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Dar Al Fouad Medical Tower — Nasr City",
+            "ar": "برج دار الفؤاد الطبي — مدينة نصر",
+            "fr": "Tour médicale Dar Al Fouad — Nasr City"
+          },
+          "address": {
+            "en": "Intersection of El-Nasr Rd. and Youssef Abbas St., 5th Floor, Clinic 523, Nasr City, Cairo",
+            "ar": "تقاطع طريق النصر مع شارع يوسف عباس، الدور الخامس، عيادة 523، مدينة نصر، القاهرة",
+            "fr": "Intersection de la route El-Nasr et de la rue Youssef Abbas, 5e étage, cabinet 523, Nasr City, Le Caire"
+          }
+        },
+        {
+          "label": {
+            "en": "Ahl Masr Medical Services Center — New Cairo",
+            "ar": "مركز أهل مصر للخدمات الطبية — القاهرة الجديدة",
+            "fr": "Centre médical Ahl Masr — Nouveau Caire"
+          },
+          "address": {
+            "en": "South Al-Qoronfol Services Area, First Settlement, New Cairo",
+            "ar": "منطقة خدمات جنوب القرنفل، التجمع الأول، القاهرة الجديدة",
+            "fr": "Zone de services Sud Al-Qoronfol, Premier Quartier, Nouveau Caire"
+          }
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -17731,27 +17916,63 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Audiology & Vestibular Medicine - Faculty of Medicine - Cairo University"
+        "Professor of Audiology & Vestibular Medicine — Faculty of Medicine, Cairo University",
+        "Listed on the U.S. Embassy Cairo 2025 Physician List",
+        "Clinical focus: hearing disorders, vertigo and balance diagnostics (VEMP/ENG), vestibular rehabilitation, and hearing aid fittings at MEDOC"
       ],
       "ar": [
-        "أستاذ السمعيات والطب الدهليزي - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أستاذ السمعيات والطب الدهليزي — كلية الطب، جامعة القاهرة",
+        "مدرج في قائمة الأطباء المعتمدة بالسفارة الأمريكية بالقاهرة (2025)",
+        "مجالات التخصص: اضطرابات السمع، تشخيص وعلاج الدوار والاتزان، إعادة التأهيل الدهليزي، وتقييم السماعات الطبية بمراكز MEDOC"
       ],
       "fr": [
-        "Professeur en Audiologie et Vestibular Médecine - Faculté de médecine — Université du Caire"
+        "Professeur d'audiologie et de médecine vestibulaire — Faculté de médecine, Université du Caire",
+        "Inscrit sur la liste des médecins 2025 de l'Ambassade des États-Unis au Caire",
+        "Domaines cliniques : troubles de l'audition, vertiges et équilibre (VEMP/ENG), rééducation vestibulaire et appareillage auditif chez MEDOC"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Mohamed Shabana — Professor of Audiology & Vestibular Medicine - Faculty of Medicine - Cairo University.",
-        "ar": "د. محمد شبانه — أستاذ السمعيات والطب الدهليزي - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Mohamed Shabana — Professeur en Audiologie et Vestibular Médecine - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Mohamed Shabana — Professor of Audiology & Vestibular Medicine at Cairo University Faculty of Medicine and listed physician on the U.S. Embassy Cairo 2025 directory.",
+        "ar": "أ.د. محمد شبانة — أستاذ السمعيات والطب الدهليزي بكلية الطب جامعة القاهرة ومدرج بقائمة أطباء السفارة الأمريكية بالقاهرة (2025).",
+        "fr": "Pr Dr Mohamed Shabana — Professeur d'audiologie et de médecine vestibulaire à la Faculté de médecine de l'Université du Caire, référencé dans l'annuaire médical 2025 de l'Ambassade des États-Unis au Caire."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "MEDOC Egypt Audiology Rehab Centers — Zamalek",
+            "ar": "مراكز MEDOC للسمعيات والتأهيل — الزمالك",
+            "fr": "Centres MEDOC de rééducation auditive — Zamalek"
+          },
+          "address": {
+            "en": "110A 26th July St., 2nd Floor (above MM store), Zamalek, Cairo",
+            "ar": "110أ شارع 26 يوليو، الدور الثاني (أعلى متجر MM)، الزمالك، القاهرة",
+            "fr": "110A rue du 26 Juillet, 2e étage (au-dessus du magasin MM), Zamalek, Le Caire"
+          },
+          "phone": "0227361771 / 01005008553"
+        },
+        {
+          "label": {
+            "en": "MEDOC Egypt Audiology Rehab Centers — Maadi",
+            "ar": "مراكز MEDOC للسمعيات والتأهيل — المعادي",
+            "fr": "Centres MEDOC de rééducation auditive — Maadi"
+          },
+          "address": {
+            "en": "30 El-Nasr St., 3rd Floor (Samara Atelier building), Maadi, Cairo",
+            "ar": "30 شارع النصر، الدور الثالث (عمارة سمارة أتيليه)، المعادي، القاهرة",
+            "fr": "30 rue El-Nasr, 3e étage (immeuble Samara Atelier), Maadi, Le Caire"
+          },
+          "phone": "0225195361 / 01222184008 / 01274099885"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -17873,27 +18094,68 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Pediatric Cardiology & Consultant of Pediatric - Faculty of Medicine - Cairo University"
+        "Professor of Pediatrics & Pediatric Cardiology — Faculty of Medicine, Cairo University",
+        "Former Director of Abu El-Reesh Children's Hospital (2015–2019); Head of Pediatrics at Dar Al Fouad Hospitals (since 2018)",
+        "Specialized international training at Cologne Heart Center (Germany) and San Donato Heart Center (Italy)",
+        "Clinical focus: congenital and acquired pediatric heart disease, echocardiography, arrhythmias, and interventional pediatric catheterization"
       ],
       "ar": [
-        "أستاذ طب أطفال واستشاري قلب الأطفال - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أستاذ طب الأطفال وأمراض قلب الأطفال — كلية الطب، جامعة القاهرة",
+        "مدير مستشفى أبو الريش للأطفال سابقاً (2015–2019)؛ رئيس قسم الأطفال بمستشفيات دار الفؤاد (منذ 2018)",
+        "تدريب دولي متخصص في مركز كولونيا للقلب (ألمانيا) ومركز سان دوناتو للقلب (إيطاليا)",
+        "مجالات التخصص: العيوب الخلقية وأمراض قلب الأطفال، الموجات الصوتية على القلب (الإيكو)، اضطرابات نظم القلب، والقسطرة التداخلية للأطفال"
       ],
       "fr": [
-        "Professeur en Pédiatrique Cardiologie et Consultant en Pédiatrique - Faculté de médecine — Université du Caire"
+        "Professeur de pédiatrie et de cardiologie pédiatrique — Faculté de médecine, Université du Caire",
+        "Ancienne directrice de l'Hôpital pédiatrique Abu El-Reesh (2015–2019) ; chef du département de pédiatrie des hôpitaux Dar Al Fouad (depuis 2018)",
+        "Formation internationale spécialisée au Centre cardiaque de Cologne (Allemagne) et au Centre cardiaque San Donato (Italie)",
+        "Domaines cliniques : cardiopathies congénitales et acquises de l'enfant, échocardiographie, troubles du rythme et cathétérisme interventionnel pédiatrique"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Rania Hegazy — Professor of Pediatric Cardiology & Consultant of Pediatric - Faculty of Medicine - Cairo University.",
-        "ar": "د. رانيا حجازى — أستاذ طب أطفال واستشاري قلب الأطفال - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Rania Hegazy — Professeur en Pédiatrique Cardiologie et Consultant en Pédiatrique - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Rania Hegazy — Professor of Pediatrics and Pediatric Cardiology at Cairo University, Head of Pediatrics at Dar Al Fouad Hospitals, and former Director of Abu El-Reesh Children's Hospital.",
+        "ar": "أ.د. رانيا حجازي — أستاذ طب الأطفال واستشاري قلب الأطفال بجامعة القاهرة، ورئيس قسم الأطفال بمستشفيات دار الفؤاد، والمدير السابق لمستشفى أبو الريش للأطفال.",
+        "fr": "Pr Dr Rania Hegazy — Professeur de pédiatrie et cardiologie pédiatrique à l'Université du Caire, chef de pédiatrie aux hôpitaux Dar Al Fouad et ancienne directrice de l'Hôpital pédiatrique Abu El-Reesh."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Dar Al Fouad Hospital — 6th of October",
+            "ar": "مستشفى دار الفؤاد — السادس من أكتوبر",
+            "fr": "Hôpital Dar Al Fouad — 6 Octobre"
+          },
+          "address": {
+            "en": "26th July Corridor Extension, Tourist Zone, 6th of October City, Giza",
+            "ar": "امتداد محور 26 يوليو، المنطقة السياحية، السادس من أكتوبر، الجيزة",
+            "fr": "Extension de l'axe du 26 Juillet, zone touristique, ville du 6 Octobre, Gizeh"
+          }
+        },
+        {
+          "label": {
+            "en": "Gezira Plaza 1 (HealthTag Clinics) — Sheikh Zayed",
+            "ar": "الجزيرة بلازا 1 (عيادات HealthTag) — الشيخ زايد",
+            "fr": "Gezira Plaza 1 (Cliniques HealthTag) — Cheikh Zayed"
+          },
+          "address": {
+            "en": "Gezira Plaza Mall 1, Sheikh Zayed City, Giza",
+            "ar": "مول الجزيرة بلازا 1، مدينة الشيخ زايد، الجيزة",
+            "fr": "Centre commercial Gezira Plaza 1, ville de Cheikh Zayed, Gizeh"
+          }
+        }
+      ],
       "languages": [
         "Arabic",
-        "English"
-      ]
+        "English",
+        "German",
+        "Italian"
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified",
+        "German": "inferred_education",
+        "Italian": "inferred_education"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -17973,7 +18235,7 @@
         "Lecturer of Orthopaedic & Consultant of Pediatric Orthopedic - Faculty of Medicine - Ain Shams University"
       ],
       "ar": [
-        "مدرس جراحة العظام - استشاري جراحة عظام الأطفال - كليه الطب - جامعة عين شمس",
+        "مدرس جراحة العظام - استشاري جراحة عظام الأطفال - كلية الطب - جامعة عين شمس",
         "حجز موعد"
       ],
       "fr": [
@@ -18164,27 +18426,49 @@
     },
     "bioLines": {
       "en": [
-        "Assistant Professor & Consultant of Nutrition at National Research Center"
+        "Assistant Professor & Consultant of Nutrition and Child Health — Medical Research & Clinical Studies Institute, National Research Centre (NRC)",
+        "Full name: Dr. Nermin Nabil Ibrahim Mahfouz; International Board Certified Lactation Consultant (IBCLC)",
+        "Clinical and research focus: pediatric nutrition, childhood obesity, complementary feeding, and maternal/infant lactation support"
       ],
       "ar": [
-        "أستاذ مساعد واستشاري تغذية - المعهد القومي للبحوث",
-        "حجز موعد"
+        "أستاذ مساعد واستشاري التغذية وصحة الطفل — معهد البحوث الطبية والدراسات الإكلينيكية، المركز القومي للبحوث",
+        "الاسم الكامل: د. نرمين نبيل إبراهيم محفوظ؛ حاصلة على البورد الدولي لطب الرضاعة الطبيعية (IBCLC)",
+        "مجالات العمل والبحث: تغذية الأطفال، سمنة الأطفال، التغذية التكميلية، ودعم الرضاعة الطبيعية وصحة الأم والطفل"
       ],
       "fr": [
-        "Assistant Professor et Consultant en Nutrition et diététique at Centre national de recherche"
+        "Professeur assistant et consultante en nutrition et santé de l'enfant — Institut de recherche médicale et d'études cliniques, Centre national de recherche (NRC)",
+        "Nom complet : Dr Nermin Nabil Ibrahim Mahfouz ; consultante en lactation certifiée IBCLC",
+        "Domaines cliniques et de recherche : nutrition pédiatrique, obésité infantile, alimentation complémentaire et soutien à l'allaitement maternel"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Asst. Prof. Dr. Nermin Mahfouz — Assistant Professor & Consultant of Nutrition at National Research Center.",
-        "ar": "د. نرمين محفوظ — أستاذ مساعد واستشاري تغذية - المعهد القومي للبحوث.",
-        "fr": "Dr Nermin Mahfouz — Assistant Professor et Consultant en Nutrition et diététique at Centre national de recherche."
+        "en": "Asst. Prof. Dr. Nermin Nabil Ibrahim Mahfouz — Assistant Professor and Consultant of Nutrition and Child Health at the National Research Centre (NRC) and IBCLC-certified lactation consultant.",
+        "ar": "أ.م.د. نرمين نبيل إبراهيم محفوظ — أستاذ مساعد واستشاري التغذية وصحة الطفل بالمركز القومي للبحوث وحاصلة على البورد الدولي للرضاعة الطبيعية (IBCLC).",
+        "fr": "Pr Asst Dr Nermin Nabil Ibrahim Mahfouz — Professeur assistant et consultante en nutrition et santé de l'enfant au Centre national de recherche (NRC), certifiée IBCLC."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "NRC Center of Medical Excellence — Lactation & Child Nutrition Clinic",
+            "ar": "مركز التميز الطبي بالمركز القومي للبحوث — عيادة الرضاعة الطبيعية وتغذية الطفل",
+            "fr": "Centre d'excellence médicale du NRC — Clinique de lactation et nutrition infantile"
+          },
+          "address": {
+            "en": "National Research Centre (NRC), Dokki, Giza",
+            "ar": "المركز القومي للبحوث، الدقي، الجيزة",
+            "fr": "Centre national de recherche (NRC), Dokki, Gizeh"
+          }
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -18470,27 +18754,50 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Cairo University"
+        "Professor of Plastic, Reconstructive, Burn & Maxillofacial Surgery — Faculty of Medicine, Cairo University (Kasr Al-Ainy)",
+        "Full name: Dr. Rasha Mohamed Salah Abd ElKader",
+        "Clinical and research focus: aesthetic and functional rhinoplasty, body contouring and post-bariatric surgery, breast procedures, burn reconstruction, and maxillofacial surgery"
       ],
       "ar": [
-        "أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كليه الطب جامعة القاهرة",
-        "حجز موعد"
+        "أستاذ جراحة التجميل والترميم وعلاج الحروق وجراحات الوجه والفكين — كلية الطب، جامعة القاهرة (قصر العيني)",
+        "الاسم الكامل: د. رشا محمد صلاح عبد القادر",
+        "مجالات التخصص: تجميل الأنف الوظيفي والتجميلي، تنسيق القوام وجراحات ما بعد فقدان الوزن، جراحات الثدي، ترميم الحروق، وجراحات الوجه والفكين"
       ],
       "fr": [
-        "Professeur en Plastic , Reconstruction , Burn et Fascio- maxillary Chirurgie - Faculté de médecine — Université du Caire"
+        "Professeur de chirurgie plastique, reconstructrice, des brûlures et maxillo-faciale — Faculté de médecine, Université du Caire (Kasr Al-Ainy)",
+        "Nom complet : Dr Rasha Mohamed Salah Abd ElKader",
+        "Domaines cliniques et de recherche : rhinoplastie fonctionnelle et esthétique, remodelage corporel post-bariatrique, chirurgie mammaire, reconstruction après brûlures et chirurgie maxillo-faciale"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Rasha Abd ElKader — Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د. رشا عبد القادر — أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كلية الطب جامعة القاهرة.",
-        "fr": "Dr Rasha Abd ElKader — Professeur en Plastic , Reconstruction , Burn et Fascio- maxillary Chirurgie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Rasha Mohamed Salah Abd ElKader — Professor of Plastic, Reconstructive, Burn & Maxillofacial Surgery at Cairo University Faculty of Medicine (Kasr Al-Ainy).",
+        "ar": "أ.د. رشا محمد صلاح عبد القادر — أستاذ جراحة التجميل والترميم وعلاج الحروق وجراحات الوجه والفكين بكلية الطب جامعة القاهرة (قصر العيني).",
+        "fr": "Pr Dr Rasha Mohamed Salah Abd ElKader — Professeur de chirurgie plastique, reconstructrice, des brûlures et maxillo-faciale à la Faculté de médecine de l'Université du Caire (Kasr Al-Ainy)."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Dokki",
+            "ar": "عيادة خاصة — الدقي",
+            "fr": "Cabinet privé — Dokki"
+          },
+          "address": {
+            "en": "10 El-Sadd El-Ali St., Finni Square, Dokki, Giza",
+            "ar": "10 شارع السد العالي، ميدان فيني، الدقي، الجيزة",
+            "fr": "10 rue El-Sadd El-Ali, place Finni, Dokki, Gizeh"
+          },
+          "phone": "01002100702 / 01222186422"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -18697,7 +19004,7 @@
         "Lecturer of Neurology - Faculty of Medicine - Ain Shams University"
       ],
       "ar": [
-        "مدرس أمراض المخ والأعصاب - كليه الطب – جامعة عين شمس",
+        "مدرس أمراض المخ والأعصاب - كلية الطب – جامعة عين شمس",
         "حجز موعد"
       ],
       "fr": [
@@ -19803,31 +20110,37 @@
         "ar": "أ.د.",
         "fr": "Pr Dr"
       },
-      "university": ""
+      "university": "Misr University for Science and Technology"
     },
     "bioLines": {
       "en": [
-        "Professor of Orthodontics - Faculty of Dentistry - Misr University for Science and Technology"
+        "Professor of Orthodontics — Faculty of Dentistry, Misr University for Science and Technology (MUST)",
+        "Consults at Al Salam Hospital — Mohandessin"
       ],
       "ar": [
-        "أستاذ تقويم الأسنان - كليه طب الأسنان - جامعة مصر للعلوم والتكنولوجيا",
-        "حجز موعد"
+        "أستاذ تقويم الأسنان — كلية طب الأسنان، جامعة مصر للعلوم والتكنولوجيا (MUST)",
+        "يقدم استشاراته بمستشفى السلام بالمهندسين"
       ],
       "fr": [
-        "Professeur en Orthodonist - Faculté de médecine dentaire - Misr University pour Science et Technology"
+        "Professeur d'orthodontie — Faculté de médecine dentaire, Université Misr pour les sciences et la technologie (MUST)",
+        "Consulte à l'Hôpital Al Salam — Mohandessin"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Ahmed Basiouny — Professor of Orthodontics - Faculty of Dentistry - Misr University for Science and Technology.",
-        "ar": "د. أحمد بسيونى — أستاذ تقويم الأسنان - كلية طب الأسنان - جامعة مصر للعلوم والتكنولوجيا.",
-        "fr": "Dr Ahmed Basiouny — Professeur en Orthodonist - Faculté de médecine dentaire - Misr University pour Science et Technology."
+        "en": "Prof. Dr. Ahmed Basiouny — Professor of Orthodontics at the Faculty of Dentistry, Misr University for Science and Technology (MUST).",
+        "ar": "أ.د. أحمد بسيوني — أستاذ تقويم الأسنان بكلية طب الأسنان جامعة مصر للعلوم والتكنولوجيا (MUST).",
+        "fr": "Pr Dr Ahmed Basiouny — Professeur d'orthodontie à la Faculté de médecine dentaire de l'Université Misr pour les sciences et la technologie (MUST)."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -21521,7 +21834,7 @@
         "Lecturer of Internal Medicine - Faculty of Medicine - Cairo university"
       ],
       "ar": [
-        "مدرس أمراض الباطنة - كليه الطب - جامعة القاهرة",
+        "مدرس أمراض الباطنة - كلية الطب - جامعة القاهرة",
         "حجز موعد"
       ],
       "fr": [
@@ -21645,27 +21958,65 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Gastroenterology, Hepatology & Endoscopy, Cairo University"
+        "Professor of Endemic Medicine, Hepatology, Gastroenterology & Endoscopy — Faculty of Medicine, Cairo University (Kasr Al-Ainy)",
+        "Member of Egypt's National Committee for Control of Viral Hepatitis (NCCVH)",
+        "Appointed Advisor to the Minister of Health and Population for Scientific Affairs and International Publishing (May 2021)",
+        "Clinical and research focus: viral hepatitis (HCV), liver fibrosis, hepatocellular carcinoma diagnostics, and diagnostic/therapeutic endoscopy"
       ],
       "ar": [
-        "استاد الجهاز الهضمى والكبد والمناظير القصر العيني",
-        "حجز موعد"
+        "أستاذ الأمراض المتوطنة والكبد والجهاز الهضمي والمناظير — كلية الطب، جامعة القاهرة (قصر العيني)",
+        "عضو اللجنة القومية لمكافحة الفيروسات الكبدية",
+        "مستشار وزير الصحة والسكان للشؤون العلمية والنشر الدولي (مايو 2021)",
+        "مجالات التخصص والبحث: الفيروسات الكبدية، تليف الكبد، تشخيص أورام الكبد، ومناظير الجهاز الهضمي التشخيصية والعلاجية"
       ],
       "fr": [
-        "Professeur en Gastro-entérologie, Hépatologie et Endoscopie, Université du Caire"
+        "Professeur de médecine endémique, hépatologie, gastro-entérologie et endoscopie — Faculté de médecine, Université du Caire (Kasr Al-Ainy)",
+        "Membre du Comité national de lutte contre les hépatites virales (NCCVH)",
+        "Nommé conseiller du ministre de la Santé et de la Population pour les affaires scientifiques et la publication internationale (mai 2021)",
+        "Domaines cliniques et de recherche : hépatite C, fibrose hépatique, diagnostic du carcinome hépatocellulaire et endoscopie digestive"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Magdy Elserafy — Professor of Gastroenterology, Hepatology & Endoscopy, Cairo University.",
-        "ar": "د. مجدي الصرافى — استاد الجهاز الهضمى والكبد والمناظير القصر العيني.",
-        "fr": "Dr Magdy Elserafy — Professeur en Gastro-entérologie, Hépatologie et Endoscopie, Université du Caire."
+        "en": "Prof. Dr. Magdy Elserafy — Professor of Endemic Medicine, Hepatology, Gastroenterology & Endoscopy at Cairo University (Kasr Al-Ainy) and NCCVH member.",
+        "ar": "أ.د. مجدي الصيرفي — أستاذ الأمراض المتوطنة والكبد والجهاز الهضمي والمناظير بكلية طب قصر العيني جامعة القاهرة وعضو اللجنة القومية لمكافحة الفيروسات الكبدية.",
+        "fr": "Pr Dr Magdy Elserafy — Professeur de médecine endémique, hépatologie, gastro-entérologie et endoscopie à l'Université du Caire (Kasr Al-Ainy) et membre du NCCVH."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Bab El-Louq",
+            "ar": "عيادة خاصة — باب اللوق",
+            "fr": "Cabinet privé — Bab El-Louq"
+          },
+          "address": {
+            "en": "71 Nubar St. (next to Ministry of Endowments), Bab El-Louq, Cairo",
+            "ar": "71 شارع نوبار (بجوار وزارة الأوقاف)، باب اللوق، القاهرة",
+            "fr": "71 rue Nubar (à côté du ministère des Waqfs), Bab El-Louq, Le Caire"
+          },
+          "phone": "0227922272"
+        },
+        {
+          "label": {
+            "en": "Dar Al Fouad Hospital — 6th of October",
+            "ar": "مستشفى دار الفؤاد — السادس من أكتوبر",
+            "fr": "Hôpital Dar Al Fouad — 6 Octobre"
+          },
+          "address": {
+            "en": "26th July Corridor Extension, Tourist Zone, 6th of October City, Giza",
+            "ar": "امتداد محور 26 يوليو، المنطقة السياحية، السادس من أكتوبر، الجيزة",
+            "fr": "Extension de l'axe du 26 Juillet, zone touristique, ville du 6 Octobre, Gizeh"
+          }
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -21742,27 +22093,50 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Ain Shams University"
+        "Professor of Plastic, Reconstructive, Burn & Maxillofacial Surgery — Faculty of Medicine, Ain Shams University",
+        "Full name: Dr. Ashraf Maher Farid",
+        "Clinical and research focus: plastic and reconstructive surgery, burn care and wound-healing therapies, maxillofacial surgery, and body contouring"
       ],
       "ar": [
-        "أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كليه الطب جامعه عين شمس",
-        "حجز موعد"
+        "أستاذ جراحة التجميل والترميم وعلاج الحروق وجراحات الوجه والفكين — كلية الطب، جامعة عين شمس",
+        "الاسم الكامل: د. أشرف ماهر فريد",
+        "مجالات التخصص والبحث: الجراحة التجميلية والترميمية، علاج الحروق والتئام الجروح، جراحات الوجه والفكين، وتنسيق القوام"
       ],
       "fr": [
-        "Professeur en Plastic , Reconstruction , Burn et Fascio- maxillary Chirurgie - Faculté de médecine — Université Ain Shams"
+        "Professeur de chirurgie plastique, reconstructrice, des brûlures et maxillo-faciale — Faculté de médecine, Université Ain Shams",
+        "Nom complet : Dr Ashraf Maher Farid",
+        "Domaines cliniques et de recherche : chirurgie plastique et reconstructrice, prise en charge des brûlures et cicatrisation, chirurgie maxillo-faciale et remodelage corporel"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Ashraf Maher — Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Ain Shams University.",
-        "ar": "د. أشرف ماهر — أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كلية الطب جامعه عين شمس.",
-        "fr": "Dr Ashraf Maher — Professeur en Plastic , Reconstruction , Burn et Fascio- maxillary Chirurgie - Faculté de médecine — Université Ain Shams."
+        "en": "Prof. Dr. Ashraf Maher Farid — Professor of Plastic, Reconstructive, Burn & Maxillofacial Surgery at Ain Shams University Faculty of Medicine.",
+        "ar": "أ.د. أشرف ماهر فريد — أستاذ جراحة التجميل والترميم وعلاج الحروق وجراحات الوجه والفكين بكلية الطب جامعة عين شمس.",
+        "fr": "Pr Dr Ashraf Maher Farid — Professeur de chirurgie plastique, reconstructrice, des brûlures et maxillo-faciale à la Faculté de médecine de l'Université Ain Shams."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Heliopolis",
+            "ar": "عيادة خاصة — مصر الجديدة",
+            "fr": "Cabinet privé — Héliopolis"
+          },
+          "address": {
+            "en": "45 Cleopatra St., Heliopolis, Cairo",
+            "ar": "45 شارع كليوباترا، مصر الجديدة، القاهرة",
+            "fr": "45 rue Cléopâtre, Héliopolis, Le Caire"
+          },
+          "phone": "0224153138"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -22051,7 +22425,7 @@
         "Lecturer of Internal Medicine & Clinical Hematology - Faculty of Medicine - Cairo University"
       ],
       "ar": [
-        "دكتوراه أمراض الباطنه وأمراض الدم - كليه الطب - جامعة القاهرة",
+        "دكتوراه أمراض الباطنه وأمراض الدم - كلية الطب - جامعة القاهرة",
         "حجز موعد"
       ],
       "fr": [
@@ -22469,7 +22843,7 @@
         "Lecturer of Internal Medicine & Clinical Hematology - Faculty of Medicine - Tanta University"
       ],
       "ar": [
-        "دكتوراه أمراض الباطنه وأمراض الدم - كليه الطب - جامعة طنطا",
+        "دكتوراه أمراض الباطنه وأمراض الدم - كلية الطب - جامعة طنطا",
         "حجز موعد"
       ],
       "fr": [
@@ -22563,27 +22937,75 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Otolaryngology, Head & Neck Surgery - Faculty of Medicine - Cairo University"
+        "Professor of Otolaryngology (ENT), Head & Neck Surgery — Faculty of Medicine, Cairo University (Kasr Al-Ainy)",
+        "Former Head of the Cochlear Implant Unit at Kasr Al-Ainy",
+        "Clinical focus: cochlear implants, microscopic ear surgery and neurotology, endoscopic sinus and skull base surgery, and head and neck surgery"
       ],
       "ar": [
-        "أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كلية الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أستاذ جراحة الأنف والأذن والحنجرة وجراحة الرأس والعنق — كلية الطب، جامعة القاهرة (قصر العيني)",
+        "رئيس وحدة زراعة القوقعة بالقصر العيني سابقاً",
+        "مجالات التخصص: زراعة القوقعة، جراحات الأذن الدقيقة، جراحات الجيوب الأنفية وقاع الجمجمة بالمنظار، وجراحات الرأس والعنق"
       ],
       "fr": [
-        "Professeur en ORL (Oto-rhino-laryngologie), Tête et cou Chirurgie - Faculté de médecine — Université du Caire"
+        "Professeur d'oto-rhino-laryngologie (ORL) et de chirurgie cervico-faciale — Faculté de médecine, Université du Caire (Kasr Al-Ainy)",
+        "Ancien chef de l'unité d'implantation cochléaire à Kasr Al-Ainy",
+        "Domaines cliniques : implants cochléaires, microchirurgie de l'oreille et otoneurologie, chirurgie endoscopique sinusienne et de la base du crâne, chirurgie cervico-faciale"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Hesham Ahmed Fathy — Professor of Otolaryngology, Head & Neck Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د. هشام أحمد فتحي — أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Hesham Ahmed Fathy — Professeur en ORL (Oto-rhino-laryngologie), Chirurgie de la tête et du cou - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Hesham Ahmed Fathy — Professor of Otolaryngology, Head & Neck Surgery at Cairo University (Kasr Al-Ainy) and former Head of the Cochlear Implant Unit.",
+        "ar": "أ.د. هشام أحمد فتحي — أستاذ جراحة الأنف والأذن والحنجرة وجراحة الرأس والعنق بكلية طب قصر العيني جامعة القاهرة ورئيس وحدة زراعة القوقعة سابقاً.",
+        "fr": "Pr Dr Hesham Ahmed Fathy — Professeur d'ORL et de chirurgie cervico-faciale à l'Université du Caire (Kasr Al-Ainy) et ancien chef de l'unité d'implantation cochléaire."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Kasr El-Ainy",
+            "ar": "عيادة خاصة — قصر العيني",
+            "fr": "Cabinet privé — Kasr El-Ainy"
+          },
+          "address": {
+            "en": "33 Kasr El-Ainy St., National Bank of Egypt Building, 4th Floor, Cairo",
+            "ar": "33 شارع قصر العيني، عمارة البنك الأهلي المصري، الدور الرابع، القاهرة",
+            "fr": "33 rue Kasr El-Ainy, immeuble de la Banque nationale d'Égypte, 4e étage, Le Caire"
+          }
+        },
+        {
+          "label": {
+            "en": "Phoenix Clinics — Mohandessin",
+            "ar": "عيادات فينيكس — المهندسين",
+            "fr": "Cliniques Phoenix — Mohandessin"
+          },
+          "address": {
+            "en": "Intersection of Batal Ahmed Abdel Aziz St. and Gamaet El-Dowal El-Arabiya St., 14th Floor (above QNB Bank), Mohandessin, Giza",
+            "ar": "تقاطع شارع البطل أحمد عبد العزيز مع جامعة الدول العربية، الدور 14 (أعلى بنك QNB)، المهندسين، الجيزة",
+            "fr": "Intersection des rues Batal Ahmed Abdel Aziz et Gamaet El-Dowal El-Arabiya, 14e étage (au-dessus de QNB), Mohandessin, Gizeh"
+          },
+          "phone": "01044437797 / 01508888770"
+        },
+        {
+          "label": {
+            "en": "As-Salam International Hospital — Fifth Settlement",
+            "ar": "مستشفى السلام الدولي — التجمع الخامس",
+            "fr": "Hôpital international As-Salam — Cinquième Quartier"
+          },
+          "address": {
+            "en": "First District Services Center (next to The Corner Mall), Fifth Settlement, New Cairo",
+            "ar": "مركز خدمات الحي الأول (بجوار ذا كورنر مول)، التجمع الخامس، القاهرة الجديدة",
+            "fr": "Centre de services du 1er district (à côté de The Corner Mall), Cinquième Quartier, Nouveau Caire"
+          },
+          "phone": "15443"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -22678,7 +23100,7 @@
         "Lecturer & Consultant of Dermatology - Faculty of Medicine - Zagazig University"
       ],
       "ar": [
-        "مدرس واستشاري الأمراض الجلدية - كليه الطب - جامعة الزقازيق",
+        "مدرس واستشاري الأمراض الجلدية - كلية الطب - جامعة الزقازيق",
         "حجز موعد"
       ],
       "fr": [
@@ -22787,27 +23209,50 @@
     },
     "bioLines": {
       "en": [
-        "Professor of Diabetology & Endocrinology - Faculty of Medicine - Cairo University"
+        "Professor of Internal Medicine, Diabetology & Endocrinology — Faculty of Medicine, Cairo University",
+        "Full name: Dr. Nehal Hamdy Elsaid Awad",
+        "Clinical focus: type 1, type 2, and gestational diabetes, diabetes complications, thyroid disorders, and hormonal/endocrine imbalances"
       ],
       "ar": [
-        "أستاذ أمراض السكر والغدد الصماء - كليه الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أستاذ أمراض الباطنة والسكر والغدد الصماء — كلية الطب، جامعة القاهرة",
+        "الاسم الكامل: د. نهال حمدي السعيد عوض",
+        "مجالات التخصص: مرض السكري (النوع الأول والثاني وسكر الحمل ومضاعفاته)، أمراض الغدة الدرقية، واضطرابات الغدد الصماء والهرمونات"
       ],
       "fr": [
-        "Professeur en Diabetology et Endocrinologie - Faculté de médecine — Université du Caire"
+        "Professeur de médecine interne, diabétologie et endocrinologie — Faculté de médecine, Université du Caire",
+        "Nom complet : Dr Nehal Hamdy Elsaid Awad",
+        "Domaines cliniques : diabète de type 1, de type 2 et gestationnel, complications du diabète, affections thyroïdiennes et déséquilibres endocriniens"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Prof. Dr. Nehal Hamdy Elsaid — Professor of Diabetology & Endocrinology - Faculty of Medicine - Cairo University.",
-        "ar": "د. نهال حمدى السعيد — أستاذ أمراض السكر والغدد الصماء - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Nehal Hamdy Elsaid — Professeur en Diabetology et Endocrinologie - Faculté de médecine — Université du Caire."
+        "en": "Prof. Dr. Nehal Hamdy Elsaid Awad — Professor of Internal Medicine, Diabetology & Endocrinology at Cairo University Faculty of Medicine.",
+        "ar": "أ.د. نهال حمدي السعيد عوض — أستاذ أمراض الباطنة والسكر والغدد الصماء بكلية الطب جامعة القاهرة.",
+        "fr": "Pr Dr Nehal Hamdy Elsaid Awad — Professeur de médecine interne, diabétologie et endocrinologie à la Faculté de médecine de l'Université du Caire."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Mohandessin",
+            "ar": "عيادة خاصة — المهندسين",
+            "fr": "Cabinet privé — Mohandessin"
+          },
+          "address": {
+            "en": "346 El-Sudan St., Police Tower (next to the Students' City), Mohandessin, Giza",
+            "ar": "346 شارع السودان، برج الشرطة (بجوار مدينة الطلبة)، المهندسين، الجيزة",
+            "fr": "346 rue El-Sudan, tour de la Police (à côté de la cité universitaire), Mohandessin, Gizeh"
+          },
+          "phone": "0237105322"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -22899,27 +23344,50 @@
     },
     "bioLines": {
       "en": [
-        "Assistant Professor of Andrology - Cairo University"
+        "Assistant Professor of Andrology, Sexology & Male Infertility — Kasr Al-Ainy Faculty of Medicine, Cairo University",
+        "Member of the Egyptian Society of Andrology",
+        "Clinical focus: male infertility, varicocele, azoospermia, erectile dysfunction, penile implant surgery, and sexually transmitted infections"
       ],
       "ar": [
-        "أستاذ مساعد طب وجراحة أمراض الذكورة - القصر العيني - جامعة القاهرة",
-        "حجز موعد"
+        "أستاذ مساعد طب وجراحة أمراض الذكورة والعقم والصحة الجنسية — كلية طب قصر العيني، جامعة القاهرة",
+        "عضو الجمعية المصرية لأمراض الذكورة",
+        "مجالات التخصص: عقم الرجال، دوالي الخصية، انعدام الحيوانات المنوية، ضعف الانتصاب، جراحات دعامات العضو الذكري، والأمراض المنقولة جنسياً"
       ],
       "fr": [
-        "Professeur assistant en Andrologie - Université du Caire"
+        "Professeur assistant d'andrologie, sexologie et infertilité masculine — Faculté de médecine Kasr Al-Ainy, Université du Caire",
+        "Membre de la Société égyptienne d'andrologie",
+        "Domaines cliniques : infertilité masculine, varicocèle, azoospermie, dysfonction érectile, implants péniens et infections sexuellement transmissibles"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Asst. Prof. Dr. Shady Zaki Said — Assistant Professor of Andrology - Cairo University.",
-        "ar": "د. شادي زكي سعيد — أستاذ مساعد طب وجراحة أمراض الذكورة - القصر العيني - جامعة القاهرة.",
-        "fr": "Dr Shady Zaki Said — Professeur assistant en Andrologie - Université du Caire."
+        "en": "Asst. Prof. Dr. Shady Zaki Said — Assistant Professor of Andrology, Sexology & Male Infertility at Cairo University (Kasr Al-Ainy).",
+        "ar": "أ.م.د. شادي زكي سعيد — أستاذ مساعد طب وجراحة أمراض الذكورة والعقم والصحة الجنسية بكلية طب قصر العيني جامعة القاهرة.",
+        "fr": "Pr Asst Dr Shady Zaki Said — Professeur assistant d'andrologie, sexologie et infertilité masculine à l'Université du Caire (Kasr Al-Ainy)."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Mohandessin",
+            "ar": "عيادة خاصة — المهندسين",
+            "fr": "Cabinet privé — Mohandessin"
+          },
+          "address": {
+            "en": "90 Wadi El-Nile St. (off Gamaet El-Dowal El-Arabiya St.), Mit Okba, Mohandessin, Giza",
+            "ar": "90 شارع وادي النيل (متفرع من جامعة الدول العربية)، ميت عقبة، المهندسين، الجيزة",
+            "fr": "90 rue Wadi El-Nile (près de la rue Gamaet El-Dowal El-Arabiya), Mit Okba, Mohandessin, Gizeh"
+          },
+          "phone": "01118171719 / 01050066077"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -22996,27 +23464,65 @@
     },
     "bioLines": {
       "en": [
-        "Assistant Professor of Rheumatology & Immunology Medicine - Faculty of Medicine - Cairo University"
+        "Assistant Professor of Rheumatology, Physical Medicine & Immunology — Kasr Al-Ainy Faculty of Medicine, Cairo University",
+        "Full name: Dr. Ghada Ahmed Mokhtar El-Mardenly",
+        "Member of the American College of Rheumatology and the Egyptian Society for Joint Diseases and Arthritis",
+        "Clinical focus: rheumatoid arthritis, systemic lupus erythematosus (SLE), gout, osteoporosis, spine disorders, and autoimmune diseases"
       ],
       "ar": [
-        "أستاذ مساعد الأمراض الروماتيزمية - كلية الطب - جامعة القاهرة",
-        "حجز موعد"
+        "أستاذ مساعد الأمراض الروماتيزمية والطب الطبيعي والمناعة — كلية طب قصر العيني، جامعة القاهرة",
+        "الاسم الكامل: د. غادة أحمد مختار المردنلي",
+        "عضو الكلية الأمريكية لأمراض الروماتيزم والجمعية المصرية لأمراض المفاصل والروماتيزم",
+        "مجالات التخصص: الروماتويد المفصلي، الذئبة الحمراء، النقرس، هشاشة العظام، أمراض العمود الفقري، والأمراض المناعية"
       ],
       "fr": [
-        "Professeur assistant en Rhumatologie et Immunologie Médecine - Faculté de médecine — Université du Caire"
+        "Professeur assistant de rhumatologie, médecine physique et immunologie — Faculté de médecine Kasr Al-Ainy, Université du Caire",
+        "Nom complet : Dr Ghada Ahmed Mokhtar El-Mardenly",
+        "Membre de l'American College of Rheumatology et de la Société égyptienne des maladies articulaires et de l'arthrite",
+        "Domaines cliniques : polyarthrite rhumatoïde, lupus érythémateux systémique, goutte, ostéoporose, pathologies rachidiennes et maladies auto-immunes"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Asst. Prof. Dr. Ghada Ahmed Mokhtar — Assistant Professor of Rheumatology & Immunology Medicine - Faculty of Medicine - Cairo University.",
-        "ar": "د. غادة أحمد مختار — أستاذ مساعد الأمراض الروماتيزمية - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Ghada Ahmed Mokhtar — Professeur assistant en Rhumatologie et Immunologie Médecine - Faculté de médecine — Université du Caire."
+        "en": "Asst. Prof. Dr. Ghada Ahmed Mokhtar El-Mardenly — Assistant Professor of Rheumatology & Immunology at Cairo University (Kasr Al-Ainy) and member of the American College of Rheumatology.",
+        "ar": "أ.م.د. غادة أحمد مختار المردنلي — أستاذ مساعد الأمراض الروماتيزمية والمناعة بكلية طب قصر العيني جامعة القاهرة وعضو الكلية الأمريكية لأمراض الروماتيزم.",
+        "fr": "Pr Asst Dr Ghada Ahmed Mokhtar El-Mardenly — Professeur assistant de rhumatologie et d'immunologie à l'Université du Caire (Kasr Al-Ainy) et membre de l'American College of Rheumatology."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Maadi",
+            "ar": "عيادة خاصة — المعادي",
+            "fr": "Cabinet privé — Maadi"
+          },
+          "address": {
+            "en": "4 St. 155, Building 4 (off El-Hurreya Square), Maadi, Cairo",
+            "ar": "4 شارع 155، عمارة 4 (متفرع من ميدان الحرية)، المعادي، القاهرة",
+            "fr": "4 rue 155, immeuble 4 (près de la place El-Hurreya), Maadi, Le Caire"
+          },
+          "phone": "0223809800"
+        },
+        {
+          "label": {
+            "en": "As-Salam International Hospital — Maadi",
+            "ar": "مستشفى السلام الدولي — المعادي",
+            "fr": "Hôpital international As-Salam — Maadi"
+          },
+          "address": {
+            "en": "Corniche El-Nile, Maadi, Cairo",
+            "ar": "كورنيش النيل، المعادي، القاهرة",
+            "fr": "Corniche du Nil, Maadi, Le Caire"
+          }
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [

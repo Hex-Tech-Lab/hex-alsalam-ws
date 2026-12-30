@@ -2,7 +2,7 @@
 
 import { DropdownMenu } from "@astryxdesign/core/DropdownMenu";
 import type { Locale } from "@hex-alsalam/domain/types";
-import { Icon } from "@iconify/react";
+import { Icon } from "@/components/AppIcon";
 import { usePathname, useRouter } from "@/i18n/navigation";
 
 const LOCALE_META: Record<Locale, { short: string; label: string }> = {

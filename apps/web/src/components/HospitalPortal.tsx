@@ -14,12 +14,16 @@ import type {
   SiteContent,
 } from "@hex-alsalam/domain/types";
 import { pickList, pickText } from "@hex-alsalam/domain/text";
-import { Icon } from "@iconify/react";
+import { Icon } from "@/components/AppIcon";
 import { AnimatePresence, motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
+import { toast } from "sonner";
 import { Link } from "@/i18n/navigation";
 import { copyTextSafely } from "@/lib/clipboard";
 import { motionTokens, springs } from "@/lib/motion-tokens";
+import { createMultilingualFuse } from "@/lib/multilingual-search";
 import { BackToTop } from "./BackToTop";
+import { CommandPalette } from "./CommandPalette";
+import { FastingTimer } from "./FastingTimer";
 import { LanguageMenu } from "./LanguageMenu";
 import { LazySection } from "./LazySection";
 import { RollingCounter } from "./RollingCounter";
@@ -346,26 +350,44 @@ export function HospitalPortal({
 
   const mdSet = useMemo(() => new Set(medicalDirectorDocCds), [medicalDirectorDocCds]);
 
+  const searchDeps = useMemo(() => {
+    const src = depTab === "clinic" ? clinics : services;
+    return createMultilingualFuse(src, (d) => [
+      { name: "en", value: d.title.en, weight: 2 },
+      { name: "ar", value: d.title.ar, weight: 2 },
+      { name: "fr", value: d.title.fr ?? "", weight: 2 },
+      { name: "sum", value: `${d.summary.en} ${d.summary.ar}`, weight: 1 },
+    ]);
+  }, [depTab, clinics, services]);
+
   const filteredDeps = useMemo(() => {
     const src = depTab === "clinic" ? clinics : services;
-    const q = depQuery.trim().toLowerCase();
-    if (!q) return src;
-    return src.filter(
-      (d) =>
-        d.title.en.toLowerCase().includes(q) ||
-        d.title.ar.toLowerCase().includes(q) ||
-        (d.title.fr?.toLowerCase().includes(q) ?? false)
-    );
-  }, [depTab, depQuery, clinics, services]);
+    if (!depQuery.trim()) return src;
+    return searchDeps(depQuery);
+  }, [depTab, depQuery, clinics, services, searchDeps]);
 
   const schedulesCount = useMemo(
     () => doctors.filter((d) => d.hasSchedule).length,
     [doctors]
   );
 
+  const searchDocs = useMemo(
+    () =>
+      createMultilingualFuse(doctors, (d) => [
+        { name: "nameEn", value: d.name.en, weight: 3 },
+        { name: "nameAr", value: d.name.ar, weight: 3 },
+        { name: "nameFr", value: d.name.fr ?? "", weight: 3 },
+        { name: "titleEn", value: d.title.en, weight: 2 },
+        { name: "titleAr", value: d.title.ar, weight: 2 },
+        { name: "titleFr", value: d.title.fr ?? "", weight: 2 },
+        { name: "uni", value: d.credentials?.university ?? "", weight: 1 },
+      ]),
+    [doctors]
+  );
+
   const filteredDocs = useMemo(() => {
-    const q = docQuery.trim().toLowerCase();
-    return doctors.filter((d) => {
+    const base = docQuery.trim() ? searchDocs(docQuery) : doctors;
+    return base.filter((d) => {
       if (docMode === "schedules" && !d.hasSchedule) return false;
       if (docMode === "photos" && !d.hasRealPhoto) return false;
       if (rankFilter === "professor") {
@@ -376,29 +398,25 @@ export function HospitalPortal({
       } else if (rankFilter !== "all" && d.credentials?.academicRank !== rankFilter) {
         return false;
       }
-      if (!q) return true;
-      return (
-        d.name.en.toLowerCase().includes(q) ||
-        d.name.ar.toLowerCase().includes(q) ||
-        (d.name.fr?.toLowerCase().includes(q) ?? false) ||
-        d.title.en.toLowerCase().includes(q) ||
-        d.title.ar.toLowerCase().includes(q) ||
-        (d.title.fr?.toLowerCase().includes(q) ?? false) ||
-        (d.credentials?.university.toLowerCase().includes(q) ?? false)
-      );
+      return true;
     });
-  }, [doctors, docQuery, docMode, rankFilter]);
+  }, [doctors, docQuery, docMode, rankFilter, searchDocs]);
+
+  const searchContractors = useMemo(
+    () =>
+      createMultilingualFuse(contractors, (c) => [
+        { name: "en", value: c.name.en, weight: 2 },
+        { name: "ar", value: c.name.ar, weight: 2 },
+        { name: "fr", value: c.name.fr ?? "", weight: 2 },
+        { name: "slug", value: c.slug, weight: 1 },
+      ]),
+    [contractors]
+  );
 
   const filteredContractors = useMemo(() => {
-    const q = insQuery.trim().toLowerCase();
-    if (!q) return contractors;
-    return contractors.filter(
-      (c) =>
-        c.name.en.toLowerCase().includes(q) ||
-        c.name.ar.toLowerCase().includes(q) ||
-        (c.name.fr?.toLowerCase().includes(q) ?? false)
-    );
-  }, [contractors, insQuery]);
+    if (!insQuery.trim()) return contractors;
+    return searchContractors(insQuery);
+  }, [contractors, insQuery, searchContractors]);
 
   const hasDocFilters = docQuery.trim().length > 0 || docMode !== "all" || rankFilter !== "all";
   const resetDocFilters = () => {
@@ -434,7 +452,12 @@ export function HospitalPortal({
   const handleCopyHotline = async () => {
     const ok = await copyTextSafely(site.hotline);
     setHotlineCopyState(ok ? "copied" : "failed");
-    if (ok) window.setTimeout(() => setHotlineCopyState("idle"), 1800);
+    if (ok) {
+      toast.success(`${labels.labPrep.copied}: ${site.hotline}`);
+      window.setTimeout(() => setHotlineCopyState("idle"), 1800);
+    } else {
+      toast.error(site.hotline);
+    }
   };
 
   const contactTopicLabel =
@@ -463,7 +486,12 @@ export function HospitalPortal({
   const handleCopyMessage = async () => {
     const ok = await copyTextSafely(contactBody);
     setMsgCopyState(ok ? "copied" : "failed");
-    if (ok) window.setTimeout(() => setMsgCopyState("idle"), 2000);
+    if (ok) {
+      toast.success(labels.about.copiedDetails);
+      window.setTimeout(() => setMsgCopyState("idle"), 2000);
+    } else {
+      toast.error(labels.about.copyFailed);
+    }
   };
 
   const activeGuide = labGuides.find((g) => g.id === activePrepId) ?? labGuides[0];
@@ -476,14 +504,14 @@ export function HospitalPortal({
     <div className="min-h-screen bg-slate-50 pb-20 md:pb-0 dark:bg-[#07111c]">
       {/* Sticky Header with Official Logo */}
       <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur-md dark:border-slate-800 dark:bg-[#0b1624]/95">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3">
-          <a href="#top" className="flex shrink-0 items-center gap-3" aria-label={labels.brandName}>
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-3 py-2.5 sm:gap-4 sm:px-5 sm:py-3">
+          <a href="#top" className="flex min-w-0 shrink items-center gap-3" aria-label={labels.brandName}>
             <span className="brand-logo-wrap inline-flex items-center">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/brand/alsalam-logo.png"
                 alt={labels.brandName}
-                className="h-9 w-auto object-contain sm:h-10"
+                className="h-7 w-auto object-contain sm:h-10"
               />
             </span>
             <span className="hidden border-s border-slate-200 ps-3 text-xs font-medium text-slate-500 sm:inline dark:border-slate-700 dark:text-slate-400">
@@ -501,7 +529,15 @@ export function HospitalPortal({
             <a href="#contact" className="hover:text-teal-800 dark:hover:text-teal-300">{labels.nav.contact}</a>
           </nav>
 
-          <div className="flex items-center gap-2">
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+            <CommandPalette
+              locale={locale}
+              doctors={doctors}
+              clinics={clinics}
+              services={services}
+              contractors={contractors}
+              onSelectContractor={openContractor}
+            />
             <LanguageMenu locale={locale} />
 
             <ThemeToggle locale={locale} />
@@ -558,29 +594,29 @@ export function HospitalPortal({
               {labels.hero.subtitle}
             </p>
 
-            <form
-              onSubmit={handleHeroSearch}
-              className="mt-8 flex max-w-xl items-center gap-2 rounded-2xl border border-slate-300 bg-white/90 p-2 shadow-sm backdrop-blur-md dark:border-white/15 dark:bg-white/10"
-            >
-              <Icon icon="lucide:search" width={18} height={18} className="ms-2 shrink-0 text-teal-700 dark:text-teal-200" />
-              <input
-                value={heroSearch}
-                onChange={(e) => setHeroSearch(e.target.value)}
-                placeholder={labels.hero.searchPlaceholder}
-                className="w-full bg-transparent px-2 py-2 text-sm text-slate-950 placeholder:text-slate-500 focus:outline-none dark:text-white dark:placeholder:text-slate-300"
-              />
-              <button
-                type="submit"
-                className="min-h-10 shrink-0 rounded-xl bg-teal-700 px-4 text-sm font-semibold text-white hover:bg-teal-800 dark:bg-teal-400 dark:text-teal-950 dark:hover:bg-teal-300"
+            <div className="mt-8 flex flex-col gap-3 md:flex-row md:items-center">
+              <form
+                onSubmit={handleHeroSearch}
+                className="flex flex-1 max-w-xl items-center gap-2 rounded-2xl border border-slate-300 bg-white/90 p-2 shadow-sm backdrop-blur-md dark:border-white/15 dark:bg-white/10"
               >
-                {labels.hero.ctaDoctors}
-              </button>
-            </form>
+                <Icon icon="lucide:search" width={18} height={18} className="ms-2 shrink-0 text-teal-700 dark:text-teal-200" />
+                <input
+                  value={heroSearch}
+                  onChange={(e) => setHeroSearch(e.target.value)}
+                  placeholder={labels.hero.searchPlaceholder}
+                  className="w-full min-w-0 bg-transparent px-2 py-2 text-sm text-slate-950 placeholder:text-slate-500 focus:outline-none dark:text-white dark:placeholder:text-slate-300"
+                />
+                <button
+                  type="submit"
+                  className="min-h-10 shrink-0 rounded-xl bg-teal-700 px-4 text-sm font-semibold text-white hover:bg-teal-800 dark:bg-teal-400 dark:text-teal-950 dark:hover:bg-teal-300"
+                >
+                  {labels.hero.ctaDoctors}
+                </button>
+              </form>
 
-            <div className="mt-5 flex flex-wrap gap-3">
               <a
                 href={`tel:${site.hotline}`}
-                className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 text-sm font-semibold text-teal-950 hover:border-teal-500 hover:bg-teal-50 dark:border-white/25 dark:bg-white/10 dark:text-white dark:hover:bg-white/20"
+                className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-2xl border border-slate-300 bg-white px-5 text-sm font-semibold text-teal-950 shadow-xs hover:border-teal-500 hover:bg-teal-50 dark:border-white/25 dark:bg-white/10 dark:text-white dark:hover:bg-white/20"
               >
                 <Icon icon="lucide:phone-call" width={16} height={16} />
                 {labels.hero.ctaEmergency}
@@ -1065,46 +1101,49 @@ export function HospitalPortal({
               </motion.div>
             </AnimatePresence>
 
-            <div className="flex flex-col justify-between rounded-2xl border border-teal-200 bg-gradient-to-br from-teal-50 to-white p-6 dark:border-teal-800 dark:from-[#0c2b33] dark:to-[#0f1d2e]">
-              <div>
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-700 text-white dark:bg-teal-500 dark:text-teal-950">
-                  <Icon icon="lucide:clipboard-check" width={22} height={22} />
+            <div className="flex flex-col gap-5">
+              <div className="flex flex-col justify-between rounded-2xl border border-teal-200 bg-gradient-to-br from-teal-50 to-white p-6 dark:border-teal-800 dark:from-[#0c2b33] dark:to-[#0f1d2e]">
+                <div>
+                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-700 text-white dark:bg-teal-500 dark:text-teal-950">
+                    <Icon icon="lucide:clipboard-check" width={22} height={22} />
+                  </div>
+                  <h3 className="mt-4 text-lg font-semibold text-slate-950 dark:text-white">
+                    {labels.labPrep.resultsTitle}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                    {labels.labPrep.resultsBody}
+                  </p>
                 </div>
-                <h3 className="mt-4 text-lg font-semibold text-slate-950 dark:text-white">
-                  {labels.labPrep.resultsTitle}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-                  {labels.labPrep.resultsBody}
-                </p>
+                <div className="mt-6 flex flex-wrap gap-2 print:hidden">
+                  <a
+                    href={`tel:${site.hotline}`}
+                    className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-xl bg-teal-700 px-5 text-sm font-semibold text-white hover:bg-teal-800 dark:bg-teal-500 dark:text-teal-950 dark:hover:bg-teal-400"
+                  >
+                    <Icon icon="lucide:phone-call" width={16} height={16} />
+                    {site.hotline}
+                  </a>
+                  <motion.button
+                    type="button"
+                    whileTap={reduce ? undefined : { scale: motionTokens.scale.press }}
+                    onClick={handleCopyHotline}
+                    className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl border border-slate-300 bg-white px-4 text-xs font-semibold text-teal-950 hover:border-teal-500 dark:border-slate-700 dark:bg-slate-900 dark:text-teal-200 dark:hover:border-teal-400"
+                  >
+                    <Icon
+                      icon={hotlineCopyState === "copied" ? "lucide:check" : "lucide:copy"}
+                      width={15}
+                      height={15}
+                    />
+                    <span>
+                      {hotlineCopyState === "copied"
+                        ? labels.labPrep.copied
+                        : hotlineCopyState === "failed"
+                          ? site.hotline
+                          : labels.labPrep.copyHotline}
+                    </span>
+                  </motion.button>
+                </div>
               </div>
-              <div className="mt-6 flex flex-wrap gap-2 print:hidden">
-                <a
-                  href={`tel:${site.hotline}`}
-                  className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-xl bg-teal-700 px-5 text-sm font-semibold text-white hover:bg-teal-800 dark:bg-teal-500 dark:text-teal-950 dark:hover:bg-teal-400"
-                >
-                  <Icon icon="lucide:phone-call" width={16} height={16} />
-                  {site.hotline}
-                </a>
-                <motion.button
-                  type="button"
-                  whileTap={reduce ? undefined : { scale: motionTokens.scale.press }}
-                  onClick={handleCopyHotline}
-                  className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl border border-slate-300 bg-white px-4 text-xs font-semibold text-teal-950 hover:border-teal-500 dark:border-slate-700 dark:bg-slate-900 dark:text-teal-200 dark:hover:border-teal-400"
-                >
-                  <Icon
-                    icon={hotlineCopyState === "copied" ? "lucide:check" : "lucide:copy"}
-                    width={15}
-                    height={15}
-                  />
-                  <span>
-                    {hotlineCopyState === "copied"
-                      ? labels.labPrep.copied
-                      : hotlineCopyState === "failed"
-                        ? site.hotline
-                        : labels.labPrep.copyHotline}
-                  </span>
-                </motion.button>
-              </div>
+              <FastingTimer locale={locale} />
             </div>
           </div>
         </section>

@@ -32,7 +32,17 @@
     "temporal-polyfill": "0.3.2",
     "@tanstack/react-table": "9.3.8",
     "react-hook-form": "7.94.0",
-    "@hookform/resolvers": "7.0.39"
+    "@hookform/resolvers": "7.0.39",
+    "cmdk": "1.1.1",
+    "fuse.js": "7.5.0",
+    "@xyflow/react": "13.1.0",
+    "qrcode.react": "4.2.0",
+    "react-to-print": "3.3.0",
+    "react-timer-hook": "4.0.9",
+    "sonner": "2.0.8",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1",
+    "sharp": "0.35.6"
   },
   "upstash_parity_refs_hex_diva_expan": {
     "@upstash/redis": "1.38.0",

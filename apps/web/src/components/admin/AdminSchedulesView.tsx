@@ -8,7 +8,7 @@ import { z } from "zod";
 import type { Department, Doctor } from "@hex-alsalam/domain/types";
 import type { AppointmentStatus } from "@hex-alsalam/domain/scheduling";
 import { formatIsoDate } from "@hex-alsalam/domain/scheduling";
-import { Icon } from "@iconify/react";
+import { Icon } from "@/components/AppIcon";
 import { useScheduleStore } from "@/lib/schedule-store";
 import { AdminShell } from "./AdminShell";
 import { AppointmentsTable } from "./AppointmentsTable";

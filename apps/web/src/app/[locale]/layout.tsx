@@ -11,6 +11,7 @@ import {
   Readex_Pro,
 } from "next/font/google";
 import { IconifyInit } from "@/components/IconifyInit";
+import { ToasterProvider } from "@/components/ToasterProvider";
 import { isRtlLocale, routing } from "@/i18n/routing";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
@@ -73,6 +74,7 @@ export default async function LocaleLayout({
       </head>
       <body className="min-h-screen bg-slate-50 font-sans text-slate-900 antialiased dark:bg-[#07111c] dark:text-slate-100">
         <IconifyInit />
+        <ToasterProvider locale={locale} />
         <NextIntlClientProvider messages={messages}>
           {children}
         </NextIntlClientProvider>

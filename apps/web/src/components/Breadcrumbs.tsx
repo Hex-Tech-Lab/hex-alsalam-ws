@@ -1,4 +1,4 @@
-import { Icon } from "@iconify/react";
+import { Icon } from "@/components/AppIcon";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@hex-alsalam/domain/types";
 

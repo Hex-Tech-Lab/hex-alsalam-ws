@@ -1,0 +1,55 @@
+{
+  "baseUrl": "http://127.0.0.1:8799",
+  "totalSerious": 1,
+  "results": [
+    {
+      "route": "/en/",
+      "violationsCount": 0,
+      "seriousCount": 0,
+      "violations": []
+    },
+    {
+      "route": "/ar/",
+      "violationsCount": 0,
+      "seriousCount": 0,
+      "violations": []
+    },
+    {
+      "route": "/fr/",
+      "violationsCount": 0,
+      "seriousCount": 0,
+      "violations": []
+    },
+    {
+      "route": "/en/doctors/200/",
+      "violationsCount": 0,
+      "seriousCount": 0,
+      "violations": []
+    },
+    {
+      "route": "/ar/doctors/200/",
+      "violationsCount": 0,
+      "seriousCount": 0,
+      "violations": []
+    },
+    {
+      "route": "/en/departments/1/",
+      "violationsCount": 0,
+      "seriousCount": 0,
+      "violations": []
+    },
+    {
+      "route": "/admin/schedules/",
+      "violationsCount": 1,
+      "seriousCount": 1,
+      "violations": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "nodes": 5,
+          "help": "Elements must only use permitted ARIA attributes"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Al Salam Hospital — Pass 9–11 Library Decisions (3 Options × 6 Points)</title>
+<style>
+  :root { color-scheme: light dark; --bg: #f8fafc; --card: #fff; --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --accent: #0f766e; --accent-bg: #f0fdfa; --rec-bg: #ecfdf5; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #07111c; --card: #0f1d2e; --ink: #f1f5f9; --muted: #94a3b8; --line: #1e293b; --accent: #2dd4bf; --accent-bg: #0c2b33; --rec-bg: #062a27; }
+  }
+  body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; background: var(--bg); color: var(--ink); margin: 0; padding: 28px 18px; line-height: 1.5; }
+  .wrap { max-width: 1180px; margin: 0 auto; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; margin-bottom: 18px; overflow-x: auto; }
+  h1 { margin: 0 0 6px; font-size: 1.65rem; }
+  h2 { margin: 0 0 10px; font-size: 1.15rem; color: var(--accent); }
+  p.meta { margin: 0; color: var(--muted); font-size: 0.9rem; }
+  .note { margin-top: 10px; padding: 10px 12px; border-radius: 10px; background: var(--accent-bg); font-size: 0.88rem; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin-top: 8px; min-width: 760px; }
+  th, td { border: 1px solid var(--line); padding: 9px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--accent-bg); font-weight: 600; }
+  th.rec, td.rec { background: var(--rec-bg); }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.84em; }
+  .pill { display: inline-block; font-size: 0.72rem; font-weight: 600; padding: 2px 7px; border-radius: 6px; background: var(--accent); color: #fff; margin-left: 6px; vertical-align: middle; }
+  @media (prefers-color-scheme: dark) { .pill { color: #042f2e; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>Pass 9–11 Library &amp; Component Decisions</h1>
+    <p class="meta">Date: 2026-12-30 EET · Repo: <code>Hex-Tech-Lab/hex-alsalam-ws</code> · All versions &amp; licenses verified live via <code>pnpm view</code> (stable only, zero beta/RC/nightly).</p>
+    <div class="note">
+      <strong>Reuse discovery:</strong> <code>@astryxdesign/core@0.1.8</code> (already installed, 123 exports) includes
+      <code>./CommandPalette</code>, <code>./PowerSearch</code>, <code>./Toast</code>, <code>./Breadcrumbs</code>, <code>./Dialog</code>,
+      <code>./AlertDialog</code>, <code>./Avatar</code>, <code>./AvatarGroup</code>, <code>./Skeleton</code>, <code>./Tooltip</code>, <code>./Popover</code>, and <code>./Badge</code>.
+      We test Astryx first where it fits before adding extra packages.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>1. Command Palette (<code>Cmd+K</code> global jump search)</h2>
+    <table>
+      <thead><tr><th>Point</th><th class="rec">Option A: <code>@astryxdesign/core/CommandPalette</code> <span class="pill">REC</span></th><th>Option B: <code>cmdk@1.1.1</code></th><th>Option C: <code>@radix-ui/react-dialog@1.3.8</code> + custom list</th></tr></thead>
+      <tbody>
+        <tr><td>1. Architecture</td><td class="rec">Already installed; zero new deps, native token match</td><td>Battle-tested headless command dialog (Linear/Vercel)</td><td>Dialog only; forces hand-rolled keyboard list state</td></tr>
+        <tr><td>2. Bundle / Speed</td><td class="rec">0 KB new package (lazy on open)</td><td>~5 KB gzipped (lazy on open)</td><td>~10 KB + custom JS</td></tr>
+        <tr><td>3. A11y &amp; RTL</td><td class="rec">Astryx system (verify RTL arrows/focus on wire-up)</td><td>Built-in listbox, <code>aria-selected</code>, Escape, trap</td><td>Manual listbox ARIA</td></tr>
+        <tr><td>4. License / Cost</td><td class="rec">Already adopted ($0)</td><td>MIT ($0)</td><td>MIT ($0)</td></tr>
+        <tr><td>5. Maintenance</td><td class="rec">Pinned <code>0.1.8</code> in <code>tech-freeze.json</code></td><td>Very mature <code>1.1.1</code></td><td>Very mature <code>1.3.8</code></td></tr>
+        <tr><td>6. Cons / Risks</td><td class="rec">0.1.x API may need fallback to <code>cmdk</code> if RTL glitches</td><td>Adds 1 extra dep + dark/light styling pass</td><td>Violates no-hand-roll guideline</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>2. Fuzzy &amp; Typo-Tolerant Search (<code>opth</code> → ophthalmology, AR/EN/FR)</h2>
+    <table>
+      <thead><tr><th>Point</th><th class="rec">Option A: <code>fuse.js@7.5.0</code> <span class="pill">REC</span></th><th>Option B: <code>minisearch@7.3.0</code></th><th>Option C: <code>flexsearch@0.8.212</code></th></tr></thead>
+      <tbody>
+        <tr><td>1. Architecture</td><td class="rec">Zero-dep fuzzy scorer; weighted EN/AR/FR/title/insurer keys</td><td>Inverted index with prefix + fuzzy + autosuggest</td><td>Heavy tokenizer built for 100k+ docs</td></tr>
+        <tr><td>2. Bundle / Speed</td><td class="rec">~6 KB gzipped; instant on 329 records</td><td>~7 KB gzipped; extra index setup</td><td>~15 KB gzipped; overkill for 329 records</td></tr>
+        <tr><td>3. A11y &amp; RTL</td><td class="rec">Pure logic (pairs with ARIA palette)</td><td>Pure logic</td><td>Pure logic</td></tr>
+        <tr><td>4. License / Cost</td><td class="rec">Apache-2.0 ($0)</td><td>MIT ($0)</td><td>Apache-2.0 ($0)</td></tr>
+        <tr><td>5. Maintenance</td><td class="rec">Very active, great TS types</td><td>Active, clean TS API</td><td>Quirky TS typings</td></tr>
+        <tr><td>6. Cons / Risks</td><td class="rec">Add tiny AR hamza/<code>ة→ه</code> normalizer</td><td>More index boilerplate</td><td>Hardest to debug</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>3. Interactive Visual Org Chart (Dr. Sherif Fam 233 + Department Heads)</h2>
+    <table>
+      <thead><tr><th>Point</th><th class="rec">Option A: <code>@xyflow/react@13.1.0</code> <span class="pill">REC</span></th><th>Option B: Upgrade CSS <code>OrgStructureTree</code></th><th>Option C: <code>d3-org-chart@3.1.1</code></th></tr></thead>
+      <tbody>
+        <tr><td>1. Architecture</td><td class="rec">React Flow v13: zoom, pan, minimap, custom React cards</td><td>Pure HTML/CSS tree, prints cleanly</td><td>Imperative D3 DOM clashes with React 19</td></tr>
+        <tr><td>2. Bundle / Speed</td><td class="rec">~45 KB gzipped (lazy inside <code>LazySection</code>)</td><td>0 KB extra</td><td>~60 KB + D3 peers</td></tr>
+        <tr><td>3. A11y &amp; RTL</td><td class="rec">Keyboard node focus + ARIA controls</td><td>Native tree semantics (best SR)</td><td>Weak screen-reader support</td></tr>
+        <tr><td>4. License / Cost</td><td class="rec">MIT ($0)</td><td>$0</td><td>MIT ($0)</td></tr>
+        <tr><td>5. Maintenance</td><td class="rec">Very active, React 19 ready</td><td>In-repo</td><td>Slower updates</td></tr>
+        <tr><td>6. Cons / Risks</td><td class="rec">Set <code>preventScrolling={false}</code> on mobile</td><td>Less diagram interactivity</td><td>Harder TS6 / React 19 typing</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>4. Patient Check-In QR Code</h2>
+    <table>
+      <thead><tr><th>Point</th><th class="rec">Option A: <code>qrcode.react@4.2.0</code> <span class="pill">REC</span></th><th>Option B: <code>qr-code-styling@1.9.2</code></th><th>Option C: <code>react-qr-code@2.2.0</code></th></tr></thead>
+      <tbody>
+        <tr><td>1. Architecture</td><td class="rec">Zero-dep pure React SVG/Canvas, crisp print + logo</td><td>Rounded/styled QR with logo</td><td>Minimal pure SVG QR</td></tr>
+        <tr><td>2. Bundle / Speed</td><td class="rec">~4 KB gzipped (lazy)</td><td>~24 KB gzipped</td><td>~3 KB gzipped</td></tr>
+        <tr><td>3. A11y &amp; RTL</td><td class="rec">Built-in <code>title</code> / <code>aria-label</code></td><td>Manual canvas labels</td><td>Minimal ARIA</td></tr>
+        <tr><td>4. License / Cost</td><td class="rec">ISC ($0)</td><td>MIT ($0)</td><td>MIT ($0)</td></tr>
+        <tr><td>5. Maintenance</td><td class="rec">Industry standard, React 19 ready</td><td>Moderate</td><td>Stable, minimal</td></tr>
+        <tr><td>6. Cons / Risks</td><td class="rec">Fewer decorative dot shapes</td><td>Overweight for check-in code</td><td>No Canvas export</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>5. Printable Prep Sheets, Doctor Schedules &amp; Admin Rosters</h2>
+    <table>
+      <thead><tr><th>Point</th><th class="rec">Option A: <code>react-to-print@3.3.0</code> <span class="pill">REC</span></th><th>Option B: <code>@react-pdf/renderer@4.9.2</code></th><th>Option C: Raw <code>window.print()</code></th></tr></thead>
+      <tbody>
+        <tr><td>1. Architecture</td><td class="rec">Prints exact React subtree (fonts, QR, logo)</td><td>Separate PDF layout DSL</td><td>Prints entire page window</td></tr>
+        <tr><td>2. Bundle / Speed</td><td class="rec">~4 KB gzipped</td><td>~300+ KB gzipped + fonts</td><td>0 KB</td></tr>
+        <tr><td>3. A11y &amp; RTL</td><td class="rec">Preserves Cairo/Readex Pro RTL identically</td><td>Known Arabic BiDi/shaping bugs</td><td>Requires hiding chrome manually</td></tr>
+        <tr><td>4. License / Cost</td><td class="rec">MIT ($0)</td><td>MIT ($0)</td><td>$0</td></tr>
+        <tr><td>5. Maintenance</td><td class="rec">Very active, React 19 ready</td><td>Active, complex font setup</td><td>Browser built-in</td></tr>
+        <tr><td>6. Cons / Risks</td><td class="rec">Browser Save-as-PDF (not server-signed blob)</td><td>Heavy &amp; brittle Arabic shaping</td><td>Clumsy for single receipt/card</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>6. Lab Fasting Countdown Timer</h2>
+    <table>
+      <thead><tr><th>Point</th><th class="rec">Option A: <code>react-timer-hook@4.0.9</code> <span class="pill">REC</span></th><th>Option B: Custom <code>setInterval</code> hook</th><th>Option C: Static time note only</th></tr></thead>
+      <tbody>
+        <tr><td>1. Architecture</td><td class="rec">Headless <code>useTimer</code> handling pause/restart/expiry</td><td>Hand-rolled timer drift/tab bugs</td><td>No interactive timer</td></tr>
+        <tr><td>2. Bundle / Speed</td><td class="rec">~2 KB gzipped</td><td>0 KB</td><td>0 KB</td></tr>
+        <tr><td>3. A11y &amp; RTL</td><td class="rec">Pairs with <code>role="timer"</code> + <code>tabular-nums</code></td><td>Manual ARIA &amp; drift fix</td><td>Accessible but static</td></tr>
+        <tr><td>4. License / Cost</td><td class="rec">ISC ($0)</td><td>$0</td><td>$0</td></tr>
+        <tr><td>5. Maintenance</td><td class="rec">Stable, zero runtime deps</td><td>In-repo bug surface</td><td>N/A</td></tr>
+        <tr><td>6. Cons / Risks</td><td class="rec">Store <code>expiryTimestamp</code> in <code>localStorage</code></td><td>Violates no-hand-roll rule</td><td>Weak patient utility</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>7. Toast / Action Feedback Notifications</h2>
+    <table>
+      <thead><tr><th>Point</th><th class="rec">Option A: <code>@astryxdesign/core/Toast</code> <span class="pill">REC</span></th><th>Option B: <code>sonner@2.0.8</code></th><th>Option C: <code>@radix-ui/react-toast@1.3.8</code></th></tr></thead>
+      <tbody>
+        <tr><td>1. Architecture</td><td class="rec">Already installed; zero extra deps</td><td>Gold-standard toast stack, built-in RTL</td><td>Headless primitive needing queue wrapper</td></tr>
+        <tr><td>2. Bundle / Speed</td><td class="rec">0 KB new package</td><td>~5 KB gzipped</td><td>~8 KB gzipped</td></tr>
+        <tr><td>3. A11y &amp; RTL</td><td class="rec">Astryx tokens (verify <code>aria-live</code>/RTL)</td><td><code>aria-live</code>, swipe, <code>dir="rtl"</code></td><td>Strong Radix ARIA</td></tr>
+        <tr><td>4. License / Cost</td><td class="rec">Already adopted ($0)</td><td>MIT ($0)</td><td>MIT ($0)</td></tr>
+        <tr><td>5. Maintenance</td><td class="rec">Pinned <code>0.1.8</code> in <code>tech-freeze.json</code></td><td>Very active <code>2.0.8</code></td><td>Very active <code>1.3.8</code></td></tr>
+        <tr><td>6. Cons / Risks</td><td class="rec">Fallback to <code>sonner@2.0.8</code> if dark/RTL glitch</td><td>Adds 1 extra dep</td><td>More boilerplate</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>8. Automated WCAG 2.1 AA Accessibility Gate</h2>
+    <table>
+      <thead><tr><th>Point</th><th class="rec">Option A: <code>@axe-core/playwright@4.14.1</code> + <code>@playwright/test@1.66.1</code> <span class="pill">REC</span></th><th>Option B: <code>pa11y@10.0.0</code></th><th>Option C: Lighthouse CLI only</th></tr></thead>
+      <tbody>
+        <tr><td>1. Architecture</td><td class="rec">Same stack as <code>hex-expan</code> (<code>test:a11y</code>); plugs into pairwise</td><td>Separate headless runner</td><td>Broad audit, fewer assertions</td></tr>
+        <tr><td>2. Bundle / Speed</td><td class="rec">0 KB runtime (dev-only)</td><td>Extra Puppeteer download</td><td>Slower per-route</td></tr>
+        <tr><td>3. A11y &amp; RTL</td><td class="rec">Full WCAG 2.1 AA rule coverage</td><td>HTMLCS / axe checks</td><td>Subset of axe rules</td></tr>
+        <tr><td>4. License / Cost</td><td class="rec">MPL-2.0 / Apache-2.0 ($0)</td><td>LGPL-3.0-only ($0)</td><td>Apache-2.0 ($0)</td></tr>
+        <tr><td>5. Maintenance</td><td class="rec">Industry standard, very active</td><td>Stable</td><td>Active</td></tr>
+        <tr><td>6. Cons / Risks</td><td class="rec">Dev-only CI time</td><td>Duplicate browser binary</td><td>Less granular failure diffs</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>9. Build-Time <code>og:image</code> Social Cards (WhatsApp / LinkedIn)</h2>
+    <table>
+      <thead><tr><th>Point</th><th class="rec">Option A: <code>sharp@0.35.6</code> + SVG script <span class="pill">REC</span></th><th>Option B: Playwright HTML-to-PNG script</th><th>Option C: <code>next/og</code> Satori</th></tr></thead>
+      <tbody>
+        <tr><td>1. Architecture</td><td class="rec">Fast native compositor for static export PNGs</td><td>Exact Chrome CSS + Arabic fonts</td><td>Built for dynamic SSR, not static export</td></tr>
+        <tr><td>2. Bundle / Speed</td><td class="rec">0 KB runtime; ~2–4s / 251 cards</td><td>0 KB runtime; ~40–60s / 251 cards</td><td>Needs edge/WASM runtime</td></tr>
+        <tr><td>3. A11y &amp; RTL</td><td class="rec">Test AR shaping in librsvg first</td><td>Perfect HarfBuzz Arabic shaping</td><td>Known Arabic shaping glitches</td></tr>
+        <tr><td>4. License / Cost</td><td class="rec">Apache-2.0 ($0)</td><td>Already installed ($0)</td><td>MPL-2.0 ($0)</td></tr>
+        <tr><td>5. Maintenance</td><td class="rec">Very active</td><td>Zero extra dep</td><td>Active</td></tr>
+        <tr><td>6. Cons / Risks</td><td class="rec">Switch to Option B if AR ligatures break</td><td>Slower batch build (hash-cache)</td><td>Incompatible with pure static CF Pages</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>10. Pass 11 Live Backend API (Neon Postgres + Upstash Redis/QStash)</h2>
+    <table>
+      <thead><tr><th>Point</th><th class="rec">Option A: Cloudflare Worker + <code>hono@5.0.6</code> <span class="pill">REC</span></th><th>Option B: <code>@opennextjs/cloudflare@1.21.2</code> SSR</th><th>Option C: QStash webhook only</th></tr></thead>
+      <tbody>
+        <tr><td>1. Architecture</td><td class="rec">Keeps static Pages fast; tiny API Worker on existing $5 plan</td><td>Moves entire Next.js app to Workers SSR</td><td>No DB writes or slot locking</td></tr>
+        <tr><td>2. Bundle / Speed</td><td class="rec">~14 KB Worker, &lt;5ms cold start</td><td>Large Worker bundle risk</td><td>N/A</td></tr>
+        <tr><td>3. A11y &amp; RTL</td><td class="rec">Shares Zod schemas from <code>@hex-alsalam/domain/scheduling</code></td><td>Same monorepo sharing</td><td>No server validation</td></tr>
+        <tr><td>4. License / Cost</td><td class="rec">MIT ($0 extra; Neon free + $50 Upstash credit)</td><td>MIT (higher CPU/RAM usage)</td><td>Incomplete architecture</td></tr>
+        <tr><td>5. Maintenance</td><td class="rec">Gold-standard CF Worker framework</td><td>Younger adapter, Next 16 edge quirks</td><td>N/A</td></tr>
+        <tr><td>6. Cons / Risks</td><td class="rec">2 tiny deploys + CORS header config</td><td>Higher operational risk</td><td>Cannot prevent double-bookings</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+</body>
+</html>
