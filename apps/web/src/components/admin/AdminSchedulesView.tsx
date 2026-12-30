@@ -10,6 +10,7 @@ import type { AppointmentStatus } from "@hex-alsalam/domain/scheduling";
 import { formatIsoDate } from "@hex-alsalam/domain/scheduling";
 import { Icon } from "@/components/AppIcon";
 import { useScheduleStore } from "@/lib/schedule-store";
+import { AdminLiveSyncPanel } from "./AdminLiveSyncPanel";
 import { AdminShell } from "./AdminShell";
 import { AppointmentsTable } from "./AppointmentsTable";
 import { ScheduleXBoard } from "./ScheduleXBoard";
@@ -200,6 +201,8 @@ export function AdminSchedulesView({ clinics, services, doctors }: AdminSchedule
           </button>
         </div>
       )}
+
+      <AdminLiveSyncPanel doctorsById={doctorsById} />
 
       {/* KPI Summary */}
       <div className="mb-6 grid grid-cols-2 gap-4 md:grid-cols-4">

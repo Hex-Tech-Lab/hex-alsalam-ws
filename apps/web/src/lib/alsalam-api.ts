@@ -70,3 +70,73 @@ export async function submitLiveBooking(
     return { ok: false, status: 0, error: "Network unavailable" };
   }
 }
+
+export interface LiveAdminAppointment {
+  id: string;
+  referenceCode: string;
+  docCd: number;
+  depCd: number | null;
+  date: string;
+  startTime: string;
+  endTime: string;
+  patientName: string;
+  patientPhone: string;
+  notes: string;
+  status: string;
+  source: string;
+  createdAt: string;
+}
+
+export async function fetchLiveAdminState(adminKey: string): Promise<{
+  ok: boolean;
+  status: number;
+  appointments?: LiveAdminAppointment[];
+  shiftsCount?: number;
+  auditCount?: number;
+  error?: string;
+}> {
+  try {
+    const res = await fetch(`${API_BASE}/api/admin/state`, {
+      headers: { "X-Admin-Key": adminKey },
+    });
+    const data = (await res.json().catch(() => ({}))) as {
+      shifts?: unknown[];
+      appointments?: LiveAdminAppointment[];
+      auditLog?: unknown[];
+      error?: string;
+    };
+    if (!res.ok) {
+      return { ok: false, status: res.status, error: data.error || `HTTP ${res.status}` };
+    }
+    return {
+      ok: true,
+      status: res.status,
+      appointments: data.appointments ?? [],
+      shiftsCount: data.shifts?.length ?? 0,
+      auditCount: data.auditLog?.length ?? 0,
+    };
+  } catch {
+    return { ok: false, status: 0, error: "Network unavailable" };
+  }
+}
+
+export async function updateLiveAppointmentStatus(
+  adminKey: string,
+  id: string,
+  status: string
+): Promise<{ ok: boolean; error?: string }> {
+  try {
+    const res = await fetch(`${API_BASE}/api/admin/appointments/${encodeURIComponent(id)}`, {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json", "X-Admin-Key": adminKey },
+      body: JSON.stringify({ status }),
+    });
+    if (!res.ok) {
+      const data = (await res.json().catch(() => ({}))) as { error?: string };
+      return { ok: false, error: data.error || `HTTP ${res.status}` };
+    }
+    return { ok: true };
+  } catch {
+    return { ok: false, error: "Network unavailable" };
+  }
+}

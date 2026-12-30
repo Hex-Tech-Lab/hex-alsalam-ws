@@ -268,16 +268,16 @@
     },
     "credentials": {
       "academicRank": "physician",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MSc",
       "rankLabel": {
         "en": "Physician",
         "ar": "طبيب",
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Dental Degree (BDS)",
-        "ar": "بكالوريوس طب وجراحة الفم والأسنان",
-        "fr": "Diplôme de chirurgie dentaire"
+        "en": "MSc Oral & Maxillofacial Surgery",
+        "ar": "ماجستير جراحة الفم والوجه والفكين",
+        "fr": "Master en chirurgie orale et maxillo-faciale"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -1226,16 +1226,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "Fellowship",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MRCP (UK) / FRCPEdin",
+        "ar": "زمالة الكلية الملكية البريطانية (MRCP / FRCPEdin)",
+        "fr": "MRCP (UK) / FRCPEdin"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -1727,16 +1727,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "Fellowship",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "FRCS (Edinburgh / England)",
+        "ar": "زمالة كلية الجراحين الملكية (FRCS)",
+        "fr": "FRCS (Édimbourg / Angleterre)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -1811,16 +1811,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -2103,16 +2103,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -2311,16 +2311,16 @@
     },
     "credentials": {
       "academicRank": "physician",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MSc",
       "rankLabel": {
         "en": "Physician",
         "ar": "طبيب",
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MSc (Master's Degree)",
+        "ar": "ماجستير",
+        "fr": "Master (MSc)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -2437,16 +2437,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -2479,16 +2479,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / FRCS (Tr & Orth)",
+        "ar": "دكتوراه وزمالة كلية الجراحين الملكية (FRCS)",
+        "fr": "Doctorat (MD) / FRCS (Tr & Orth)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -2603,16 +2603,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "Fellowship",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MRCOG (London)",
+        "ar": "زمالة الكلية الملكية لأمراض النساء والولادة (MRCOG)",
+        "fr": "MRCOG (Londres)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -3147,16 +3147,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -3231,16 +3231,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -3525,23 +3525,23 @@
     },
     "credentials": {
       "academicRank": "specialist",
-      "academicDegree": "Unspecified",
+      "academicDegree": "Fellowship",
       "rankLabel": {
         "en": "Specialist",
         "ar": "أخصائي",
         "fr": "Spécialiste"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "French Fellowship",
+        "ar": "الزمالة الفرنسية",
+        "fr": "Fellowship français"
       },
       "displayPrefix": {
         "en": "Dr.",
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "University of Limoges"
     }
   },
   {
@@ -3567,16 +3567,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -3651,16 +3651,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -3735,16 +3735,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -3777,16 +3777,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "PhD / MRCS / FEBOT",
+        "ar": "دكتوراه في الطب (MRCS / FEBOT)",
+        "fr": "Doctorat (PhD) / MRCS / FEBOT"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -3945,16 +3945,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "Fellowship",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MRCP (UK)",
+        "ar": "زمالة الكلية الملكية البريطانية (MRCP)",
+        "fr": "MRCP (UK)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -4071,16 +4071,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MSc",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MSc & DIC (Imperial College London)",
+        "ar": "ماجستير إمبريال كوليدج لندن (MSc & DIC)",
+        "fr": "MSc & DIC (Imperial College London)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -4155,16 +4155,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -4197,16 +4197,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -4405,16 +4405,16 @@
     },
     "credentials": {
       "academicRank": "physician",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MSc",
       "rankLabel": {
         "en": "Physician",
         "ar": "طبيب",
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MSc",
+        "ar": "ماجستير",
+        "fr": "Master (MSc)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -4613,23 +4613,23 @@
     },
     "credentials": {
       "academicRank": "physician",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Physician",
         "ar": "طبيب",
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University"
     }
   },
   {
@@ -4697,23 +4697,23 @@
     },
     "credentials": {
       "academicRank": "physician",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Physician",
         "ar": "طبيب",
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University"
     }
   },
   {
@@ -4823,23 +4823,23 @@
     },
     "credentials": {
       "academicRank": "physician",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Physician",
         "ar": "طبيب",
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University"
     }
   },
   {
@@ -4863,23 +4863,23 @@
     },
     "credentials": {
       "academicRank": "physician",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Physician",
         "ar": "طبيب",
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "PhD in Dentistry",
+        "ar": "دكتوراه في طب الفم والأسنان",
+        "fr": "Doctorat en médecine dentaire"
       },
       "displayPrefix": {
         "en": "Dr.",
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University"
     }
   },
   {
@@ -5323,16 +5323,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "Fellowship",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "Fellowship",
+        "ar": "زمالة طبية",
+        "fr": "Fellowship / Spécialisation"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -5507,7 +5507,7 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Misr University for Science and Technology"
     }
   },
   {
@@ -5757,7 +5757,7 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Menoufia University"
     }
   },
   {
@@ -5883,7 +5883,7 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University"
     }
   },
   {
@@ -6579,16 +6579,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -6621,16 +6621,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MSc",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MSc (Master's Degree)",
+        "ar": "ماجستير",
+        "fr": "Master (MSc)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -6955,23 +6955,23 @@
     },
     "credentials": {
       "academicRank": "specialist",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MSc",
       "rankLabel": {
         "en": "Specialist",
         "ar": "أخصائي",
         "fr": "Spécialiste"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MSc",
+        "ar": "ماجستير",
+        "fr": "Master (MSc)"
       },
       "displayPrefix": {
         "en": "Dr.",
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Ain Shams University"
     }
   },
   {
@@ -7935,16 +7935,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -7977,16 +7977,16 @@
     },
     "credentials": {
       "academicRank": "physician",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Physician",
         "ar": "طبيب",
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -8287,7 +8287,7 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "New Giza University"
     }
   },
   {

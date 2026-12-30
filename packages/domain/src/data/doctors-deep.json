@@ -31,27 +31,28 @@
     },
     "bioLines": {
       "en": [
-        "Ultrasound and Doppler Specialist"
+        "Ultrasound and Doppler Specialist — Department of Ultrasonography, Al Salam Hospital, Mohandessin"
       ],
       "ar": [
-        "أخصائي أشعة و الموجات فوق صوتية والدوبلر",
-        "حجز موعد"
+        "أخصائي أشعة والموجات فوق الصوتية والدوبلر — قسم الموجات فوق الصوتية بمستشفى السلام بالمهندسين"
       ],
       "fr": [
-        "Échographie et Doppler Spécialiste"
+        "Spécialiste en échographie et Doppler — Service d'échographie, Hôpital Al Salam, Mohandessin"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Mohamed Elsayed — Ultrasound and Doppler Specialist.",
-        "ar": "د. محمد محمد السيد — أخصائي أشعة و الموجات فوق صوتية والدوبلر.",
-        "fr": "Dr Mohamed Elsayed — Spécialiste en échographie et Doppler."
+        "en": "Dr. Mohamed Elsayed — Ultrasound and Doppler Specialist at Al Salam Hospital — Mohandessin.",
+        "ar": "د. محمد محمد السيد — أخصائي أشعة والموجات فوق الصوتية والدوبلر بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Mohamed Elsayed — Spécialiste en échographie et Doppler à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
-        "Arabic",
-        "English"
-      ]
+        "Arabic"
+      ],
+      "languageSources": {
+        "Arabic": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -810,16 +811,16 @@
     },
     "credentials": {
       "academicRank": "physician",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MSc",
       "rankLabel": {
         "en": "Physician",
         "ar": "طبيب",
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Dental Degree (BDS)",
-        "ar": "بكالوريوس طب وجراحة الفم والأسنان",
-        "fr": "Diplôme de chirurgie dentaire"
+        "en": "MSc Oral & Maxillofacial Surgery",
+        "ar": "ماجستير جراحة الفم والوجه والفكين",
+        "fr": "Master en chirurgie orale et maxillo-faciale"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -3748,16 +3749,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "Fellowship",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MRCP (UK) / FRCPEdin",
+        "ar": "زمالة الكلية الملكية البريطانية (MRCP / FRCPEdin)",
+        "fr": "MRCP (UK) / FRCPEdin"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -5391,16 +5392,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "Fellowship",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "FRCS (Edinburgh / England)",
+        "ar": "زمالة كلية الجراحين الملكية (FRCS)",
+        "fr": "FRCS (Édimbourg / Angleterre)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -5683,16 +5684,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -6692,16 +6693,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -7359,16 +7360,16 @@
     },
     "credentials": {
       "academicRank": "physician",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MSc",
       "rankLabel": {
         "en": "Physician",
         "ar": "طبيب",
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MSc (Master's Degree)",
+        "ar": "ماجستير",
+        "fr": "Master (MSc)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -7810,16 +7811,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -7945,16 +7946,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / FRCS (Tr & Orth)",
+        "ar": "دكتوراه وزمالة كلية الجراحين الملكية (FRCS)",
+        "fr": "Doctorat (MD) / FRCS (Tr & Orth)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -8338,16 +8339,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "Fellowship",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MRCOG (London)",
+        "ar": "زمالة الكلية الملكية لأمراض النساء والولادة (MRCOG)",
+        "fr": "MRCOG (Londres)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -9086,27 +9087,34 @@
     },
     "bioLines": {
       "en": [
-        "Obstetrician & Gynecologist"
+        "Specialist in Obstetrics & Gynecology — Al Salam Hospital, Mohandessin",
+        "Clinical focus: pregnancy follow-up, delivery, infertility, IVF/ICSI, and artificial insemination",
+        "Performs diagnostic hysteroscopy, Pap smears, vaginal laser rejuvenation, and PRP therapy"
       ],
       "ar": [
-        "أخصائي أمراض النساء والتوليد",
-        "حجز موعد"
+        "أخصائي أمراض النساء والتوليد — مستشفى السلام بالمهندسين",
+        "مجالات التخصص: متابعة الحمل والولادة، علاج العقم وتأخر الإنجاب، الحقن المجهري والتلقيح الاصطناعي",
+        "إجراء تنظير الرحم التشخيصي، مسحات عنق الرحم، وتقنيات تجديد المهبل بالليزر وحقن البلازما (PRP)"
       ],
       "fr": [
-        "Obstétricien et Gynécologue"
+        "Spécialiste en gynécologie et obstétrique — Hôpital Al Salam, Mohandessin",
+        "Domaines cliniques : suivi de grossesse, accouchement, infertilité, FIV/ICSI et insémination artificielle",
+        "Pratique l'hystéroscopie diagnostique, les frottis cervicaux, le rajeunissement vaginal au laser et la thérapie PRP"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Samer Youssef Kalta — Obstetrician & Gynecologist.",
-        "ar": "د. سامر يوسف قلته — أخصائي أمراض النساء والتوليد.",
-        "fr": "Dr Samer Youssef Kalta — Obstétricien et Gynécologue."
+        "en": "Dr. Samer Youssef Kalta — Obstetrician & Gynecologist at Al Salam Hospital — Mohandessin.",
+        "ar": "د. سامر يوسف قلتة — أخصائي أمراض النساء والتوليد بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Samer Youssef Kalta — Obstétricien et gynécologue à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
-        "Arabic",
-        "English"
-      ]
+        "Arabic"
+      ],
+      "languageSources": {
+        "Arabic": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -9480,27 +9488,45 @@
     },
     "bioLines": {
       "en": [
-        "Neurologist"
+        "Neurologist — Department of Neurology, Al Salam Hospital, Mohandessin",
+        "Also practices at Neuroclinic in Heliopolis, Cairo"
       ],
       "ar": [
-        "أخصائي أمراض المخ والأعصاب",
-        "حجز موعد"
+        "أخصائي أمراض المخ والأعصاب — قسم المخ والأعصاب بمستشفى السلام بالمهندسين",
+        "يعمل أيضاً في عيادة نيورو كلينيك (Neuroclinic) بمصر الجديدة، القاهرة"
       ],
       "fr": [
-        "Neurologue"
+        "Neurologue — Service de neurologie, Hôpital Al Salam, Mohandessin",
+        "Exerce également à la Neuroclinic à Héliopolis, Le Caire"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Aziz Akil Youssef — Neurologist.",
-        "ar": "د. عزيز عقيل يوسف — أخصائي أمراض المخ والأعصاب.",
-        "fr": "Dr Aziz Akil Youssef — Neurologue."
+        "en": "Dr. Aziz Akil Youssef — Neurologist at Al Salam Hospital — Mohandessin.",
+        "ar": "د. عزيز عقيل يوسف — أخصائي أمراض المخ والأعصاب بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Aziz Akil Youssef — Neurologue à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Neuroclinic — Heliopolis",
+            "ar": "عيادة نيورو كلينيك — مصر الجديدة",
+            "fr": "Neuroclinic — Héliopolis"
+          },
+          "address": {
+            "en": "El Hegaz St., El Montazah, Heliopolis, Cairo",
+            "ar": "شارع الحجاز، المنتزه، مصر الجديدة، القاهرة",
+            "fr": "Rue El Hegaz, El Montazah, Héliopolis, Le Caire"
+          },
+          "phone": "01129930129"
+        }
+      ],
       "languages": [
-        "Arabic",
-        "English"
-      ]
+        "Arabic"
+      ],
+      "languageSources": {
+        "Arabic": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -9872,27 +9898,50 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine –Beni Suef University"
+        "Lecturer of Gastroenterology, Hepatology & Endoscopy — Faculty of Medicine, Beni Suef University",
+        "MD in Gastroenterology & Hepatology — Cairo University",
+        "Consultant Gastroenterologist at Al Salam Hospital (Mohandessin) and Dar Al Fouad Hospital"
       ],
       "ar": [
-        "مدرس الجهاز الهضمى والكبد والمناطير - كلية الطب – جامعة بني سويف",
-        "حجز موعد"
+        "مدرس الجهاز الهضمي والكبد والمناظير — كلية الطب، جامعة بني سويف",
+        "دكتوراه في أمراض الجهاز الهضمي والكبد — جامعة القاهرة",
+        "استشاري الجهاز الهضمي والمناظير بمستشفى السلام (المهندسين) ومستشفى دار الفؤاد"
       ],
       "fr": [
-        "Maître de conférences en Gastro-entérologie, Hépatologie et Endoscopie - Faculté de médecine –Beni Suef University"
+        "Maître de conférences en gastro-entérologie, hépatologie et endoscopie — Faculté de médecine, Université de Beni Suef",
+        "Doctorat (MD) en gastro-entérologie et hépatologie — Université du Caire",
+        "Gastro-entérologue consultant à l'Hôpital Al Salam (Mohandessin) et à l'Hôpital Dar Al Fouad"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Amr Abdelbary — Lecturer of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine –Beni Suef University.",
-        "ar": "د. عمرو عبد البارى — مدرس الجهاز الهضمى والكبد والمناطير - كلية الطب – جامعة بني سويف.",
-        "fr": "Dr Amr Abdelbary — Maître de conférences en Gastro-entérologie, Hépatologie et Endoscopie - Faculté de médecine –Beni Suef University."
+        "en": "Dr. Amr Abdelbary — Lecturer & Consultant of Gastroenterology, Hepatology & Endoscopy at Al Salam Hospital — Mohandessin and Beni Suef University.",
+        "ar": "د. عمرو عبد الباري — مدرس واستشاري الجهاز الهضمي والكبد والمناظير بمستشفى السلام بالمهندسين وجامعة بني سويف.",
+        "fr": "Dr Amr Abdelbary — Maître de conférences et consultant en gastro-entérologie, hépatologie et endoscopie à l'Hôpital Al Salam — Mohandessin et à l'Université de Beni Suef."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Dar Al Fouad Hospital",
+            "ar": "مستشفى دار الفؤاد",
+            "fr": "Hôpital Dar Al Fouad"
+          },
+          "address": {
+            "en": "Greater Cairo, Egypt",
+            "ar": "القاهرة الكبرى، مصر",
+            "fr": "Grand Caire, Égypte"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -9964,16 +10013,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -10116,27 +10165,28 @@
     },
     "bioLines": {
       "en": [
-        "Obstetrician & Gynecologist"
+        "Obstetrician & Gynecologist — Department of Gynecology & Obstetrics, Al Salam Hospital, Mohandessin"
       ],
       "ar": [
-        "أخصائي أمراض النساء والتوليد",
-        "حجز موعد"
+        "أخصائي أمراض النساء والتوليد — قسم أمراض النساء والتوليد بمستشفى السلام بالمهندسين"
       ],
       "fr": [
-        "Obstétricien et Gynécologue"
+        "Obstétricien et gynécologue — Service de gynécologie-obstétrique, Hôpital Al Salam, Mohandessin"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Emad Youanas — Obstetrician & Gynecologist.",
-        "ar": "د. عماد يؤنس — أخصائي أمراض النساء والتوليد.",
-        "fr": "Dr Emad Youanas — Obstétricien et Gynécologue."
+        "en": "Dr. Emad Youanas — Obstetrician & Gynecologist at Al Salam Hospital — Mohandessin.",
+        "ar": "د. عماد يؤنس — أخصائي أمراض النساء والتوليد بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Emad Youanas — Obstétricien et gynécologue à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
-        "Arabic",
-        "English"
-      ]
+        "Arabic"
+      ],
+      "languageSources": {
+        "Arabic": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -10193,16 +10243,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -10351,27 +10401,34 @@
     },
     "bioLines": {
       "en": [
-        "General, Laparoscopic & Oncosurgeon"
+        "General, Laparoscopic & Surgical Oncologist — Al Salam Hospital, Mohandessin",
+        "Clinical focus: gastrointestinal surgical oncology (stomach, colon, and intestinal tumors)",
+        "Performs hernia repair, laparoscopic cholecystectomy, appendectomy, and general surgery procedures"
       ],
       "ar": [
-        "جراح عام وجراح المناظير والأورام",
-        "حجز موعد"
+        "جراح عام وجراح المناظير والأورام — مستشفى السلام بالمهندسين",
+        "مجالات التخصص: جراحات أورام الجهاز الهضمي (المعدة والقولون والأمعاء)",
+        "جراحات الفتق المختلفة، استئصال المرارة بالمنظار، الزائدة الدودية، وعمليات الجراحة العامة"
       ],
       "fr": [
-        "Général, Laparoscopique et OncoChirurgien"
+        "Chirurgien général, laparoscopique et oncologique — Hôpital Al Salam, Mohandessin",
+        "Domaines cliniques : chirurgie oncologique digestive (tumeurs gastriques, coliques et intestinales)",
+        "Pratique la cure de hernie, la cholécystectomie laparoscopique, l'appendicectomie et la chirurgie générale"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Ashraf Ghobrial — General, Laparoscopic & Surgical Oncologist.",
-        "ar": "د. أشرف غبريال — جراح عام وجراح المناظير والأورام.",
-        "fr": "Dr Ashraf Ghobrial — Général, Laparoscopique et Chirurgien oncologue."
+        "en": "Dr. Ashraf Ghobrial — General, Laparoscopic & Surgical Oncologist at Al Salam Hospital — Mohandessin.",
+        "ar": "د. أشرف غبريال — جراح عام وجراح المناظير والأورام بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Ashraf Ghobrial — Chirurgien général, laparoscopique et oncologique à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
-        "Arabic",
-        "English"
-      ]
+        "Arabic"
+      ],
+      "languageSources": {
+        "Arabic": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -10985,27 +11042,28 @@
     },
     "bioLines": {
       "en": [
-        "Orthopedic & Trauma Surgeon"
+        "Orthopedic & Trauma Surgeon — Department of Orthopaedic Surgery, Al Salam Hospital, Mohandessin"
       ],
       "ar": [
-        "جراح العظام والكسور",
-        "حجز موعد"
+        "جراح العظام والكسور — قسم جراحة العظام بمستشفى السلام بالمهندسين"
       ],
       "fr": [
-        "Orthopedic et Traumatologie Chirurgien"
+        "Chirurgien orthopédiste et traumatologue — Service de chirurgie orthopédique, Hôpital Al Salam, Mohandessin"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Saleh Refaat Saleh — Orthopedic & Trauma Surgeon.",
-        "ar": "د. صالح رفعت صالح — جراح العظام والكسور.",
-        "fr": "Dr Saleh Refaat Saleh — Orthopédie et Traumatologie Chirurgien."
+        "en": "Dr. Saleh Refaat Saleh — Orthopedic & Trauma Surgeon at Al Salam Hospital — Mohandessin.",
+        "ar": "د. صالح رفعت صالح — جراح العظام والكسور بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Saleh Refaat Saleh — Chirurgien orthopédiste et traumatologue à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
-        "Arabic",
-        "English"
-      ]
+        "Arabic"
+      ],
+      "languageSources": {
+        "Arabic": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -11092,47 +11150,70 @@
     },
     "credentials": {
       "academicRank": "specialist",
-      "academicDegree": "Unspecified",
+      "academicDegree": "Fellowship",
       "rankLabel": {
         "en": "Specialist",
         "ar": "أخصائي",
         "fr": "Spécialiste"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "French Fellowship",
+        "ar": "الزمالة الفرنسية",
+        "fr": "Fellowship français"
       },
       "displayPrefix": {
         "en": "Dr.",
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "University of Limoges"
     },
     "bioLines": {
       "en": [
-        "General Medicine Specialist"
+        "Specialist in Internal Medicine & Geriatrics — University of Limoges Hospitals, France",
+        "Holds the French Fellowship from French Universities",
+        "Clinical focus: general internal medicine, infectious diseases, gastritis & duodenitis, diabetes & anemia nutrition, and geriatric care"
       ],
       "ar": [
-        "أخصائي باطنة عامة",
-        "حجز موعد"
+        "أخصائي أمراض الباطنة العامة وطب المسنين — مستشفيات جامعة ليموج، فرنسا",
+        "حاصل على الزمالة الفرنسية من جامعات فرنسا",
+        "مجالات التخصص: الباطنة العامة، الأمراض المعدية، التهابات المعدة والاثنى عشر، تغذية مرضى السكري وفقر الدم، وطب المسنين"
       ],
       "fr": [
-        "Général Médecine Spécialiste"
+        "Spécialiste en médecine interne et gériatrie — Hôpitaux de l'Université de Limoges, France",
+        "Titulaire du fellowship français des universités de France",
+        "Domaines cliniques : médecine interne générale, maladies infectieuses, gastrite et duodénite, nutrition du diabète et de l'anémie, et gériatrie"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Mourad Ibrahim Keliny — General Medicine Specialist.",
-        "ar": "د. مراد إبراهيم قلينى — أخصائي باطنة عامة.",
-        "fr": "Dr Mourad Ibrahim Keliny — Général Médecine Spécialiste."
+        "en": "Dr. Mourad Ibrahim Keliny — Specialist in Internal Medicine & Geriatrics at Al Salam Hospital — Mohandessin.",
+        "ar": "د. مراد إبراهيم قليني — أخصائي أمراض الباطنة العامة وطب المسنين بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Mourad Ibrahim Keliny — Spécialiste en médecine interne et gériatrie à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Shubra",
+            "ar": "العيادة الخاصة — شبرا",
+            "fr": "Cabinet privé — Choubra"
+          },
+          "address": {
+            "en": "81 Rod El Farag St., opposite Alfy Pharmacy, Shubra, Cairo",
+            "ar": "81 شارع روض الفرج، دوران شبرا، أمام صيدلية ألفي، شبرا، القاهرة",
+            "fr": "81 rue Rod El Farag, face à la pharmacie Alfy, Choubra, Le Caire"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
-        "English"
-      ]
+        "French"
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "French": "inferred_education"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -11264,16 +11345,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -11537,16 +11618,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -11780,16 +11861,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -11898,16 +11979,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "PhD / MRCS / FEBOT",
+        "ar": "دكتوراه في الطب (MRCS / FEBOT)",
+        "fr": "Doctorat (PhD) / MRCS / FEBOT"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -12385,16 +12466,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "Fellowship",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MRCP (UK)",
+        "ar": "زمالة الكلية الملكية البريطانية (MRCP)",
+        "fr": "MRCP (UK)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -12675,27 +12756,47 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of Pediatrics & Pediatric Hepatology - Faculty of Medicine - Cairo University"
+        "Lecturer of Pediatrics & Pediatric Hepatology — MD / PhD, Faculty of Medicine (Kasr Al Ainy), Cairo University",
+        "Practices Pediatrics at Al Salam Hospital (Mohandessin) and Prime Clinics (Katameya Heights, New Cairo)"
       ],
       "ar": [
-        "مدرس طب الأطفال وأمراض الكبد للأطفال - كلية الطب - جامعة القاهرة",
-        "حجز موعد"
+        "مدرس طب الأطفال وأمراض الكبد للأطفال — دكتوراه في الطب، كلية الطب (قصر العيني)، جامعة القاهرة",
+        "يمارس طب الأطفال بمستشفى السلام (المهندسين) وعيادات برايم كلينكس (قطامية هايتس، القاهرة الجديدة)"
       ],
       "fr": [
-        "Maître de conférences en Pédiatriques et Pédiatrique Hépatologie - Faculté de médecine — Université du Caire"
+        "Maître de conférences en pédiatrie et hépatologie pédiatrique — Doctorat (MD / PhD), Faculté de médecine (Kasr Al Ainy), Université du Caire",
+        "Exerce la pédiatrie à l'Hôpital Al Salam (Mohandessin) et à Prime Clinics (Katameya Heights, Nouveau Caire)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Sherif Ramzy Elbaroudy — Lecturer of Pediatrics & Pediatric Hepatology - Faculty of Medicine - Cairo University.",
-        "ar": "د. شريف رمزي البارودى — مدرس طب الأطفال وأمراض الكبد للأطفال - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Sherif Ramzy Elbaroudy — Maître de conférences en Pédiatriques et Pédiatrique Hépatologie - Faculté de médecine — Université du Caire."
+        "en": "Dr. Sherif Ramzy Elbaroudy — Lecturer of Pediatrics & Pediatric Hepatology at Al Salam Hospital — Mohandessin and Cairo University.",
+        "ar": "د. شريف رمزي البارودي — مدرس طب الأطفال وأمراض الكبد للأطفال بمستشفى السلام بالمهندسين وجامعة القاهرة.",
+        "fr": "Dr Sherif Ramzy Elbaroudy — Maître de conférences en pédiatrie et hépatologie pédiatrique à l'Hôpital Al Salam — Mohandessin et à l'Université du Caire."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Prime Clinics — Katameya Heights",
+            "ar": "عيادات برايم كلينكس — قطامية هايتس",
+            "fr": "Prime Clinics — Katameya Heights"
+          },
+          "address": {
+            "en": "Katameya Heights Compound, 5th Settlement, New Cairo, Cairo",
+            "ar": "كمبوند قطامية هايتس، التجمع الخامس، القاهرة الجديدة، القاهرة",
+            "fr": "Résidence Katameya Heights, 5e district, Nouveau Caire, Le Caire"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "inferred_education"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -12782,16 +12883,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MSc",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MSc & DIC (Imperial College London)",
+        "ar": "ماجستير إمبريال كوليدج لندن (MSc & DIC)",
+        "fr": "MSc & DIC (Imperial College London)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -13058,16 +13159,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -13180,16 +13281,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -13489,27 +13590,28 @@
     },
     "bioLines": {
       "en": [
-        "Oral & Dental Surgeon"
+        "Oral & Dental Surgeon — Dental Clinics Department, Al Salam Hospital, Mohandessin"
       ],
       "ar": [
-        "أخصائي جراحة الفم والأسنان",
-        "حجز موعد"
+        "أخصائي جراحة الفم والأسنان — قسم عيادات الأسنان بمستشفى السلام بالمهندسين"
       ],
       "fr": [
-        "Oral et Dentaire Chirurgien"
+        "Chirurgien buccal et dentaire — Service des cliniques dentaires, Hôpital Al Salam, Mohandessin"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Ramy Rafik — Oral & Dental Surgeon.",
-        "ar": "د. رامي رفيق — أخصائي جراحة الفم والأسنان.",
-        "fr": "Dr Ramy Rafik — Chirurgien bucco-dentaire."
+        "en": "Dr. Ramy Rafik — Oral & Dental Surgeon at Al Salam Hospital — Mohandessin.",
+        "ar": "د. رامي رفيق — أخصائي جراحة الفم والأسنان بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Ramy Rafik — Chirurgien buccal et dentaire à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
-        "Arabic",
-        "English"
-      ]
+        "Arabic"
+      ],
+      "languageSources": {
+        "Arabic": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -13601,27 +13703,50 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of Neurology - Faculty of Medicine - Cairo University"
+        "Lecturer & Consultant of Neurology — MD / PhD, Faculty of Medicine (Kasr Al Ainy), Cairo University",
+        "Member of the World Stroke Organization",
+        "Clinical focus: acute and chronic neurological disorders including stroke, headache/migraine, epilepsy, multiple sclerosis, movement disorders, and peripheral neuropathy"
       ],
       "ar": [
-        "مدرس أمراض المخ والأعصاب - كلية الطب - جامعة القاهرة",
-        "حجز موعد"
+        "مدرس واستشاري أمراض المخ والأعصاب — دكتوراه في الطب، كلية الطب (قصر العيني)، جامعة القاهرة",
+        "عضو المنظمة العالمية لأمراض السكتة الدماغية (World Stroke Organization)",
+        "مجالات التخصص: الأمراض العصبية الحادة والمزمنة مثل السكتات الدماغية، الصداع النصفي، الصرع، التصلب المتعدد، اضطرابات الحركة، والأعصاب الطرفية"
       ],
       "fr": [
-        "Maître de conférences en Neurologie - Faculté de médecine — Université du Caire"
+        "Maître de conférences et consultant en neurologie — Doctorat (MD / PhD), Faculté de médecine (Kasr Al Ainy), Université du Caire",
+        "Membre de l'Organisation mondiale de l'AVC (World Stroke Organization)",
+        "Domaines cliniques : pathologies neurologiques aiguës et chroniques dont AVC, migraine, épilepsie, sclérose en plaques, troubles du mouvement et neuropathies périphériques"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Karim Elmahdawy — Lecturer of Neurology - Faculty of Medicine - Cairo University.",
-        "ar": "د. كريم المهداوى — مدرس أمراض المخ والأعصاب - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Karim Elmahdawy — Maître de conférences en Neurologie - Faculté de médecine — Université du Caire."
+        "en": "Dr. Karim Elmahdawy — Lecturer & Consultant of Neurology at Al Salam Hospital — Mohandessin and Cairo University.",
+        "ar": "د. كريم المهداوي — مدرس واستشاري أمراض المخ والأعصاب بمستشفى السلام بالمهندسين وجامعة القاهرة.",
+        "fr": "Dr Karim Elmahdawy — Maître de conférences et consultant en neurologie à l'Hôpital Al Salam — Mohandessin et à l'Université du Caire."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Al Mehwar Hospital (via Macrocare)",
+            "ar": "مستشفى المحور (عبر ماكرو كير)",
+            "fr": "Hôpital Al Mehwar (via Macrocare)"
+          },
+          "address": {
+            "en": "6th of October / Sheikh Zayed City, Giza",
+            "ar": "مدينة 6 أكتوبر / الشيخ زايد، الجيزة",
+            "fr": "Ville du 6 Octobre / Cheikh Zayed, Gizeh"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "inferred_education"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -13845,16 +13970,16 @@
     },
     "credentials": {
       "academicRank": "physician",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MSc",
       "rankLabel": {
         "en": "Physician",
         "ar": "طبيب",
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MSc",
+        "ar": "ماجستير",
+        "fr": "Master (MSc)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -13865,27 +13990,48 @@
     },
     "bioLines": {
       "en": [
-        "Internist"
+        "Specialist in Internal Medicine & Nephrology — MSc in Internal Medicine & Nephrology",
+        "Member of the Egyptian Society of Nephrology",
+        "Clinical focus: general internal medicine, adult kidney diseases, and hemodialysis"
       ],
       "ar": [
-        "أخصائي باطنة",
-        "حجز موعد"
+        "أخصائية أمراض الباطنة العامة وأمراض الكلى — حاصلة على ماجستير أمراض الباطنة والكلى",
+        "عضو الجمعية المصرية لأمراض الكلى",
+        "مجالات التخصص: الباطنة العامة، أمراض كلى البالغين، والغسيل الكلوي"
       ],
       "fr": [
-        "Internist"
+        "Spécialiste en médecine interne et néphrologie — Master (MSc) en médecine interne et néphrologie",
+        "Membre de la Société égyptienne de néphrologie",
+        "Domaines cliniques : médecine interne générale, néphrologie adulte et hémodialyse"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Cheristien Ezzat — Internist.",
-        "ar": "د. كريستين عزت — أخصائي باطنة.",
-        "fr": "Dr Cheristien Ezzat — Internist."
+        "en": "Dr. Cheristien Ezzat — Specialist in Internal Medicine & Nephrology at Al Salam Hospital — Mohandessin.",
+        "ar": "د. كريستين عزت — أخصائية أمراض الباطنة العامة والكلى بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Cheristien Ezzat — Spécialiste en médecine interne et néphrologie à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — El Zeitoun",
+            "ar": "العيادة الخاصة — الزيتون",
+            "fr": "Cabinet privé — El Zeitoun"
+          },
+          "address": {
+            "en": "72A Selim El-Awal St., El Zeitoun, Cairo",
+            "ar": "72 أ شارع سليم الأول، الزيتون، القاهرة",
+            "fr": "72A rue Selim El-Awal, El Zeitoun, Le Caire"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
-        "Arabic",
-        "English"
-      ]
+        "Arabic"
+      ],
+      "languageSources": {
+        "Arabic": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -13961,23 +14107,29 @@
       "university": ""
     },
     "bioLines": {
-      "en": [],
-      "ar": [
-        "حجز موعد"
+      "en": [
+        "Physician — Department of General Surgery & Oncologic Surgery, Al Salam Hospital, Mohandessin"
       ],
-      "fr": []
+      "ar": [
+        "طبيب — قسم الجراحة العامة وجراحة الأورام بمستشفى السلام بالمهندسين"
+      ],
+      "fr": [
+        "Médecin — Service de chirurgie générale et oncologique, Hôpital Al Salam, Mohandessin"
+      ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Bishouy Adel Beshir — Physician at Al Salam Hospital — Mohandessin.",
-        "ar": "د. بيشوى عادل بشير — طبيب بمستشفى السلام — المهندسين.",
-        "fr": "Dr Bishouy Adel Beshir — Médecin à l’Hôpital Al Salam — Mohandessin."
+        "en": "Dr. Bishouy Adel Beshir — Physician in General Surgery & Oncologic Surgery at Al Salam Hospital — Mohandessin.",
+        "ar": "د. بيشوي عادل بشير — طبيب بقسم الجراحة العامة وجراحة الأورام بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Bishouy Adel Beshir — Médecin en chirurgie générale et oncologique à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
-        "Arabic",
-        "English"
-      ]
+        "Arabic"
+      ],
+      "languageSources": {
+        "Arabic": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -14405,42 +14557,70 @@
     },
     "credentials": {
       "academicRank": "physician",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Physician",
         "ar": "طبيب",
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University"
     },
     "bioLines": {
-      "en": [],
-      "ar": [
-        "حجز موعد"
+      "en": [
+        "Lecturer & Consultant of Internal Medicine and Clinical Hematology — MD / PhD, Faculty of Medicine (Kasr Al Ainy), Cairo University",
+        "Clinical & research focus: anemias (hereditary & immune), hemoglobinopathies (beta-thalassemia & sickle cell anemia), leukemia, and hematologic disorders",
+        "Published peer-reviewed hematology research (Google Scholar / ResearchGate)"
       ],
-      "fr": []
+      "ar": [
+        "مدرس واستشاري أمراض الباطنة وأمراض الدم الإكلينيكية — دكتوراه في الطب، كلية الطب (قصر العيني)، جامعة القاهرة",
+        "مجالات التخصص والبحث: الأنيميا الوراثية والمناعية، اعتلالات الهيموجلوبين (الثلاسيميا وأنيميا الخلايا المنجلية)، اللوكيميا، وأمراض الدم",
+        "له أبحاث علمية محكمة منشورة في مجال أمراض الدم (Google Scholar / ResearchGate)"
+      ],
+      "fr": [
+        "Maître de conférences et consultant en médecine interne et hématologie clinique — Doctorat (MD / PhD), Faculté de médecine (Kasr Al Ainy), Université du Caire",
+        "Domaines cliniques et de recherche : anémies (héréditaires et immunitaires), hémoglobinopathies (bêta-thalassémie et drépanocytose), leucémies et troubles hématologiques",
+        "Auteur de publications scientifiques en hématologie (Google Scholar / ResearchGate)"
+      ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Ibrahim Zaky Fouad — Physician at Al Salam Hospital — Mohandessin.",
-        "ar": "د. إبراهيم زكي — طبيب بمستشفى السلام — المهندسين.",
-        "fr": "Dr Ibrahim Zaky Fouad — Médecin à l’Hôpital Al Salam — Mohandessin."
+        "en": "Dr. Ibrahim Zaky Fouad — Lecturer & Consultant of Internal Medicine and Clinical Hematology at Al Salam Hospital — Mohandessin and Cairo University.",
+        "ar": "د. إبراهيم زكي — مدرس واستشاري أمراض الباطنة وأمراض الدم الإكلينيكية بمستشفى السلام بالمهندسين وجامعة القاهرة.",
+        "fr": "Dr Ibrahim Zaky Fouad — Maître de conférences et consultant en médecine interne et hématologie clinique à l'Hôpital Al Salam — Mohandessin et à l'Université du Caire."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Dokki",
+            "ar": "العيادة الخاصة — الدقي",
+            "fr": "Cabinet privé — Dokki"
+          },
+          "address": {
+            "en": "39 Dr. Michel Bakhoum St., off Nadi El-Seid St., opposite Metro Market, Dokki, Giza",
+            "ar": "39 شارع الدكتور ميشيل باخوم، متفرع من شارع نادي الصيد، أمام مترو ماركت، الدقي، الجيزة",
+            "fr": "39 rue Dr Michel Bakhoum, off rue Nadi El-Seid, face à Metro Market, Dokki, Gizeh"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -14516,23 +14696,29 @@
       "university": ""
     },
     "bioLines": {
-      "en": [],
-      "ar": [
-        "حجز موعد"
+      "en": [
+        "Physician — Department of Gynecology & Obstetrics, Al Salam Hospital, Mohandessin"
       ],
-      "fr": []
+      "ar": [
+        "طبيب — قسم أمراض النساء والتوليد بمستشفى السلام بالمهندسين"
+      ],
+      "fr": [
+        "Médecin — Service de gynécologie-obstétrique, Hôpital Al Salam, Mohandessin"
+      ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Ahmed Eltawel — Physician at Al Salam Hospital — Mohandessin.",
-        "ar": "د. أحمد الطويل — طبيب بمستشفى السلام — المهندسين.",
-        "fr": "Dr Ahmed Eltawel — Médecin à l’Hôpital Al Salam — Mohandessin."
+        "en": "Dr. Ahmed Eltawel — Physician in Gynecology & Obstetrics at Al Salam Hospital — Mohandessin.",
+        "ar": "د. أحمد الطويل — طبيب بقسم أمراض النساء والتوليد بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Ahmed Eltawel — Médecin en gynécologie-obstétrique à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
-        "Arabic",
-        "English"
-      ]
+        "Arabic"
+      ],
+      "languageSources": {
+        "Arabic": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -14589,42 +14775,86 @@
     },
     "credentials": {
       "academicRank": "physician",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Physician",
         "ar": "طبيب",
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University"
     },
     "bioLines": {
-      "en": [],
-      "ar": [
-        "حجز موعد"
+      "en": [
+        "Professor of Clinical Oncology — Faculty of Medicine (Kasr Al Ainy), Cairo University",
+        "MD in Clinical Oncology — Cairo University",
+        "Member of the European Society for Medical Oncology (ESMO)",
+        "Clinical & research focus: radiation oncology (including IMRT), chemotherapy, targeted & immunotherapy, breast, gastrointestinal, and gynecologic oncology"
       ],
-      "fr": []
+      "ar": [
+        "أستاذ علاج الأورام السريري — كلية الطب (قصر العيني)، جامعة القاهرة",
+        "دكتوراه في علاج الأورام السريري — جامعة القاهرة",
+        "عضو الجمعية الأوروبية لطب الأورام (ESMO)",
+        "مجالات التخصص والبحث: العلاج الإشعاعي (بما في ذلك IMRT)، العلاج الكيميائي والموجه والمناعي، وأورام الثدي والجهاز الهضمي والنساء"
+      ],
+      "fr": [
+        "Professeur d'oncologie clinique — Faculté de médecine (Kasr Al Ainy), Université du Caire",
+        "Doctorat (MD) en oncologie clinique — Université du Caire",
+        "Membre de la Société européenne d'oncologie médicale (ESMO)",
+        "Domaines cliniques et de recherche : radiothérapie (dont IMRT), chimiothérapie, thérapies ciblées et immunothérapie, cancers du sein, digestifs et gynécologiques"
+      ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Wael Samir Makar — Physician at Al Salam Hospital — Mohandessin.",
-        "ar": "د. وائل سمير مقار — طبيب بمستشفى السلام — المهندسين.",
-        "fr": "Dr Wael Samir Makar — Médecin à l’Hôpital Al Salam — Mohandessin."
+        "en": "Prof. Dr. Wael Samir Makar — Professor of Clinical Oncology at Al Salam Hospital — Mohandessin and Cairo University.",
+        "ar": "أ.د. وائل سمير مقار — أستاذ علاج الأورام السريري بمستشفى السلام بالمهندسين وجامعة القاهرة.",
+        "fr": "Pr Dr Wael Samir Makar — Professeur d'oncologie clinique à l'Hôpital Al Salam — Mohandessin et à l'Université du Caire."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Agouza",
+            "ar": "العيادة الخاصة — العجوزة",
+            "fr": "Cabinet privé — Agouza"
+          },
+          "address": {
+            "en": "30 Dr. Mohamed Shahin St., Agouza, Giza",
+            "ar": "30 شارع الدكتور محمد شاهين، العجوزة، الجيزة",
+            "fr": "30 rue Dr Mohamed Shahin, Agouza, Gizeh"
+          },
+          "phone": "0237617361"
+        },
+        {
+          "label": {
+            "en": "As-Salam International Hospital — Maadi",
+            "ar": "مستشفى السلام الدولي — المعادي",
+            "fr": "Hôpital international As-Salam — Maadi"
+          },
+          "address": {
+            "en": "Maadi, Cairo",
+            "ar": "المعادي، القاهرة",
+            "fr": "Maadi, Le Caire"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -14700,23 +14930,29 @@
       "university": ""
     },
     "bioLines": {
-      "en": [],
-      "ar": [
-        "حجز موعد"
+      "en": [
+        "Physician — Department of Psychiatry, Al Salam Hospital, Mohandessin"
       ],
-      "fr": []
+      "ar": [
+        "طبيب — قسم الأمراض النفسية بمستشفى السلام بالمهندسين"
+      ],
+      "fr": [
+        "Médecin — Service de psychiatrie, Hôpital Al Salam, Mohandessin"
+      ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Joseph Michel Merhem — Physician at Al Salam Hospital — Mohandessin.",
-        "ar": "د. جوزيف ميشيل — طبيب بمستشفى السلام — المهندسين.",
-        "fr": "Dr Joseph Michel Merhem — Médecin à l’Hôpital Al Salam — Mohandessin."
+        "en": "Dr. Joseph Michel Merhem — Physician in Psychiatry at Al Salam Hospital — Mohandessin.",
+        "ar": "د. جوزيف ميشيل — طبيب بقسم الأمراض النفسية بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Joseph Michel Merhem — Médecin en psychiatrie à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
-        "Arabic",
-        "English"
-      ]
+        "Arabic"
+      ],
+      "languageSources": {
+        "Arabic": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -14792,23 +15028,32 @@
       "university": ""
     },
     "bioLines": {
-      "en": [],
-      "ar": [
-        "حجز موعد"
+      "en": [
+        "Physician — Department of Gastroenterology, Hepatology & Endoscopy, Al Salam Hospital, Mohandessin",
+        "Prior Gastroenterology residency posting at Ahmed Maher Teaching Hospital, Cairo"
       ],
-      "fr": []
+      "ar": [
+        "طبيب — قسم الجهاز الهضمي والكبد والمناظير بمستشفى السلام بالمهندسين",
+        "عمل سابقاً ضمن برنامج النيابة في قسم الجهاز الهضمي بمستشفى أحمد ماهر التعليمي، القاهرة"
+      ],
+      "fr": [
+        "Médecin — Service de gastro-entérologie, hépatologie et endoscopie, Hôpital Al Salam, Mohandessin",
+        "Ancien interne en gastro-entérologie à l'Hôpital universitaire Ahmed Maher, Le Caire"
+      ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Andrew Rouhee — Physician at Al Salam Hospital — Mohandessin.",
-        "ar": "د. اندرو روحى راغب — طبيب بمستشفى السلام — المهندسين.",
-        "fr": "Dr Andrew Rouhee — Médecin à l’Hôpital Al Salam — Mohandessin."
+        "en": "Dr. Andrew Rouhee — Physician in Gastroenterology, Hepatology & Endoscopy at Al Salam Hospital — Mohandessin.",
+        "ar": "د. أندرو روحي راغب — طبيب بقسم الجهاز الهضمي والكبد والمناظير بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Andrew Rouhee — Médecin en gastro-entérologie, hépatologie et endoscopie à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
-        "Arabic",
-        "English"
-      ]
+        "Arabic"
+      ],
+      "languageSources": {
+        "Arabic": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -14865,42 +15110,67 @@
     },
     "credentials": {
       "academicRank": "physician",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Physician",
         "ar": "طبيب",
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University"
     },
     "bioLines": {
-      "en": [],
-      "ar": [
-        "حجز موعد"
+      "en": [
+        "Lecturer & Senior Consultant of Chest, Respiratory Diseases & Allergy — MD / PhD, Faculty of Medicine (Kasr Al Ainy), Cairo University",
+        "Clinical focus: asthma, COPD, pulmonary fibrosis, respiratory function testing, and home oxygen therapy follow-up"
       ],
-      "fr": []
+      "ar": [
+        "مدرس واستشاري أول الأمراض الصدرية والربو والحساسية — دكتوراه في الطب، كلية الطب (قصر العيني)، جامعة القاهرة",
+        "مجالات التخصص: حساسية الصدر والربو الشعبي، السدة الرئوية المزمنة (COPD)، تليف الرئة، وظائف التنفس، ومتابعة الأكسجين المنزلي"
+      ],
+      "fr": [
+        "Maître de conférences et consultante senior en pneumologie et allergologie — Doctorat (MD / PhD), Faculté de médecine (Kasr Al Ainy), Université du Caire",
+        "Domaines cliniques : asthme, BPCO, fibrose pulmonaire, exploration fonctionnelle respiratoire et suivi d'oxygénothérapie à domicile"
+      ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Fatma Elzahraa Ahmed — Physician at Al Salam Hospital — Mohandessin.",
-        "ar": "د. فاطمه الزهراء — طبيب بمستشفى السلام — المهندسين.",
-        "fr": "Dr Fatma Elzahraa Ahmed — Médecin à l’Hôpital Al Salam — Mohandessin."
+        "en": "Dr. Fatma Elzahraa Ahmed — Lecturer & Consultant of Chest & Respiratory Diseases at Al Salam Hospital — Mohandessin and Cairo University.",
+        "ar": "د. فاطمة الزهراء أحمد — مدرس واستشاري الأمراض الصدرية بمستشفى السلام بالمهندسين وجامعة القاهرة.",
+        "fr": "Dr Fatma Elzahraa Ahmed — Maître de conférences et consultante en pneumologie à l'Hôpital Al Salam — Mohandessin et à l'Université du Caire."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Dokki",
+            "ar": "العيادة الخاصة — الدقي",
+            "fr": "Cabinet privé — Dokki"
+          },
+          "address": {
+            "en": "Mosaddak St., intersecting Mohy El-Din Abou El-Ezz St., Dokki, Giza",
+            "ar": "شارع مصدق، تقاطع شارع محيي الدين أبو العز، الدقي، الجيزة",
+            "fr": "Rue Mosaddak, intersection rue Mohy El-Din Abou El-Ezz, Dokki, Gizeh"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "inferred_education"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -14957,42 +15227,70 @@
     },
     "credentials": {
       "academicRank": "physician",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Physician",
         "ar": "طبيب",
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "PhD in Dentistry",
+        "ar": "دكتوراه في طب الفم والأسنان",
+        "fr": "Doctorat en médecine dentaire"
       },
       "displayPrefix": {
         "en": "Dr.",
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University"
     },
     "bioLines": {
-      "en": [],
-      "ar": [
-        "حجز موعد"
+      "en": [
+        "Consultant of Orthodontics — PhD in Oral & Dental Medicine, Cairo University",
+        "MSc in Orthodontics & BDS — Faculty of Dentistry, Cairo University",
+        "Clinical focus: metal & ceramic orthodontics, pediatric orthodontics, cosmetic dentistry, whitening, fillings, scaling, and surgical extractions"
       ],
-      "fr": []
+      "ar": [
+        "استشاري تقويم الأسنان — دكتوراه طب الفم والأسنان، جامعة القاهرة",
+        "ماجستير تقويم الأسنان وبكالوريوس طب وجراحة الفم والأسنان — جامعة القاهرة",
+        "مجالات التخصص: تقويم الأسنان المعدني والشفاف، تقويم الأطفال، تجميل وتبييض الأسنان، الحشوات التجميلية، تنظيف الجير، والخلع الجراحي"
+      ],
+      "fr": [
+        "Consultante en orthodontie — Doctorat en médecine bucco-dentaire, Université du Caire",
+        "Master (MSc) en orthodontie et diplôme de chirurgie dentaire — Université du Caire",
+        "Domaines cliniques : orthodontie métallique et céramique, orthodontie pédiatrique, esthétique dentaire, blanchiment, restaurations, détartrage et extractions chirurgicales"
+      ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Sherine Mohamed Khatab — Physician at Al Salam Hospital — Mohandessin.",
-        "ar": "د. شيرين محمد خطاب — طبيب بمستشفى السلام — المهندسين.",
-        "fr": "Dr Sherine Mohamed Khatab — Médecin à l’Hôpital Al Salam — Mohandessin."
+        "en": "Dr. Sherine Mohamed Khatab — Consultant of Orthodontics at Al Salam Hospital — Mohandessin and Cairo University.",
+        "ar": "د. شيرين محمد خطاب — استشاري تقويم الأسنان بمستشفى السلام بالمهندسين وجامعة القاهرة.",
+        "fr": "Dr Sherine Mohamed Khatab — Consultante en orthodontie à l'Hôpital Al Salam — Mohandessin et à l'Université du Caire."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Dental Clinic — Dokki",
+            "ar": "عيادة الأسنان الخاصة — الدقي",
+            "fr": "Cabinet dentaire privé — Dokki"
+          },
+          "address": {
+            "en": "45 Dokki St., 3rd Floor, next to Farghaly Juice, Dokki, Giza",
+            "ar": "45 شارع الدقي، الدور الثالث، بجوار عصير فرغلي، الدقي، الجيزة",
+            "fr": "45 rue Dokki, 3e étage, à côté de Farghaly Juice, Dokki, Gizeh"
+          },
+          "phone": "01019829877"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "inferred_education"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -15068,23 +15366,48 @@
       "university": ""
     },
     "bioLines": {
-      "en": [],
-      "ar": [
-        "حجز موعد"
+      "en": [
+        "Physician in the Dermatology Department at Al Salam Hospital — Mohandessin",
+        "Directory-listed Consultant of Dermatology and Venereology (Imbaba, Giza clinic)"
       ],
-      "fr": []
+      "ar": [
+        "طبيب بقسم الأمراض الجلدية بمستشفى السلام بالمهندسين",
+        "استشاري الأمراض الجلدية والتناسلية (عيادة إمبابة، الجيزة وفقاً للأدلة الطبية)"
+      ],
+      "fr": [
+        "Médecin au service de dermatologie à l'Hôpital Al Salam — Mohandessin",
+        "Consultant en dermatologie et vénéréologie référencé dans les annuaires médicaux (cabinet à Imbaba, Gizeh)"
+      ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Maged Farid — Physician at Al Salam Hospital — Mohandessin.",
-        "ar": "د. ماجد فريد — طبيب بمستشفى السلام — المهندسين.",
-        "fr": "Dr Maged Farid — Médecin à l’Hôpital Al Salam — Mohandessin."
+        "en": "Dr. Maged Farid — Dermatology physician at Al Salam Hospital — Mohandessin (directory-listed Consultant of Dermatology and Venereology).",
+        "ar": "د. ماجد فريد — طبيب بقسم الأمراض الجلدية بمستشفى السلام بالمهندسين (استشاري الأمراض الجلدية والتناسلية وفقاً للأدلة الطبية).",
+        "fr": "Dr Maged Farid — Médecin en dermatologie à l'Hôpital Al Salam — Mohandessin (consultant en dermatologie et vénéréologie selon les annuaires médicaux)."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Imbaba Dermatology Clinic (Dr. Maged Farid Boutros)",
+            "ar": "عيادة الجلدية — إمبابة (د. ماجد فريد بطرس)",
+            "fr": "Cabinet de dermatologie — Imbaba (Dr Maged Farid Boutros)"
+          },
+          "address": {
+            "en": "17 Sudan St., Kit Kat Tower, Imbaba, Giza",
+            "ar": "17 شارع السودان، برج الكيت كات، إمبابة، الجيزة",
+            "fr": "17 rue Sudan, tour Kit Kat, Imbaba, Gizeh"
+          },
+          "phone": "0233156667"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -15176,27 +15499,33 @@
     },
     "bioLines": {
       "en": [
-        "Specialist of Radiology"
+        "Specialist of Radiology at Al Salam Hospital — Mohandessin",
+        "Practices in the Vascular Duplex service"
       ],
       "ar": [
-        "أخصائي الأشعة",
-        "حجز موعد"
+        "أخصائية الأشعة التشخيصية بمستشفى السلام بالمهندسين",
+        "تعمل بوحدة دوبلكس الأوعية الدموية"
       ],
       "fr": [
-        "Spécialiste en Radiologie et imagerie médicale"
+        "Spécialiste en radiologie à l'Hôpital Al Salam — Mohandessin",
+        "Exerce au sein du service de Doppler vasculaire"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Marian Mina — Specialist of Radiology.",
-        "ar": "د. ماريان مينا — أخصائي الأشعة.",
-        "fr": "Dr Marian Mina — Spécialiste en Radiologie et imagerie médicale."
+        "en": "Dr. Marian Mina — Specialist of Radiology at Al Salam Hospital — Mohandessin.",
+        "ar": "د. ماريان مينا — أخصائية الأشعة التشخيصية بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Marian Mina — Spécialiste en radiologie à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -15408,27 +15737,53 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of Vasscular & Endovascular Surgery - Faculty of Medicine - Cairo University"
+        "Lecturer (MD/PhD) & Consultant of Vascular & Endovascular Surgery — Kasr Al Ainy Faculty of Medicine, Cairo University",
+        "Directory-listed Fellow of the University of Kiel (peripheral arterial endovascular interventions) and University of Cologne (aortic surgery and endovascular procedures), Germany",
+        "Peer-reviewed author in Vascular and Endovascular Surgery (2019) on endovascular management of superficial femoral artery ostial lesions",
+        "Clinical focus: endovascular catheter interventions, diabetic foot management, arterial occlusions, and varicose veins"
       ],
       "ar": [
-        "مدرس جراحة الاوعية الدموية وجراحة الأوعية الدموية التداخلية - كلية الطب - جامعة القاهرة",
-        "حجز موعد"
+        "مدرس (دكتوراه في الطب) واستشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية — كلية طب قصر العيني، جامعة القاهرة",
+        "زميل جامعتي كيل (القسطرة التداخلية للشرايين الطرفية) وكولن (جراحات وقسطرة الشريان الأورطي) بألمانيا وفقاً للأدلة الطبية",
+        "باحث ومؤلف مشارك في دورية Vascular and Endovascular Surgery (2019) حول القسطرة التداخلية لشريان الفخذ السطحي",
+        "مجالات التخصص: القسطرة التداخلية للشرايين والأوردة، علاج القدم السكري، انسداد الشرايين، ودوالي الساقين"
       ],
       "fr": [
-        "Maître de conférences en Vasscular et Endovascular Chirurgie - Faculté de médecine — Université du Caire"
+        "Maître de conférences (MD/PhD) et consultant en chirurgie vasculaire et endovasculaire — Faculté de médecine Kasr Al Ainy, Université du Caire",
+        "Fellow référencé de l'Université de Kiel (interventions endovasculaires périphériques) et de l'Université de Cologne (chirurgie et interventions endovasculaires aortiques), Allemagne",
+        "Auteur d'une publication dans Vascular and Endovascular Surgery (2019) sur le traitement endovasculaire des lésions ostiales de l'artère fémorale superficielle",
+        "Domaines cliniques : interventions endovasculaires, prise en charge du pied diabétique, occlusions artérielles et varices"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Ahmed Balboul — Lecturer of Vasscular & Endovascular Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د. أحمد بلبول — مدرس جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Ahmed Balboul — Maître de conférences en Vasscular et Endovascular Chirurgie - Faculté de médecine — Université du Caire."
+        "en": "Dr. Ahmed Balboul — Lecturer & Consultant of Vascular and Endovascular Surgery at Al Salam Hospital — Mohandessin and Kasr Al Ainy Faculty of Medicine, Cairo University.",
+        "ar": "د. أحمد بلبول — مدرس واستشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية بمستشفى السلام بالمهندسين وكلية طب قصر العيني، جامعة القاهرة.",
+        "fr": "Dr Ahmed Balboul — Maître de conférences et consultant en chirurgie vasculaire et endovasculaire à l'Hôpital Al Salam — Mohandessin et à la Faculté de médecine Kasr Al Ainy, Université du Caire."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Kasr Al Ainy Private Clinic",
+            "ar": "العيادة الخاصة — شارع القصر العيني",
+            "fr": "Cabinet privé — Rue Kasr Al Ainy"
+          },
+          "address": {
+            "en": "33A Kasr Al Ainy St., Cairo",
+            "ar": "33 أ شارع القصر العيني، القاهرة",
+            "fr": "33A rue Kasr Al Ainy, Le Caire"
+          },
+          "phone": "01229184962"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -15505,27 +15860,50 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of Vascular & Endovascular Surgery - Faculty of medicine - Ain Shams University"
+        "Lecturer (MD/PhD) & Consultant of Vascular & Endovascular Surgery — Faculty of Medicine, Ain Shams University",
+        "Published as Mina Gamil Zekry Basta in Journal of Vascular Surgery: Venous and Lymphatic Disorders (2026) on 1940-nm endovenous laser ablation for pediatric Klippel-Trenaunay syndrome",
+        "Clinical focus: endovascular arterial interventions, diabetic foot, varicose veins (laser, radiofrequency, foam sclerotherapy), and dialysis vascular access"
       ],
       "ar": [
-        "مدرس جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخليه - كلية الطب - جامعة عين شمس",
-        "حجز موعد"
+        "مدرس (دكتوراه في الطب) واستشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية — كلية الطب، جامعة عين شمس",
+        "مؤلف مشارك باسم مينا جميل ذكري في دورية Journal of Vascular Surgery: Venous and Lymphatic Disorders (2026) حول كي الأوردة بالليزر 1940 نانومتر في متلازمة كليبل ترينوناي للأطفال",
+        "مجالات التخصص: القسطرة التداخلية للشرايين، القدم السكري، دوالي الساقين (بالليزر والتردد الحراري والحقن الرغوي)، ووصلات الغسيل الكلوي"
       ],
       "fr": [
-        "Maître de conférences en Vasculaire et Endovascular Chirurgie - Faculté de médecine — Université Ain Shams"
+        "Maître de conférences (MD/PhD) et consultant en chirurgie vasculaire et endovasculaire — Faculté de médecine, Université Ain Shams",
+        "Co-auteur sous le nom Mina Gamil Zekry Basta dans Journal of Vascular Surgery: Venous and Lymphatic Disorders (2026) sur l'ablation laser endoveineuse à 1940 nm dans le syndrome de Klippel-Trenaunay pédiatrique",
+        "Domaines cliniques : interventions artérielles endovasculaires, pied diabétique, varices (laser, radiofréquence, sclérothérapie à la mousse) et abords vasculaires pour dialyse"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Mina Gamil — Lecturer of Vascular & Endovascular Surgery - Faculty of medicine - Ain Shams University.",
-        "ar": "د. مينا جميل — مدرس جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخليه - كلية الطب - جامعة عين شمس.",
-        "fr": "Dr Mina Gamil — Maître de conférences en Vasculaire et Endovascular Chirurgie - Faculté de médecine — Université Ain Shams."
+        "en": "Dr. Mina Gamil — Lecturer & Consultant of Vascular and Endovascular Surgery at Al Salam Hospital — Mohandessin and Ain Shams University Faculty of Medicine.",
+        "ar": "د. مينا جميل — مدرس واستشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية بمستشفى السلام بالمهندسين وكلية الطب، جامعة عين شمس.",
+        "fr": "Dr Mina Gamil — Maître de conférences et consultant en chirurgie vasculaire et endovasculaire à l'Hôpital Al Salam — Mohandessin et à la Faculté de médecine de l'Université Ain Shams."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Shoubra Private Clinic",
+            "ar": "العيادة الخاصة — شبرا",
+            "fr": "Cabinet privé — Choubra"
+          },
+          "address": {
+            "en": "237A Shoubra St., St. Teresa Metro Station, next to El Malky, Shoubra, Cairo",
+            "ar": "237 أ شارع شبرا، محطة مترو سانت تريزا، بجوار المالكي، شبرا، القاهرة",
+            "fr": "237A rue Choubra, station de métro Sainte-Thérèse, à côté d'El Malky, Choubra, Le Caire"
+          },
+          "phone": "01102509447"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -15617,27 +15995,36 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of Otolaryngology - Faculty of Medicine - Cairo University"
+        "Lecturer (MD/PhD) of Otolaryngology (ENT) — Faculty of Medicine, Cairo University",
+        "Co-author in The Egyptian Journal of Otolaryngology (2020) on endoscopic assessment after curettage adenoidectomy",
+        "Co-author in The Egyptian Journal of Otolaryngology (2025) on systemic corticosteroid duration and surgical field quality in endoscopic sinus surgery for chronic rhinosinusitis with polyps"
       ],
       "ar": [
-        "مدرس جراحة الأنف والأذن والحنجرة - كلية الطب - جامعة القاهرة",
-        "حجز موعد"
+        "مدرس (دكتوراه في الطب) جراحة الأنف والأذن والحنجرة — كلية الطب، جامعة القاهرة",
+        "مؤلف مشارك في الدورية المصرية لجراحة الأنف والأذن والحنجرة (2020) حول التقييم بالمنظار بعد استئصال اللحمية",
+        "مؤلف مشارك في الدورية المصرية لجراحة الأنف والأذن والحنجرة (2025) حول الكورتيكوستيرويدات الجهازية وجودة المجال الجراحي في مناظير الجيوب الأنفية لالتهاب الجيوب المزمن المصحوب بالسلائل"
       ],
       "fr": [
-        "Maître de conférences en ORL (Oto-rhino-laryngologie) - Faculté de médecine — Université du Caire"
+        "Maître de conférences (MD/PhD) en oto-rhino-laryngologie (ORL) — Faculté de médecine, Université du Caire",
+        "Co-auteur dans The Egyptian Journal of Otolaryngology (2020) sur l'évaluation endoscopique après adénoïdectomie",
+        "Co-auteur dans The Egyptian Journal of Otolaryngology (2025) sur les corticoïdes systémiques et la qualité du champ opératoire en chirurgie endoscopique des sinus pour rhinosinusite chronique avec polypes"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Refaat Nashed Behman — Lecturer of Otolaryngology - Faculty of Medicine - Cairo University.",
-        "ar": "د. رفعت ناشد بهمان — مدرس جراحة الأنف والأذن والحنجرة - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Refaat Nashed Behman — Maître de conférences en ORL (Oto-rhino-laryngologie) - Faculté de médecine — Université du Caire."
+        "en": "Dr. Refaat Nashed Behman — Lecturer of Otolaryngology (ENT) at Al Salam Hospital — Mohandessin and Cairo University Faculty of Medicine.",
+        "ar": "د. رفعت ناشد بهمان — مدرس جراحة الأنف والأذن والحنجرة بمستشفى السلام بالمهندسين وكلية الطب، جامعة القاهرة.",
+        "fr": "Dr Refaat Nashed Behman — Maître de conférences en oto-rhino-laryngologie (ORL) à l'Hôpital Al Salam — Mohandessin et à la Faculté de médecine de l'Université du Caire."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -16069,27 +16456,47 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of Neurosugery & Spinal Surgery - Faculty of Medicine - Ain Shams University"
+        "Lecturer (MD/PhD) of Neurosurgery & Spinal Surgery — Faculty of Medicine, Ain Shams University",
+        "Directory-listed Consultant of Neurosurgery at Nasr City Specialized Hospital (Cairo)"
       ],
       "ar": [
-        "مدرس جراحة المخ والاعصاب والعمود الفقري - كلية الطب - جامعة عين شمس",
-        "حجز موعد"
+        "مدرس (دكتوراه في الطب) جراحة المخ والأعصاب والعمود الفقري — كلية الطب، جامعة عين شمس",
+        "استشاري جراحة المخ والأعصاب بمستشفى مدينة نصر التخصصي بالقاهرة (وفقاً لدليل المستشفى)"
       ],
       "fr": [
-        "Maître de conférences en Neurosugery et Spinal Chirurgie - Faculté de médecine — Université Ain Shams"
+        "Maître de conférences (MD/PhD) en neurochirurgie et chirurgie du rachis — Faculté de médecine, Université Ain Shams",
+        "Consultant en neurochirurgie référencé à l'Hôpital spécialisé de Nasr City (Le Caire)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Mina Mounir Rezk — Lecturer of Neurosurgery & Spinal Surgery - Faculty of Medicine - Ain Shams University.",
-        "ar": "د. مينا منير — مدرس جراحة المخ والاعصاب والعمود الفقري - كلية الطب - جامعة عين شمس.",
-        "fr": "Dr Mina Mounir Rezk — Maître de conférences en Neurochirurgie et Chirurgie du rachis - Faculté de médecine — Université Ain Shams."
+        "en": "Dr. Mina Mounir Rezk — Lecturer of Neurosurgery & Spinal Surgery at Al Salam Hospital — Mohandessin and Ain Shams University Faculty of Medicine.",
+        "ar": "د. مينا منير رزق — مدرس جراحة المخ والأعصاب والعمود الفقري بمستشفى السلام بالمهندسين وكلية الطب، جامعة عين شمس.",
+        "fr": "Dr Mina Mounir Rezk — Maître de conférences en neurochirurgie et chirurgie du rachis à l'Hôpital Al Salam — Mohandessin et à la Faculté de médecine de l'Université Ain Shams."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Nasr City Specialized Hospital (Outpatient Clinic)",
+            "ar": "مستشفى مدينة نصر التخصصي (العيادات الخارجية)",
+            "fr": "Hôpital spécialisé de Nasr City (consultation externe)"
+          },
+          "address": {
+            "en": "Nasr City, Cairo",
+            "ar": "مدينة نصر، القاهرة",
+            "fr": "Nasr City, Le Caire"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -16176,16 +16583,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "Fellowship",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "Fellowship",
+        "ar": "زمالة طبية",
+        "fr": "Fellowship / Spécialisation"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -16362,27 +16769,39 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University"
+        "Lecturer (MD/PhD) & Consultant of Obstetrics & Gynecology — Kasr Al-Ainy Hospital, Faculty of Medicine, Cairo University",
+        "Co-author in Clinical and Experimental Reproductive Medicine (2025) on endometrial scratch injury in infertile women",
+        "Co-author in Journal of Obstetrics and Gynaecology Research (2025) on carbetocin versus oxytocin in postpartum hemorrhage prevention",
+        "Clinical focus: infertility and IVF, high-risk pregnancies, laparoscopic gynecologic surgery, and cosmetic gynecology (directory-listed American Diploma in Cosmetic Gynecology)"
       ],
       "ar": [
-        "مدرس أمراض النساء والتوليد - كلية الطب - جامعة القاهرة",
-        "حجز موعد"
+        "مدرس (دكتوراه في الطب) واستشاري أمراض النساء والتوليد — مستشفى قصر العيني، كلية الطب، جامعة القاهرة",
+        "مؤلفة مشاركة في دورية Clinical and Experimental Reproductive Medicine (2025) حول تحفيز بطانة الرحم في حالات تأخر الإنجاب",
+        "مؤلفة مشاركة في دورية Journal of Obstetrics and Gynaecology Research (2025) حول مقارنة الكاربيتوسين بالأوكسيتوسين للوقاية من نزيف ما بعد الولادة",
+        "مجالات التخصص: تأخر الإنجاب والحقن المجهري، متابعة الحمل عالي الخطورة، مناظير النساء، والتجميل النسائي (الدبلومة الأمريكية في التجميل النسائي وفقاً للأدلة الطبية)"
       ],
       "fr": [
-        "Maître de conférences en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire"
+        "Maître de conférences (MD/PhD) et consultante en gynécologie-obstétrique — Hôpital Kasr Al-Ainy, Faculté de médecine, Université du Caire",
+        "Co-auteure dans Clinical and Experimental Reproductive Medicine (2025) sur le scratching endométrial chez les femmes infertiles",
+        "Co-auteure dans Journal of Obstetrics and Gynaecology Research (2025) sur la carbétocine versus l'oxytocine dans la prévention de l'hémorragie du post-partum",
+        "Domaines cliniques : infertilité et FIV, grossesses à haut risque, chirurgie gynécologique cœlioscopique et gynécologie esthétique (diplôme américain référencé)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Nehal Mahmoud Basiouny — Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University.",
-        "ar": "د. نهال محمود بسيونى — مدرس أمراض النساء والتوليد - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Nehal Mahmoud Basiouny — Maître de conférences en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire."
+        "en": "Dr. Nehal Mahmoud Basiouny — Lecturer & Consultant of Obstetrics and Gynecology at Al Salam Hospital — Mohandessin and Kasr Al-Ainy Hospital, Cairo University.",
+        "ar": "د. نهال محمود بسيوني — مدرس واستشاري أمراض النساء والتوليد بمستشفى السلام بالمهندسين ومستشفى قصر العيني، جامعة القاهرة.",
+        "fr": "Dr Nehal Mahmoud Basiouny — Maître de conférences et consultante en gynécologie-obstétrique à l'Hôpital Al Salam — Mohandessin et à l'Hôpital Kasr Al-Ainy, Université du Caire."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -16489,27 +16908,33 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University"
+        "Lecturer (MD/PhD) of Obstetrics & Gynecology — Faculty of Medicine, Cairo University",
+        "Outpatient Gynecology & Obstetrics clinic at Al Salam Hospital — Mohandessin"
       ],
       "ar": [
-        "مدرس أمراض النساء والتوليد - كلية الطب - جامعة القاهرة",
-        "حجز موعد"
+        "مدرس (دكتوراه في الطب) أمراض النساء والتوليد — كلية الطب، جامعة القاهرة",
+        "عيادة أمراض النساء والتوليد الخارجية بمستشفى السلام بالمهندسين"
       ],
       "fr": [
-        "Maître de conférences en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire"
+        "Maître de conférences (MD/PhD) en gynécologie-obstétrique — Faculté de médecine, Université du Caire",
+        "Consultation externe de gynécologie-obstétrique à l'Hôpital Al Salam — Mohandessin"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Mahmoud Ahmed — Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University.",
-        "ar": "د. محمود أحمد — مدرس أمراض النساء والتوليد - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Mahmoud Ahmed — Maître de conférences en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire."
+        "en": "Dr. Mahmoud Ahmed — Lecturer of Obstetrics and Gynecology at Al Salam Hospital — Mohandessin and Cairo University Faculty of Medicine.",
+        "ar": "د. محمود أحمد — مدرس أمراض النساء والتوليد بمستشفى السلام بالمهندسين وكلية الطب، جامعة القاهرة.",
+        "fr": "Dr Mahmoud Ahmed — Maître de conférences en gynécologie-obstétrique à l'Hôpital Al Salam — Mohandessin et à la Faculté de médecine de l'Université du Caire."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -16586,27 +17011,50 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University"
+        "Lecturer (MD/PhD) & Consultant of Obstetrics & Gynecology — Kasr Al-Ainy Hospital, Faculty of Medicine, Cairo University",
+        "Co-author in Archives of Gynecology and Obstetrics (2025) on carbetocin versus oxytocin for postpartum hemorrhage prevention in high-risk cesarean deliveries",
+        "Clinical focus: infertility, ICSI/IVF, laparoscopic gynecologic surgery, high-risk obstetrics, and antenatal care"
       ],
       "ar": [
-        "مدرس أمراض النساء والتوليد - كلية الطب - جامعة القاهرة",
-        "حجز موعد"
+        "مدرس (دكتوراه في الطب) واستشاري أمراض النساء والتوليد — مستشفى قصر العيني، كلية الطب، جامعة القاهرة",
+        "مؤلفة مشاركة في دورية Archives of Gynecology and Obstetrics (2025) حول مقارنة الكاربيتوسين بالأوكسيتوسين للوقاية من نزيف ما بعد الولادة القيصرية عالية الخطورة",
+        "مجالات التخصص: تأخر الإنجاب والعقم، الحقن المجهري وأطفال الأنابيب، مناظير النساء، متابعة الحمل والولادة"
       ],
       "fr": [
-        "Maître de conférences en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire"
+        "Maître de conférences (MD/PhD) et consultante en gynécologie-obstétrique — Hôpital Kasr Al-Ainy, Faculté de médecine, Université du Caire",
+        "Co-auteure dans Archives of Gynecology and Obstetrics (2025) sur la carbétocine versus l'oxytocine dans la prévention de l'hémorragie après césarienne à haut risque",
+        "Domaines cliniques : infertilité, ICSI/FIV, chirurgie gynécologique cœlioscopique, obstétrique à haut risque et suivi de grossesse"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Nadia Mohamed Helmy — Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University.",
-        "ar": "د. ناديه محمد حلمي — مدرس أمراض النساء والتوليد - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Nadia Mohamed Helmy — Maître de conférences en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire."
+        "en": "Dr. Nadia Mohamed Helmy — Lecturer & Consultant of Obstetrics and Gynecology at Al Salam Hospital — Mohandessin and Kasr Al-Ainy Hospital, Cairo University.",
+        "ar": "د. نادية محمد حلمي — مدرس واستشاري أمراض النساء والتوليد بمستشفى السلام بالمهندسين ومستشفى قصر العيني، جامعة القاهرة.",
+        "fr": "Dr Nadia Mohamed Helmy — Maître de conférences et consultante en gynécologie-obstétrique à l'Hôpital Al Salam — Mohandessin et à l'Hôpital Kasr Al-Ainy, Université du Caire."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Mohandessin / Dokki Private Clinic",
+            "ar": "العيادة الخاصة — المهندسين / الدقي",
+            "fr": "Cabinet privé — Mohandessin / Dokki"
+          },
+          "address": {
+            "en": "33 Gameat El Dowal El Arabeya St., 3rd Floor, next to Bank of Alexandria, Mohandessin / Dokki, Giza",
+            "ar": "33 شارع جامعة الدول العربية، الدور الثالث، بجوار بنك الإسكندرية، المهندسين / الدقي، الجيزة",
+            "fr": "33 rue Gameat El Dowal El Arabeya, 3e étage, à côté de la Banque d'Alexandrie, Mohandessin / Dokki, Gizeh"
+          },
+          "phone": "+201508888770"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -16694,31 +17142,40 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Misr University for Science and Technology"
     },
     "bioLines": {
       "en": [
-        "Lecturer of Urology - Faculty of Medicine - Misr University for Science and Technology"
+        "Lecturer (MD/PhD) of Urology — Faculty of Medicine, Misr University for Science and Technology (MUST), 6th of October City",
+        "Co-author in Arab Journal of Urology (2025) comparing ThuLEP and transurethral BPEP enucleation for prostates over 80 grams",
+        "Clinical focus: adult urology, prostate enlargement surgery, and endourologic procedures"
       ],
       "ar": [
-        "مدرس جراحة المسالك البولية - كلية الطب - جامعة مصر للعلوم والتكنولوجيا",
-        "حجز موعد"
+        "مدرس (دكتوراه في الطب) جراحة المسالك البولية — كلية الطب، جامعة مصر للعلوم والتكنولوجيا (MUST)، مدينة السادس من أكتوبر",
+        "مؤلف مشارك في دورية Arab Journal of Urology (2025) حول مقارنة تقنيتي ThuLEP وBPEP لعلاج تضخم البروستاتا الأكبر من 80 جراماً",
+        "مجالات التخصص: جراحات المسالك البولية للبالغين، جراحات تضخم البروستاتا، ومناظير المسالك البولية"
       ],
       "fr": [
-        "Maître de conférences en Urologie - Faculté de médecine - Misr University pour Science et Technology"
+        "Maître de conférences (MD/PhD) en urologie — Faculté de médecine, Université Misr des sciences et de la technologie (MUST), ville du 6-Octobre",
+        "Co-auteur dans Arab Journal of Urology (2025) comparant ThuLEP et BPEP transurétrale pour les prostates de plus de 80 grammes",
+        "Domaines cliniques : urologie adulte, chirurgie de l'hypertrophie prostatique et endo-urologie"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Mina Safwat — Lecturer of Urology - Faculty of Medicine - Misr University for Science and Technology.",
-        "ar": "د. مينا صفوت — مدرس جراحة المسالك البولية - كلية الطب - جامعة مصر للعلوم والتكنولوجيا.",
-        "fr": "Dr Mina Safwat — Maître de conférences en Urologie - Faculté de médecine - Misr University pour Science et Technology."
+        "en": "Dr. Mina Safwat — Lecturer of Urology at Al Salam Hospital — Mohandessin and Misr University for Science and Technology (MUST).",
+        "ar": "د. مينا صفوت — مدرس جراحة المسالك البولية بمستشفى السلام بالمهندسين وجامعة مصر للعلوم والتكنولوجيا (MUST).",
+        "fr": "Dr Mina Safwat — Maître de conférences en urologie à l'Hôpital Al Salam — Mohandessin et à l'Université Misr des sciences et de la technologie (MUST)."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -16810,27 +17267,36 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of general surgery - Faculty of Medicine - Cairo University"
+        "Lecturer (MD/PhD) of General Surgery — Faculty of Medicine, Cairo University",
+        "Co-author in Surgery, Gastroenterology and Oncology (June 2026) on laparoscopic ultrasonography for detecting common bile duct stones during laparoscopic cholecystectomy",
+        "Clinical focus: general surgery and laparoscopic hepatobiliary procedures"
       ],
       "ar": [
-        "مدرس جراحة عامة - كلية الطب - جامعة القاهرة",
-        "حجز موعد"
+        "مدرس (دكتوراه في الطب) الجراحة العامة — كلية الطب، جامعة القاهرة",
+        "مؤلف مشارك في دورية Surgery, Gastroenterology and Oncology (يونيو 2026) حول استخدام الموجات فوق الصوتية بالمنظار لاكتشاف حصوات القناة المرارية الجامعة أثناء استئصال المرارة بالمنظار",
+        "مجالات التخصص: الجراحة العامة وجراحات المناظير والقنوات المرارية"
       ],
       "fr": [
-        "Maître de conférences en Chirurgie générale - Faculté de médecine — Université du Caire"
+        "Maître de conférences (MD/PhD) en chirurgie générale — Faculté de médecine, Université du Caire",
+        "Co-auteur dans Surgery, Gastroenterology and Oncology (juin 2026) sur l'échographie per-cœlioscopique pour la détection des calculs de la voie biliaire principale lors de la cholécystectomie",
+        "Domaines cliniques : chirurgie générale et chirurgie cœlioscopique hépatobiliaire"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Mostafa Abd ElAziz — Lecturer of general surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د. مصطفى عبد العزيز — مدرس جراحة عامة - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Mostafa Abd ElAziz — Maître de conférences en Chirurgie générale - Faculté de médecine — Université du Caire."
+        "en": "Dr. Mostafa Abd ElAziz — Lecturer of General Surgery at Al Salam Hospital — Mohandessin and Cairo University Faculty of Medicine.",
+        "ar": "د. مصطفى عبد العزيز — مدرس الجراحة العامة بمستشفى السلام بالمهندسين وكلية الطب، جامعة القاهرة.",
+        "fr": "Dr Mostafa Abd ElAziz — Maître de conférences en chirurgie générale à l'Hôpital Al Salam — Mohandessin et à la Faculté de médecine de l'Université du Caire."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -17365,31 +17831,57 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Menoufia University"
     },
     "bioLines": {
       "en": [
-        "Lecturer & Consultant of Dermatology - Faculty of Medicine - Al-Monoufia University"
+        "Lecturer (MD/PhD) & Consultant of Dermatology — Faculty of Medicine, Menoufia University",
+        "Consultant of Dermatology, Aesthetic Dermatology & Laser at Prime Clinics (Palm Hills Branch, 6th of October)",
+        "Co-author in Journal of Immunoassay and Immunochemistry (2022) on cold-inducible RNA-binding protein expression in psoriasis",
+        "Clinical focus: medical dermatology, psoriasis, aesthetic dermatology, and laser treatments"
       ],
       "ar": [
-        "مدرس واستشاري الأمراض الجلدية - كلية الطب - جامعة المنوفية",
-        "حجز موعد"
+        "مدرس (دكتوراه في الطب) واستشاري الأمراض الجلدية — كلية الطب، جامعة المنوفية",
+        "استشاري الأمراض الجلدية والتجميل والليزر بعيادات برايم كلينكس (فرع بالم هيلز، السادس من أكتوبر)",
+        "مؤلفة مشاركة في دورية Journal of Immunoassay and Immunochemistry (2022) حول التعبير البروتيني لـ CIRP في مرض الصدفية",
+        "مجالات التخصص: الأمراض الجلدية الطبية، الصدفية، الجلدية التجميلية، وعلاجات الليزر"
       ],
       "fr": [
-        "Maître de conférences et Consultant en Dermatologie - Faculté de médecine - Al-Monoufia University"
+        "Maître de conférences (MD/PhD) et consultante en dermatologie — Faculté de médecine, Université de Menoufia",
+        "Consultante en dermatologie, dermatologie esthétique et laser à Prime Clinics (branche Palm Hills, 6-Octobre)",
+        "Co-auteure dans Journal of Immunoassay and Immunochemistry (2022) sur l'expression de la protéine CIRP dans le psoriasis",
+        "Domaines cliniques : dermatologie médicale, psoriasis, dermatologie esthétique et traitements laser"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. May Shoeib — Lecturer & Consultant of Dermatology - Faculty of Medicine - Al-Monoufia University.",
-        "ar": "د. مى شعيب — مدرس واستشاري الأمراض الجلدية - كلية الطب - جامعة المنوفية.",
-        "fr": "Dr May Shoeib — Maître de conférences et Consultant en Dermatologie - Faculté de médecine - Al-Monoufia University."
+        "en": "Dr. May Shoeib — Lecturer & Consultant of Dermatology at Al Salam Hospital — Mohandessin and Menoufia University Faculty of Medicine.",
+        "ar": "د. مي شعيب — مدرس واستشاري الأمراض الجلدية بمستشفى السلام بالمهندسين وكلية الطب، جامعة المنوفية.",
+        "fr": "Dr May Shoeib — Maître de conférences et consultante en dermatologie à l'Hôpital Al Salam — Mohandessin et à la Faculté de médecine de l'Université de Menoufia."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Prime Clinics — Palm Hills Branch",
+            "ar": "عيادات برايم كلينكس — فرع بالم هيلز",
+            "fr": "Prime Clinics — Branche Palm Hills"
+          },
+          "address": {
+            "en": "Street 88 Mall, Palm Hills, 6th of October, Giza",
+            "ar": "مول شارع 88، بالم هيلز، السادس من أكتوبر، الجيزة",
+            "fr": "Centre commercial Street 88, Palm Hills, 6-Octobre, Gizeh"
+          },
+          "phone": "0111 120 0825 / 0100 007 0535"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -17730,31 +18222,40 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University"
     },
     "bioLines": {
       "en": [
-        "Pediatric Dentist Specialist"
+        "Pediatric Dentist Specialist at Al Salam Hospital — Mohandessin",
+        "Published as Sandra Moussa Anwar in BDJ Open (2022) — Department of Pediatric Dentistry and Dental Public Health, Faculty of Dentistry, Cairo University",
+        "Lead author of cross-sectional research predicting child behavior at the first dental visit using the Strengths and Difficulties Questionnaire"
       ],
       "ar": [
-        "أخصائي أسنان الأطفال",
-        "حجز موعد"
+        "أخصائية أسنان الأطفال بمستشفى السلام بالمهندسين",
+        "باحثة ومؤلفة باسم ساندرا موسى أنور في دورية BDJ Open (2022) — قسم طب أسنان الأطفال والصحة العامة للأسنان، كلية طب الأسنان، جامعة القاهرة",
+        "المؤلفة الرئيسية لدراسة حول التنبؤ بسلوك الأطفال خلال الزيارة الأولى لطبيب الأسنان باستخدام استبيان نقاط القوة والصعوبات"
       ],
       "fr": [
-        "Pédiatrique Dentiste Spécialiste"
+        "Spécialiste en dentisterie pédiatrique à l'Hôpital Al Salam — Mohandessin",
+        "Publiée sous le nom Sandra Moussa Anwar dans BDJ Open (2022) — Département de dentisterie pédiatrique et santé publique dentaire, Faculté de médecine dentaire, Université du Caire",
+        "Auteure principale d'une étude transversale prédisant le comportement de l'enfant lors de la première visite dentaire à l'aide du questionnaire SDQ"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Sandra Moussa — Pediatric Dentist Specialist.",
-        "ar": "د. ساندرا موسى — أخصائي أسنان الأطفال.",
-        "fr": "Dr Sandra Moussa — Pédiatrique Dentiste Spécialiste."
+        "en": "Dr. Sandra Moussa — Pediatric Dentist Specialist at Al Salam Hospital — Mohandessin, affiliated with the Faculty of Dentistry, Cairo University.",
+        "ar": "د. ساندرا موسى — أخصائية أسنان الأطفال بمستشفى السلام بالمهندسين وباحثة بكلية طب الأسنان، جامعة القاهرة.",
+        "fr": "Dr Sandra Moussa — Spécialiste en dentisterie pédiatrique à l'Hôpital Al Salam — Mohandessin, affiliée à la Faculté de médecine dentaire de l'Université du Caire."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -18051,27 +18552,63 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of Orthopaedic Surgery & Consultant of Spinal Surgery - Faculty of Medicine - Ain Shams University"
+        "Lecturer (M.D.) of Orthopaedic Surgery & Consultant of Spinal Surgery — Faculty of Medicine, Ain Shams University",
+        "Orthopedic & Spine Surgery Consultant at Ganzouri Specialized Hospital (Heliopolis, Cairo)",
+        "Clinical focus: pediatric and adult spine surgery, spinal deformity correction, adult and pediatric orthopedic surgery, and fractures"
       ],
       "ar": [
-        "مدرس جراحة العظام - استشاري جراحة العمود الفقري - كلية الطب - جامعة عين شمس",
-        "حجز موعد"
+        "مدرس (دكتوراه) جراحة العظام واستشاري جراحة العمود الفقري — كلية الطب، جامعة عين شمس",
+        "استشاري جراحة العظام والعمود الفقري بمستشفى الجنزوري التخصصي (مصر الجديدة، القاهرة)",
+        "مجالات التخصص: جراحات العمود الفقري للبالغين والأطفال، إصلاح تشوهات العمود الفقري، جراحات العظام العامة وعظام الأطفال والكسور"
       ],
       "fr": [
-        "Maître de conférences en Orthopaedic Chirurgie et Consultant en Spinal Chirurgie - Faculté de médecine — Université Ain Shams"
+        "Maître de conférences (M.D.) en chirurgie orthopédique et consultant en chirurgie du rachis — Faculté de médecine, Université Ain Shams",
+        "Consultant en chirurgie orthopédique et du rachis à l'Hôpital spécialisé Ganzouri (Héliopolis, Le Caire)",
+        "Domaines cliniques : chirurgie du rachis pédiatrique et adulte, correction des déformations rachidiennes, chirurgie orthopédique adulte et pédiatrique et traumatologie"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Mina Sameh Zaki — Lecturer of Orthopaedic Surgery & Consultant of Spinal Surgery - Faculty of Medicine - Ain Shams University.",
-        "ar": "د. مينا سامح ذكى — مدرس جراحة العظام - استشاري جراحة العمود الفقري - كلية الطب - جامعة عين شمس.",
-        "fr": "Dr Mina Sameh Zaki — Maître de conférences en Orthopaedic Chirurgie et Consultant en Chirurgie du rachis - Faculté de médecine — Université Ain Shams."
+        "en": "Dr. Mina Sameh Zaki — Lecturer of Orthopaedic Surgery & Consultant of Spinal Surgery at Al Salam Hospital — Mohandessin and Ain Shams University Faculty of Medicine.",
+        "ar": "د. مينا سامح زكي — مدرس جراحة العظام واستشاري جراحة العمود الفقري بمستشفى السلام بالمهندسين وكلية الطب، جامعة عين شمس.",
+        "fr": "Dr Mina Sameh Zaki — Maître de conférences en chirurgie orthopédique et consultant en chirurgie du rachis à l'Hôpital Al Salam — Mohandessin et à la Faculté de médecine de l'Université Ain Shams."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Ganzouri Specialized Hospital",
+            "ar": "مستشفى الجنزوري التخصصي",
+            "fr": "Hôpital spécialisé Ganzouri"
+          },
+          "address": {
+            "en": "Roxy / Court Square, Heliopolis, Cairo",
+            "ar": "روكسي / ميدان المحكمة، مصر الجديدة، القاهرة",
+            "fr": "Roxy / place du Tribunal, Héliopolis, Le Caire"
+          },
+          "phone": ""
+        },
+        {
+          "label": {
+            "en": "Heliopolis Private Clinic",
+            "ar": "العيادة الخاصة — مصر الجديدة",
+            "fr": "Cabinet privé — Héliopolis"
+          },
+          "address": {
+            "en": "162 El Nozha St., Saint Fatima, Heliopolis, Cairo",
+            "ar": "162 شارع النزهة، سانت فاتيما، مصر الجديدة، القاهرة",
+            "fr": "162 rue El Nozha, Sainte-Fatima, Héliopolis, Le Caire"
+          },
+          "phone": "01050264454 / 01223879423"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -18503,27 +19040,60 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of Pediatric Surgery -Faculty of Medicine - Cairo University"
+        "Lecturer (MD/PhD) of Pediatric Surgery — Faculty of Medicine, Cairo University (Kasr Al Ainy & Abo El-Reesh University Hospitals)",
+        "Directory-listed clinical focus: neonatal surgery, pediatric urology, congenital anomalies, inguinal hernia, undescended testis, hypospadias, and circumcision"
       ],
       "ar": [
-        "مدرس جراحة أطفال - كلية الطب - جامعة القاهرة",
-        "حجز موعد"
+        "مدرس (دكتوراه في الطب) جراحة الأطفال — كلية الطب، جامعة القاهرة (قصر العيني ومستشفيات أبو الريش الجامعية)",
+        "مجالات التخصص وفقاً للأدلة الطبية: جراحة حديثي الولادة، جراحة المسالك البولية للأطفال، العيوب الخلقية، الفتق الإربي، الخصية المعلقة، عيوب مجرى البول، والطهارة"
       ],
       "fr": [
-        "Maître de conférences en Pédiatrique Chirurgie -Faculté de médecine — Université du Caire"
+        "Maître de conférences (MD/PhD) en chirurgie pédiatrique — Faculté de médecine, Université du Caire (Kasr Al Ainy et hôpitaux universitaires Abou El-Reesh)",
+        "Domaines cliniques référencés : chirurgie néonatale, urologie pédiatrique, anomalies congénitales, hernie inguinale, ectopie testiculaire, hypospadias et circoncision"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Mohamed Kenawy — Lecturer of Pediatric Surgery -Faculty of Medicine - Cairo University.",
-        "ar": "د. محمد قناوى — مدرس جراحة أطفال - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Mohamed Kenawy — Maître de conférences en Pédiatrique Chirurgie -Faculté de médecine — Université du Caire."
+        "en": "Dr. Mohamed Kenawy — Lecturer of Pediatric Surgery at Al Salam Hospital — Mohandessin and Cairo University Faculty of Medicine.",
+        "ar": "د. محمد قناوي — مدرس جراحة الأطفال بمستشفى السلام بالمهندسين وكلية الطب، جامعة القاهرة.",
+        "fr": "Dr Mohamed Kenawy — Maître de conférences en chirurgie pédiatrique à l'Hôpital Al Salam — Mohandessin et à la Faculté de médecine de l'Université du Caire."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Dokki Private Clinic",
+            "ar": "العيادة الخاصة — الدقي",
+            "fr": "Cabinet privé — Dokki"
+          },
+          "address": {
+            "en": "96 El Tahrir St., Dokki Square, Doctors Tower, Dokki, Giza",
+            "ar": "96 شارع التحرير، ميدان الدقي، برج الأطباء، الدقي، الجيزة",
+            "fr": "96 rue El Tahrir, place Dokki, tour des Médecins, Dokki, Gizeh"
+          },
+          "phone": "01029333792"
+        },
+        {
+          "label": {
+            "en": "Maadi Private Clinic",
+            "ar": "العيادة الخاصة — المعادي",
+            "fr": "Cabinet privé — Maadi"
+          },
+          "address": {
+            "en": "99 Street 9, Maadi El Khabiri El Wosta, Cairo",
+            "ar": "99 شارع 9، المعادي الخبيري الوسطى، القاهرة",
+            "fr": "99 rue 9, Maadi El Khabiri El Wosta, Le Caire"
+          },
+          "phone": "0223591105"
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -18615,27 +19185,36 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of Orthopaedic & Consultant of Hand and Microsurgery - Faculty of Medicine - Cairo University"
+        "Lecturer (MD/PhD) of Orthopaedic Surgery & Consultant of Hand and Microsurgery — Faculty of Medicine, Cairo University",
+        "Reported Consultant of Microsurgical Hand Surgery at the Hand Surgery Unit, Nasser Institute Hospital (Cairo)",
+        "Clinical focus: hand surgery, microsurgical reconstruction, and complex upper-limb replantation"
       ],
       "ar": [
-        "مدرس جراحة العظام - استشاري جراحة اليد والجراحات الميكروسكوبية - كلية الطب - جامعة القاهرة",
-        "حجز موعد"
+        "مدرس (دكتوراه في الطب) جراحة العظام واستشاري جراحة اليد والجراحات الميكروسكوبية — كلية الطب، جامعة القاهرة",
+        "استشاري جراحة اليد الميكروسكوبية بوحدة جراحة اليد بمستشفى معهد ناصر بالقاهرة (وفقاً لتقارير صحفية مصرية)",
+        "مجالات التخصص: جراحات اليد، الجراحات الميكروسكوبية، وإعادة توصيل الأطراف المبتورة"
       ],
       "fr": [
-        "Maître de conférences en Orthopaedic et Consultant en Main et Microsurgery - Faculté de médecine — Université du Caire"
+        "Maître de conférences (MD/PhD) en chirurgie orthopédique et consultant en chirurgie de la main et microchirurgie — Faculté de médecine, Université du Caire",
+        "Consultant en chirurgie microchirurgicale de la main à l'unité de chirurgie de la main de l'Hôpital Nasser Institute (Le Caire)",
+        "Domaines cliniques : chirurgie de la main, reconstruction microchirurgicale et réimplantation complexe du membre supérieur"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Andrew Gamal Boulos — Lecturer of Orthopaedic & Consultant of Hand and Microsurgery - Faculty of Medicine - Cairo University.",
-        "ar": "د. اندرو جمال بولس — مدرس جراحة العظام - استشاري جراحة اليد والجراحات الميكروسكوبية - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Andrew Gamal Boulos — Maître de conférences en Orthopaedic et Consultant en Main et Microsurgery - Faculté de médecine — Université du Caire."
+        "en": "Dr. Andrew Gamal Boulos — Lecturer of Orthopaedic Surgery & Consultant of Hand and Microsurgery at Al Salam Hospital — Mohandessin and Cairo University Faculty of Medicine.",
+        "ar": "د. أندرو جمال بولس — مدرس جراحة العظام واستشاري جراحة اليد والجراحات الميكروسكوبية بمستشفى السلام بالمهندسين وكلية الطب، جامعة القاهرة.",
+        "fr": "Dr Andrew Gamal Boulos — Maître de conférences en chirurgie orthopédique et consultant en chirurgie de la main et microchirurgie à l'Hôpital Al Salam — Mohandessin et à la Faculté de médecine de l'Université du Caire."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -19464,27 +20043,66 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of Orthopaedic & Consultant of Pediatric Orthopedic - Faculty of Medicine - Ain Shams University"
+        "Lecturer (MD/PhD) of Orthopaedic Surgery & Consultant of Pediatric Orthopedics — Division of Pediatric Orthopedics, Ain Shams University Faculty of Medicine",
+        "Co-author in Clinics in Orthopedic Surgery (2017) as John Fathy Haleem on neglected displaced medial epicondyle fracture with ulnar nerve palsy",
+        "Directory-listed MRCS (London), FRCS (Tr. & Orth., Edinburgh), and clinical fellowships at Great Ormond Street Hospital and Guy's and St Thomas' Hospitals (London)",
+        "Clinical focus: developmental hip dysplasia, Perthes disease, clubfoot, cerebral palsy orthopedics, limb lengthening, and deformity correction"
       ],
       "ar": [
-        "مدرس جراحة العظام - استشاري جراحة عظام الأطفال - كلية الطب - جامعة عين شمس",
-        "حجز موعد"
+        "مدرس (دكتوراه في الطب) جراحة العظام واستشاري جراحة عظام الأطفال — وحدة عظام الأطفال، كلية الطب، جامعة عين شمس",
+        "مؤلف مشارك باسم جون فتحي حليم في دورية Clinics in Orthopedic Surgery (2017) حول كسور اللقيمة الإنسية المهملة المصحوبة بشلل العصب الزندي",
+        "زميل كلية الجراحين الملكية بلندن (MRCS) وإدنبرة (FRCS Tr. & Orth.) ومستشفيي جريت أورموند ستريت وجايز أند سانت توماس بلندن (وفقاً للأدلة الطبية)",
+        "مجالات التخصص: خلع الحوض الخلقي، مرض برثس، القدم المخلبية، الشلل الدماغي، تطويل العظام، وإصلاح تشوهات الأطراف"
       ],
       "fr": [
-        "Maître de conférences en Orthopaedic et Consultant en Pédiatrique Orthopedic - Faculté de médecine — Université Ain Shams"
+        "Maître de conférences (MD/PhD) en chirurgie orthopédique et consultant en orthopédie pédiatrique — Division d'orthopédie pédiatrique, Faculté de médecine, Université Ain Shams",
+        "Co-auteur sous le nom John Fathy Haleem dans Clinics in Orthopedic Surgery (2017) sur la fracture négligée de l'épicondyle médial avec paralysie ulnaire",
+        "MRCS (Londres), FRCS (Tr. & Orth., Édimbourg) et fellowships référencés à Great Ormond Street Hospital et Guy's and St Thomas' (Londres)",
+        "Domaines cliniques : luxation congénitale de hanche, maladie de Legg-Perthes-Calvé, pied bot, paralysie cérébrale, allongement et correction des déformations des membres"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. John Fathy — Lecturer of Orthopaedic & Consultant of Pediatric Orthopedic - Faculty of Medicine - Ain Shams University.",
-        "ar": "د. جون فتحي — مدرس جراحة العظام - استشاري جراحة عظام الأطفال - كلية الطب - جامعة عين شمس.",
-        "fr": "Dr John Fathy — Maître de conférences en Orthopaedic et Consultant en Pédiatrique Orthopédie - Faculté de médecine — Université Ain Shams."
+        "en": "Dr. John Fathy — Lecturer of Orthopaedic Surgery & Consultant of Pediatric Orthopedics at Al Salam Hospital — Mohandessin and Ain Shams University Faculty of Medicine.",
+        "ar": "د. جون فتحي — مدرس جراحة العظام واستشاري جراحة عظام الأطفال بمستشفى السلام بالمهندسين وكلية الطب، جامعة عين شمس.",
+        "fr": "Dr John Fathy — Maître de conférences en chirurgie orthopédique et consultant en orthopédie pédiatrique à l'Hôpital Al Salam — Mohandessin et à la Faculté de médecine de l'Université Ain Shams."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "GolfMed Clinics — Eterna Healthcare City (New Cairo)",
+            "ar": "عيادات جولفميد — إيترنا هيلث كير سيتي (القاهرة الجديدة)",
+            "fr": "GolfMed Clinics — Eterna Healthcare City (Nouveau Caire)"
+          },
+          "address": {
+            "en": "Capita Building, Ground Floor, Eterna Healthcare City, near Gate 2 Mivida, South 90th St., 5th Settlement, New Cairo",
+            "ar": "مبنى كابيتا، الدور الأرضي، إيترنا هيلث كير سيتي، بجوار بوابة 2 كمبوند ميفيدا، شارع التسعين الجنوبي، التجمع الخامس، القاهرة الجديدة",
+            "fr": "Bâtiment Capita, rez-de-chaussée, Eterna Healthcare City, près de la porte 2 de Mivida, rue 90 Sud, 5e district, Nouveau Caire"
+          },
+          "phone": ""
+        },
+        {
+          "label": {
+            "en": "Heliopolis Private Clinic",
+            "ar": "العيادة الخاصة — مصر الجديدة",
+            "fr": "Cabinet privé — Héliopolis"
+          },
+          "address": {
+            "en": "60 El Hegaz St., 5th Floor, Apt. 23, Heliopolis, Cairo",
+            "ar": "60 شارع الحجاز، الدور الخامس، شقة 23، مصر الجديدة، القاهرة",
+            "fr": "60 rue El Hegaz, 5e étage, appt 23, Héliopolis, Le Caire"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -19766,16 +20384,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -19889,16 +20507,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MSc",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MSc (Master's Degree)",
+        "ar": "ماجستير",
+        "fr": "Master (MSc)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -20179,27 +20797,33 @@
     },
     "bioLines": {
       "en": [
-        "Ultrasound and Doppler Specialist"
+        "Ultrasound and Doppler Specialist at Al Salam Hospital — Mohandessin",
+        "Practices in the Ultrasonography and Vascular Duplex services"
       ],
       "ar": [
-        "أخصائي أشعة و الموجات فوق صوتية والدوبلر",
-        "حجز موعد"
+        "أخصائية الأشعة والموجات فوق الصوتية والدوبلر بمستشفى السلام بالمهندسين",
+        "تعمل بوحدتي الموجات فوق الصوتية ودوبلكس الأوعية الدموية"
       ],
       "fr": [
-        "Échographie et Doppler Spécialiste"
+        "Spécialiste en échographie et Doppler à l'Hôpital Al Salam — Mohandessin",
+        "Exerce au sein des services d'échographie et de Doppler vasculaire"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Marina Nashaat — Specialist.",
-        "ar": "د. مارينا نشأت — أخصائي أشعة و الموجات فوق صوتية والدوبلر.",
-        "fr": "Dr Marina Nashaat — Spécialiste."
+        "en": "Dr. Marina Nashaat — Ultrasound and Doppler Specialist at Al Salam Hospital — Mohandessin.",
+        "ar": "د. مارينا نشأت — أخصائية الأشعة والموجات فوق الصوتية والدوبلر بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Marina Nashaat — Spécialiste en échographie et Doppler à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -20291,27 +20915,50 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of Neurology - Faculty of Medicine - Ain Shams University"
+        "Lecturer (MD/PhD) & Consultant of Neurology — Faculty of Medicine, Ain Shams University",
+        "Lead author as Steven Emil Gerges in The Egyptian Journal of Neurology, Psychiatry and Neurosurgery (2018) on Helicobacter pylori infection in Egyptian multiple sclerosis patients",
+        "Clinical focus: epilepsy and EEG disorders, stroke, multiple sclerosis, and chronic headaches"
       ],
       "ar": [
-        "مدرس أمراض المخ والأعصاب - كلية الطب – جامعة عين شمس",
-        "حجز موعد"
+        "مدرس (دكتوراه في الطب) واستشاري أمراض المخ والأعصاب — كلية الطب، جامعة عين شمس",
+        "المؤلف الرئيسي باسم ستيفن إميل جرجس في الدورية المصرية لأمراض المخ والأعصاب والطب النفسي وجراحة الأعصاب (2018) حول عدوى جرثومة المعدة لدى مرضى التصلب المتعدد في مصر",
+        "مجالات التخصص: اضطرابات كهربية المخ والصرع، الجلطات الدماغية، التصلب المتعدد، والصداع المزمن"
       ],
       "fr": [
-        "Maître de conférences en Neurologie - Faculté de médecine — Université Ain Shams"
+        "Maître de conférences (MD/PhD) et consultant en neurologie — Faculté de médecine, Université Ain Shams",
+        "Premier auteur sous le nom Steven Emil Gerges dans The Egyptian Journal of Neurology, Psychiatry and Neurosurgery (2018) sur l'infection à Helicobacter pylori dans la sclérose en plaques en Égypte",
+        "Domaines cliniques : épilepsie et troubles électroencéphalographiques, AVC, sclérose en plaques et céphalées chroniques"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Steven Emil — Lecturer of Neurology - Faculty of Medicine - Ain Shams University.",
-        "ar": "د. ستيفن اميل — مدرس أمراض المخ والأعصاب - كلية الطب – جامعة عين شمس.",
-        "fr": "Dr Steven Emil — Maître de conférences en Neurologie - Faculté de médecine — Université Ain Shams."
+        "en": "Dr. Steven Emil — Lecturer & Consultant of Neurology at Al Salam Hospital — Mohandessin and Ain Shams University Faculty of Medicine.",
+        "ar": "د. ستيفن إميل — مدرس واستشاري أمراض المخ والأعصاب بمستشفى السلام بالمهندسين وكلية الطب، جامعة عين شمس.",
+        "fr": "Dr Steven Emil — Maître de conférences et consultant en neurologie à l'Hôpital Al Salam — Mohandessin et à la Faculté de médecine de l'Université Ain Shams."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Alf Maskan / Gesr El Suez Private Clinic",
+            "ar": "العيادة الخاصة — الألف مسكن / جسر السويس",
+            "fr": "Cabinet privé — Alf Maskan / Gesr El Suez"
+          },
+          "address": {
+            "en": "145 Manshiyet El Tahrir St. (off Gesr El Suez), in front of St. George Church, Alf Maskan / Heliopolis, Cairo",
+            "ar": "145 شارع منشية التحرير (متفرع من جسر السويس)، أمام كنيسة مارجرجس، الألف مسكن / مصر الجديدة، القاهرة",
+            "fr": "145 rue Manshiyet El Tahrir (près de Gesr El Suez), face à l'église Saint-Georges, Alf Maskan / Héliopolis, Le Caire"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -20418,27 +21065,33 @@
     },
     "bioLines": {
       "en": [
-        "General Medicine Specialist"
+        "General Medicine Specialist at Al Salam Hospital — Mohandessin",
+        "Outpatient Internal Medicine clinic"
       ],
       "ar": [
-        "أخصائي باطنة عامة",
-        "حجز موعد"
+        "أخصائي باطنة عامة بمستشفى السلام بالمهندسين",
+        "عيادة الباطنة العامة الخارجية"
       ],
       "fr": [
-        "Général Médecine Spécialiste"
+        "Spécialiste en médecine générale à l'Hôpital Al Salam — Mohandessin",
+        "Consultation externe de médecine interne"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Manssa Anwar — General Medicine Specialist.",
-        "ar": "د. منسىَ أنور — أخصائي باطنة عامة.",
-        "fr": "Dr Manssa Anwar — Général Médecine Spécialiste."
+        "en": "Dr. Manssa Anwar — General Medicine Specialist at Al Salam Hospital — Mohandessin.",
+        "ar": "د. منسى أنور — أخصائي باطنة عامة بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Manssa Anwar — Spécialiste en médecine générale à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -20545,27 +21198,27 @@
     },
     "bioLines": {
       "en": [
-        "General Medicine Specialist"
+        "General Medicine Specialist at Al Salam Hospital, Mohandessin.",
+        "Medical degree; university and postgraduate credentials are not publicly listed."
       ],
       "ar": [
-        "أخصائي باطنة عامة",
-        "حجز موعد"
+        "أخصائي باطنة عامة في مستشفى السلام بالمهندسين.",
+        "حاصل على بكالوريوس الطب والجراحة؛ لم تتوافر بيانات موثقة عن الجامعة أو الدراسات العليا."
       ],
       "fr": [
-        "Général Médecine Spécialiste"
+        "Spécialiste en médecine générale à l'hôpital Al Salam, Mohandessin.",
+        "Diplôme de médecine ; l'université et les diplômes postuniversitaires ne sont pas publiés."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Samy Atteya — General Medicine Specialist.",
-        "ar": "د. سامي عطيه — أخصائي باطنة عامة.",
-        "fr": "Dr Samy Atteya — Général Médecine Spécialiste."
+        "en": "Dr. Samy Atteya — General Medicine Specialist at Al Salam Hospital, Mohandessin.",
+        "ar": "د. سامي عطية — أخصائي باطنة عامة بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Samy Atteya — Spécialiste en médecine générale à l'hôpital Al Salam, Mohandessin."
       },
       "externalClinics": [],
-      "languages": [
-        "Arabic",
-        "English"
-      ]
+      "languages": [],
+      "languageSources": {}
     },
     "scheduleRows": {
       "en": [
@@ -20687,27 +21340,27 @@
     },
     "bioLines": {
       "en": [
-        "General Medicine Specialist"
+        "General Medicine Specialist at Al Salam Hospital, Mohandessin.",
+        "Medical degree; university and postgraduate credentials are not publicly listed."
       ],
       "ar": [
-        "أخصائي باطنة عامة",
-        "حجز موعد"
+        "أخصائي باطنة عامة في مستشفى السلام بالمهندسين.",
+        "حاصل على بكالوريوس الطب والجراحة؛ لم تتوافر بيانات موثقة عن الجامعة أو الدراسات العليا."
       ],
       "fr": [
-        "Général Médecine Spécialiste"
+        "Spécialiste en médecine générale à l'hôpital Al Salam, Mohandessin.",
+        "Diplôme de médecine ; l'université et les diplômes postuniversitaires ne sont pas publiés."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Asaad Mounir — General Medicine Specialist.",
-        "ar": "د. أسعد منير — أخصائي باطنة عامة.",
-        "fr": "Dr Asaad Mounir — Général Médecine Spécialiste."
+        "en": "Dr. Asaad Mounir — General Medicine Specialist at Al Salam Hospital, Mohandessin.",
+        "ar": "د. أسعد منير — أخصائي باطنة عامة بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Asaad Mounir — Spécialiste en médecine générale à l'hôpital Al Salam, Mohandessin."
       },
       "externalClinics": [],
-      "languages": [
-        "Arabic",
-        "English"
-      ]
+      "languages": [],
+      "languageSources": {}
     },
     "scheduleRows": {
       "en": [
@@ -20814,27 +21467,30 @@
     },
     "bioLines": {
       "en": [
-        "General Medicine Specialist"
+        "General Medicine Specialist at Al Salam Hospital, Mohandessin.",
+        "Referenced in a May 2026 Vetogate report as a consultant of internal medicine, nephrology, and nutrition practicing in Mohandessin alongside Dr. Maher Asaad's team.",
+        "University and postgraduate degree details are not publicly specified."
       ],
       "ar": [
-        "أخصائي باطنة عامة",
-        "حجز موعد"
+        "أخصائية باطنة عامة في مستشفى السلام بالمهندسين.",
+        "ذُكرت في تقرير ببوابة فيتو (مايو 2026) كاستشاري أمراض الباطنة والكلى والتغذية بالمهندسين ونائبة د. ماهر أسعد.",
+        "لم تتوافر بيانات موثقة عن الجامعة أو الدرجة العلمية العليا."
       ],
       "fr": [
-        "Général Médecine Spécialiste"
+        "Spécialiste en médecine générale à l'hôpital Al Salam, Mohandessin.",
+        "Citée dans un article de Vetogate (mai 2026) comme consultante en médecine interne, néphrologie et nutrition à Mohandessin au sein de l'équipe du Dr Maher Asaad.",
+        "L'université et le diplôme postuniversitaire ne sont pas précisés publiquement."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Eriny Aziz — General Medicine Specialist.",
-        "ar": "د. ايرينى عزيز — أخصائي باطنة عامة.",
-        "fr": "Dr Eriny Aziz — Général Médecine Spécialiste."
+        "en": "Dr. Eriny Aziz — General Medicine Specialist at Al Salam Hospital, Mohandessin.",
+        "ar": "د. إيريني عزيز — أخصائية باطنة عامة بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Eriny Aziz — Spécialiste en médecine générale à l'hôpital Al Salam, Mohandessin."
       },
       "externalClinics": [],
-      "languages": [
-        "Arabic",
-        "English"
-      ]
+      "languages": [],
+      "languageSources": {}
     },
     "scheduleRows": {
       "en": [
@@ -20921,47 +21577,67 @@
     },
     "credentials": {
       "academicRank": "specialist",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MSc",
       "rankLabel": {
         "en": "Specialist",
         "ar": "أخصائي",
         "fr": "Spécialiste"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MSc",
+        "ar": "ماجستير",
+        "fr": "Master (MSc)"
       },
       "displayPrefix": {
         "en": "Dr.",
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Ain Shams University"
     },
     "bioLines": {
       "en": [
-        "General Medicine Specialist"
+        "Internal Medicine and Nephrology specialist/consultant; listed as General Medicine Specialist at Al Salam Hospital, Mohandessin.",
+        "Holds an MSc in Internal Medicine from the Faculty of Medicine, Ain Shams University (2018).",
+        "Clinical focus covers general internal medicine, adult nephrology, kidney stones, proteinuria, and kidney transplantation follow-up.",
+        "Member of the Egyptian Society of Nephrology and Transplantation (ESNT) and the International Society of Nephrology (ISN)."
       ],
       "ar": [
-        "أخصائي باطنة عامة",
-        "حجز موعد"
+        "أخصائي واستشاري أمراض الباطنة العامة والكلى وزراعة الكلى بمستشفى السلام بالمهندسين.",
+        "حاصل على ماجستير أمراض الباطنة العامة من كلية الطب جامعة عين شمس (2018).",
+        "يركز عمله السريري على الباطنة العامة، أمراض الكلى للبالغين، حصوات الكلى، زلال البول، ومتابعة زراعة الكلى.",
+        "عضو الجمعية المصرية لأمراض وزراعة الكلى (ESNT) والجمعية العالمية لأمراض الكلى (ISN)."
       ],
       "fr": [
-        "Général Médecine Spécialiste"
+        "Spécialiste et consultant en médecine interne, néphrologie et transplantation rénale à l'hôpital Al Salam, Mohandessin.",
+        "Titulaire d'un Master (MSc) en médecine interne de la Faculté de médecine de l'Université Ain Shams (2018).",
+        "Son activité clinique couvre la médecine interne générale, la néphrologie de l'adulte, les calculs rénaux, la protéinurie et le suivi de transplantation rénale.",
+        "Membre de la Société égyptienne de néphrologie et de transplantation (ESNT) et de la Société internationale de néphrologie (ISN)."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Fady Magdy Gamil — General Medicine Specialist.",
-        "ar": "د. فادي مجدي جميل — أخصائي باطنة عامة.",
-        "fr": "Dr Fady Magdy Gamil — Général Médecine Spécialiste."
+        "en": "Dr. Fady Magdy Gamil — Internal Medicine and Nephrology Consultant (MSc, Ain Shams University) at Al Salam Hospital, Mohandessin.",
+        "ar": "د. فادي مجدي جميل — استشاري الباطنة العامة وأمراض وزراعة الكلى (ماجستير جامعة عين شمس) بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Fady Magdy Gamil — Consultant en médecine interne et néphrologie (MSc, Université Ain Shams) à l'hôpital Al Salam, Mohandessin."
       },
-      "externalClinics": [],
-      "languages": [
-        "Arabic",
-        "English"
-      ]
+      "externalClinics": [
+        {
+          "label": {
+            "en": "GolfMed Healthcare Clinics (New Cairo)",
+            "ar": "عيادات جولف ميد للرعاية الصحية (القاهرة الجديدة)",
+            "fr": "Cliniques GolfMed Healthcare (Nouveau Caire)"
+          },
+          "address": {
+            "en": "Eterna Healthcare City, Mivida Compound, 2 South 90th St., Unit 14, Ground Floor, Capita Building, Fifth Settlement, New Cairo",
+            "ar": "مدينة الرعاية الصحية إيترنا، كمبوند ميفيدا، 2 شارع التسعين الجنوبي، الوحدة 14، الدور الأرضي، مبنى كابيتا، التجمع الخامس، القاهرة الجديدة",
+            "fr": "Eterna Healthcare City, Mivida Compound, 2 rue South 90th, Unité 14, rez-de-chaussée, bâtiment Capita, 5e district, Nouveau Caire"
+          },
+          "phone": ""
+        }
+      ],
+      "languages": [],
+      "languageSources": {}
     },
     "scheduleRows": {
       "en": [
@@ -21053,27 +21729,27 @@
     },
     "bioLines": {
       "en": [
-        "General Medicine Specialist"
+        "General Medicine Specialist at Al Salam Hospital, Mohandessin.",
+        "Medical degree; university and postgraduate credentials are not publicly listed."
       ],
       "ar": [
-        "أخصائي باطنة عامة",
-        "حجز موعد"
+        "أخصائي باطنة عامة في مستشفى السلام بالمهندسين.",
+        "حاصل على بكالوريوس الطب والجراحة؛ لم تتوافر بيانات موثقة عن الجامعة أو الدراسات العليا."
       ],
       "fr": [
-        "Général Médecine Spécialiste"
+        "Spécialiste en médecine générale à l'hôpital Al Salam, Mohandessin.",
+        "Diplôme de médecine ; l'université et les diplômes postuniversitaires ne sont pas publiés."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Reda Ramsis — General Medicine Specialist.",
-        "ar": "د. رضا رمسيس — أخصائي باطنة عامة.",
-        "fr": "Dr Reda Ramsis — Général Médecine Spécialiste."
+        "en": "Dr. Reda Ramsis — General Medicine Specialist at Al Salam Hospital, Mohandessin.",
+        "ar": "د. رضا رمسيس — أخصائي باطنة عامة بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Reda Ramsis — Spécialiste en médecine générale à l'hôpital Al Salam, Mohandessin."
       },
       "externalClinics": [],
-      "languages": [
-        "Arabic",
-        "English"
-      ]
+      "languages": [],
+      "languageSources": {}
     },
     "scheduleRows": {
       "en": [
@@ -21165,27 +21841,27 @@
     },
     "bioLines": {
       "en": [
-        "General Medicine & Fever Specialist"
+        "General Medicine and Fever Specialist at Al Salam Hospital, Mohandessin.",
+        "Medical degree; university and postgraduate credentials are not publicly listed."
       ],
       "ar": [
-        "أخصائي باطنة عامة وحميات",
-        "حجز موعد"
+        "أخصائي باطنة عامة وحميات في مستشفى السلام بالمهندسين.",
+        "حاصل على بكالوريوس الطب والجراحة؛ لم تتوافر بيانات موثقة عن الجامعة أو الدراسات العليا."
       ],
       "fr": [
-        "Général Médecine et Fever Spécialiste"
+        "Spécialiste en médecine générale et maladies fébriles à l'hôpital Al Salam, Mohandessin.",
+        "Diplôme de médecine ; l'université et les diplômes postuniversitaires ne sont pas publiés."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Samir Assad — General Medicine & Fever Specialist.",
-        "ar": "د. سمير أسعد — أخصائي باطنة عامة وحميات.",
-        "fr": "Dr Samir Assad — Général Médecine et Fever Spécialiste."
+        "en": "Dr. Samir Assad — General Medicine and Fever Specialist at Al Salam Hospital, Mohandessin.",
+        "ar": "د. سمير أسعد — أخصائي باطنة عامة وحميات بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Samir Assad — Spécialiste en médecine générale et maladies fébriles à l'hôpital Al Salam, Mohandessin."
       },
       "externalClinics": [],
-      "languages": [
-        "Arabic",
-        "English"
-      ]
+      "languages": [],
+      "languageSources": {}
     },
     "scheduleRows": {
       "en": [
@@ -21277,27 +21953,27 @@
     },
     "bioLines": {
       "en": [
-        "General Medicine Specialist"
+        "General Medicine Specialist at Al Salam Hospital, Mohandessin.",
+        "Medical degree; university and postgraduate credentials are not publicly listed."
       ],
       "ar": [
-        "أخصائي باطنة عامة",
-        "حجز موعد"
+        "أخصائية باطنة عامة في مستشفى السلام بالمهندسين.",
+        "حاصلة على بكالوريوس الطب والجراحة؛ لم تتوافر بيانات موثقة عن الجامعة أو الدراسات العليا."
       ],
       "fr": [
-        "Général Médecine Spécialiste"
+        "Spécialiste en médecine générale à l'hôpital Al Salam, Mohandessin.",
+        "Diplôme de médecine ; l'université et les diplômes postuniversitaires ne sont pas publiés."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Shery Fayek SawIris — General Medicine Specialist.",
-        "ar": "د. شيرى فايق ساويرس — أخصائي باطنة عامة.",
-        "fr": "Dr Shery Fayek SawIris — Général Médecine Spécialiste."
+        "en": "Dr. Shery Fayek Sawiris — General Medicine Specialist at Al Salam Hospital, Mohandessin.",
+        "ar": "د. شيري فايق ساويرس — أخصائية باطنة عامة بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Shery Fayek Sawiris — Spécialiste en médecine générale à l'hôpital Al Salam, Mohandessin."
       },
       "externalClinics": [],
-      "languages": [
-        "Arabic",
-        "English"
-      ]
+      "languages": [],
+      "languageSources": {}
     },
     "scheduleRows": {
       "en": [
@@ -21507,27 +22183,27 @@
     },
     "bioLines": {
       "en": [
-        "Ultrasound and Doppler Specialist"
+        "Ultrasound and Doppler Specialist in Radiology at Al Salam Hospital, Mohandessin.",
+        "Medical degree; university and postgraduate credentials are not publicly listed."
       ],
       "ar": [
-        "أخصائي أشعة و الموجات فوق صوتية والدوبلر",
-        "حجز موعد"
+        "أخصائي أشعة وموجات فوق صوتية ودوبلر في مستشفى السلام بالمهندسين.",
+        "حاصل على بكالوريوس الطب والجراحة؛ لم تتوافر بيانات موثقة عن الجامعة أو الدراسات العليا."
       ],
       "fr": [
-        "Échographie et Doppler Spécialiste"
+        "Spécialiste en échographie et Doppler (radiologie) à l'hôpital Al Salam, Mohandessin.",
+        "Diplôme de médecine ; l'université et les diplômes postuniversitaires ne sont pas publiés."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Mahmoud Elshennawy — Ultrasound and Doppler Specialist.",
-        "ar": "د. محمود الشناوى — أخصائي أشعة و الموجات فوق صوتية والدوبلر.",
-        "fr": "Dr Mahmoud Elshennawy — Spécialiste en échographie et Doppler."
+        "en": "Dr. Mahmoud Elshennawy — Ultrasound and Doppler Specialist at Al Salam Hospital, Mohandessin.",
+        "ar": "د. محمود الشناوي — أخصائي أشعة والموجات فوق صوتية والدوبلر بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Mahmoud Elshennawy — Spécialiste en échographie et Doppler à l'hôpital Al Salam, Mohandessin."
       },
       "externalClinics": [],
-      "languages": [
-        "Arabic",
-        "English"
-      ]
+      "languages": [],
+      "languageSources": {}
     },
     "scheduleRows": {
       "en": [
@@ -22474,27 +23150,27 @@
     },
     "bioLines": {
       "en": [
-        "Physiotherapist"
+        "Physiotherapist in the Physical Therapy Department at Al Salam Hospital, Mohandessin.",
+        "Physical Therapy degree; university and postgraduate credentials are not publicly listed."
       ],
       "ar": [
-        "أخصائي العلاج الطبيعي",
-        "حجز موعد"
+        "أخصائي علاج طبيعي في قسم العلاج الطبيعي بمستشفى السلام بالمهندسين.",
+        "حاصل على بكالوريوس العلاج الطبيعي؛ لم تتوافر بيانات موثقة عن الجامعة أو الدراسات العليا."
       ],
       "fr": [
-        "Physiothérapeute"
+        "Physiothérapeute au service de physiothérapie de l'hôpital Al Salam, Mohandessin.",
+        "Diplôme de physiothérapie ; l'université et les diplômes postuniversitaires ne sont pas publiés."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "PT Fady Aziz Naguib Ghazal — Physiotherapist.",
-        "ar": "د. فادي عزيز نجيب غزال — أخصائي العلاج الطبيعي.",
-        "fr": "Dr Fady Aziz Naguib Ghazal — Physiothérapeute."
+        "en": "PT Fady Aziz Naguib Ghazal — Physiotherapist at Al Salam Hospital, Mohandessin.",
+        "ar": "د. فادي عزيز نجيب غزال — أخصائي علاج طبيعي بمستشفى السلام بالمهندسين.",
+        "fr": "PT Fady Aziz Naguib Ghazal — Physiothérapeute à l'hôpital Al Salam, Mohandessin."
       },
       "externalClinics": [],
-      "languages": [
-        "Arabic",
-        "English"
-      ]
+      "languages": [],
+      "languageSources": {}
     },
     "scheduleRows": {
       "en": [
@@ -22646,27 +23322,27 @@
     },
     "bioLines": {
       "en": [
-        "Physiotherapist"
+        "Physiotherapist in the Physical Therapy Department at Al Salam Hospital, Mohandessin.",
+        "Physical Therapy degree; university and postgraduate credentials are not publicly listed."
       ],
       "ar": [
-        "أخصائي العلاج الطبيعي",
-        "حجز موعد"
+        "أخصائي علاج طبيعي في قسم العلاج الطبيعي بمستشفى السلام بالمهندسين.",
+        "حاصل على بكالوريوس العلاج الطبيعي؛ لم تتوافر بيانات موثقة عن الجامعة أو الدراسات العليا."
       ],
       "fr": [
-        "Physiothérapeute"
+        "Physiothérapeute au service de physiothérapie de l'hôpital Al Salam, Mohandessin.",
+        "Diplôme de physiothérapie ; l'université et les diplômes postuniversitaires ne sont pas publiés."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "PT Beshouy Michel Adib — Physiotherapist.",
-        "ar": "د. بيشوى ميشيل اديب — أخصائي العلاج الطبيعي.",
-        "fr": "Dr Beshouy Michel Adib — Physiothérapeute."
+        "en": "PT Beshouy Michel Adib — Physiotherapist at Al Salam Hospital, Mohandessin.",
+        "ar": "د. بيشوي ميشيل أديب — أخصائي علاج طبيعي بمستشفى السلام بالمهندسين.",
+        "fr": "PT Beshouy Michel Adib — Physiothérapeute à l'hôpital Al Salam, Mohandessin."
       },
       "externalClinics": [],
-      "languages": [
-        "Arabic",
-        "English"
-      ]
+      "languages": [],
+      "languageSources": {}
     },
     "scheduleRows": {
       "en": [
@@ -22773,27 +23449,27 @@
     },
     "bioLines": {
       "en": [
-        "Physiotherapist"
+        "Physiotherapist in the Physical Therapy Department at Al Salam Hospital, Mohandessin.",
+        "Physical Therapy degree; university and postgraduate credentials are not publicly listed."
       ],
       "ar": [
-        "أخصائي العلاج الطبيعي",
-        "حجز موعد"
+        "أخصائية علاج طبيعي في قسم العلاج الطبيعي بمستشفى السلام بالمهندسين.",
+        "حاصلة على بكالوريوس العلاج الطبيعي؛ لم تتوافر بيانات موثقة عن الجامعة أو الدراسات العليا."
       ],
       "fr": [
-        "Physiothérapeute"
+        "Physiothérapeute au service de physiothérapie de l'hôpital Al Salam, Mohandessin.",
+        "Diplôme de physiothérapie ; l'université et les diplômes postuniversitaires ne sont pas publiés."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "PT Eva Magdy Botros Nakhla — Physiotherapist.",
-        "ar": "د. ايفا مجدي بطرس نخله — أخصائي العلاج الطبيعي.",
-        "fr": "Dr Eva Magdy Botros Nakhla — Physiothérapeute."
+        "en": "PT Eva Magdy Botros Nakhla — Physiotherapist at Al Salam Hospital, Mohandessin.",
+        "ar": "د. إيفا مجدي بطرس نخلة — أخصائية علاج طبيعي بمستشفى السلام بالمهندسين.",
+        "fr": "PT Eva Magdy Botros Nakhla — Physiothérapeute à l'hôpital Al Salam, Mohandessin."
       },
       "externalClinics": [],
-      "languages": [
-        "Arabic",
-        "English"
-      ]
+      "languages": [],
+      "languageSources": {}
     },
     "scheduleRows": {
       "en": [
@@ -22900,27 +23576,27 @@
     },
     "bioLines": {
       "en": [
-        "Cardiologist"
+        "Cardiologist at Al Salam Hospital, Mohandessin (affiliated with the Cardiac Lab).",
+        "Medical degree; university and postgraduate credentials are not publicly listed."
       ],
       "ar": [
-        "أخصائي أمراض القلب",
-        "حجز موعد"
+        "أخصائي أمراض القلب في مستشفى السلام بالمهندسين (معمل القلب).",
+        "حاصل على بكالوريوس الطب والجراحة؛ لم تتوافر بيانات موثقة عن الجامعة أو الدراسات العليا."
       ],
       "fr": [
-        "Cardiologue"
+        "Cardiologue à l'hôpital Al Salam, Mohandessin (laboratoire cardiaque).",
+        "Diplôme de médecine ; l'université et les diplômes postuniversitaires ne sont pas publiés."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Joseph Adly — Cardiologist.",
-        "ar": "د. جوزيف عدلي — أخصائي أمراض القلب.",
-        "fr": "Dr Joseph Adly — Cardiologue."
+        "en": "Dr. Joseph Adly — Cardiologist at Al Salam Hospital, Mohandessin.",
+        "ar": "د. جوزيف عدلي — أخصائي أمراض القلب بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Joseph Adly — Cardiologue à l'hôpital Al Salam, Mohandessin."
       },
       "externalClinics": [],
-      "languages": [
-        "Arabic",
-        "English"
-      ]
+      "languages": [],
+      "languageSources": {}
     },
     "scheduleRows": {
       "en": [
@@ -23027,27 +23703,27 @@
     },
     "bioLines": {
       "en": [
-        "Cardiologist"
+        "Cardiologist at Al Salam Hospital, Mohandessin (affiliated with the Cardiac Lab).",
+        "Medical degree; university and postgraduate credentials are not publicly verified without name ambiguity."
       ],
       "ar": [
-        "أخصائي أمراض القلب",
-        "حجز موعد"
+        "أخصائي أمراض القلب في مستشفى السلام بالمهندسين (معمل القلب).",
+        "حاصل على بكالوريوس الطب والجراحة؛ لم تتوافر بيانات موثقة دون التباس في الأسماء عن الجامعة أو الدراسات العليا."
       ],
       "fr": [
-        "Cardiologue"
+        "Cardiologue à l'hôpital Al Salam, Mohandessin (laboratoire cardiaque).",
+        "Diplôme de médecine ; l'université et les diplômes postuniversitaires ne sont pas confirmés publiquement sans ambiguïté homonymique."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Hani Ragaei Sadek — Cardiologist.",
-        "ar": "د. هاني رجائى صادق — أخصائي أمراض القلب.",
-        "fr": "Dr Hani Ragaei Sadek — Cardiologue."
+        "en": "Dr. Hani Ragaei Sadek — Cardiologist at Al Salam Hospital, Mohandessin.",
+        "ar": "د. هاني رجائي صادق — أخصائي أمراض القلب بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Hani Ragaei Sadek — Cardiologue à l'hôpital Al Salam, Mohandessin."
       },
       "externalClinics": [],
-      "languages": [
-        "Arabic",
-        "English"
-      ]
+      "languages": [],
+      "languageSources": {}
     },
     "scheduleRows": {
       "en": [
@@ -23139,27 +23815,39 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of Internal Medicine - Faculty of Medicine - Cairo university"
+        "Lecturer of Internal Medicine at the Faculty of Medicine, Cairo University (Kasr Al-Ainy), practicing at Al Salam Hospital, Mohandessin.",
+        "Holds an MD / PhD (required for Egyptian university faculty Lecturer rank in Internal Medicine).",
+        "Published peer-reviewed research in nephrology (non-diabetic glomerulonephritis), rheumatology/immunology (Behcet's syndrome), and cardiovascular biomarkers.",
+        "Published under full name Mariana Victor Philips on PubMed, PMC, and Google Scholar."
       ],
       "ar": [
-        "مدرس أمراض الباطنة - كلية الطب - جامعة القاهرة",
-        "حجز موعد"
+        "مدرس أمراض الباطنة بكلية الطب جامعة القاهرة (قصر العيني)، وتمارس العمل الطبي في مستشفى السلام بالمهندسين.",
+        "حاصلة على درجة الدكتوراه في الطب (متطلب أساسي لدرجة مدرس جامعي بكلية الطب في مصر).",
+        "لها أبحاث علمية محكمة منشورة في أمراض الكلى (التهاب كبيبات الكلى غير السكري)، وأمراض الروماتيزم والمناعة (متلازمة بهجت)، والمؤشرات الحيوية لأمراض القلب والأوعية الدموية.",
+        "تُنشر أبحاثها على PubMed وPMC وGoogle Scholar باسم Mariana Victor Philips."
       ],
       "fr": [
-        "Maître de conférences en Médecine interne - Faculté de médecine — Université du Caire"
+        "Maître de conférences en médecine interne à la Faculté de médecine de l'Université du Caire (Kasr Al-Ainy), exerçant à l'hôpital Al Salam, Mohandessin.",
+        "Titulaire d'un doctorat en médecine (MD / PhD, requis pour le rang universitaire de maître de conférences en Égypte).",
+        "Travaux de recherche évalués par des pairs en néphrologie (glomérulonéphrite non diabétique), rhumatologie/immunologie (syndrome de Behçet) et biomarqueurs cardiovasculaires.",
+        "Publiée sous le nom complet Mariana Victor Philips sur PubMed, PMC et Google Scholar."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Mariana Victor — Lecturer of Internal Medicine - Faculty of Medicine - Cairo university.",
-        "ar": "د. ماريانا فيكتور — مدرس أمراض الباطنة - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Mariana Victor — Maître de conférences en Médecine interne - Faculté de médecine — Université du Caire."
+        "en": "Dr. Mariana Victor — Lecturer of Internal Medicine (MD / PhD), Faculty of Medicine, Cairo University, practicing at Al Salam Hospital, Mohandessin.",
+        "ar": "د. ماريانا فيكتور — مدرس أمراض الباطنة (دكتوراه في الطب) بكلية الطب جامعة القاهرة، بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Mariana Victor — Maître de conférences en médecine interne (MD / PhD), Faculté de médecine, Université du Caire, exerçant à l'hôpital Al Salam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=757",
+        "English": "https://pubmed.ncbi.nlm.nih.gov/36872420/"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -23627,27 +24315,27 @@
     },
     "bioLines": {
       "en": [
-        "Oral & Dental Surgeon"
+        "Oral and Dental Surgeon at Al Salam Hospital, Mohandessin.",
+        "Dental degree (BDS); university and postgraduate credentials are not publicly listed."
       ],
       "ar": [
-        "أخصائي جراحة الفم والأسنان",
-        "حجز موعد"
+        "أخصائية جراحة الفم والأسنان في مستشفى السلام بالمهندسين.",
+        "حاصلة على بكالوريوس طب وجراحة الفم والأسنان؛ لم تتوافر بيانات موثقة عن الجامعة أو الدراسات العليا."
       ],
       "fr": [
-        "Oral et Dentaire Chirurgien"
+        "Chirurgien bucco-dentaire à l'hôpital Al Salam, Mohandessin.",
+        "Diplôme de chirurgie dentaire (BDS) ; l'université et les diplômes postuniversitaires ne sont pas publiés."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Verina Atef — Oral & Dental Surgeon.",
-        "ar": "د. فيرينا عاطف — أخصائي جراحة الفم والأسنان.",
-        "fr": "Dr Verina Atef — Chirurgien bucco-dentaire."
+        "en": "Dr. Verina Atef — Oral and Dental Surgeon at Al Salam Hospital, Mohandessin.",
+        "ar": "د. فيرينا عاطف — أخصائية جراحة الفم والأسنان بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Verina Atef — Chirurgien bucco-dentaire à l'hôpital Al Salam, Mohandessin."
       },
       "externalClinics": [],
-      "languages": [
-        "Arabic",
-        "English"
-      ]
+      "languages": [],
+      "languageSources": {}
     },
     "scheduleRows": {
       "en": [
@@ -23739,27 +24427,53 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of Internal Medicine & Clinical Hematology - Faculty of Medicine - Cairo University"
+        "Lecturer and Consultant of Internal Medicine and Clinical Hematology at the Faculty of Medicine, Cairo University (Kasr Al-Ainy), practicing at Al Salam Hospital, Mohandessin.",
+        "Holds an MD in Internal Medicine and Hematology from Cairo University.",
+        "Clinical focus includes benign and malignant hematologic disorders (leukemia, lymphoma), anemias, bleeding and coagulation disorders, bone marrow transplantation, chemotherapy, and general internal medicine.",
+        "Over 9 years of clinical experience in hematology and internal medicine (as stated on his CliniDo profile)."
       ],
       "ar": [
-        "دكتوراه أمراض الباطنه وأمراض الدم - كلية الطب - جامعة القاهرة",
-        "حجز موعد"
+        "مدرس واستشاري أمراض الباطنة وأمراض الدم الإكلينيكية بكلية الطب جامعة القاهرة (قصر العيني)، ويعمل بمستشفى السلام بالمهندسين.",
+        "حاصل على دكتوراه (MD) في أمراض الباطنة وأمراض الدم من جامعة القاهرة.",
+        "يشمل عمله السريري أمراض الدم الحميدة والخبيثة (اللوكيميا والليمفوما)، الأنيميا، اضطرابات النزيف والتخثر، زراعة النخاع، العلاج الكيميائي، والباطنة العامة.",
+        "يمتلك خبرة تتجاوز 9 سنوات في تشخيص وعلاج أمراض الدم والباطنة العامة."
       ],
       "fr": [
-        "Maître de conférences en Médecine interne et Clinique Hématologie - Faculté de médecine — Université du Caire"
+        "Maître de conférences et consultant en médecine interne et hématologie clinique à la Faculté de médecine de l'Université du Caire (Kasr Al-Ainy), exerçant à l'hôpital Al Salam, Mohandessin.",
+        "Titulaire d'un doctorat (MD) en médecine interne et hématologie de l'Université du Caire.",
+        "Son activité clinique couvre les maladies hématologiques bénignes et malignes (leucémie, lymphome), les anémies, les troubles de la coagulation, la greffe de moelle osseuse, la chimiothérapie et la médecine interne générale.",
+        "Plus de 9 ans d'expérience clinique en hématologie et médecine interne."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Osama Kuzman — Lecturer of Internal Medicine & Clinical Hematology - Faculty of Medicine - Cairo University.",
-        "ar": "د. أسامة قزمان — دكتوراه أمراض الباطنة وأمراض الدم - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr Osama Kuzman — Maître de conférences en Médecine interne et Clinique Hématologie - Faculté de médecine — Université du Caire."
+        "en": "Dr. Osama Kuzman — Lecturer & Consultant of Internal Medicine and Clinical Hematology (MD, Cairo University) at Al Salam Hospital, Mohandessin.",
+        "ar": "د. أسامة قزمان — مدرس واستشاري أمراض الباطنة وأمراض الدم الإكلينيكية (دكتوراه جامعة القاهرة) بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Osama Kuzman — Maître de conférences et consultant en médecine interne et hématologie clinique (MD, Université du Caire) à l'hôpital Al Salam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic (Dokki / Mohandessin)",
+            "ar": "عيادة خاصة (الدقي / المهندسين)",
+            "fr": "Cabinet privé (Dokki / Mohandessin)"
+          },
+          "address": {
+            "en": "Michel Bakhoum St., Dokki, Giza",
+            "ar": "شارع ميشيل باخوم، الدقي، الجيزة",
+            "fr": "Rue Michel Bakhoum, Dokki, Gizeh"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=776",
+        "English": "https://clinido.com/ar/drprofile/1041890/29755"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -23946,16 +24660,16 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -24066,16 +24780,16 @@
     },
     "credentials": {
       "academicRank": "physician",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
         "en": "Physician",
         "ar": "طبيب",
         "fr": "Médecin"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD",
+        "ar": "دكتوراه في الطب",
+        "fr": "Doctorat (MD / PhD)"
       },
       "displayPrefix": {
         "en": "Dr.",
@@ -24086,27 +24800,39 @@
     },
     "bioLines": {
       "en": [
-        "Lecture of Cardiothoracic Surgery - Faculty of Medicine - Cairo University"
+        "Lecturer of Cardiothoracic Surgery at the Faculty of Medicine, Cairo University (Kasr Al-Ainy), practicing at Al Salam Hospital, Mohandessin.",
+        "Holds an MD / PhD (required for Egyptian university faculty Lecturer rank in Cardiothoracic Surgery).",
+        "Published research covers perioperative atrial fibrillation after CABG, chest tube drainage following bullectomy, incisional negative pressure wound therapy for median sternotomy wounds, and VSD closure techniques.",
+        "Publishes under full name David Zarif Sobhy Labeeb on ResearchGate and Google Scholar."
       ],
       "ar": [
-        "مدرس جراحة الصدر والقلب - كلية الطب - جامعة القاهرة",
-        "حجز موعد"
+        "مدرس جراحة القلب والصدر بكلية الطب جامعة القاهرة (قصر العيني)، ويمارس العمل الجراحي في مستشفى السلام بالمهندسين.",
+        "حاصل على درجة الدكتوراه في الطب (متطلب أساسي لدرجة مدرس جامعي بكلية الطب في مصر).",
+        "تتناول أبحاثه المنشورة الرجفان الأذيني بعد جراحات توصيل الشرايين التاجية، تصريف أنبوب الصدر بعد استئصال الفقاعات الرئوية، علاج جروح عظمة القص بالضغط السلبي، وتقنيات إغلاق ثقب بين البطينين.",
+        "تُنشر أبحاثه على ResearchGate وGoogle Scholar باسم David Zarif Sobhy Labeeb."
       ],
       "fr": [
-        "Lecture de Cardiothoracique Chirurgie - Faculté de médecine — Université du Caire"
+        "Maître de conférences en chirurgie cardiothoracique à la Faculté de médecine de l'Université du Caire (Kasr Al-Ainy), exerçant à l'hôpital Al Salam, Mohandessin.",
+        "Titulaire d'un doctorat en médecine (MD / PhD, requis pour le rang universitaire de maître de conférences en Égypte).",
+        "Ses publications portent sur la fibrillation auriculaire après pontage coronarien, le drainage thoracique après bullectomie, le traitement par pression négative des plaies sternotomiques et les techniques de fermeture de CIV.",
+        "Publié sous le nom complet David Zarif Sobhy Labeeb sur ResearchGate et Google Scholar."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. David Zarif — Lecture of Cardiothoracic Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د. ديفيد ظريف — مدرس جراحة الصدر والقلب - كلية الطب - جامعة القاهرة.",
-        "fr": "Dr David Zarif — Lecture de Cardiothoracique Chirurgie - Faculté de médecine — Université du Caire."
+        "en": "Dr. David Zarif — Lecturer of Cardiothoracic Surgery (MD / PhD), Faculty of Medicine, Cairo University, practicing at Al Salam Hospital, Mohandessin.",
+        "ar": "د. ديفيد ظريف — مدرس جراحة القلب والصدر (دكتوراه في الطب) بكلية الطب جامعة القاهرة، بمستشفى السلام بالمهندسين.",
+        "fr": "Dr David Zarif — Maître de conférences en chirurgie cardiothoracique (MD / PhD), Faculté de médecine, Université du Caire, exerçant à l'hôpital Al Salam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=780",
+        "English": "https://www.researchgate.net/profile/David-Zarif"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -24183,27 +24909,39 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer of Internal Medicine & Clinical Hematology - Faculty of Medicine - Tanta University"
+        "Lecturer of Internal Medicine and Clinical Hematology at the Faculty of Medicine, Tanta University, practicing at Al Salam Hospital, Mohandessin.",
+        "Appointed Lecturer at Tanta University in July 2019 (effective 26 June 2019); holds an MD / PhD in Internal Medicine and Hematology.",
+        "Prior Tanta University degrees: MBBCh (2007, Excellent with Honors) and MSc in General Internal Medicine (2012); served as Demonstrator (2012) and Assistant Lecturer (2013).",
+        "Full name: Mona Ahmed Ibrahim Naguib Aslan. Clinical and research focus covers clinical hematology and bone marrow transplantation."
       ],
       "ar": [
-        "دكتوراه أمراض الباطنه وأمراض الدم - كلية الطب - جامعة طنطا",
-        "حجز موعد"
+        "مدرس أمراض الباطنة العامة وأمراض الدم الإكلينيكية بكلية الطب جامعة طنطا، وتمارس العمل الطبي في مستشفى السلام بالمهندسين.",
+        "عُينت في درجة مدرس بجامعة طنطا في يوليو 2019 (اعتباراً من 26 يونيو 2019)، وتحمل درجة الدكتوراه في أمراض الباطنة وأمراض الدم.",
+        "حصلت على بكالوريوس الطب والجراحة من جامعة طنطا (2007، امتياز مع مرتبة الشرف) وماجستير أمراض الباطنة العامة (2012)، وعملت معيدة (2012) ومدرساً مساعداً (2013).",
+        "الاسم الكامل: منى أحمد إبراهيم نجيب أصلان. تركز على أمراض الدم الإكلينيكية وزرع النخاع العظمي."
       ],
       "fr": [
-        "Maître de conférences en Médecine interne et Clinique Hématologie - Faculté de médecine — Université de Tanta"
+        "Maître de conférences en médecine interne et hématologie clinique à la Faculté de médecine de l'Université de Tanta, exerçant à l'hôpital Al Salam, Mohandessin.",
+        "Nommée maître de conférences à l'Université de Tanta en juillet 2019 (à compter du 26 juin 2019) ; titulaire d'un doctorat (MD / PhD) en médecine interne et hématologie.",
+        "Diplômes antérieurs à l'Université de Tanta : MBBCh (2007, mention excellent avec honneurs) et MSc en médecine interne générale (2012) ; ancienne assistante (2012) et maître-assistante (2013).",
+        "Nom complet : Mona Ahmed Ibrahim Naguib Aslan. Domaines cliniques et de recherche : hématologie clinique et greffe de moelle osseuse."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Mona Ahmed Aslan — Lecturer of Internal Medicine & Clinical Hematology - Faculty of Medicine - Tanta University.",
-        "ar": "د. منى أحمد اصلان — دكتوراه أمراض الباطنة وأمراض الدم - كلية الطب - جامعة طنطا.",
-        "fr": "Dr Mona Ahmed Aslan — Maître de conférences en Médecine interne et Clinique Hématologie - Faculté de médecine — Université de Tanta."
+        "en": "Dr. Mona Ahmed Aslan — Lecturer of Internal Medicine and Clinical Hematology (MD / PhD), Faculty of Medicine, Tanta University, practicing at Al Salam Hospital, Mohandessin.",
+        "ar": "د. منى أحمد أصلان — مدرس أمراض الباطنة وأمراض الدم الإكلينيكية (دكتوراه في الطب) بكلية الطب جامعة طنطا، بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Mona Ahmed Aslan — Maître de conférences en médecine interne et hématologie clinique (MD / PhD), Faculté de médecine, Université de Tanta, exerçant à l'hôpital Al Salam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "https://tdb2.tanta.edu.eg/staff/ProfInfo.aspx?staff_id=5028",
+        "English": "https://www.researchgate.net/profile/Mona-Aslan"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -24440,27 +25178,36 @@
     },
     "bioLines": {
       "en": [
-        "Lecturer & Consultant of Dermatology - Faculty of Medicine - Zagazig University"
+        "Lecturer and Consultant of Dermatology at the Faculty of Medicine, Zagazig University, practicing at Al Salam Hospital, Mohandessin.",
+        "Holds an MD / PhD (required for Egyptian university faculty Lecturer rank in Dermatology, Venereology, and Andrology).",
+        "Peer-reviewed PubMed publications focus on atrophic acne scars (polycaprolactone threads), plaque psoriasis (botulinum toxin-A vs. 5-fluorouracil), and lichen planus biomarkers."
       ],
       "ar": [
-        "مدرس واستشاري الأمراض الجلدية - كلية الطب - جامعة الزقازيق",
-        "حجز موعد"
+        "مدرس واستشاري الأمراض الجلدية والتناسلية بكلية الطب جامعة الزقازيق، وتمارس العمل الطبي في مستشفى السلام بالمهندسين.",
+        "حاصلة على درجة الدكتوراه في الطب (متطلب أساسي لدرجة مدرس جامعي بكلية الطب في مصر).",
+        "تتناول أبحاثها المحكمة المنشورة على PubMed علاج ندبات حب الشباب الضامرة (خيوط البولي كابرولاكتون)، والصدفية اللويحية، والمؤشرات الحيوية للحزاز المسطح."
       ],
       "fr": [
-        "Maître de conférences et Consultant en Dermatologie - Faculté de médecine — Université de Zagazig"
+        "Maître de conférences et consultante en dermatologie à la Faculté de médecine de l'Université de Zagazig, exerçant à l'hôpital Al Salam, Mohandessin.",
+        "Titulaire d'un doctorat en médecine (MD / PhD, requis pour le rang universitaire de maître de conférences en Égypte).",
+        "Ses publications indexées sur PubMed portent sur les cicatrices d'acné atrophiques (fils de polycaprolactone), le psoriasis en plaques et les biomarqueurs du lichen plan."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Mai Ahmed Samir — Lecturer & Consultant of Dermatology - Faculty of Medicine - Zagazig University.",
-        "ar": "د. مى أحمد سمير — مدرس واستشاري الأمراض الجلدية - كلية الطب - جامعة الزقازيق.",
-        "fr": "Dr Mai Ahmed Samir — Maître de conférences et Consultant en Dermatologie - Faculté de médecine — Université de Zagazig."
+        "en": "Dr. Mai Ahmed Samir — Lecturer & Consultant of Dermatology (MD / PhD), Faculty of Medicine, Zagazig University, practicing at Al Salam Hospital, Mohandessin.",
+        "ar": "د. مي أحمد سمير — مدرس واستشاري الأمراض الجلدية (دكتوراه في الطب) بكلية الطب جامعة الزقازيق، بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Mai Ahmed Samir — Maître de conférences et consultante en dermatologie (MD / PhD), Faculté de médecine, Université de Zagazig, exerçant à l'hôpital Al Salam, Mohandessin."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=788",
+        "English": "https://pubmed.ncbi.nlm.nih.gov/37720200/"
+      }
     },
     "scheduleRows": {
       "en": [
@@ -24938,31 +25685,57 @@
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "New Giza University"
     },
     "bioLines": {
       "en": [
-        "Lecturer of general surgery - Faculty of Medicine - New Giza University"
+        "Lecturer and Consultant of General Surgery at the Faculty of Medicine, New Giza University, practicing at Al Salam Hospital, Mohandessin.",
+        "Holds an MD / PhD (required for Egyptian university faculty Lecturer rank in General Surgery).",
+        "Passed the UEMS European Board Examination in General Surgery (2022, listed as Andrew (Talaat) Fahiem); Vezeeta profile also notes FRCS (England) and European Association for Endoscopic Surgery membership.",
+        "Clinical focus includes general surgery, gastrointestinal laparoscopic surgery, and bariatric surgery."
       ],
       "ar": [
-        "مدرس جراحة عامة - كلية الطب - جامعة الجيزة الجديدة",
-        "حجز موعد"
+        "مدرس واستشاري الجراحة العامة بكلية الطب جامعة الجيزة الجديدة، ويمارس العمل الجراحي في مستشفى السلام بالمهندسين.",
+        "حاصل على درجة الدكتوراه في الطب (متطلب أساسي لدرجة مدرس جامعي بكلية الطب في مصر).",
+        "اجتاز امتحان البورد الأوروبي في الجراحة العامة UEMS عام 2022 (مُدرج باسم Andrew (Talaat) Fahiem)؛ ويذكر ملفه على فيزيتا زمالة الكلية الملكية للجراحين بإنجلترا (FRCS) وعضوية الجمعية الأوروبية لجراحي المناظير.",
+        "يركز عمله السريري على الجراحة العامة، وجراحات مناظير الجهاز الهضمي، وجراحات السمنة."
       ],
       "fr": [
-        "Maître de conférences en Chirurgie générale - Faculté de médecine - New Giza University"
+        "Maître de conférences et consultant en chirurgie générale à la Faculté de médecine de l'Université de New Giza, exerçant à l'hôpital Al Salam, Mohandessin.",
+        "Titulaire d'un doctorat en médecine (MD / PhD, requis pour le rang universitaire de maître de conférences en Égypte).",
+        "Reçu à l'examen du Conseil européen de chirurgie générale (UEMS, 2022, inscrit sous Andrew (Talaat) Fahiem) ; son profil Vezeeta mentionne également le titre FRCS (Angleterre) et son affiliation à l'Association européenne de chirurgie endoscopique.",
+        "Activité clinique axée sur la chirurgie générale, la chirurgie laparoscopique digestive et la chirurgie bariatrique."
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Andrew Talaat Helmy — Lecturer of general surgery - Faculty of Medicine - New Giza University.",
-        "ar": "د. اندرو طلعت حلمي — مدرس جراحة عامة - كلية الطب - جامعة الجيزة الجديدة.",
-        "fr": "Dr Andrew Talaat Helmy — Maître de conférences en Chirurgie générale - Faculté de médecine - New Giza University."
+        "en": "Dr. Andrew Talaat Helmy — Lecturer & Consultant of General Surgery (MD / PhD), Faculty of Medicine, New Giza University, practicing at Al Salam Hospital, Mohandessin.",
+        "ar": "د. أندرو طلعت حلمي — مدرس واستشاري الجراحة العامة (دكتوراه في الطب) بكلية الطب جامعة الجيزة الجديدة، بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Andrew Talaat Helmy — Maître de conférences et consultant en chirurgie générale (MD / PhD), Faculté de médecine, Université de New Giza, exerçant à l'hôpital Al Salam, Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic (Dokki / Mohandessin)",
+            "ar": "عيادة خاصة (الدقي / المهندسين)",
+            "fr": "Cabinet privé (Dokki / Mohandessin)"
+          },
+          "address": {
+            "en": "Batal Ahmed Abdel Aziz St., Dokki / Mohandessin, Giza",
+            "ar": "شارع البطل أحمد عبد العزيز، الدقي / المهندسين، الجيزة",
+            "fr": "Rue Batal Ahmed Abdel Aziz, Dokki / Mohandessin, Gizeh"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=797",
+        "English": "https://www.uems.eu/alumni/page/26"
+      }
     },
     "scheduleRows": {
       "en": [

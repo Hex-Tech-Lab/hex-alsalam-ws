@@ -68,11 +68,14 @@ describe("jsonHospitalRepository", () => {
         "Physical Therapy Degree"
       );
     }
-    for (const id of [46, 66, 247, 279, 549, 695, 775]) {
+    for (const id of [46, 247, 279, 549, 695, 775]) {
       expect(jsonHospitalRepository.getDoctor(id)?.credentials?.degreeLabel.en).toBe(
         "Dental Degree (BDS)"
       );
     }
+    expect(jsonHospitalRepository.getDoctor(66)?.credentials?.degreeLabel.en).toBe(
+      "MSc Oral & Maxillofacial Surgery"
+    );
     expect(jsonHospitalRepository.getDoctor(539)?.credentials?.academicDegree).toBe("MD_PhD");
     expect(jsonHospitalRepository.getDoctor(539)?.credentials?.university).toBe("Cairo University");
     expect(jsonHospitalRepository.getDoctor(251)?.credentials?.university).toBe("Paris University");
@@ -95,5 +98,31 @@ describe("jsonHospitalRepository", () => {
     expect(deptSummaries).toHaveLength(41);
     expect("description" in deptSummaries[0]).toBe(false);
     expect(typeof deptSummaries[0].linkedDocCount).toBe("number");
+  });
+
+  it("never leaves academicDegree Unspecified when a verified bio cites PhD, MD, Fellowship, or MSc", () => {
+    const docs = jsonHospitalRepository.listDoctors({ deepOnly: true });
+    const offenders: string[] = [];
+    for (const d of docs) {
+      if (d.credentials?.academicDegree !== "Unspecified") continue;
+      const text = [
+        d.title.en,
+        d.title.ar,
+        ...d.bioLines.en,
+        ...d.bioLines.ar,
+        d.structuredBio?.summary.en ?? "",
+        d.structuredBio?.summary.ar ?? "",
+      ].join(" ");
+      if (
+        /\b(ph\.?d\.?|doctorate|m\.?d\.?|doctor\s+of\s+medicine|mrcp|frcs|frcp|frcpedin|mrcog|fipp|febot|ebopras|fecsm|ffsted|m\.?sc\.?|master'?s?\s+(degree|in|of))\b|دكتوراه|دكتوراة|ماجستير|زمالة|الزمالة|بورد\s+(طبي|عربي|أوروبي)/i.test(
+          text
+        )
+      ) {
+        offenders.push(`${d.docCd}:${d.name.en}`);
+      }
+    }
+    expect(offenders).toEqual([]);
+    expect(jsonHospitalRepository.getDoctor(513)?.credentials?.academicDegree).toBe("MD_PhD");
+    expect(jsonHospitalRepository.getDoctor(513)?.credentials?.degreeLabel.ar).toContain("دكتوراه");
   });
 });

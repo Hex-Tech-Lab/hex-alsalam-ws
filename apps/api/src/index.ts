@@ -72,6 +72,20 @@ function requireAdmin(authHeader: string | undefined, env: Env): boolean {
   return Boolean(env.ADMIN_API_KEY && authHeader === env.ADMIN_API_KEY);
 }
 
+app.get("/", (c) =>
+  c.json({
+    ok: true,
+    service: "hex-alsalam-api",
+    status: "live",
+    endpoints: {
+      health: "/api/health",
+      doctorSchedules: "/api/schedules/:docCd",
+      bookings: "POST /api/bookings",
+      adminState: "GET /api/admin/state (X-Admin-Key required)",
+    },
+  })
+);
+
 app.get("/api/health", (c) =>
   c.json({
     ok: true,
