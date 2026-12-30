@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Pass 14 Visual &amp; Mobile Overhaul Report — hex-alsalam-ws</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; line-height: 1.55; max-width: 960px; margin: 0 auto; padding: 28px 20px; background: #f8fafc; color: #0f172a; }
+  h1, h2 { color: #0f766e; letter-spacing: -0.02em; }
+  .meta { font-size: 0.9rem; color: #475569; margin-bottom: 20px; }
+  .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 18px 20px; margin-bottom: 18px; }
+  ul { margin: 8px 0 0; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e2e8f0; }
+  .pass { color: #047857; font-weight: 600; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85em; background: #f1f5f9; padding: 1px 5px; border-radius: 4px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #07111c; color: #e2e8f0; }
+    .card { background: #0f1d2e; border-color: #1e293b; }
+    h1, h2 { color: #5eead4; }
+    .meta, th { color: #94a3b8; }
+    td, th { border-color: #1e293b; }
+    code { background: #1e293b; color: #e2e8f0; }
+    .pass { color: #34d399; }
+  }
+</style>
+</head>
+<body>
+<h1>Pass 14 Visual &amp; Mobile Overhaul Report — hex-alsalam-ws</h1>
+<div class="meta">
+  Date: 2026-12-31 00:11 EET · Commit: <code>9fa34f5</code> ·
+  Live: <a href="https://alsalam.getvintel.com">https://alsalam.getvintel.com</a> (CF Pages <code>43705079</code>)
+</div>
+
+<div class="card">
+<h2>1. Delivered in Pass 14</h2>
+<ul>
+  <li>Asymmetric editorial split hero with dark-emerald Mohandessin Command Card (<code>ER Open Now · 24/7</code>, 3 featured real-photo consultants, direct Clinics &amp; Directions CTAs) — eliminates empty AR left half.</li>
+  <li>Unified live Fuse.js hero search dropdown across Insurance, Clinics/Services, and Doctors with exact-match category priority (<code>AXA</code> surfaces Insurance #1) and fixed localized <code>Search</code> / <code>بحث</code> / <code>Rechercher</code> button.</li>
+  <li>True sticky animated Zoom-Scroll campus showcase (<code>HospitalZoomShowcase.tsx</code>) with GPU-only transforms and reduced-motion support; compact static card on mobile.</li>
+  <li>Replaced all 51 legacy hotlinked CGI department stock images with zero-CGI architectural <code>SpecialtyIconTile.tsx</code> backed by 27 official Lucide medical icons from <code>@iconify-json/lucide</code> (<code>Dental Clinics</code> fixed to <code>DENTAL CARE</code> smile icon).</li>
+  <li>Mobile compact pagination (8 clinics / 12 insurers initially on small screens) + 4-tap Mobile Quick-Jump Dock (<code>15745</code>, <code>Clinics</code>, <code>Doctors</code>, <code>Insurance</code>).</li>
+  <li>Egypt-first WhatsApp &amp; SMS confirmation handoffs on booking and contact forms (zero fabricated phone numbers).</li>
+  <li>Deepened light-mode gold wordmark contrast in <code>globals.css</code>.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>2. ExpanPress Isolation &amp; SMS / 21st.dev Audit</h2>
+<ul>
+  <li>ExpanPress (<code>hex-expan</code>) uses <code>SUPABASE_*</code>, <code>RESEND_API_KEY</code>, <code>UPSTASH_REDIS_*</code>, EU <code>QSTASH_*</code> (1,302 req/30d), <code>UPSTASH_BLOB_TOKEN</code>, <code>@sentry/nextjs</code>, Vercel. Zero ExpanPress quotas, queues, or Design Bug Bot reviews touched.</li>
+  <li>Idle US-East-1 QStash (<code>51dfba7c</code>) has 0 req/30d, 0 schedules/queues/topics; moving to team <code>hex-alsalam</code> requires a payment method on the team. Webhook route <code>POST /api/webhooks/booking-created</code> not yet added.</li>
+  <li><code>hex-diva</code> mentions SMS only conceptually in <code>docs/WORKFLOWS.md</code>; no SMS SDK or API key found in any local repo.</li>
+  <li><code>21st.dev</code> MCP registered in <code>~/.claude.json</code> and shared <code>~/.gemini/config/mcp_config.json</code>. Zero Design Bug Bot reviews spent.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>3. Verification Evidence</h2>
+<table>
+<thead><tr><th>Check</th><th>Result</th><th>Detail</th></tr></thead>
+<tbody>
+<tr><td><code>pnpm freeze:check</code> &amp; <code>audit:artas</code></td><td class="pass">PASS</td><td>4 manifests, 36 pins, 0 drift, 0 findings</td></tr>
+<tr><td><code>pnpm type-check</code> / <code>pnpm lint</code></td><td class="pass">PASS</td><td>0 errors / 0 warnings</td></tr>
+<tr><td><code>pnpm test</code> (Vitest)</td><td class="pass">PASS</td><td>3/3 files, 14/14 tests</td></tr>
+<tr><td><code>pnpm build</code> (Next.js)</td><td class="pass">PASS</td><td>758/758 static pages in 19.0s</td></tr>
+<tr><td>CF Pages deploy</td><td class="pass">PASS</td><td>4547 uploaded + 310 cached (429s) &rarr; <code>43705079</code></td></tr>
+<tr><td>Live Playwright feature checks</td><td class="pass">PASS</td><td>0 hotlinks, AXA #1 in dropdown, Dental Care icon, Zoom-Scroll, AR split, 0 errors</td></tr>
+</tbody>
+</table>
+</div>
+</body>
+</html>
