@@ -1,19 +1,72 @@
 "use client";
 
+import type { Locale } from "@hex-alsalam/domain/types";
 import { Icon } from "@/components/AppIcon";
+
+type CategoryKey =
+  | "dental"
+  | "heart"
+  | "neuro"
+  | "msk"
+  | "pediatrics"
+  | "women"
+  | "eye"
+  | "ent"
+  | "oncology"
+  | "renal"
+  | "digestive"
+  | "respiratory"
+  | "skin"
+  | "lab"
+  | "imaging"
+  | "critical"
+  | "surgery"
+  | "internal"
+  | "diagnostic"
+  | "clinic";
+
+const CATEGORY_LABELS: Record<CategoryKey, Record<Locale, string>> = {
+  dental: { en: "Dental Care", ar: "طب الأسنان", fr: "Dentaire" },
+  heart: { en: "Heart & Vascular", ar: "القلب والأوعية", fr: "Cœur & Vasculaire" },
+  neuro: { en: "Neuro & Spine", ar: "المخ والأعصاب", fr: "Neuro & Rachis" },
+  msk: { en: "Musculoskeletal", ar: "العظام والمفاصل", fr: "Orthopédie" },
+  pediatrics: { en: "Pediatrics", ar: "طب الأطفال", fr: "Pédiatrie" },
+  women: { en: "Women's Care", ar: "صحة المرأة", fr: "Femme & Maternité" },
+  eye: { en: "Ophthalmology", ar: "طب العيون", fr: "Ophtalmologie" },
+  ent: { en: "ENT & Speech", ar: "أنف وأذن وتخاطب", fr: "ORL & Phoniatrie" },
+  oncology: { en: "Oncology", ar: "الأورام", fr: "Oncologie" },
+  renal: { en: "Renal & Urology", ar: "الكلى والمسالك", fr: "Néphro & Urologie" },
+  digestive: { en: "Digestive & Liver", ar: "الجهاز الهضمي", fr: "Gastro & Foie" },
+  respiratory: { en: "Respiratory", ar: "الصدر والتنفس", fr: "Pneumologie" },
+  skin: { en: "Skin & Aesthetics", ar: "الجلدية والتجميل", fr: "Dermato & Esthétique" },
+  lab: { en: "Laboratory", ar: "المعامل والتحاليل", fr: "Laboratoire" },
+  imaging: { en: "Imaging", ar: "الأشعة والتصوير", fr: "Imagerie" },
+  critical: { en: "Critical Care", ar: "الطوارئ والعناية", fr: "Soins critiques" },
+  surgery: { en: "Surgery", ar: "الجراحة", fr: "Chirurgie" },
+  internal: { en: "Internal Medicine", ar: "الباطنة والغدد", fr: "Médecine interne" },
+  diagnostic: { en: "Diagnostic", ar: "تشخيصي", fr: "Diagnostic" },
+  clinic: { en: "Clinic", ar: "عيادة خارجية", fr: "Clinique" },
+};
 
 interface SpecialtyMeta {
   icon: string;
   accent: string;
-  category: string;
+  categoryKey: CategoryKey;
 }
 
 const DEFAULT_META: SpecialtyMeta = {
   icon: "lucide:hospital",
-  accent: "from-teal-500/18 via-cyan-500/10 to-slate-100 text-teal-800 dark:from-teal-500/22 dark:via-cyan-500/10 dark:to-slate-900/90 dark:text-teal-200",
-  category: "CLINIC",
+  accent:
+    "from-teal-500/18 via-cyan-500/10 to-slate-100 text-teal-800 dark:from-teal-500/22 dark:via-cyan-500/10 dark:to-slate-900/90 dark:text-teal-200",
+  categoryKey: "clinic",
 };
 
+/**
+ * Resolves icon & localized category pill.
+ * Checks specific clinical sub-specialties BEFORE broad age groups ("pediatr")
+ * so Pediatric GI, Pediatric Surgery, Pediatric Cardiology, and Pediatric Dentist
+ * each receive a distinct visual identity instead of repeating "PEDIATRICS".
+ */
 function resolveSpecialtyMeta(titleEn: string, type: "clinic" | "service"): SpecialtyMeta {
   const s = titleEn.toLowerCase();
   if (/\b(dent|oral|maxillo)/.test(s)) {
@@ -21,15 +74,15 @@ function resolveSpecialtyMeta(titleEn: string, type: "clinic" | "service"): Spec
       icon: "lucide:smile",
       accent:
         "from-emerald-500/16 via-teal-500/8 to-slate-100 text-emerald-900 dark:from-emerald-500/22 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-emerald-200",
-      category: "DENTAL CARE",
+      categoryKey: "dental",
     };
   }
-  if (/cardio|heart|vascular/.test(s)) {
+  if (/cardio|cardiac|heart|vascular/.test(s)) {
     return {
       icon: "lucide:heart-pulse",
       accent:
         "from-rose-500/16 via-teal-500/8 to-slate-100 text-rose-800 dark:from-rose-500/22 dark:via-rose-900/10 dark:to-slate-900/90 dark:text-rose-200",
-      category: type === "service" ? "DIAGNOSTIC" : "HEART & VASCULAR",
+      categoryKey: type === "service" ? "diagnostic" : "heart",
     };
   }
   if (/neuro|brain|psych|spine|spinal/.test(s)) {
@@ -37,63 +90,15 @@ function resolveSpecialtyMeta(titleEn: string, type: "clinic" | "service"): Spec
       icon: "lucide:brain",
       accent:
         "from-indigo-500/16 via-cyan-500/8 to-slate-100 text-indigo-800 dark:from-indigo-500/22 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-indigo-200",
-      category: "NEURO & SPINE",
+      categoryKey: "neuro",
     };
   }
-  if (/ortho|bone|joint|rheumat|hand|microsurg|physical|rehab|pain/.test(s)) {
+  if (/ortho|bone|joint|rheumat|hand|microsurg|physical|physio|rehab|pain/.test(s)) {
     return {
       icon: "lucide:bone",
       accent:
         "from-sky-500/16 via-teal-500/8 to-slate-100 text-sky-900 dark:from-sky-500/22 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-sky-200",
-      category: "MUSCULOSKELETAL",
-    };
-  }
-  if (/pediatr|child|neonat/.test(s)) {
-    return {
-      icon: "lucide:baby",
-      accent:
-        "from-amber-500/18 via-teal-500/8 to-slate-100 text-amber-900 dark:from-amber-500/22 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-amber-200",
-      category: "PEDIATRICS",
-    };
-  }
-  if (/gyn|obstet|matern|women|fertil|ivf/.test(s)) {
-    return {
-      icon: "lucide:heart",
-      accent:
-        "from-pink-500/14 via-teal-500/8 to-slate-100 text-pink-900 dark:from-pink-500/20 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-pink-200",
-      category: "WOMEN'S CARE",
-    };
-  }
-  if (/ophthal|eye/.test(s)) {
-    return {
-      icon: "lucide:eye",
-      accent:
-        "from-cyan-500/18 via-teal-500/8 to-slate-100 text-cyan-900 dark:from-cyan-500/24 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-cyan-200",
-      category: "OPHTHALMOLOGY",
-    };
-  }
-  if (/\bent\b|\b(ear|nose|throat|phoni|audiol|speech|otolaryng)/.test(s)) {
-    return {
-      icon: "lucide:ear",
-      accent:
-        "from-teal-500/18 via-emerald-500/8 to-slate-100 text-teal-900 dark:from-teal-500/24 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-teal-200",
-      category: "ENT & SPEECH",
-    };
-  }
-  if (/oncol|tumor|cancer/.test(s)) {
-    return {
-      icon: "lucide:ribbon",
-      accent:
-        "from-violet-500/16 via-teal-500/8 to-slate-100 text-violet-900 dark:from-violet-500/22 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-violet-200",
-      category: "ONCOLOGY",
-    };
-  }
-  if (/urol|kidney|nephr|dialys/.test(s)) {
-    return {
-      icon: "lucide:droplets",
-      accent:
-        "from-blue-500/16 via-cyan-500/8 to-slate-100 text-blue-900 dark:from-blue-500/22 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-blue-200",
-      category: "RENAL & UROLOGY",
+      categoryKey: "msk",
     };
   }
   if (/gastro|hepato|liver|endoscop|digest/.test(s)) {
@@ -101,7 +106,47 @@ function resolveSpecialtyMeta(titleEn: string, type: "clinic" | "service"): Spec
       icon: "lucide:activity",
       accent:
         "from-teal-500/16 via-sky-500/8 to-slate-100 text-teal-900 dark:from-teal-500/24 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-teal-200",
-      category: "DIGESTIVE & LIVER",
+      categoryKey: "digestive",
+    };
+  }
+  if (/oncol|tumor|cancer/.test(s)) {
+    return {
+      icon: "lucide:ribbon",
+      accent:
+        "from-violet-500/16 via-teal-500/8 to-slate-100 text-violet-900 dark:from-violet-500/22 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-violet-200",
+      categoryKey: "oncology",
+    };
+  }
+  if (/urol|kidney|nephr|dialys/.test(s)) {
+    return {
+      icon: "lucide:droplets",
+      accent:
+        "from-blue-500/16 via-cyan-500/8 to-slate-100 text-blue-900 dark:from-blue-500/22 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-blue-200",
+      categoryKey: "renal",
+    };
+  }
+  if (/ophthal|eye/.test(s)) {
+    return {
+      icon: "lucide:eye",
+      accent:
+        "from-cyan-500/18 via-teal-500/8 to-slate-100 text-cyan-900 dark:from-cyan-500/24 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-cyan-200",
+      categoryKey: "eye",
+    };
+  }
+  if (/\bent\b|\b(ear|nose|throat|phoni|audiol|speech|otolaryng|laryn)/.test(s)) {
+    return {
+      icon: "lucide:ear",
+      accent:
+        "from-teal-500/18 via-emerald-500/8 to-slate-100 text-teal-900 dark:from-teal-500/24 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-teal-200",
+      categoryKey: "ent",
+    };
+  }
+  if (/gyn|obstet|matern|women|fertil|ivf/.test(s)) {
+    return {
+      icon: "lucide:heart",
+      accent:
+        "from-pink-500/14 via-teal-500/8 to-slate-100 text-pink-900 dark:from-pink-500/20 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-pink-200",
+      categoryKey: "women",
     };
   }
   if (/chest|pulmo|respir|thorac|asthma/.test(s)) {
@@ -109,7 +154,7 @@ function resolveSpecialtyMeta(titleEn: string, type: "clinic" | "service"): Spec
       icon: "lucide:wind",
       accent:
         "from-cyan-500/16 via-blue-500/8 to-slate-100 text-cyan-900 dark:from-cyan-500/22 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-cyan-200",
-      category: "RESPIRATORY",
+      categoryKey: "respiratory",
     };
   }
   if (/dermat|skin|plastic|cosmet|aesthetic/.test(s)) {
@@ -117,7 +162,7 @@ function resolveSpecialtyMeta(titleEn: string, type: "clinic" | "service"): Spec
       icon: "lucide:sparkles",
       accent:
         "from-teal-500/16 via-amber-500/8 to-slate-100 text-teal-900 dark:from-teal-500/22 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-teal-200",
-      category: "SKIN & AESTHETICS",
+      categoryKey: "skin",
     };
   }
   if (/haemat|hemat|blood|lab|pathol/.test(s)) {
@@ -125,15 +170,15 @@ function resolveSpecialtyMeta(titleEn: string, type: "clinic" | "service"): Spec
       icon: "lucide:test-tubes",
       accent:
         "from-rose-500/14 via-slate-100 to-slate-100 text-rose-900 dark:from-rose-500/20 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-rose-200",
-      category: "LABORATORY",
+      categoryKey: "lab",
     };
   }
-  if (/radio|imaging|x-?ray|mri|ct|ultra|scan/.test(s)) {
+  if (/\b(radio|imaging|x-?ray|mri|ct|ultra|scan)\b|radiology|ultrasound|ultrason|duplex/.test(s)) {
     return {
       icon: "lucide:scan-line",
       accent:
         "from-cyan-500/20 via-indigo-500/8 to-slate-100 text-cyan-950 dark:from-cyan-500/26 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-cyan-200",
-      category: "IMAGING",
+      categoryKey: "imaging",
     };
   }
   if (/emerg|icu|critical|intens|ambulance/.test(s)) {
@@ -141,7 +186,7 @@ function resolveSpecialtyMeta(titleEn: string, type: "clinic" | "service"): Spec
       icon: "lucide:ambulance",
       accent:
         "from-rose-500/18 via-orange-500/10 to-slate-100 text-rose-900 dark:from-rose-500/24 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-rose-200",
-      category: "CRITICAL CARE",
+      categoryKey: "critical",
     };
   }
   if (/surg|anest/.test(s)) {
@@ -149,7 +194,15 @@ function resolveSpecialtyMeta(titleEn: string, type: "clinic" | "service"): Spec
       icon: "lucide:scissors",
       accent:
         "from-teal-500/18 via-slate-200/50 to-slate-100 text-teal-900 dark:from-teal-500/24 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-teal-200",
-      category: "SURGERY",
+      categoryKey: "surgery",
+    };
+  }
+  if (/pediatr|child|neonat/.test(s)) {
+    return {
+      icon: "lucide:baby",
+      accent:
+        "from-amber-500/18 via-teal-500/8 to-slate-100 text-amber-900 dark:from-amber-500/22 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-amber-200",
+      categoryKey: "pediatrics",
     };
   }
   if (/endocr|diabet|thyroid|nutrition|internal|family|general|fever|immun/.test(s)) {
@@ -157,7 +210,7 @@ function resolveSpecialtyMeta(titleEn: string, type: "clinic" | "service"): Spec
       icon: "lucide:stethoscope",
       accent:
         "from-teal-500/16 via-cyan-500/8 to-slate-100 text-teal-900 dark:from-teal-500/22 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-teal-200",
-      category: "INTERNAL MEDICINE",
+      categoryKey: "internal",
     };
   }
   if (type === "service") {
@@ -165,7 +218,7 @@ function resolveSpecialtyMeta(titleEn: string, type: "clinic" | "service"): Spec
       icon: "lucide:microscope",
       accent:
         "from-cyan-500/18 via-teal-500/8 to-slate-100 text-cyan-900 dark:from-cyan-500/24 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-cyan-200",
-      category: "DIAGNOSTIC",
+      categoryKey: "diagnostic",
     };
   }
   return DEFAULT_META;
@@ -174,23 +227,24 @@ function resolveSpecialtyMeta(titleEn: string, type: "clinic" | "service"): Spec
 interface SpecialtyIconTileProps {
   titleEn: string;
   type: "clinic" | "service";
+  locale?: Locale;
   size?: "card" | "hero";
   className?: string;
 }
 
 /**
- * Clean zero-CGI architectural specialty visual tile.
- * Replaces legacy hotlinked stock banners with crisp, instant-load,
- * light/dark calibrated Lucide iconography and subtle editorial gradients.
+ * Clean zero-CGI architectural specialty visual tile with localized EN/AR/FR badge.
  */
 export function SpecialtyIconTile({
   titleEn,
   type,
+  locale = "en",
   size = "card",
   className = "",
 }: SpecialtyIconTileProps) {
   const meta = resolveSpecialtyMeta(titleEn, type);
   const iconSize = size === "hero" ? 44 : 26;
+  const label = CATEGORY_LABELS[meta.categoryKey][locale];
 
   return (
     <div
@@ -207,8 +261,8 @@ export function SpecialtyIconTile({
         className="pointer-events-none absolute -end-2 -top-2 h-16 w-16 rounded-full border border-current/10"
       />
 
-      <span className="relative z-10 inline-flex w-fit items-center rounded border border-current/15 bg-white/70 px-2 py-0.5 font-mono text-[10px] font-semibold tracking-wider uppercase backdrop-blur-sm dark:bg-slate-950/40">
-        {meta.category}
+      <span className="relative z-10 inline-flex w-fit items-center rounded border border-current/15 bg-white/70 px-2 py-0.5 text-[10px] font-semibold tracking-wide backdrop-blur-sm dark:bg-slate-950/40">
+        {label}
       </span>
 
       <div className="relative z-10 flex items-end justify-between">

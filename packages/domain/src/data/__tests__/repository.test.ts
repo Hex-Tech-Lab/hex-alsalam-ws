@@ -125,4 +125,18 @@ describe("jsonHospitalRepository", () => {
     expect(jsonHospitalRepository.getDoctor(513)?.credentials?.academicDegree).toBe("MD_PhD");
     expect(jsonHospitalRepository.getDoctor(513)?.credentials?.degreeLabel.ar).toContain("دكتوراه");
   });
+
+  it("enforces unique IDs within every entity list (clinics, services, doctors, contractors)", () => {
+    const clinics = jsonHospitalRepository.listDepartments("clinic");
+    const services = jsonHospitalRepository.listDepartments("service");
+    const doctors = jsonHospitalRepository.listDoctors({ deepOnly: false });
+    const deepDoctors = jsonHospitalRepository.listDoctors({ deepOnly: true });
+    const contractors = jsonHospitalRepository.listContractors();
+
+    expect(new Set(clinics.map((c) => c.depCd)).size).toBe(clinics.length);
+    expect(new Set(services.map((s) => s.depCd)).size).toBe(services.length);
+    expect(new Set(doctors.map((d) => d.docCd)).size).toBe(doctors.length);
+    expect(new Set(deepDoctors.map((d) => d.docCd)).size).toBe(deepDoctors.length);
+    expect(new Set(contractors.map((c) => c.slug)).size).toBe(contractors.length);
+  });
 });

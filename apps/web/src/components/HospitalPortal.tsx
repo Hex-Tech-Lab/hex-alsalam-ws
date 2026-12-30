@@ -990,7 +990,7 @@ export function HospitalPortal({
                     hideOnMobile ? "hidden sm:flex" : "flex"
                   }`}
                 >
-                  <SpecialtyIconTile titleEn={dept.title.en} type={dept.type} size="card" />
+                  <SpecialtyIconTile titleEn={dept.title.en} type={dept.type} locale={locale} size="card" />
                   <div className="flex flex-1 flex-col justify-between p-4">
                     <div>
                       <h3 className="font-heading line-clamp-2 text-sm font-semibold text-slate-950 group-hover:text-teal-800 dark:text-white dark:group-hover:text-teal-300">

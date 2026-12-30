@@ -107,6 +107,7 @@ export function DepartmentDetailView({
               <SpecialtyIconTile
                 titleEn={department.title.en}
                 type={department.type}
+                locale={locale}
                 size="hero"
               />
             </div>

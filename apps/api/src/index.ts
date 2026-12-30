@@ -5,8 +5,9 @@ import { drizzle } from "drizzle-orm/neon-http";
 import { and, desc, eq } from "drizzle-orm";
 import { Ratelimit } from "@upstash/ratelimit";
 import { Redis } from "@upstash/redis";
-import { Client as QStashClient } from "@upstash/qstash";
+import { Client as QStashClient, Receiver as QStashReceiver } from "@upstash/qstash";
 import { z } from "zod";
+import { sendWhySms } from "./whysms";
 import * as schema from "@hex-alsalam/domain/schema";
 import {
   AppointmentStatusSchema,
@@ -20,6 +21,11 @@ interface Env {
   UPSTASH_REDIS_REST_URL?: string;
   UPSTASH_REDIS_REST_TOKEN?: string;
   QSTASH_TOKEN?: string;
+  QSTASH_URL?: string;
+  QSTASH_CURRENT_SIGNING_KEY?: string;
+  QSTASH_NEXT_SIGNING_KEY?: string;
+  WHYSMS_API_TOKEN?: string;
+  WHYSMS_SENDER_ID?: string;
   ADMIN_API_KEY?: string;
   ALLOWED_ORIGIN: string;
   BOOKING_NOTIFY_EMAIL: string;
@@ -93,6 +99,7 @@ app.get("/api/health", (c) =>
     dbConfigured: Boolean(c.env.DATABASE_URL),
     redisConfigured: Boolean(c.env.UPSTASH_REDIS_REST_URL && c.env.UPSTASH_REDIS_REST_TOKEN),
     qstashConfigured: Boolean(c.env.QSTASH_TOKEN),
+    smsConfigured: Boolean(c.env.WHYSMS_API_TOKEN),
   })
 );
 
@@ -201,14 +208,91 @@ app.post("/api/bookings", async (c) => {
   });
 
   if (c.env.QSTASH_TOKEN) {
-    const qstash = new QStashClient({ token: c.env.QSTASH_TOKEN });
+    const qstash = new QStashClient({
+      token: c.env.QSTASH_TOKEN,
+      ...(c.env.QSTASH_URL ? { baseUrl: c.env.QSTASH_URL } : {}),
+    });
     await qstash.publishJSON({
       url: `${new URL(c.req.url).origin}/api/webhooks/booking-created`,
-      body: { appointmentId: created.id, referenceCode, notify: c.env.BOOKING_NOTIFY_EMAIL },
+      body: {
+        appointmentId: created.id,
+        referenceCode,
+        patientPhone: input.patientPhone,
+        patientName: input.patientName,
+        date: input.date,
+        startTime: input.startTime,
+        notify: c.env.BOOKING_NOTIFY_EMAIL,
+      },
+      deduplicationId: created.id,
     });
   }
 
   return c.json({ appointment: created }, 201);
+});
+
+app.post("/api/webhooks/booking-created", async (c) => {
+  if (!c.env.QSTASH_CURRENT_SIGNING_KEY) {
+    return c.json({ error: "Webhook signing key not configured" }, 503);
+  }
+  const signature = c.req.header("Upstash-Signature");
+  const rawBody = await c.req.text();
+  if (!signature) {
+    return c.json({ error: "Missing Upstash-Signature" }, 401);
+  }
+  const receiver = new QStashReceiver({
+    currentSigningKey: c.env.QSTASH_CURRENT_SIGNING_KEY,
+    nextSigningKey: c.env.QSTASH_NEXT_SIGNING_KEY ?? c.env.QSTASH_CURRENT_SIGNING_KEY,
+  });
+  const valid = await receiver
+    .verify({ signature, body: rawBody, url: c.req.url })
+    .catch(() => false);
+  if (!valid) {
+    return c.json({ error: "Invalid Upstash signature" }, 401);
+  }
+
+  let parsedBody: {
+    appointmentId?: string;
+    referenceCode?: string;
+    patientPhone?: string;
+    patientName?: string;
+    date?: string;
+    startTime?: string;
+  };
+  try {
+    parsedBody = JSON.parse(rawBody) as typeof parsedBody;
+  } catch {
+    return c.json({ error: "Malformed JSON payload" }, 400);
+  }
+
+  if (!c.env.WHYSMS_API_TOKEN) {
+    return c.json({ ok: true, sms: "skipped_unconfigured" }, 200);
+  }
+  if (!parsedBody.patientPhone || !parsedBody.referenceCode) {
+    return c.json({ error: "Missing booking fields" }, 422);
+  }
+
+  const msg = `Al Salam Hospital Mohandessin: booking request ${parsedBody.referenceCode} received for ${parsedBody.date ?? ""} ${parsedBody.startTime ?? ""}. For urgent help call 15745.`;
+  const sms = await sendWhySms(
+    c.env.WHYSMS_API_TOKEN,
+    c.env.WHYSMS_SENDER_ID ?? "Order",
+    parsedBody.patientPhone,
+    msg
+  );
+  if (c.env.DATABASE_URL && parsedBody.appointmentId) {
+    const db = getDb(c.env);
+    await db.insert(schema.bookingAuditLog).values({
+      id: crypto.randomUUID(),
+      appointmentId: parsedBody.appointmentId,
+      action: sms.success ? "sms_sent" : "sms_failed",
+      summary: sms.success
+        ? `WhySMS confirmation sent for ${parsedBody.referenceCode}`
+        : `WhySMS failed for ${parsedBody.referenceCode}: ${sms.message ?? "unknown"}`,
+    });
+  }
+  if (!sms.success) {
+    return c.json({ ok: false, error: sms.message ?? "WhySMS failed" }, 502);
+  }
+  return c.json({ ok: true, sms: "sent" }, 200);
 });
 
 app.get("/api/admin/state", async (c) => {
