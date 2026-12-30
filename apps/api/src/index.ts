@@ -2,12 +2,14 @@ import { Hono } from "hono";
 import { cors } from "hono/cors";
 import { neon } from "@neondatabase/serverless";
 import { drizzle } from "drizzle-orm/neon-http";
-import { and, eq } from "drizzle-orm";
+import { and, desc, eq } from "drizzle-orm";
 import { Ratelimit } from "@upstash/ratelimit";
 import { Redis } from "@upstash/redis";
 import { Client as QStashClient } from "@upstash/qstash";
+import { z } from "zod";
 import * as schema from "@hex-alsalam/domain/schema";
 import {
+  AppointmentStatusSchema,
   CreateBookingInputSchema,
   DoctorShiftSchema,
   makeReferenceCode,
@@ -48,12 +50,17 @@ function getDb(env: Env) {
   return drizzle(neon(env.DATABASE_URL), { schema });
 }
 
-function getRateLimiter(env: Env) {
+function getRedis(env: Env) {
   if (!env.UPSTASH_REDIS_REST_URL || !env.UPSTASH_REDIS_REST_TOKEN) return null;
-  const redis = new Redis({
+  return new Redis({
     url: env.UPSTASH_REDIS_REST_URL,
     token: env.UPSTASH_REDIS_REST_TOKEN,
   });
+}
+
+function getRateLimiter(env: Env) {
+  const redis = getRedis(env);
+  if (!redis) return null;
   return new Ratelimit({
     redis,
     limiter: Ratelimit.slidingWindow(10, "1 m"),
@@ -83,12 +90,27 @@ app.get("/api/schedules/:docCd", async (c) => {
   if (!c.env.DATABASE_URL) {
     return c.json({ error: "DATABASE_URL not configured", code: 503 }, 503);
   }
+
+  const redis = getRedis(c.env);
+  const cacheKey = `alsalam:sched:${docCd}`;
+  if (redis) {
+    const cached = await redis.get<{ docCd: number; shifts: unknown[] }>(cacheKey);
+    if (cached) {
+      return c.json({ ...cached, cached: true });
+    }
+  }
+
   const db = getDb(c.env);
   const shifts = await db
     .select()
     .from(schema.doctorSchedules)
     .where(and(eq(schema.doctorSchedules.docCd, docCd), eq(schema.doctorSchedules.active, true)));
-  return c.json({ docCd, shifts });
+
+  const payload = { docCd, shifts };
+  if (redis) {
+    await redis.set(cacheKey, payload, { ex: 60 });
+  }
+  return c.json({ ...payload, cached: false });
 });
 
 app.post("/api/bookings", async (c) => {
@@ -121,24 +143,34 @@ app.post("/api/bookings", async (c) => {
   const seedNum = Math.floor(Math.random() * 9000) + input.docCd;
   const referenceCode = makeReferenceCode(input.date, seedNum);
 
-  const [created] = await db
-    .insert(schema.appointments)
-    .values({
-      id,
-      referenceCode,
-      docCd: input.docCd,
-      depCd: input.depCd ?? undefined,
-      shiftId: input.shiftId ?? undefined,
-      date: input.date,
-      startTime: input.startTime,
-      endTime: input.endTime,
-      patientName: input.patientName,
-      patientPhone: input.patientPhone,
-      notes: input.notes ?? "",
-      source: input.source,
-      status: "pending",
-    })
-    .returning();
+  let created;
+  try {
+    const [row] = await db
+      .insert(schema.appointments)
+      .values({
+        id,
+        referenceCode,
+        docCd: input.docCd,
+        depCd: input.depCd ?? undefined,
+        shiftId: input.shiftId ?? undefined,
+        date: input.date,
+        startTime: input.startTime,
+        endTime: input.endTime,
+        patientName: input.patientName,
+        patientPhone: input.patientPhone,
+        notes: input.notes ?? "",
+        source: input.source,
+        status: "pending",
+      })
+      .returning();
+    created = row;
+  } catch (err) {
+    const msg = err instanceof Error ? err.message : "";
+    if (msg.includes("appointments_active_slot_idx") || msg.includes("unique")) {
+      return c.json({ error: "That slot is already reserved. Please pick another time." }, 409);
+    }
+    throw err;
+  }
 
   await db.insert(schema.bookingAuditLog).values({
     id: crypto.randomUUID(),
@@ -156,6 +188,51 @@ app.post("/api/bookings", async (c) => {
   }
 
   return c.json({ appointment: created }, 201);
+});
+
+app.get("/api/admin/state", async (c) => {
+  if (!requireAdmin(c.req.header("X-Admin-Key"), c.env)) {
+    return c.json({ error: "Unauthorized" }, 401);
+  }
+  if (!c.env.DATABASE_URL) {
+    return c.json({ error: "DATABASE_URL not configured", code: 503 }, 503);
+  }
+  const db = getDb(c.env);
+  const [shifts, appointments, auditLog] = await Promise.all([
+    db.select().from(schema.doctorSchedules).where(eq(schema.doctorSchedules.active, true)),
+    db.select().from(schema.appointments).orderBy(desc(schema.appointments.createdAt)).limit(200),
+    db.select().from(schema.bookingAuditLog).orderBy(desc(schema.bookingAuditLog.atUtc)).limit(100),
+  ]);
+  return c.json({ shifts, appointments, auditLog });
+});
+
+app.patch("/api/admin/appointments/:id", async (c) => {
+  if (!requireAdmin(c.req.header("X-Admin-Key"), c.env)) {
+    return c.json({ error: "Unauthorized" }, 401);
+  }
+  if (!c.env.DATABASE_URL) {
+    return c.json({ error: "DATABASE_URL not configured", code: 503 }, 503);
+  }
+  const parsed = z.object({ status: AppointmentStatusSchema }).safeParse(await c.req.json());
+  if (!parsed.success) {
+    return c.json({ error: "Invalid status", issues: parsed.error.issues }, 422);
+  }
+  const id = c.req.param("id");
+  const db = getDb(c.env);
+  const [updated] = await db
+    .update(schema.appointments)
+    .set({ status: parsed.data.status, updatedAt: new Date() })
+    .where(eq(schema.appointments.id, id))
+    .returning();
+  if (!updated) return c.json({ error: "Appointment not found" }, 404);
+
+  await db.insert(schema.bookingAuditLog).values({
+    id: crypto.randomUUID(),
+    appointmentId: id,
+    action: "status_updated",
+    summary: `Appointment ${updated.referenceCode} moved to ${parsed.data.status}`,
+  });
+  return c.json({ appointment: updated });
 });
 
 app.post("/api/admin/shifts", async (c) => {
@@ -195,7 +272,31 @@ app.post("/api/admin/shifts", async (c) => {
       active: parsed.data.active,
     })
     .returning();
+
+  const redis = getRedis(c.env);
+  if (redis) await redis.del(`alsalam:sched:${parsed.data.docCd}`);
   return c.json({ shift: inserted }, 201);
+});
+
+app.delete("/api/admin/shifts/:id", async (c) => {
+  if (!requireAdmin(c.req.header("X-Admin-Key"), c.env)) {
+    return c.json({ error: "Unauthorized" }, 401);
+  }
+  if (!c.env.DATABASE_URL) {
+    return c.json({ error: "DATABASE_URL not configured", code: 503 }, 503);
+  }
+  const id = c.req.param("id");
+  const db = getDb(c.env);
+  const [deactivated] = await db
+    .update(schema.doctorSchedules)
+    .set({ active: false, updatedAt: new Date() })
+    .where(eq(schema.doctorSchedules.id, id))
+    .returning();
+  if (!deactivated) return c.json({ error: "Shift not found" }, 404);
+
+  const redis = getRedis(c.env);
+  if (redis) await redis.del(`alsalam:sched:${deactivated.docCd}`);
+  return c.json({ shift: deactivated });
 });
 
 export default app;

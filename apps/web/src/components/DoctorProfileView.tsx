@@ -8,6 +8,7 @@ import { motion, useReducedMotion } from "framer-motion";
 import { toast } from "sonner";
 import { Link } from "@/i18n/navigation";
 import { copyTextSafely } from "@/lib/clipboard";
+import { submitLiveBooking } from "@/lib/alsalam-api";
 import { motionTokens, springs } from "@/lib/motion-tokens";
 import { BackToTop } from "./BackToTop";
 import { Breadcrumbs } from "./Breadcrumbs";
@@ -92,20 +93,53 @@ export function DoctorProfileView({
   const [patientPhone, setPatientPhone] = useState("");
   const [notes, setNotes] = useState("");
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [liveRefCode, setLiveRefCode] = useState<string | null>(null);
   const [copyState, setCopyState] = useState<"idle" | "copied" | "failed">("idle");
   const dialogRef = useRef<HTMLDialogElement>(null);
 
   const openBooking = (slotText: string) => {
     setSelectedSlot(slotText);
     setSubmitted(false);
+    setLiveRefCode(null);
     setCopyState("idle");
     dialogRef.current?.showModal();
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!patientName.trim() || !patientPhone.trim()) return;
+    if (!patientName.trim() || !patientPhone.trim() || submitting) return;
     setCopyState("idle");
+    setSubmitting(true);
+    const tomorrow = new Date(Date.now() + 86400_000).toISOString().slice(0, 10);
+    const timeMatch = selectedSlot.match(/(\d{1,2}):(\d{2})/);
+    const startTime = timeMatch
+      ? `${timeMatch[1].padStart(2, "0")}:${timeMatch[2]}`
+      : "10:00";
+    const startHr = Number(startTime.slice(0, 2));
+    const endTime = `${String((startHr + 1) % 24).padStart(2, "0")}:${startTime.slice(3)}`;
+    const live = await submitLiveBooking({
+      docCd: doctor.docCd,
+      depCd: departments[0]?.depCd ?? null,
+      shiftId: null,
+      date: tomorrow,
+      startTime,
+      endTime,
+      patientName: patientName.trim(),
+      patientPhone: patientPhone.trim(),
+      notes: notes.trim() ? `${selectedSlot} — ${notes.trim()}` : selectedSlot,
+      source: "web",
+    });
+    setSubmitting(false);
+    if (live.ok && live.referenceCode) {
+      setLiveRefCode(live.referenceCode);
+      toast.success(`Request saved (${live.referenceCode})`);
+    } else if (live.status === 409) {
+      toast.error(live.error || "Slot already reserved");
+      return;
+    } else {
+      toast.info(labels.confirmTitle);
+    }
     setSubmitted(true);
   };
 
@@ -451,6 +485,11 @@ export function DoctorProfileView({
                   <Icon icon="lucide:mail-plus" width={18} height={18} />
                 </div>
                 <p className="font-semibold">{selectedSlot}</p>
+                {liveRefCode && (
+                  <p className="mt-1 font-mono text-xs font-semibold text-teal-800 dark:text-teal-200">
+                    Ref: {liveRefCode}
+                  </p>
+                )}
                 <p className="mt-1 text-xs leading-relaxed text-teal-900 dark:text-teal-100">{labels.confirmBody}</p>
               </motion.div>
               <div className="flex flex-wrap gap-2">
@@ -518,9 +557,10 @@ export function DoctorProfileView({
               </label>
               <button
                 type="submit"
-                className="min-h-11 w-full rounded-xl bg-teal-700 px-4 py-2.5 text-sm font-semibold text-white hover:bg-teal-800 dark:bg-teal-500 dark:text-teal-950 dark:hover:bg-teal-400"
+                disabled={submitting}
+                className="min-h-11 w-full rounded-xl bg-teal-700 px-4 py-2.5 text-sm font-semibold text-white hover:bg-teal-800 disabled:opacity-60 dark:bg-teal-500 dark:text-teal-950 dark:hover:bg-teal-400"
               >
-                {labels.submit}
+                {submitting ? "…" : labels.submit}
               </button>
             </form>
           )}

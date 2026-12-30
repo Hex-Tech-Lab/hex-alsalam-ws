@@ -1,8 +1,9 @@
 "use client";
 
-import type { ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { Icon } from "@/components/AppIcon";
+import { checkApiHealth } from "@/lib/alsalam-api";
 import { ScrollProgressRail } from "../ScrollProgressRail";
 import { ThemeToggle } from "../ThemeToggle";
 
@@ -15,6 +16,25 @@ interface AdminShellProps {
 }
 
 export function AdminShell({ active, title, subtitle, actions, children }: AdminShellProps) {
+  const [apiStatus, setApiStatus] = useState<"checking" | "live" | "offline">("checking");
+  const [hasRedis, setHasRedis] = useState(false);
+
+  useEffect(() => {
+    let alive = true;
+    checkApiHealth().then((res) => {
+      if (!alive) return;
+      if (res?.ok && res.dbConfigured) {
+        setApiStatus("live");
+        setHasRedis(Boolean(res.redisConfigured));
+      } else {
+        setApiStatus("offline");
+      }
+    });
+    return () => {
+      alive = false;
+    };
+  }, []);
+
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 dark:bg-[#07111c] dark:text-slate-100">
       <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-md dark:border-slate-800 dark:bg-[#0b1624]/95 print:hidden">
@@ -100,10 +120,12 @@ export function AdminShell({ active, title, subtitle, actions, children }: Admin
           {actions && <div className="flex flex-wrap items-center gap-2 print:hidden">{actions}</div>}
         </div>
 
-        <div className="mb-6 flex items-start gap-2.5 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs text-amber-950 dark:border-amber-800/70 dark:bg-amber-950/40 dark:text-amber-200 print:hidden">
+        <div className="mb-6 flex items-start gap-2.5 rounded-xl border border-teal-200 bg-teal-50 px-4 py-3 text-xs text-teal-950 dark:border-teal-800/70 dark:bg-teal-950/40 dark:text-teal-200 print:hidden">
           <Icon icon="lucide:info" width={15} height={15} className="mt-0.5 shrink-0" />
           <span>
-            Interactive workspace using browser-local sample appointments seeded directly from real published doctor hours. Edits made in Manage Doctor Shifts update Clinic Schedules immediately and persist on this device.
+            {apiStatus === "live"
+              ? `Live backend connected (Postgres${hasRedis ? " + Redis rate limit" : ""}). Patient booking requests submit directly to the database; browser-local calendar edits sync immediately across tabs on this device.`
+              : "Interactive scheduling workspace seeded from real published doctor hours. Edits in Manage Doctor Shifts update Clinic Schedules immediately and persist on this device."}
           </span>
         </div>
 

@@ -22,3 +22,4 @@ docs/handover/
 # OS / editor
 .DS_Store
 *.log
+.neon
