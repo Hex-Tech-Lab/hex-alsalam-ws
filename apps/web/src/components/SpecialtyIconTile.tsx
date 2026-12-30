@@ -6,7 +6,10 @@ import { Icon } from "@/components/AppIcon";
 type CategoryKey =
   | "dental"
   | "heart"
-  | "neuro"
+  | "neurology"
+  | "neurosurgery"
+  | "spine"
+  | "mental"
   | "msk"
   | "pediatrics"
   | "women"
@@ -28,7 +31,10 @@ type CategoryKey =
 const CATEGORY_LABELS: Record<CategoryKey, Record<Locale, string>> = {
   dental: { en: "Dental Care", ar: "طب الأسنان", fr: "Dentaire" },
   heart: { en: "Heart & Vascular", ar: "القلب والأوعية", fr: "Cœur & Vasculaire" },
-  neuro: { en: "Neuro & Spine", ar: "المخ والأعصاب", fr: "Neuro & Rachis" },
+  neurology: { en: "Neurology", ar: "المخ والأعصاب", fr: "Neurologie" },
+  neurosurgery: { en: "Neurosurgery", ar: "جراحة الأعصاب", fr: "Neurochirurgie" },
+  spine: { en: "Spine Care", ar: "العمود الفقري", fr: "Rachis" },
+  mental: { en: "Mental Health", ar: "الصحة النفسية", fr: "Santé mentale" },
   msk: { en: "Musculoskeletal", ar: "العظام والمفاصل", fr: "Orthopédie" },
   pediatrics: { en: "Pediatrics", ar: "طب الأطفال", fr: "Pédiatrie" },
   women: { en: "Women's Care", ar: "صحة المرأة", fr: "Femme & Maternité" },
@@ -85,12 +91,44 @@ function resolveSpecialtyMeta(titleEn: string, type: "clinic" | "service"): Spec
       categoryKey: type === "service" ? "diagnostic" : "heart",
     };
   }
-  if (/neuro|brain|psych|spine|spinal/.test(s)) {
+  if (/psych/.test(s)) {
+    return {
+      icon: "lucide:brain",
+      accent:
+        "from-purple-500/14 via-indigo-500/8 to-slate-100 text-purple-900 dark:from-purple-500/20 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-purple-200",
+      categoryKey: "mental",
+    };
+  }
+  if (/neurosurg/.test(s)) {
+    return {
+      icon: "lucide:scissors",
+      accent:
+        "from-indigo-500/18 via-teal-500/8 to-slate-100 text-indigo-900 dark:from-indigo-500/24 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-indigo-200",
+      categoryKey: "neurosurgery",
+    };
+  }
+  if (/\bspin(e|al)\b/.test(s)) {
+    return {
+      icon: "lucide:bone",
+      accent:
+        "from-sky-500/18 via-indigo-500/8 to-slate-100 text-sky-900 dark:from-sky-500/24 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-sky-200",
+      categoryKey: "spine",
+    };
+  }
+  if (/neuro|brain/.test(s)) {
     return {
       icon: "lucide:brain",
       accent:
         "from-indigo-500/16 via-cyan-500/8 to-slate-100 text-indigo-800 dark:from-indigo-500/22 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-indigo-200",
-      categoryKey: "neuro",
+      categoryKey: "neurology",
+    };
+  }
+  if (/general surgery/.test(s)) {
+    return {
+      icon: "lucide:scissors",
+      accent:
+        "from-teal-500/18 via-slate-200/50 to-slate-100 text-teal-900 dark:from-teal-500/24 dark:via-slate-800/30 dark:to-slate-900/90 dark:text-teal-200",
+      categoryKey: "surgery",
     };
   }
   if (/ortho|bone|joint|rheumat|hand|microsurg|physical|physio|rehab|pain/.test(s)) {

@@ -22,6 +22,7 @@ import { copyTextSafely } from "@/lib/clipboard";
 import { motionTokens, springs } from "@/lib/motion-tokens";
 import { createMultilingualFuse } from "@/lib/multilingual-search";
 import { BackToTop } from "./BackToTop";
+import { BookingLookupCard } from "./BookingLookupCard";
 import { CommandPalette } from "./CommandPalette";
 import { DoctorMonogram } from "./DoctorMonogram";
 import { FastingTimer } from "./FastingTimer";
@@ -469,6 +470,11 @@ export function HospitalPortal({
     const extras = doctors.filter((d) => d.hasRealPhoto && !priority.includes(d.docCd)).slice(0, 6 - picked.length);
     return [...picked, ...extras];
   }, [doctors]);
+
+  const doctorNamesMap = useMemo(
+    () => new Map(doctors.map((d) => [d.docCd, pickText(d.name, locale)])),
+    [doctors, locale]
+  );
 
   const hasDocFilters = docQuery.trim().length > 0 || docMode !== "all" || rankFilter !== "all";
   const resetDocFilters = () => {
@@ -1724,6 +1730,8 @@ export function HospitalPortal({
             )}
           </div>
         </div>
+
+        <BookingLookupCard locale={locale} doctorNames={doctorNamesMap} />
 
         <div className="mx-auto mt-12 max-w-7xl border-t border-slate-300 px-5 pt-5 text-xs text-slate-600 dark:border-white/10 dark:text-slate-400">
           {labels.about.footerRights}

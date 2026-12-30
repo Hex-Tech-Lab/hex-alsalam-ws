@@ -140,3 +140,109 @@ export async function updateLiveAppointmentStatus(
     return { ok: false, error: "Network unavailable" };
   }
 }
+
+export interface SmsLatencyStats {
+  count: number;
+  avgMs: number;
+  p95Ms: number;
+  maxMs: number;
+}
+
+export async function fetchSmsMetrics(adminKey: string): Promise<{
+  ok: boolean;
+  apiLatency?: SmsLatencyStats | null;
+  deliveryLatency?: SmsLatencyStats | null;
+  error?: string;
+}> {
+  try {
+    const res = await fetch(`${API_BASE}/api/admin/sms-metrics`, {
+      headers: { "X-Admin-Key": adminKey },
+    });
+    const data = (await res.json().catch(() => ({}))) as {
+      apiLatency?: SmsLatencyStats | null;
+      deliveryLatency?: SmsLatencyStats | null;
+      error?: string;
+    };
+    if (!res.ok) return { ok: false, error: data.error || `HTTP ${res.status}` };
+    return { ok: true, apiLatency: data.apiLatency ?? null, deliveryLatency: data.deliveryLatency ?? null };
+  } catch {
+    return { ok: false, error: "Network unavailable" };
+  }
+}
+
+export interface LookupBookingResult {
+  ok: boolean;
+  booking?: {
+    referenceCode: string;
+    docCd: number;
+    depCd: number | null;
+    date: string;
+    startTime: string;
+    endTime: string;
+    status: string;
+  };
+  error?: string;
+}
+
+export async function lookupLiveBooking(ref: string, last4: string): Promise<LookupBookingResult> {
+  try {
+    const url = `${API_BASE}/api/bookings/lookup?ref=${encodeURIComponent(ref.trim().toUpperCase())}&last4=${encodeURIComponent(last4.trim())}`;
+    const res = await fetch(url);
+    const data = (await res.json().catch(() => ({}))) as {
+      booking?: LookupBookingResult["booking"];
+      error?: string;
+    };
+    if (!res.ok) return { ok: false, error: data.error || `HTTP ${res.status}` };
+    return { ok: true, booking: data.booking };
+  } catch {
+    return { ok: false, error: "Network unavailable" };
+  }
+}
+
+export async function createLiveShift(
+  adminKey: string,
+  shift: {
+    docCd: number;
+    depCd: number | null;
+    weekday: number;
+    startTime: string;
+    endTime: string;
+    slotMinutes: number;
+    bufferMinutes: number;
+    roomLabel: string;
+    maxOverbook: number;
+    active: boolean;
+  }
+): Promise<{ ok: boolean; id?: string; error?: string }> {
+  try {
+    const res = await fetch(`${API_BASE}/api/admin/shifts`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-Admin-Key": adminKey },
+      body: JSON.stringify(shift),
+    });
+    const data = (await res.json().catch(() => ({}))) as { shift?: { id?: string }; error?: string };
+    if (!res.ok) return { ok: false, error: data.error || `HTTP ${res.status}` };
+    return { ok: true, id: data.shift?.id };
+  } catch {
+    return { ok: false, error: "Network unavailable" };
+  }
+}
+
+export async function deleteLiveShift(
+  adminKey: string,
+  id: string
+): Promise<{ ok: boolean; error?: string }> {
+  try {
+    const res = await fetch(`${API_BASE}/api/admin/shifts/${encodeURIComponent(id)}`, {
+      method: "DELETE",
+      headers: { "X-Admin-Key": adminKey },
+    });
+    if (!res.ok) {
+      const data = (await res.json().catch(() => ({}))) as { error?: string };
+      return { ok: false, error: data.error || `HTTP ${res.status}` };
+    }
+    return { ok: true };
+  } catch {
+    return { ok: false, error: "Network unavailable" };
+  }
+}

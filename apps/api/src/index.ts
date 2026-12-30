@@ -399,6 +399,48 @@ app.post("/api/webhooks/whysms-dlr", async (c) => {
   return c.json({ ok: true, status: d.status, deliveredAtUtc, receivedAtUtc, deliveryLatencyMs }, 200);
 });
 
+app.get("/api/bookings/lookup", async (c) => {
+  const rl = getRateLimiter(c.env);
+  if (rl) {
+    const ip = c.req.header("CF-Connecting-IP") ?? "unknown";
+    const { success } = await rl.limit(`lookup:${ip}`);
+    if (!success) return c.json({ error: "Too many lookup requests" }, 429);
+  }
+  const ref = (c.req.query("ref") ?? "").trim().toUpperCase();
+  const last4 = (c.req.query("last4") ?? "").replace(/[^\d]/g, "");
+  if (!/^ALS-\d{8}-\d{4}$/.test(ref) || last4.length !== 4) {
+    return c.json({ error: "Provide a valid reference code (ALS-YYYYMMDD-XXXX) and last 4 phone digits." }, 400);
+  }
+  if (!c.env.DATABASE_URL) {
+    return c.json({ error: "DATABASE_URL not configured", code: 503 }, 503);
+  }
+  const db = getDb(c.env);
+  const [row] = await db
+    .select()
+    .from(schema.appointments)
+    .where(eq(schema.appointments.referenceCode, ref))
+    .limit(1);
+  if (!row) {
+    return c.json({ error: "Booking not found" }, 404);
+  }
+  const phoneDigits = row.patientPhone.replace(/[^\d]/g, "");
+  if (!phoneDigits.endsWith(last4)) {
+    return c.json({ error: "Phone verification mismatch" }, 403);
+  }
+  return c.json({
+    booking: {
+      referenceCode: row.referenceCode,
+      docCd: row.docCd,
+      depCd: row.depCd,
+      date: row.date,
+      startTime: row.startTime,
+      endTime: row.endTime,
+      status: row.status,
+      createdAt: row.createdAt,
+    },
+  });
+});
+
 app.get("/api/admin/sms-metrics", async (c) => {
   if (!requireAdmin(c.req.header("X-Admin-Key"), c.env)) {
     return c.json({ error: "Unauthorized" }, 401);

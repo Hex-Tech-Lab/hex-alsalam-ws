@@ -5,7 +5,9 @@ import { toast } from "sonner";
 import { Icon } from "@/components/AppIcon";
 import {
   fetchLiveAdminState,
+  fetchSmsMetrics,
   type LiveAdminAppointment,
+  type SmsLatencyStats,
   updateLiveAppointmentStatus,
 } from "@/lib/alsalam-api";
 
@@ -29,6 +31,10 @@ export function AdminLiveSyncPanel({ doctorsById }: AdminLiveSyncPanelProps) {
   const [loading, setLoading] = useState(false);
   const [liveRows, setLiveRows] = useState<LiveAdminAppointment[] | null>(null);
   const [meta, setMeta] = useState<{ shifts: number; audits: number } | null>(null);
+  const [smsStats, setSmsStats] = useState<{
+    api: SmsLatencyStats | null;
+    dlr: SmsLatencyStats | null;
+  } | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   const handleSync = async () => {
@@ -39,7 +45,10 @@ export function AdminLiveSyncPanel({ doctorsById }: AdminLiveSyncPanelProps) {
     }
     setLoading(true);
     setError(null);
-    const res = await fetchLiveAdminState(trimmed);
+    const [res, smsRes] = await Promise.all([
+      fetchLiveAdminState(trimmed),
+      fetchSmsMetrics(trimmed),
+    ]);
     setLoading(false);
     if (!res.ok) {
       setError(res.error || "Sync failed");
@@ -53,6 +62,9 @@ export function AdminLiveSyncPanel({ doctorsById }: AdminLiveSyncPanelProps) {
     }
     setLiveRows(res.appointments ?? []);
     setMeta({ shifts: res.shiftsCount ?? 0, audits: res.auditCount ?? 0 });
+    if (smsRes.ok) {
+      setSmsStats({ api: smsRes.apiLatency ?? null, dlr: smsRes.deliveryLatency ?? null });
+    }
     toast.success(`Synced ${(res.appointments ?? []).length} live bookings from database`);
   };
 
@@ -110,6 +122,27 @@ export function AdminLiveSyncPanel({ doctorsById }: AdminLiveSyncPanelProps) {
             </button>
           </div>
           {error && <p className="mt-2 text-xs text-rose-700 dark:text-rose-300">{error}</p>}
+
+          {smsStats && (
+            <div className="mt-3 grid gap-2 sm:grid-cols-2">
+              <div className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs dark:border-slate-700 dark:bg-slate-900">
+                <p className="font-semibold text-slate-600 dark:text-slate-400">WhySMS API Send Latency</p>
+                <p className="mt-0.5 font-mono text-slate-900 tabular-nums dark:text-white">
+                  {smsStats.api
+                    ? `n=${smsStats.api.count} · avg ${smsStats.api.avgMs}ms · p95 ${smsStats.api.p95Ms}ms · max ${smsStats.api.maxMs}ms`
+                    : "No tracked sends yet"}
+                </p>
+              </div>
+              <div className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs dark:border-slate-700 dark:bg-slate-900">
+                <p className="font-semibold text-slate-600 dark:text-slate-400">WhySMS Carrier Delivery (OTP SLA)</p>
+                <p className="mt-0.5 font-mono text-slate-900 tabular-nums dark:text-white">
+                  {smsStats.dlr
+                    ? `n=${smsStats.dlr.count} · avg ${(smsStats.dlr.avgMs / 1000).toFixed(2)}s · p95 ${(smsStats.dlr.p95Ms / 1000).toFixed(2)}s`
+                    : "Waiting for DLR callbacks"}
+                </p>
+              </div>
+            </div>
+          )}
 
           {liveRows && (
             <div className="mt-4 overflow-x-auto">
