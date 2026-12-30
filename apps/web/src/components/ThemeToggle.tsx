@@ -1,6 +1,6 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
+import { useEffect, useSyncExternalStore } from "react";
 import type { Locale } from "@hex-alsalam/domain";
 import { Icon } from "@iconify/react";
 import { motion } from "framer-motion";
@@ -14,19 +14,41 @@ const LABELS: Record<Locale, { toLight: string; toDark: string }> = {
   fr: { toLight: "Passer au thème clair", toDark: "Passer au thème sombre" },
 };
 
+function readPreferredDark(): boolean {
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved === "dark") return true;
+    if (saved === "light") return false;
+    return window.matchMedia("(prefers-color-scheme: dark)").matches;
+  } catch {
+    return false;
+  }
+}
+
+function applyPreferredTheme() {
+  if (typeof document === "undefined") return;
+  const shouldBeDark = readPreferredDark();
+  if (document.documentElement.classList.contains("dark") !== shouldBeDark) {
+    document.documentElement.classList.toggle("dark", shouldBeDark);
+    for (const cb of listeners) cb();
+  }
+}
+
 function subscribe(cb: () => void): () => void {
   listeners.add(cb);
   const onStorage = (e: StorageEvent) => {
     if (e.key === STORAGE_KEY) {
-      const dark = e.newValue === "dark";
-      document.documentElement.classList.toggle("dark", dark);
+      applyPreferredTheme();
       cb();
     }
   };
+  const onPageShow = () => applyPreferredTheme();
   window.addEventListener("storage", onStorage);
+  window.addEventListener("pageshow", onPageShow);
   return () => {
     listeners.delete(cb);
     window.removeEventListener("storage", onStorage);
+    window.removeEventListener("pageshow", onPageShow);
   };
 }
 
@@ -42,14 +64,28 @@ export function ThemeToggle({ locale = "en" }: { locale?: Locale }) {
   const isDark = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
   const t = LABELS[locale];
 
+  // Guard against Next.js App Router [locale] navigations overwriting <html className> and stripping `.dark`.
+  useEffect(() => {
+    applyPreferredTheme();
+    const obs = new MutationObserver(() => {
+      const wantDark = readPreferredDark();
+      if (document.documentElement.classList.contains("dark") !== wantDark) {
+        document.documentElement.classList.toggle("dark", wantDark);
+        for (const cb of listeners) cb();
+      }
+    });
+    obs.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+    return () => obs.disconnect();
+  }, []);
+
   const toggle = () => {
     const next = !document.documentElement.classList.contains("dark");
-    document.documentElement.classList.toggle("dark", next);
     try {
       localStorage.setItem(STORAGE_KEY, next ? "dark" : "light");
     } catch {
       // Ignore storage errors in restricted browsing modes
     }
+    document.documentElement.classList.toggle("dark", next);
     for (const cb of listeners) cb();
   };
 

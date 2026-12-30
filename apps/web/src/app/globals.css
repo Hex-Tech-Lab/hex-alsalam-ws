@@ -25,9 +25,15 @@ html[lang="ar"] body {
   font-family: var(--font-body-ar), system-ui, sans-serif;
 }
 
+/* Option B Modern Geometric AR (Alexandria · Readex Pro · Cairo) + Latin (Fraunces · Plus Jakarta Sans · Inter) */
 html[lang="ar"] .font-display {
-  font-family: var(--font-display-ar), Georgia, serif;
-  line-height: 1.32;
+  font-family: var(--font-display-ar), var(--font-heading-ar), system-ui, sans-serif;
+  line-height: 1.24;
+}
+
+html[lang="ar"] .font-hero-ar {
+  font-family: var(--font-display-ar), var(--font-heading-ar), system-ui, sans-serif;
+  line-height: 1.24;
 }
 
 html[lang="ar"] .font-heading {

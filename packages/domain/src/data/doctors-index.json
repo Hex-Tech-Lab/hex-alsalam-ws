@@ -3,7 +3,7 @@
     "docCd": 0,
     "name": {
       "en": "Dr. Mohamed Elsayed",
-      "ar": "د.محمد محمد السيد",
+      "ar": "د. محمد محمد السيد",
       "fr": "Dr Mohamed Elsayed"
     },
     "title": {
@@ -43,7 +43,7 @@
     "docCd": 27,
     "name": {
       "en": "Dr. Mohsen Barsoum",
-      "ar": "د.محسن برسوم",
+      "ar": "د. محسن برسوم",
       "fr": "Dr Mohsen Barsoum"
     },
     "title": {
@@ -85,7 +85,7 @@
     "docCd": 28,
     "name": {
       "en": "Dr. Kamal Sharoubime",
-      "ar": "د.كمال شاروبيم",
+      "ar": "د. كمال شاروبيم",
       "fr": "Dr Kamal Sharoubime"
     },
     "title": {
@@ -127,7 +127,7 @@
     "docCd": 46,
     "name": {
       "en": "Dr. Nagy Said",
-      "ar": "د.ناجى سعيد",
+      "ar": "د. ناجي سعيد",
       "fr": "Dr Nagy Said"
     },
     "title": {
@@ -167,7 +167,7 @@
     "docCd": 63,
     "name": {
       "en": "Dr. Ahmed Morsy",
-      "ar": "د.احمد مرسى",
+      "ar": "د. أحمد مرسي",
       "fr": "Dr Ahmed Morsy"
     },
     "title": {
@@ -209,7 +209,7 @@
     "docCd": 64,
     "name": {
       "en": "Dr. Hussein Abou Taleb",
-      "ar": "د.حسين ابو طالب",
+      "ar": "د. حسين أبو طالب",
       "fr": "Dr Hussein Abou Taleb"
     },
     "title": {
@@ -251,7 +251,7 @@
     "docCd": 66,
     "name": {
       "en": "Dr. Hazem Badie Saba",
-      "ar": "د.حازم بديع سابا",
+      "ar": "د. حازم بديع سابا",
       "fr": "Dr Hazem Badie Saba"
     },
     "title": {
@@ -291,7 +291,7 @@
     "docCd": 70,
     "name": {
       "en": "Dr. Raouf H. Sadek",
-      "ar": "د.روؤف صادق",
+      "ar": "د. روؤف صادق",
       "fr": "Dr Raouf H. Sadek"
     },
     "title": {
@@ -331,7 +331,7 @@
     "docCd": 80,
     "name": {
       "en": "Dr. Mounir Azmy Rizk Allah",
-      "ar": "د.منير عزمى رزق الله",
+      "ar": "د. منير عزمي رزق الله",
       "fr": "Dr Mounir Azmy Rizk Allah"
     },
     "title": {
@@ -373,12 +373,12 @@
     "docCd": 85,
     "name": {
       "en": "Dr. Magdy Ramzy Iskander",
-      "ar": "د.مجدى رمزى اسكندر",
+      "ar": "د. مجدي رمزي إسكندر",
       "fr": "Dr Magdy Ramzy Iskander"
     },
     "title": {
       "en": "Professor of Anesthesiology and Pain Relief - National cancer Institute - Cairo University",
-      "ar": "أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للأورام - جامعة القاهرة",
+      "ar": "أستاذ التخدير وعلاج الآلام المزمنة - المعهد القومي للأورام - جامعة القاهرة",
       "fr": "Professeur en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/85.webp",
@@ -415,7 +415,7 @@
     "docCd": 109,
     "name": {
       "en": "Dr. Michel Aziz",
-      "ar": "د.ميشيل عزيز",
+      "ar": "د. ميشيل عزيز",
       "fr": "Dr Michel Aziz"
     },
     "title": {
@@ -457,7 +457,7 @@
     "docCd": 124,
     "name": {
       "en": "Dr. Omar Sorour",
-      "ar": "د.عمر سرور",
+      "ar": "د. عمر سرور",
       "fr": "Dr Omar Sorour"
     },
     "title": {
@@ -499,7 +499,7 @@
     "docCd": 143,
     "name": {
       "en": "Dr. Shahira Azmy",
-      "ar": "د.شهيره عزمى",
+      "ar": "د. شهيره عزمي",
       "fr": "Dr Shahira Azmy"
     },
     "title": {
@@ -539,7 +539,7 @@
     "docCd": 147,
     "name": {
       "en": "Dr. Mohamed Shalaby",
-      "ar": "د.محمد شلبى",
+      "ar": "د. محمد شلبي",
       "fr": "Dr Mohamed Shalaby"
     },
     "title": {
@@ -579,7 +579,7 @@
     "docCd": 148,
     "name": {
       "en": "Dr. Emad Shenouda Naguib",
-      "ar": "د.عماد شنوده نجيب",
+      "ar": "د. عماد شنوده نجيب",
       "fr": "Dr Emad Shenouda Naguib"
     },
     "title": {
@@ -619,7 +619,7 @@
     "docCd": 150,
     "name": {
       "en": "Dr. Charles Boushra Megally",
-      "ar": "د.شارل بشرى مجلى",
+      "ar": "د. شارل بشرى مجلى",
       "fr": "Dr Charles Boushra Megally"
     },
     "title": {
@@ -661,7 +661,7 @@
     "docCd": 152,
     "name": {
       "en": "Dr. Maher Asaad",
-      "ar": "د.ماهر اسعد",
+      "ar": "د. ماهر أسعد",
       "fr": "Dr Maher Asaad"
     },
     "title": {
@@ -703,7 +703,7 @@
     "docCd": 155,
     "name": {
       "en": "Dr. Sherif Adly Raafat",
-      "ar": "د.شريف عدلى رأفت",
+      "ar": "د. شريف عدلي رأفت",
       "fr": "Dr Sherif Adly Raafat"
     },
     "title": {
@@ -745,7 +745,7 @@
     "docCd": 160,
     "name": {
       "en": "Dr. Atef Abdelaziz Hanna",
-      "ar": "د.عاطف عبد العزيز حنا",
+      "ar": "د. عاطف عبد العزيز حنا",
       "fr": "Dr Atef Abdelaziz Hanna"
     },
     "title": {
@@ -787,7 +787,7 @@
     "docCd": 161,
     "name": {
       "en": "Dr. Samir Fanous",
-      "ar": "د.سمير فانوس",
+      "ar": "د. سمير فانوس",
       "fr": "Dr Samir Fanous"
     },
     "title": {
@@ -829,7 +829,7 @@
     "docCd": 169,
     "name": {
       "en": "Dr. Shadia Ibrahim Abdelsayed",
-      "ar": "د.شاديه ابراهيم عبد السيد",
+      "ar": "د. شاديه إبراهيم عبد السيد",
       "fr": "Dr Shadia Ibrahim Abdelsayed"
     },
     "title": {
@@ -871,7 +871,7 @@
     "docCd": 177,
     "name": {
       "en": "Dr. Karim Adly Raafat",
-      "ar": "د.كريم عدلى رأفت",
+      "ar": "د. كريم عدلي رأفت",
       "fr": "Dr Karim Adly Raafat"
     },
     "title": {
@@ -913,7 +913,7 @@
     "docCd": 178,
     "name": {
       "en": "Dr. Sameh Bahgat",
-      "ar": "د.سامح بهجت",
+      "ar": "د. سامح بهجت",
       "fr": "Dr Sameh Bahgat"
     },
     "title": {
@@ -955,7 +955,7 @@
     "docCd": 179,
     "name": {
       "en": "Dr. Hazem Bebawi",
-      "ar": "د.حازم بيباوى",
+      "ar": "د. حازم بيباوى",
       "fr": "Dr Hazem Bebawi"
     },
     "title": {
@@ -997,7 +997,7 @@
     "docCd": 182,
     "name": {
       "en": "Dr. Adel Mohamed Zaki",
-      "ar": "د.عادل محمد زكى",
+      "ar": "د. عادل محمد زكي",
       "fr": "Dr Adel Mohamed Zaki"
     },
     "title": {
@@ -1039,7 +1039,7 @@
     "docCd": 196,
     "name": {
       "en": "Dr. Maged Zekry",
-      "ar": "د.ماجد ذكرى",
+      "ar": "د. ماجد ذكرى",
       "fr": "Dr Maged Zekry"
     },
     "title": {
@@ -1081,7 +1081,7 @@
     "docCd": 197,
     "name": {
       "en": "Dr. Wahid Doss",
-      "ar": "د.وحيد دوس",
+      "ar": "د. وحيد دوس",
       "fr": "Dr Wahid Doss"
     },
     "title": {
@@ -1123,7 +1123,7 @@
     "docCd": 200,
     "name": {
       "en": "Dr. Antoine Halibian",
-      "ar": "د.انطون هالبيان",
+      "ar": "د. أنطون هالبيان",
       "fr": "Dr Antoine Halibian"
     },
     "title": {
@@ -1165,7 +1165,7 @@
     "docCd": 201,
     "name": {
       "en": "Dr. Nessim Guirguis",
-      "ar": "د.نسيم جرجس",
+      "ar": "د. نسيم جرجس",
       "fr": "Dr Nessim Guirguis"
     },
     "title": {
@@ -1207,7 +1207,7 @@
     "docCd": 203,
     "name": {
       "en": "Dr. Hani Edward",
-      "ar": "د.هانى ادوارد",
+      "ar": "د. هاني ادوارد",
       "fr": "Dr Hani Edward"
     },
     "title": {
@@ -1249,7 +1249,7 @@
     "docCd": 205,
     "name": {
       "en": "Dr. Shahir Farag",
-      "ar": "د.شهير فرج",
+      "ar": "د. شهير فرج",
       "fr": "Dr Shahir Farag"
     },
     "title": {
@@ -1291,7 +1291,7 @@
     "docCd": 210,
     "name": {
       "en": "Dr. Maher William",
-      "ar": "د.ماهر وليم",
+      "ar": "د. ماهر وليم",
       "fr": "Dr Maher William"
     },
     "title": {
@@ -1333,7 +1333,7 @@
     "docCd": 213,
     "name": {
       "en": "Dr. Nadia Nakhla",
-      "ar": "د.ناديه نخله",
+      "ar": "د. ناديه نخله",
       "fr": "Dr Nadia Nakhla"
     },
     "title": {
@@ -1375,7 +1375,7 @@
     "docCd": 215,
     "name": {
       "en": "Dr. Maher Helmy",
-      "ar": "د.ماهر حلمى",
+      "ar": "د. ماهر حلمي",
       "fr": "Dr Maher Helmy"
     },
     "title": {
@@ -1417,7 +1417,7 @@
     "docCd": 224,
     "name": {
       "en": "Dr. Maged Leon",
-      "ar": "د.ماجد ليون",
+      "ar": "د. ماجد ليون",
       "fr": "Dr Maged Leon"
     },
     "title": {
@@ -1459,7 +1459,7 @@
     "docCd": 226,
     "name": {
       "en": "Dr. Sameh Bakhoum",
-      "ar": "د.سامح باخوم",
+      "ar": "د. سامح باخوم",
       "fr": "Dr Sameh Bakhoum"
     },
     "title": {
@@ -1501,7 +1501,7 @@
     "docCd": 233,
     "name": {
       "en": "Dr. Sherif Fam",
-      "ar": "د.شريف فام",
+      "ar": "د. شريف فام",
       "fr": "Dr Sherif Fam"
     },
     "title": {
@@ -1543,7 +1543,7 @@
     "docCd": 234,
     "name": {
       "en": "Dr. Adel Naguib",
-      "ar": "د.عادل نجيب",
+      "ar": "د. عادل نجيب",
       "fr": "Dr Adel Naguib"
     },
     "title": {
@@ -1585,7 +1585,7 @@
     "docCd": 235,
     "name": {
       "en": "Dr. Emad Ramsis",
-      "ar": "د.عماد رمسيس",
+      "ar": "د. عماد رمسيس",
       "fr": "Dr Emad Ramsis"
     },
     "title": {
@@ -1625,7 +1625,7 @@
     "docCd": 247,
     "name": {
       "en": "Dr. Karim Nashat Abdelmalek",
-      "ar": "د.كريم نشأت عبد الملك",
+      "ar": "د. كريم نشأت عبد الملك",
       "fr": "Dr Karim Nashat Abdelmalek"
     },
     "title": {
@@ -1665,7 +1665,7 @@
     "docCd": 251,
     "name": {
       "en": "Dr. Hani Neametalla",
-      "ar": "د.هانى نعمة الله",
+      "ar": "د. هاني نعمة الله",
       "fr": "Dr Hani Neametalla"
     },
     "title": {
@@ -1707,7 +1707,7 @@
     "docCd": 264,
     "name": {
       "en": "Dr. Sherif Magdy Amin",
-      "ar": "د.شريف مجدى امين",
+      "ar": "د. شريف مجدي أمين",
       "fr": "Dr Sherif Magdy Amin"
     },
     "title": {
@@ -1750,7 +1750,7 @@
     "docCd": 272,
     "name": {
       "en": "Dr. Ashraf Wadee Andraos",
-      "ar": "د.اشرف وديع اندراوس",
+      "ar": "د. أشرف وديع اندراوس",
       "fr": "Dr Ashraf Wadee Andraos"
     },
     "title": {
@@ -1792,7 +1792,7 @@
     "docCd": 274,
     "name": {
       "en": "Dr. Amir Anwar",
-      "ar": "د.امير انور",
+      "ar": "د. أمير أنور",
       "fr": "Dr Amir Anwar"
     },
     "title": {
@@ -1834,7 +1834,7 @@
     "docCd": 275,
     "name": {
       "en": "Dr. Iman Fathy Iskander",
-      "ar": "د.ايمان فتحى اسكندر",
+      "ar": "د. إيمان فتحي إسكندر",
       "fr": "Dr Iman Fathy Iskander"
     },
     "title": {
@@ -1876,7 +1876,7 @@
     "docCd": 279,
     "name": {
       "en": "Dr. Abd Alsalam Mousa",
-      "ar": "د.عبد السلام موسى",
+      "ar": "د. عبد السلام موسى",
       "fr": "Dr Abd Alsalam Mousa"
     },
     "title": {
@@ -1916,7 +1916,7 @@
     "docCd": 284,
     "name": {
       "en": "Dr. Atef George",
-      "ar": "د.عاطف جورج",
+      "ar": "د. عاطف جورج",
       "fr": "Dr Atef George"
     },
     "title": {
@@ -1958,7 +1958,7 @@
     "docCd": 289,
     "name": {
       "en": "Dr. Maher Tadros",
-      "ar": "د.ماهر تادرس",
+      "ar": "د. ماهر تادرس",
       "fr": "Dr Maher Tadros"
     },
     "title": {
@@ -2000,7 +2000,7 @@
     "docCd": 295,
     "name": {
       "en": "Dr. Mohamed Medhat Elkomy",
-      "ar": "د.محمد مدحت الكومى",
+      "ar": "د. محمد مدحت الكومى",
       "fr": "Dr Mohamed Medhat Elkomy"
     },
     "title": {
@@ -2042,7 +2042,7 @@
     "docCd": 296,
     "name": {
       "en": "Dr. Adel Soultan",
-      "ar": "د.عادل سلطان",
+      "ar": "د. عادل سلطان",
       "fr": "Dr Adel Soultan"
     },
     "title": {
@@ -2084,7 +2084,7 @@
     "docCd": 300,
     "name": {
       "en": "Dr. Moheb Wadie Alfezy",
-      "ar": "د.محب وديع الفيزى",
+      "ar": "د. محب وديع الفيزى",
       "fr": "Dr Moheb Wadie Alfezy"
     },
     "title": {
@@ -2126,7 +2126,7 @@
     "docCd": 302,
     "name": {
       "en": "Dr. George Abdelfady",
-      "ar": "د.جورج عبد الفادى",
+      "ar": "د. جورج عبد الفادى",
       "fr": "Dr George Abdelfady"
     },
     "title": {
@@ -2168,7 +2168,7 @@
     "docCd": 304,
     "name": {
       "en": "Dr. Azza Adel Aziz",
-      "ar": "د.عزه عادل عزيز",
+      "ar": "د. عزه عادل عزيز",
       "fr": "Dr Azza Adel Aziz"
     },
     "title": {
@@ -2208,12 +2208,12 @@
     "docCd": 316,
     "name": {
       "en": "Dr. Mai Helaly",
-      "ar": "د.مى هلالى",
+      "ar": "د. مى هلالى",
       "fr": "Dr Mai Helaly"
     },
     "title": {
       "en": "Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University",
-      "ar": "أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة",
+      "ar": "أستاذ التخدير وعلاج الآلام المزمنة - المعهد القومي للاورام - جامعة القاهرة",
       "fr": "Professeur en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/316.webp",
@@ -2250,7 +2250,7 @@
     "docCd": 318,
     "name": {
       "en": "Dr. Hani Lewis",
-      "ar": "د.هانى لويس",
+      "ar": "د. هاني لويس",
       "fr": "Dr Hani Lewis"
     },
     "title": {
@@ -2292,7 +2292,7 @@
     "docCd": 319,
     "name": {
       "en": "Dr. Ramez Halim",
-      "ar": "د.رامز حليم",
+      "ar": "د. رامز حليم",
       "fr": "Dr Ramez Halim"
     },
     "title": {
@@ -2334,7 +2334,7 @@
     "docCd": 322,
     "name": {
       "en": "Dr. Ihab Yacoub Elias",
-      "ar": "د.ايهاب يعقوب الياس",
+      "ar": "د. ايهاب يعقوب الياس",
       "fr": "Dr Ihab Yacoub Elias"
     },
     "title": {
@@ -2376,7 +2376,7 @@
     "docCd": 323,
     "name": {
       "en": "Dr. Emad Ezzat Habib",
-      "ar": "د.عماد عزت حبيب",
+      "ar": "د. عماد عزت حبيب",
       "fr": "Dr Emad Ezzat Habib"
     },
     "title": {
@@ -2418,7 +2418,7 @@
     "docCd": 326,
     "name": {
       "en": "Dr. Medhat ElSahhar",
-      "ar": "د.مدحت السحار",
+      "ar": "د. مدحت السحار",
       "fr": "Dr Medhat ElSahhar"
     },
     "title": {
@@ -2460,7 +2460,7 @@
     "docCd": 328,
     "name": {
       "en": "Dr. Emad Samuel Sawiris",
-      "ar": "د.عماد صموئيل ساويرس",
+      "ar": "د. عماد صموئيل ساويرس",
       "fr": "Dr Emad Samuel Sawiris"
     },
     "title": {
@@ -2502,7 +2502,7 @@
     "docCd": 341,
     "name": {
       "en": "Dr. Hoda Ishak Abou Moussa",
-      "ar": "د.هدى ابو موسى",
+      "ar": "د. هدى أبو موسى",
       "fr": "Dr Hoda Ishak Abou Moussa"
     },
     "title": {
@@ -2542,7 +2542,7 @@
     "docCd": 353,
     "name": {
       "en": "Dr. Walid Fouad Elhoshy",
-      "ar": "د.وليد فؤاد الحوشى",
+      "ar": "د. وليد فؤاد الحوشى",
       "fr": "Dr Walid Fouad Elhoshy"
     },
     "title": {
@@ -2584,7 +2584,7 @@
     "docCd": 358,
     "name": {
       "en": "Dr. Samy Mounir Asaad",
-      "ar": "د.سامى منير اسعد",
+      "ar": "د. سامي منير أسعد",
       "fr": "Dr Samy Mounir Asaad"
     },
     "title": {
@@ -2626,7 +2626,7 @@
     "docCd": 359,
     "name": {
       "en": "Dr. Ashraf Abou Elalla",
-      "ar": "د.اشرف ابو العلا",
+      "ar": "د. أشرف أبو العلا",
       "fr": "Dr Ashraf Abou Elalla"
     },
     "title": {
@@ -2668,7 +2668,7 @@
     "docCd": 363,
     "name": {
       "en": "Dr. Magy Louis",
-      "ar": "د.ماجى لويس",
+      "ar": "د. ماجي لويس",
       "fr": "Dr Magy Louis"
     },
     "title": {
@@ -2710,7 +2710,7 @@
     "docCd": 364,
     "name": {
       "en": "Dr. Abd Elmeguid Kassem",
-      "ar": "د.عبد المجيد قاسم",
+      "ar": "د. عبد المجيد قاسم",
       "fr": "Dr Abd Elmeguid Kassem"
     },
     "title": {
@@ -2752,7 +2752,7 @@
     "docCd": 367,
     "name": {
       "en": "Dr. Salah Abdelghany",
-      "ar": "د.صلاح عبد الغنى",
+      "ar": "د. صلاح عبد الغني",
       "fr": "Dr Salah Abdelghany"
     },
     "title": {
@@ -2794,12 +2794,12 @@
     "docCd": 383,
     "name": {
       "en": "Dr. Dina Ahmed Morsy",
-      "ar": "د.دينا احمد مرسى",
+      "ar": "د. دينا أحمد مرسي",
       "fr": "Dr Dina Ahmed Morsy"
     },
     "title": {
       "en": "Assistant Professor of Endodontics - Faculty of Dentistry - Cairo University",
-      "ar": "أستاذ مساعد بقسم علاج الجذور - كليه طب الأسنان - جامعة القاهرة",
+      "ar": "أستاذ مساعد بقسم علاج الجذور - كلية طب الأسنان - جامعة القاهرة",
       "fr": "Professeur assistant en Endodontie - Faculté de médecine dentaire - Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -2834,7 +2834,7 @@
     "docCd": 384,
     "name": {
       "en": "Dr. Samer Youssef Kalta",
-      "ar": "د.سامر يوسف قلته",
+      "ar": "د. سامر يوسف قلته",
       "fr": "Dr Samer Youssef Kalta"
     },
     "title": {
@@ -2876,7 +2876,7 @@
     "docCd": 398,
     "name": {
       "en": "Dr. Samy Albert",
-      "ar": "د.سامى البير",
+      "ar": "د. سامي البير",
       "fr": "Dr Samy Albert"
     },
     "title": {
@@ -2918,7 +2918,7 @@
     "docCd": 400,
     "name": {
       "en": "Dr. Emmanuel Louka",
-      "ar": "د.عمانوئيل لوقا",
+      "ar": "د. عمانوئيل لوقا",
       "fr": "Dr Emmanuel Louka"
     },
     "title": {
@@ -2960,7 +2960,7 @@
     "docCd": 406,
     "name": {
       "en": "Dr. Aziz Akil Youssef",
-      "ar": "د.عزيز عقيل يوسف",
+      "ar": "د. عزيز عقيل يوسف",
       "fr": "Dr Aziz Akil Youssef"
     },
     "title": {
@@ -3002,7 +3002,7 @@
     "docCd": 407,
     "name": {
       "en": "Dr. Sherif Ismail Mamoun",
-      "ar": "د.شريف اسماعيل مأمون",
+      "ar": "د. شريف إسماعيل مأمون",
       "fr": "Dr Sherif Ismail Mamoun"
     },
     "title": {
@@ -3044,7 +3044,7 @@
     "docCd": 417,
     "name": {
       "en": "Dr. Emad Helmy Labib",
-      "ar": "د.عماد حلمى",
+      "ar": "د. عماد حلمي",
       "fr": "Dr Emad Helmy Labib"
     },
     "title": {
@@ -3086,7 +3086,7 @@
     "docCd": 430,
     "name": {
       "en": "Dr. Amr Abdelbary",
-      "ar": "د.عمرو عبد البارى",
+      "ar": "د. عمرو عبد البارى",
       "fr": "Dr Amr Abdelbary"
     },
     "title": {
@@ -3128,7 +3128,7 @@
     "docCd": 434,
     "name": {
       "en": "Dr. Rafik William Morcos",
-      "ar": "د.رفيق وليم",
+      "ar": "د. رفيق وليم",
       "fr": "Dr Rafik William Morcos"
     },
     "title": {
@@ -3170,7 +3170,7 @@
     "docCd": 437,
     "name": {
       "en": "Dr. Emad Youanas",
-      "ar": "د.عماد يؤنس",
+      "ar": "د. عماد يؤنس",
       "fr": "Dr Emad Youanas"
     },
     "title": {
@@ -3212,7 +3212,7 @@
     "docCd": 439,
     "name": {
       "en": "Dr. Amin Kamal Sharobim",
-      "ar": "د.امين كمال شاروبيم",
+      "ar": "د. أمين كمال شاروبيم",
       "fr": "Dr Amin Kamal Sharobim"
     },
     "title": {
@@ -3254,7 +3254,7 @@
     "docCd": 451,
     "name": {
       "en": "Dr. Ashraf Ghobrial",
-      "ar": "د.اشرف غبريال",
+      "ar": "د. أشرف غبريال",
       "fr": "Dr Ashraf Ghobrial"
     },
     "title": {
@@ -3296,7 +3296,7 @@
     "docCd": 456,
     "name": {
       "en": "Dr. Hani Mourice Sabry",
-      "ar": "د.هانى موريس صبرى",
+      "ar": "د. هاني موريس صبرى",
       "fr": "Dr Hani Mourice Sabry"
     },
     "title": {
@@ -3338,7 +3338,7 @@
     "docCd": 458,
     "name": {
       "en": "Dr. Mary Wadie",
-      "ar": "د.مارى وديع",
+      "ar": "د. مارى وديع",
       "fr": "Dr Mary Wadie"
     },
     "title": {
@@ -3380,7 +3380,7 @@
     "docCd": 503,
     "name": {
       "en": "Dr. Maha Farouk Youssef",
-      "ar": "د.مها فاروق يوسف",
+      "ar": "د. مها فاروق يوسف",
       "fr": "Dr Maha Farouk Youssef"
     },
     "title": {
@@ -3422,7 +3422,7 @@
     "docCd": 504,
     "name": {
       "en": "Dr. Tarek Elfar",
-      "ar": "د.طارق الفار",
+      "ar": "د. طارق الفار",
       "fr": "Dr Tarek Elfar"
     },
     "title": {
@@ -3464,7 +3464,7 @@
     "docCd": 505,
     "name": {
       "en": "Dr. Saleh Refaat Saleh",
-      "ar": "د.صالح رفعت صالح",
+      "ar": "د. صالح رفعت صالح",
       "fr": "Dr Saleh Refaat Saleh"
     },
     "title": {
@@ -3506,7 +3506,7 @@
     "docCd": 506,
     "name": {
       "en": "Dr. Mourad Ibrahim Keliny",
-      "ar": "د.مراد ابراهيم قلينى",
+      "ar": "د. مراد إبراهيم قلينى",
       "fr": "Dr Mourad Ibrahim Keliny"
     },
     "title": {
@@ -3548,7 +3548,7 @@
     "docCd": 508,
     "name": {
       "en": "Dr. Shahira Samy",
-      "ar": "د.شهيره سامى",
+      "ar": "د. شهيره سامي",
       "fr": "Dr Shahira Samy"
     },
     "title": {
@@ -3590,7 +3590,7 @@
     "docCd": 509,
     "name": {
       "en": "Dr. Osama Louis",
-      "ar": "د.اسامه لويس",
+      "ar": "د. أسامة لويس",
       "fr": "Dr Osama Louis"
     },
     "title": {
@@ -3632,7 +3632,7 @@
     "docCd": 510,
     "name": {
       "en": "Dr. Ihab Nabil Amin Hanna",
-      "ar": "د.ايهاب نبيل امين حنا",
+      "ar": "د. ايهاب نبيل أمين حنا",
       "fr": "Dr Ihab Nabil Amin Hanna"
     },
     "title": {
@@ -3674,7 +3674,7 @@
     "docCd": 511,
     "name": {
       "en": "Dr. Emad Emil Ghobrial",
-      "ar": "د.عماد اميل غبريال",
+      "ar": "د. عماد اميل غبريال",
       "fr": "Dr Emad Emil Ghobrial"
     },
     "title": {
@@ -3716,7 +3716,7 @@
     "docCd": 512,
     "name": {
       "en": "Dr. Fady Nabil Youssef Sabry",
-      "ar": "د.فادى نبيل يوسف",
+      "ar": "د. فادي نبيل يوسف",
       "fr": "Dr Fady Nabil Youssef Sabry"
     },
     "title": {
@@ -3758,7 +3758,7 @@
     "docCd": 513,
     "name": {
       "en": "Dr. Baher Atef Kaissar",
-      "ar": "د.باهر عاطف قيصر",
+      "ar": "د. باهر عاطف قيصر",
       "fr": "Dr Baher Atef Kaissar"
     },
     "title": {
@@ -3800,7 +3800,7 @@
     "docCd": 514,
     "name": {
       "en": "Dr. Nevine Ramzy Elbaroudy",
-      "ar": "د.نيفين رمزى البارودى",
+      "ar": "د. نيفين رمزي البارودى",
       "fr": "Dr Nevine Ramzy Elbaroudy"
     },
     "title": {
@@ -3842,7 +3842,7 @@
     "docCd": 519,
     "name": {
       "en": "Dr. Mohamed Hosny",
-      "ar": "د.محمد حسني",
+      "ar": "د. محمد حسني",
       "fr": "Dr Mohamed Hosny"
     },
     "title": {
@@ -3884,7 +3884,7 @@
     "docCd": 522,
     "name": {
       "en": "Dr. Heba Kamal Sedrak",
-      "ar": "د.هبه كمال سدراك",
+      "ar": "د. هبه كمال سدراك",
       "fr": "Dr Heba Kamal Sedrak"
     },
     "title": {
@@ -3926,7 +3926,7 @@
     "docCd": 526,
     "name": {
       "en": "Dr. Emad Mohsen Barsoum",
-      "ar": "د.عماد محسن برسوم",
+      "ar": "د. عماد محسن برسوم",
       "fr": "Dr Emad Mohsen Barsoum"
     },
     "title": {
@@ -3968,7 +3968,7 @@
     "docCd": 527,
     "name": {
       "en": "Dr. George Ghaly",
-      "ar": "د.جورج غالى",
+      "ar": "د. جورج غالى",
       "fr": "Dr George Ghaly"
     },
     "title": {
@@ -4010,7 +4010,7 @@
     "docCd": 529,
     "name": {
       "en": "Dr. Sherif Ramzy Elbaroudy",
-      "ar": "د.شريف رمزى البارودى",
+      "ar": "د. شريف رمزي البارودى",
       "fr": "Dr Sherif Ramzy Elbaroudy"
     },
     "title": {
@@ -4052,7 +4052,7 @@
     "docCd": 530,
     "name": {
       "en": "Dr. Magued Adel Aziz",
-      "ar": "د.ماجد عادل عزيز",
+      "ar": "د. ماجد عادل عزيز",
       "fr": "Dr Magued Adel Aziz"
     },
     "title": {
@@ -4094,7 +4094,7 @@
     "docCd": 539,
     "name": {
       "en": "Dr. Mohamed Ahmed Hafez",
-      "ar": "د.محمد احمد حافظ",
+      "ar": "د. محمد أحمد حافظ",
       "fr": "Dr Mohamed Ahmed Hafez"
     },
     "title": {
@@ -4136,7 +4136,7 @@
     "docCd": 540,
     "name": {
       "en": "Dr. George Halim Ibrahim",
-      "ar": "د.جورج حليم ابراهيم",
+      "ar": "د. جورج حليم إبراهيم",
       "fr": "Dr George Halim Ibrahim"
     },
     "title": {
@@ -4178,7 +4178,7 @@
     "docCd": 546,
     "name": {
       "en": "Dr. Ayman Maher",
-      "ar": "د.ايمن ماهر",
+      "ar": "د. أيمن ماهر",
       "fr": "Dr Ayman Maher"
     },
     "title": {
@@ -4220,7 +4220,7 @@
     "docCd": 547,
     "name": {
       "en": "Dr. Amir Adel Gergis",
-      "ar": "د.امير عادل",
+      "ar": "د. أمير عادل",
       "fr": "Dr Amir Adel Gergis"
     },
     "title": {
@@ -4262,7 +4262,7 @@
     "docCd": 549,
     "name": {
       "en": "Dr. Ramy Rafik",
-      "ar": "د.رامى رفيق",
+      "ar": "د. رامي رفيق",
       "fr": "Dr Ramy Rafik"
     },
     "title": {
@@ -4302,7 +4302,7 @@
     "docCd": 553,
     "name": {
       "en": "Dr. Karim Elmahdawy",
-      "ar": "د.كريم المهداوى",
+      "ar": "د. كريم المهداوى",
       "fr": "Dr Karim Elmahdawy"
     },
     "title": {
@@ -4344,7 +4344,7 @@
     "docCd": 555,
     "name": {
       "en": "Dr. Rafik Soliman",
-      "ar": "د.رفيق سليمان",
+      "ar": "د. رفيق سليمان",
       "fr": "Dr Rafik Soliman"
     },
     "title": {
@@ -4386,7 +4386,7 @@
     "docCd": 557,
     "name": {
       "en": "Dr. Cheristien Ezzat",
-      "ar": "د.كريستين عزت",
+      "ar": "د. كريستين عزت",
       "fr": "Dr Cheristien Ezzat"
     },
     "title": {
@@ -4428,7 +4428,7 @@
     "docCd": 558,
     "name": {
       "en": "Dr. Bishouy Adel Beshir",
-      "ar": "د.بيشوى عادل بشير",
+      "ar": "د. بيشوى عادل بشير",
       "fr": "Dr Bishouy Adel Beshir"
     },
     "title": {
@@ -4470,7 +4470,7 @@
     "docCd": 565,
     "name": {
       "en": "Dr. Amir Hani Louise",
-      "ar": "د.امير هانى لويس",
+      "ar": "د. أمير هاني لويس",
       "fr": "Dr Amir Hani Louise"
     },
     "title": {
@@ -4512,7 +4512,7 @@
     "docCd": 572,
     "name": {
       "en": "Dr. Shady Adel",
-      "ar": "د.شادى عادل",
+      "ar": "د. شادي عادل",
       "fr": "Dr Shady Adel"
     },
     "title": {
@@ -4552,7 +4552,7 @@
     "docCd": 573,
     "name": {
       "en": "Dr. Dina Benyamin Azmy",
-      "ar": "د.دينا بينيامين عزمى",
+      "ar": "د. دينا بينيامين عزمي",
       "fr": "Dr Dina Benyamin Azmy"
     },
     "title": {
@@ -4594,7 +4594,7 @@
     "docCd": 575,
     "name": {
       "en": "Dr. Ibrahim Zaky Fouad",
-      "ar": "د.إبراهيم زكى",
+      "ar": "د. إبراهيم زكي",
       "fr": "Dr Ibrahim Zaky Fouad"
     },
     "title": {
@@ -4636,7 +4636,7 @@
     "docCd": 576,
     "name": {
       "en": "Dr. Ahmed Eltawel",
-      "ar": "د.احمد الطويل",
+      "ar": "د. أحمد الطويل",
       "fr": "Dr Ahmed Eltawel"
     },
     "title": {
@@ -4678,7 +4678,7 @@
     "docCd": 577,
     "name": {
       "en": "Dr. Wael Samir Makar",
-      "ar": "د.وائل سمير مقار",
+      "ar": "د. وائل سمير مقار",
       "fr": "Dr Wael Samir Makar"
     },
     "title": {
@@ -4720,7 +4720,7 @@
     "docCd": 579,
     "name": {
       "en": "Dr. Joseph Michel Merhem",
-      "ar": "د.جوزيف ميشيل",
+      "ar": "د. جوزيف ميشيل",
       "fr": "Dr Joseph Michel Merhem"
     },
     "title": {
@@ -4804,7 +4804,7 @@
     "docCd": 585,
     "name": {
       "en": "Dr. Fatma Elzahraa Ahmed",
-      "ar": "د.فاطمه الزهراء",
+      "ar": "د. فاطمه الزهراء",
       "fr": "Dr Fatma Elzahraa Ahmed"
     },
     "title": {
@@ -4846,7 +4846,7 @@
     "docCd": 586,
     "name": {
       "en": "Dr. Sherine Mohamed Khatab",
-      "ar": "د.شيرين محمد خطاب",
+      "ar": "د. شيرين محمد خطاب",
       "fr": "Dr Sherine Mohamed Khatab"
     },
     "title": {
@@ -4886,7 +4886,7 @@
     "docCd": 587,
     "name": {
       "en": "Dr. Maged Farid",
-      "ar": "د.ماجد فريد",
+      "ar": "د. ماجد فريد",
       "fr": "Dr Maged Farid"
     },
     "title": {
@@ -4928,7 +4928,7 @@
     "docCd": 654,
     "name": {
       "en": "Dr. Marian Mina",
-      "ar": "د.ماريان مينا",
+      "ar": "د. ماريان مينا",
       "fr": "Dr Marian Mina"
     },
     "title": {
@@ -4968,7 +4968,7 @@
     "docCd": 655,
     "name": {
       "en": "Dr. Bassem Amin",
-      "ar": "د.باسم امين",
+      "ar": "د. باسم أمين",
       "fr": "Dr Bassem Amin"
     },
     "title": {
@@ -5010,12 +5010,12 @@
     "docCd": 656,
     "name": {
       "en": "Dr. Ahmed Balboul",
-      "ar": "د.احمد بلبول",
+      "ar": "د. أحمد بلبول",
       "fr": "Dr Ahmed Balboul"
     },
     "title": {
       "en": "Lecturer of Vasscular & Endovascular Surgery - Faculty of Medicine - Cairo University",
-      "ar": "مدرس جراحة الاوعية الدموية وجراحة الأوعية الدموية التداخلية - كلية الطب - جامعة القاهرة",
+      "ar": "مدرس جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية - كلية الطب - جامعة القاهرة",
       "fr": "Maître de conférences en Vasscular et Endovascular Chirurgie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/656.webp",
@@ -5052,7 +5052,7 @@
     "docCd": 658,
     "name": {
       "en": "Dr. Mina Gamil",
-      "ar": "د.مينا جميل",
+      "ar": "د. مينا جميل",
       "fr": "Dr Mina Gamil"
     },
     "title": {
@@ -5094,7 +5094,7 @@
     "docCd": 659,
     "name": {
       "en": "Dr. Refaat Nashed Behman",
-      "ar": "د.رفعت ناشد بهمان",
+      "ar": "د. رفعت ناشد بهمان",
       "fr": "Dr Refaat Nashed Behman"
     },
     "title": {
@@ -5136,7 +5136,7 @@
     "docCd": 663,
     "name": {
       "en": "Dr. Haitham Mohamed Atef Torky",
-      "ar": "د.هيثم محمد عاطف تركى",
+      "ar": "د. هيثم محمد عاطف تركى",
       "fr": "Dr Haitham Mohamed Atef Torky"
     },
     "title": {
@@ -5178,7 +5178,7 @@
     "docCd": 664,
     "name": {
       "en": "Dr. Nader Makram Milad",
-      "ar": "د.نادر مكرم ميلاد",
+      "ar": "د. نادر مكرم ميلاد",
       "fr": "Dr Nader Makram Milad"
     },
     "title": {
@@ -5220,7 +5220,7 @@
     "docCd": 666,
     "name": {
       "en": "Dr. Sameh Adel Aziz",
-      "ar": "د.سامح عادل عزيز",
+      "ar": "د. سامح عادل عزيز",
       "fr": "Dr Sameh Adel Aziz"
     },
     "title": {
@@ -5262,7 +5262,7 @@
     "docCd": 667,
     "name": {
       "en": "Dr. Mina Mounir Rezk",
-      "ar": "د.مينا منير",
+      "ar": "د. مينا منير",
       "fr": "Dr Mina Mounir Rezk"
     },
     "title": {
@@ -5304,7 +5304,7 @@
     "docCd": 670,
     "name": {
       "en": "Dr. Younan Kabara",
-      "ar": "د.يونان كباره",
+      "ar": "د. يونان كباره",
       "fr": "Dr Younan Kabara"
     },
     "title": {
@@ -5346,7 +5346,7 @@
     "docCd": 674,
     "name": {
       "en": "Dr. Nehal Mahmoud Basiouny",
-      "ar": "د.نهال محمود بسيونى",
+      "ar": "د. نهال محمود بسيونى",
       "fr": "Dr Nehal Mahmoud Basiouny"
     },
     "title": {
@@ -5388,7 +5388,7 @@
     "docCd": 676,
     "name": {
       "en": "Dr. Mahmoud Ahmed",
-      "ar": "د.محمود احمد",
+      "ar": "د. محمود أحمد",
       "fr": "Dr Mahmoud Ahmed"
     },
     "title": {
@@ -5430,7 +5430,7 @@
     "docCd": 680,
     "name": {
       "en": "Dr. Nadia Mohamed Helmy",
-      "ar": "د.ناديه محمد حلمى",
+      "ar": "د. ناديه محمد حلمي",
       "fr": "Dr Nadia Mohamed Helmy"
     },
     "title": {
@@ -5472,7 +5472,7 @@
     "docCd": 683,
     "name": {
       "en": "Dr. Mina Safwat",
-      "ar": "د.مينا صفوت",
+      "ar": "د. مينا صفوت",
       "fr": "Dr Mina Safwat"
     },
     "title": {
@@ -5514,7 +5514,7 @@
     "docCd": 685,
     "name": {
       "en": "Dr. Mostafa Abd ElAziz",
-      "ar": "د.مصطفى عبد العزيز",
+      "ar": "د. مصطفى عبد العزيز",
       "fr": "Dr Mostafa Abd ElAziz"
     },
     "title": {
@@ -5556,7 +5556,7 @@
     "docCd": 687,
     "name": {
       "en": "Dr. Kirellos Ishak",
-      "ar": "د.كيرلس اسحق شنوده",
+      "ar": "د. كيرلس إسحق شنوده",
       "fr": "Dr Kirellos Ishak"
     },
     "title": {
@@ -5598,12 +5598,12 @@
     "docCd": 688,
     "name": {
       "en": "Dr. Emad Gergis Saleh",
-      "ar": "د.عماد جرجس",
+      "ar": "د. عماد جرجس",
       "fr": "Dr Emad Gergis Saleh"
     },
     "title": {
       "en": "Professor of Anesthesiology and Pain Relief - National cancer Institute - Cairo University",
-      "ar": "أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة",
+      "ar": "أستاذ التخدير وعلاج الآلام المزمنة - المعهد القومي للاورام - جامعة القاهرة",
       "fr": "Professeur en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/688.webp",
@@ -5640,7 +5640,7 @@
     "docCd": 689,
     "name": {
       "en": "Dr. Wessam Sherin",
-      "ar": "د.وسام شرين",
+      "ar": "د. وسام شرين",
       "fr": "Dr Wessam Sherin"
     },
     "title": {
@@ -5680,12 +5680,12 @@
     "docCd": 690,
     "name": {
       "en": "Dr. Rafaat Mahfouz",
-      "ar": "د.رأفت محفوظ",
+      "ar": "د. رأفت محفوظ",
       "fr": "Dr Rafaat Mahfouz"
     },
     "title": {
       "en": "Assistant Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University",
-      "ar": "أستاذ مساعد التخدير وعلاج الالام المزمنة - المعهد القومي للأورام - جامعة القاهرة",
+      "ar": "أستاذ مساعد التخدير وعلاج الآلام المزمنة - المعهد القومي للأورام - جامعة القاهرة",
       "fr": "Professeur assistant en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -5722,7 +5722,7 @@
     "docCd": 691,
     "name": {
       "en": "Dr. May Shoeib",
-      "ar": "د.مى شعيب",
+      "ar": "د. مى شعيب",
       "fr": "Dr May Shoeib"
     },
     "title": {
@@ -5764,7 +5764,7 @@
     "docCd": 693,
     "name": {
       "en": "Dr. Adel Said Elantably",
-      "ar": "د.عادل سعيد العنتبلى",
+      "ar": "د. عادل سعيد العنتبلى",
       "fr": "Dr Adel Said Elantably"
     },
     "title": {
@@ -5806,7 +5806,7 @@
     "docCd": 694,
     "name": {
       "en": "Dr. Mai Mehriz",
-      "ar": "د.مى محرز",
+      "ar": "د. مى محرز",
       "fr": "Dr Mai Mehriz"
     },
     "title": {
@@ -5848,7 +5848,7 @@
     "docCd": 695,
     "name": {
       "en": "Dr. Sandra Moussa",
-      "ar": "د.ساندرا موسى",
+      "ar": "د. ساندرا موسى",
       "fr": "Dr Sandra Moussa"
     },
     "title": {
@@ -5890,7 +5890,7 @@
     "docCd": 696,
     "name": {
       "en": "Dr. Ayman Emil Eskander",
-      "ar": "د.ايمن اميل اسكندر",
+      "ar": "د. أيمن اميل إسكندر",
       "fr": "Dr Ayman Emil Eskander"
     },
     "title": {
@@ -5932,7 +5932,7 @@
     "docCd": 697,
     "name": {
       "en": "Dr. Amira Abdelaziz Hanna",
-      "ar": "د.اميره عبد العزيز حنا",
+      "ar": "د. اميره عبد العزيز حنا",
       "fr": "Dr Amira Abdelaziz Hanna"
     },
     "title": {
@@ -5974,7 +5974,7 @@
     "docCd": 700,
     "name": {
       "en": "Dr. Mina Sameh Zaki",
-      "ar": "د.مينا سامح ذكى",
+      "ar": "د. مينا سامح ذكى",
       "fr": "Dr Mina Sameh Zaki"
     },
     "title": {
@@ -6016,12 +6016,12 @@
     "docCd": 701,
     "name": {
       "en": "Dr. Hossam Zarif",
-      "ar": "د.حسام ظريف",
+      "ar": "د. حسام ظريف",
       "fr": "Dr Hossam Zarif"
     },
     "title": {
       "en": "Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University",
-      "ar": "أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة",
+      "ar": "أستاذ التخدير وعلاج الآلام المزمنة - المعهد القومي للاورام - جامعة القاهرة",
       "fr": "Professeur en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/701.webp",
@@ -6058,7 +6058,7 @@
     "docCd": 702,
     "name": {
       "en": "Dr. Rophail Adib Yonan",
-      "ar": "د.روفائيل اديب يونان",
+      "ar": "د. روفائيل اديب يونان",
       "fr": "Dr Rophail Adib Yonan"
     },
     "title": {
@@ -6100,7 +6100,7 @@
     "docCd": 705,
     "name": {
       "en": "Dr. Christine Alfons",
-      "ar": "د.كريستين الفونس",
+      "ar": "د. كريستين الفونس",
       "fr": "Dr Christine Alfons"
     },
     "title": {
@@ -6142,7 +6142,7 @@
     "docCd": 708,
     "name": {
       "en": "Dr. Mohamed Kenawy",
-      "ar": "د.محمد قناوى",
+      "ar": "د. محمد قناوى",
       "fr": "Dr Mohamed Kenawy"
     },
     "title": {
@@ -6184,7 +6184,7 @@
     "docCd": 709,
     "name": {
       "en": "Dr. Andrew Gamal Boulos",
-      "ar": "د.اندرو جمال بولس",
+      "ar": "د. اندرو جمال بولس",
       "fr": "Dr Andrew Gamal Boulos"
     },
     "title": {
@@ -6226,7 +6226,7 @@
     "docCd": 710,
     "name": {
       "en": "Dr. Hanaa Rady",
-      "ar": "د.هناء راضى",
+      "ar": "د. هناء راضى",
       "fr": "Dr Hanaa Rady"
     },
     "title": {
@@ -6268,7 +6268,7 @@
     "docCd": 712,
     "name": {
       "en": "Dr. Amany Toudary",
-      "ar": "د.امانى تودرى",
+      "ar": "د. امانى تودرى",
       "fr": "Dr Amany Toudary"
     },
     "title": {
@@ -6310,7 +6310,7 @@
     "docCd": 714,
     "name": {
       "en": "Dr. Nancy Samir Sobhy",
-      "ar": "د.نانسى سمير صبحى",
+      "ar": "د. نانسي سمير صبحي",
       "fr": "Dr Nancy Samir Sobhy"
     },
     "title": {
@@ -6352,7 +6352,7 @@
     "docCd": 716,
     "name": {
       "en": "Dr. Mohamed Shabana",
-      "ar": "د.محمد شبانه",
+      "ar": "د. محمد شبانه",
       "fr": "Dr Mohamed Shabana"
     },
     "title": {
@@ -6392,7 +6392,7 @@
     "docCd": 717,
     "name": {
       "en": "Dr. Rania Hegazy",
-      "ar": "د.رانيا حجازى",
+      "ar": "د. رانيا حجازى",
       "fr": "Dr Rania Hegazy"
     },
     "title": {
@@ -6434,7 +6434,7 @@
     "docCd": 720,
     "name": {
       "en": "Dr. John Fathy",
-      "ar": "د.جون فتحى",
+      "ar": "د. جون فتحي",
       "fr": "Dr John Fathy"
     },
     "title": {
@@ -6476,7 +6476,7 @@
     "docCd": 722,
     "name": {
       "en": "Dr. Mohamed Elneklawi",
-      "ar": "د.محمد النكلاوى",
+      "ar": "د. محمد النكلاوى",
       "fr": "Dr Mohamed Elneklawi"
     },
     "title": {
@@ -6518,7 +6518,7 @@
     "docCd": 723,
     "name": {
       "en": "Dr. Nermin Mahfouz",
-      "ar": "د.نرمين محفوظ",
+      "ar": "د. نرمين محفوظ",
       "fr": "Dr Nermin Mahfouz"
     },
     "title": {
@@ -6560,7 +6560,7 @@
     "docCd": 727,
     "name": {
       "en": "Dr. Mina Zaref Rezk Allah",
-      "ar": "د.مينا ظريف",
+      "ar": "د. مينا ظريف",
       "fr": "Dr Mina Zaref Rezk Allah"
     },
     "title": {
@@ -6602,7 +6602,7 @@
     "docCd": 728,
     "name": {
       "en": "Dr. Tari Magdy",
-      "ar": "د.تارى مجدى عزيز",
+      "ar": "د. تارى مجدي عزيز",
       "fr": "Dr Tari Magdy"
     },
     "title": {
@@ -6644,7 +6644,7 @@
     "docCd": 730,
     "name": {
       "en": "Dr. Rasha Abd ElKader",
-      "ar": "د.رشا عبد القادر",
+      "ar": "د. رشا عبد القادر",
       "fr": "Dr Rasha Abd ElKader"
     },
     "title": {
@@ -6686,7 +6686,7 @@
     "docCd": 731,
     "name": {
       "en": "Dr. Marina Nashaat",
-      "ar": "د.مارينا نشأت",
+      "ar": "د. مارينا نشأت",
       "fr": "Dr Marina Nashaat"
     },
     "title": {
@@ -6726,7 +6726,7 @@
     "docCd": 734,
     "name": {
       "en": "Dr. Steven Emil",
-      "ar": "د.ستيفن اميل",
+      "ar": "د. ستيفن اميل",
       "fr": "Dr Steven Emil"
     },
     "title": {
@@ -6768,7 +6768,7 @@
     "docCd": 736,
     "name": {
       "en": "Dr. Manssa Anwar",
-      "ar": "د.منسىَ انور",
+      "ar": "د. منسىَ أنور",
       "fr": "Dr Manssa Anwar"
     },
     "title": {
@@ -6810,7 +6810,7 @@
     "docCd": 737,
     "name": {
       "en": "Dr. Samy Atteya",
-      "ar": "د.سامى عطيه",
+      "ar": "د. سامي عطيه",
       "fr": "Dr Samy Atteya"
     },
     "title": {
@@ -6852,7 +6852,7 @@
     "docCd": 738,
     "name": {
       "en": "Dr. Asaad Mounir",
-      "ar": "د.اسعد منير",
+      "ar": "د. أسعد منير",
       "fr": "Dr Asaad Mounir"
     },
     "title": {
@@ -6894,7 +6894,7 @@
     "docCd": 739,
     "name": {
       "en": "Dr. Eriny Aziz",
-      "ar": "د.ايرينى عزيز",
+      "ar": "د. ايرينى عزيز",
       "fr": "Dr Eriny Aziz"
     },
     "title": {
@@ -6936,7 +6936,7 @@
     "docCd": 740,
     "name": {
       "en": "Dr. Fady Magdy Gamil",
-      "ar": "د.فادى مجدى جميل",
+      "ar": "د. فادي مجدي جميل",
       "fr": "Dr Fady Magdy Gamil"
     },
     "title": {
@@ -6978,7 +6978,7 @@
     "docCd": 741,
     "name": {
       "en": "Dr. Reda Ramsis",
-      "ar": "د.رضا رمسيس",
+      "ar": "د. رضا رمسيس",
       "fr": "Dr Reda Ramsis"
     },
     "title": {
@@ -7020,7 +7020,7 @@
     "docCd": 742,
     "name": {
       "en": "Dr. Samir Assad",
-      "ar": "د.سمير اسعد",
+      "ar": "د. سمير أسعد",
       "fr": "Dr Samir Assad"
     },
     "title": {
@@ -7062,7 +7062,7 @@
     "docCd": 743,
     "name": {
       "en": "Dr. Shery Fayek SawIris",
-      "ar": "د.شيرى فايق ساويرس",
+      "ar": "د. شيرى فايق ساويرس",
       "fr": "Dr Shery Fayek SawIris"
     },
     "title": {
@@ -7104,12 +7104,12 @@
     "docCd": 744,
     "name": {
       "en": "Dr. Ahmed Basiouny",
-      "ar": "د.احمد بسيونى",
+      "ar": "د. أحمد بسيونى",
       "fr": "Dr Ahmed Basiouny"
     },
     "title": {
       "en": "Professor of Orthodonist - Faculty of Dentistry - Misr University for Science and Technology",
-      "ar": "أستاذ تقويم الأسنان - كليه طب الأسنان - جامعة مصر للعلوم والتكنولوجيا",
+      "ar": "أستاذ تقويم الأسنان - كلية طب الأسنان - جامعة مصر للعلوم والتكنولوجيا",
       "fr": "Professeur en Orthodonist - Faculté de médecine dentaire - Misr University pour Science et Technology"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -7144,7 +7144,7 @@
     "docCd": 745,
     "name": {
       "en": "Dr. Mahmoud Elshennawy",
-      "ar": "د.محمود الشناوى",
+      "ar": "د. محمود الشناوى",
       "fr": "Dr Mahmoud Elshennawy"
     },
     "title": {
@@ -7184,7 +7184,7 @@
     "docCd": 746,
     "name": {
       "en": "Dr. Magdy Khalil Ibrahim",
-      "ar": "د.مجدى خليل ابراهيم",
+      "ar": "د. مجدي خليل إبراهيم",
       "fr": "Dr Magdy Khalil Ibrahim"
     },
     "title": {
@@ -7224,7 +7224,7 @@
     "docCd": 747,
     "name": {
       "en": "Dr. Magda Kamel Ibrahim",
-      "ar": "د.ماجده كامل ابراهيم",
+      "ar": "د. ماجده كامل إبراهيم",
       "fr": "Dr Magda Kamel Ibrahim"
     },
     "title": {
@@ -7264,7 +7264,7 @@
     "docCd": 748,
     "name": {
       "en": "Dr. Amal Adib",
-      "ar": "د.امل اديب",
+      "ar": "د. أمل اديب",
       "fr": "Dr Amal Adib"
     },
     "title": {
@@ -7304,7 +7304,7 @@
     "docCd": 749,
     "name": {
       "en": "Dr. Hanan Yacoub",
-      "ar": "د.حنان يعقوب",
+      "ar": "د. حنان يعقوب",
       "fr": "Dr Hanan Yacoub"
     },
     "title": {
@@ -7344,7 +7344,7 @@
     "docCd": 750,
     "name": {
       "en": "Dr. Samir Lotfy Rizk Allah",
-      "ar": "د.سمير لطفى رزق الله",
+      "ar": "د. سمير لطفى رزق الله",
       "fr": "Dr Samir Lotfy Rizk Allah"
     },
     "title": {
@@ -7384,7 +7384,7 @@
     "docCd": 751,
     "name": {
       "en": "Dr. Sameh Gaid Rizk Alaah",
-      "ar": "د.سامح جيد رزق الله",
+      "ar": "د. سامح جيد رزق الله",
       "fr": "Dr Sameh Gaid Rizk Alaah"
     },
     "title": {
@@ -7424,7 +7424,7 @@
     "docCd": 752,
     "name": {
       "en": "Dr. Fady Aziz Naguib Ghazal",
-      "ar": "د.فادى عزيز نجيب غزال",
+      "ar": "د. فادي عزيز نجيب غزال",
       "fr": "Dr Fady Aziz Naguib Ghazal"
     },
     "title": {
@@ -7464,7 +7464,7 @@
     "docCd": 753,
     "name": {
       "en": "Dr. Beshouy Michel Adib",
-      "ar": "د.بيشوى ميشيل اديب",
+      "ar": "د. بيشوى ميشيل اديب",
       "fr": "Dr Beshouy Michel Adib"
     },
     "title": {
@@ -7504,7 +7504,7 @@
     "docCd": 754,
     "name": {
       "en": "Dr. Eva Magdy Botros Nakhla",
-      "ar": "د.ايفا مجدى بطرس نخله",
+      "ar": "د. ايفا مجدي بطرس نخله",
       "fr": "Dr Eva Magdy Botros Nakhla"
     },
     "title": {
@@ -7544,7 +7544,7 @@
     "docCd": 755,
     "name": {
       "en": "Dr. Joseph Adly",
-      "ar": "د.جوزيف عدلى",
+      "ar": "د. جوزيف عدلي",
       "fr": "Dr Joseph Adly"
     },
     "title": {
@@ -7584,7 +7584,7 @@
     "docCd": 756,
     "name": {
       "en": "Dr. Hani Ragaei Sadek",
-      "ar": "د.هانى رجائى صادق",
+      "ar": "د. هاني رجائى صادق",
       "fr": "Dr Hani Ragaei Sadek"
     },
     "title": {
@@ -7624,7 +7624,7 @@
     "docCd": 757,
     "name": {
       "en": "Dr. Mariana Victor",
-      "ar": "د.ماريانا فيكتور",
+      "ar": "د. ماريانا فيكتور",
       "fr": "Dr Mariana Victor"
     },
     "title": {
@@ -7666,7 +7666,7 @@
     "docCd": 760,
     "name": {
       "en": "Dr. Magdy Elserafy",
-      "ar": "د.مجدى الصرافى",
+      "ar": "د. مجدي الصرافى",
       "fr": "Dr Magdy Elserafy"
     },
     "title": {
@@ -7708,7 +7708,7 @@
     "docCd": 765,
     "name": {
       "en": "Dr. Ashraf Maher",
-      "ar": "د.اشرف ماهر",
+      "ar": "د. أشرف ماهر",
       "fr": "Dr Ashraf Maher"
     },
     "title": {
@@ -7750,7 +7750,7 @@
     "docCd": 774,
     "name": {
       "en": "Dr. Asmaa Salah Eldin",
-      "ar": "د.اسماء صلاح الدين",
+      "ar": "د. اسماء صلاح الدين",
       "fr": "Dr Asmaa Salah Eldin"
     },
     "title": {
@@ -7792,7 +7792,7 @@
     "docCd": 775,
     "name": {
       "en": "Dr. Verina Atef",
-      "ar": "د.فيرينا عاطف",
+      "ar": "د. فيرينا عاطف",
       "fr": "Dr Verina Atef"
     },
     "title": {
@@ -7832,12 +7832,12 @@
     "docCd": 776,
     "name": {
       "en": "Dr. Osama Kuzman",
-      "ar": "د.اسامه قزمان",
+      "ar": "د. أسامة قزمان",
       "fr": "Dr Osama Kuzman"
     },
     "title": {
       "en": "Lecturer of Internal Medicine & Clinical Hematology - Faculty of Medicine - Cairo University",
-      "ar": "دكتوراه أمراض الباطنه وأمراض الدم - كلية الطب - جامعة القاهرة",
+      "ar": "دكتوراه أمراض الباطنة وأمراض الدم - كلية الطب - جامعة القاهرة",
       "fr": "Maître de conférences en Médecine interne et Clinique Hématologie - Faculté de médecine — Université du Caire"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/776.webp",
@@ -7874,7 +7874,7 @@
     "docCd": 777,
     "name": {
       "en": "Dr. Shady Charles Boushra",
-      "ar": "د.شادى شارل بشرى",
+      "ar": "د. شادي شارل بشرى",
       "fr": "Dr Shady Charles Boushra"
     },
     "title": {
@@ -7916,7 +7916,7 @@
     "docCd": 778,
     "name": {
       "en": "Dr. Mina Talaat",
-      "ar": "د.مينا طلعت",
+      "ar": "د. مينا طلعت",
       "fr": "Dr Mina Talaat"
     },
     "title": {
@@ -7958,7 +7958,7 @@
     "docCd": 780,
     "name": {
       "en": "Dr. David Zarif",
-      "ar": "د.ديفيد ظريف",
+      "ar": "د. ديفيد ظريف",
       "fr": "Dr David Zarif"
     },
     "title": {
@@ -8000,12 +8000,12 @@
     "docCd": 785,
     "name": {
       "en": "Dr. Mona Ahmed Aslan",
-      "ar": "د.منى احمد اصلان",
+      "ar": "د. منى أحمد اصلان",
       "fr": "Dr Mona Ahmed Aslan"
     },
     "title": {
       "en": "Lecturer of Internal Medicine & Clinical Hematology - Faculty of Medicine - Tanta University",
-      "ar": "دكتوراه أمراض الباطنه وأمراض الدم - كلية الطب - جامعة طنطا",
+      "ar": "دكتوراه أمراض الباطنة وأمراض الدم - كلية الطب - جامعة طنطا",
       "fr": "Maître de conférences en Médecine interne et Clinique Hématologie - Faculté de médecine — Université de Tanta"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
@@ -8042,7 +8042,7 @@
     "docCd": 786,
     "name": {
       "en": "Dr. Hesham Ahmed Fathy",
-      "ar": "د.هشام احمد فتحى",
+      "ar": "د. هشام أحمد فتحي",
       "fr": "Dr Hesham Ahmed Fathy"
     },
     "title": {
@@ -8084,7 +8084,7 @@
     "docCd": 788,
     "name": {
       "en": "Dr. Mai Ahmed Samir",
-      "ar": "د.مى احمد سمير",
+      "ar": "د. مى أحمد سمير",
       "fr": "Dr Mai Ahmed Samir"
     },
     "title": {
@@ -8126,7 +8126,7 @@
     "docCd": 790,
     "name": {
       "en": "Dr. Nehal Hamdy Elsaid",
-      "ar": "د.نهال حمدى السعيد",
+      "ar": "د. نهال حمدى السعيد",
       "fr": "Dr Nehal Hamdy Elsaid"
     },
     "title": {
@@ -8168,7 +8168,7 @@
     "docCd": 794,
     "name": {
       "en": "Dr. Shady Zaki Said",
-      "ar": "د.شادى زكى سعيد",
+      "ar": "د. شادي زكي سعيد",
       "fr": "Dr Shady Zaki Said"
     },
     "title": {
@@ -8210,7 +8210,7 @@
     "docCd": 795,
     "name": {
       "en": "Dr. Ghada Ahmed Mokhtar",
-      "ar": "د.غادة احمد مختار",
+      "ar": "د. غادة أحمد مختار",
       "fr": "Dr Ghada Ahmed Mokhtar"
     },
     "title": {
@@ -8252,7 +8252,7 @@
     "docCd": 797,
     "name": {
       "en": "Dr. Andrew Talaat Helmy",
-      "ar": "د.اندرو طلعت حلمى",
+      "ar": "د. اندرو طلعت حلمي",
       "fr": "Dr Andrew Talaat Helmy"
     },
     "title": {
@@ -8294,7 +8294,7 @@
     "docCd": 798,
     "name": {
       "en": "Dr. Ahmed Afan Zedan",
-      "ar": "د.احمد عفان زيدان",
+      "ar": "د. أحمد عفان زيدان",
       "fr": "Dr Ahmed Afan Zedan"
     },
     "title": {

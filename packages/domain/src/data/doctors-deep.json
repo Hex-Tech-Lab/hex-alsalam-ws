@@ -6,7 +6,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Mohamed Elsayed",
-      "ar": "د.محمد محمد السيد",
+      "ar": "د. محمد محمد السيد",
       "fr": "Dr Mohamed Elsayed"
     },
     "credentials": {
@@ -44,7 +44,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mohamed Elsayed — Ultrasound and Doppler Specialist.",
-        "ar": "د.محمد محمد السيد — أخصائي أشعة و الموجات فوق صوتية والدوبلر.",
+        "ar": "د. محمد محمد السيد — أخصائي أشعة و الموجات فوق صوتية والدوبلر.",
         "fr": "Dr Mohamed Elsayed — Spécialiste en échographie et Doppler."
       },
       "externalClinics": [],
@@ -148,7 +148,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Mohsen Barsoum",
-      "ar": "د.محسن برسوم",
+      "ar": "د. محسن برسوم",
       "fr": "Dr Mohsen Barsoum"
     },
     "credentials": {
@@ -266,7 +266,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/28.webp",
     "heading": {
       "en": "Dr. Kamal Sharoubime",
-      "ar": "د.كمال شاروبيم",
+      "ar": "د. كمال شاروبيم",
       "fr": "Dr Kamal Sharoubime"
     },
     "credentials": {
@@ -304,7 +304,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Kamal Sharoubime — Consultant of Dermatology & Andrology.",
-        "ar": "د.كمال شاروبيم — استشاري الأمراض الجلدية، التناسلية و أمراض الذكورة.",
+        "ar": "د. كمال شاروبيم — استشاري الأمراض الجلدية، التناسلية و أمراض الذكورة.",
         "fr": "Dr Kamal Sharoubime — Consultant en Dermatologie et andrologie."
       },
       "externalClinics": [],
@@ -378,7 +378,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/46.webp",
     "heading": {
       "en": "Dr. Nagy Said",
-      "ar": "د.ناجى سعيد",
+      "ar": "د. ناجي سعيد",
       "fr": "Dr Nagy Said"
     },
     "credentials": {
@@ -416,7 +416,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Nagy Said — Oral & Dental Surgeon.",
-        "ar": "د.ناجى سعيد — أخصائي جراحة الفم والأسنان.",
+        "ar": "د. ناجي سعيد — أخصائي جراحة الفم والأسنان.",
         "fr": "Dr Nagy Said — Chirurgien bucco-dentaire."
       },
       "externalClinics": [],
@@ -520,7 +520,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/63.webp",
     "heading": {
       "en": "Dr. Ahmed Morsy",
-      "ar": "د.احمد مرسى",
+      "ar": "د. أحمد مرسي",
       "fr": "Dr Ahmed Morsy"
     },
     "credentials": {
@@ -653,7 +653,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/64.webp",
     "heading": {
       "en": "Dr. Hussein Abou Taleb",
-      "ar": "د.حسين ابو طالب",
+      "ar": "د. حسين أبو طالب",
       "fr": "Dr Hussein Abou Taleb"
     },
     "credentials": {
@@ -773,7 +773,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/66.webp",
     "heading": {
       "en": "Dr. Hazem Badie Saba",
-      "ar": "د.حازم بديع سابا",
+      "ar": "د. حازم بديع سابا",
       "fr": "Dr Hazem Badie Saba"
     },
     "credentials": {
@@ -811,7 +811,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Hazem Badie Saba — Oral & Dental Surgeon.",
-        "ar": "د.حازم بديع سابا — أخصائي جراحة الفم والأسنان.",
+        "ar": "د. حازم بديع سابا — أخصائي جراحة الفم والأسنان.",
         "fr": "Dr Hazem Badie Saba — Chirurgien bucco-dentaire."
       },
       "externalClinics": [],
@@ -885,7 +885,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/70.webp",
     "heading": {
       "en": "Dr. Raouf H. Sadek",
-      "ar": "د.روؤف صادق",
+      "ar": "د. روؤف صادق",
       "fr": "Dr Raouf H. Sadek"
     },
     "credentials": {
@@ -923,7 +923,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Raouf H. Sadek — Consultant of Ultrasound.",
-        "ar": "د.روؤف صادق — استشاري الموجات فوق صوتية.",
+        "ar": "د. روؤف صادق — استشاري الموجات فوق صوتية.",
         "fr": "Dr Raouf H. Sadek — Consultant en Échographie."
       },
       "externalClinics": [],
@@ -1027,7 +1027,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/80.webp",
     "heading": {
       "en": "Dr. Mounir Azmy Rizk Allah",
-      "ar": "د.منير عزمى رزق الله",
+      "ar": "د. منير عزمي رزق الله",
       "fr": "Dr Mounir Azmy Rizk Allah"
     },
     "credentials": {
@@ -1065,7 +1065,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mounir Azmy Rizk Allah — General & Surgical Oncologist.",
-        "ar": "د.منير عزمى رزق الله — استشاري الجراحة العامة و جراحة الأورام.",
+        "ar": "د. منير عزمي رزق الله — استشاري الجراحة العامة و جراحة الأورام.",
         "fr": "Dr Mounir Azmy Rizk Allah — Chirurgien généraliste et oncologue."
       },
       "externalClinics": [],
@@ -1139,7 +1139,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/85.webp",
     "heading": {
       "en": "Dr. Magdy Ramzy Iskander",
-      "ar": "د.مجدى رمزى اسكندر",
+      "ar": "د. مجدي رمزي إسكندر",
       "fr": "Dr Magdy Ramzy Iskander"
     },
     "credentials": {
@@ -1274,7 +1274,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/109.webp",
     "heading": {
       "en": "Dr. Michel Aziz",
-      "ar": "د.ميشيل عزيز",
+      "ar": "د. ميشيل عزيز",
       "fr": "Dr Michel Aziz"
     },
     "credentials": {
@@ -1312,7 +1312,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Michel Aziz — Consultant of Obstetrics, Gynecologic Surgery & Gynecological Oncology.",
-        "ar": "د.ميشيل عزيز — استشاري أمراض النساء والتوليد، وأمراض الأورام النسائية.",
+        "ar": "د. ميشيل عزيز — استشاري أمراض النساء والتوليد، وأمراض الأورام النسائية.",
         "fr": "Dr Michel Aziz — Consultant en Obstétrique, Chirurgie gynécologique et Oncologie gynécologique."
       },
       "externalClinics": [],
@@ -1401,7 +1401,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/124.webp",
     "heading": {
       "en": "Dr. Omar Sorour",
-      "ar": "د.عمر سرور",
+      "ar": "د. عمر سرور",
       "fr": "Dr Omar Sorour"
     },
     "credentials": {
@@ -1530,7 +1530,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/143.webp",
     "heading": {
       "en": "Dr. Shahira Azmy",
-      "ar": "د.شهيره عزمى",
+      "ar": "د. شهيره عزمي",
       "fr": "Dr Shahira Azmy"
     },
     "credentials": {
@@ -1568,7 +1568,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Shahira Azmy — Consultant of Ultrasound.",
-        "ar": "د.شهيره عزمى — استشاري الموجات فوق صوتية.",
+        "ar": "د. شهيره عزمي — استشاري الموجات فوق صوتية.",
         "fr": "Dr Shahira Azmy — Consultant en Échographie."
       },
       "externalClinics": [],
@@ -1627,7 +1627,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/147.webp",
     "heading": {
       "en": "Dr. Mohamed Shalaby",
-      "ar": "د.محمد شلبى",
+      "ar": "د. محمد شلبي",
       "fr": "Dr Mohamed Shalaby"
     },
     "credentials": {
@@ -1665,7 +1665,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mohamed Shalaby — Consultant of Echocardiography.",
-        "ar": "د.محمد شلبى — استشاري موجات صوتية للقلب.",
+        "ar": "د. محمد شلبي — استشاري موجات صوتية للقلب.",
         "fr": "Dr Mohamed Shalaby — Consultant en Échocardiographie."
       },
       "externalClinics": [],
@@ -1739,7 +1739,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/148.webp",
     "heading": {
       "en": "Dr. Emad Shenouda Naguib",
-      "ar": "د.عماد شنوده نجيب",
+      "ar": "د. عماد شنوده نجيب",
       "fr": "Dr Emad Shenouda Naguib"
     },
     "credentials": {
@@ -1810,7 +1810,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/150.webp",
     "heading": {
       "en": "Dr. Charles Boushra Megally",
-      "ar": "د.شارل بشرى مجلى",
+      "ar": "د. شارل بشرى مجلى",
       "fr": "Dr Charles Boushra Megally"
     },
     "credentials": {
@@ -1848,7 +1848,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Charles Boushra Megally — Consultant of Cardiology - National Heart Institute.",
-        "ar": "د.شارل بشرى مجلى — استشاري أمراض القلب - معهد القلب القومي.",
+        "ar": "د. شارل بشرى مجلى — استشاري أمراض القلب - معهد القلب القومي.",
         "fr": "Dr Charles Boushra Megally — Consultant en Cardiologie - Institut national du cœur."
       },
       "externalClinics": [],
@@ -1922,7 +1922,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/152.webp",
     "heading": {
       "en": "Dr. Maher Asaad",
-      "ar": "د.ماهر اسعد",
+      "ar": "د. ماهر أسعد",
       "fr": "Dr Maher Asaad"
     },
     "credentials": {
@@ -1960,7 +1960,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Maher Asaad — Consultant of Internal Medicine & Nephrology.",
-        "ar": "د.ماهر اسعد — استشاري أمراض الباطنة و الكلى.",
+        "ar": "د. ماهر أسعد — استشاري أمراض الباطنة و الكلى.",
         "fr": "Dr Maher Asaad — Consultant en Médecine interne et Néphrologie."
       },
       "externalClinics": [],
@@ -2049,7 +2049,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/155.webp",
     "heading": {
       "en": "Dr. Sherif Adly Raafat",
-      "ar": "د.شريف عدلى رأفت",
+      "ar": "د. شريف عدلي رأفت",
       "fr": "Dr Sherif Adly Raafat"
     },
     "credentials": {
@@ -2208,7 +2208,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/160.webp",
     "heading": {
       "en": "Dr. Atef Abdelaziz Hanna",
-      "ar": "د.عاطف عبد العزيز حنا",
+      "ar": "د. عاطف عبد العزيز حنا",
       "fr": "Dr Atef Abdelaziz Hanna"
     },
     "credentials": {
@@ -2323,7 +2323,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/161.webp",
     "heading": {
       "en": "Dr. Samir Fanous",
-      "ar": "د.سمير فانوس",
+      "ar": "د. سمير فانوس",
       "fr": "Dr Samir Fanous"
     },
     "credentials": {
@@ -2361,7 +2361,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Samir Fanous — Consultant of Orthopedic, Trauma & Sport injury.",
-        "ar": "د.سمير فانوس — استشاري جراحة العظام والكسور واصابات الملاعب.",
+        "ar": "د. سمير فانوس — استشاري جراحة العظام والكسور واصابات الملاعب.",
         "fr": "Dr Samir Fanous — Consultant en Orthopédie, Traumatologie et Traumatologie du sport."
       },
       "externalClinics": [],
@@ -2435,7 +2435,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/169.webp",
     "heading": {
       "en": "Dr. Shadia Ibrahim Abdelsayed",
-      "ar": "د.شاديه ابراهيم عبد السيد",
+      "ar": "د. شاديه إبراهيم عبد السيد",
       "fr": "Dr Shadia Ibrahim Abdelsayed"
     },
     "credentials": {
@@ -2473,7 +2473,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Shadia Ibrahim Abdelsayed — Consultant of Ophthalmology.",
-        "ar": "د.شاديه ابراهيم عبد السيد — استشاري الرمد وجراحة العيون.",
+        "ar": "د. شاديه إبراهيم عبد السيد — استشاري الرمد وجراحة العيون.",
         "fr": "Dr Shadia Ibrahim Abdelsayed — Consultant en Ophtalmologie."
       },
       "externalClinics": [],
@@ -2562,7 +2562,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/177.webp",
     "heading": {
       "en": "Dr. Karim Adly Raafat",
-      "ar": "د.كريم عدلى رأفت",
+      "ar": "د. كريم عدلي رأفت",
       "fr": "Dr Karim Adly Raafat"
     },
     "credentials": {
@@ -2710,7 +2710,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/178.webp",
     "heading": {
       "en": "Dr. Sameh Bahgat",
-      "ar": "د.سامح بهجت",
+      "ar": "د. سامح بهجت",
       "fr": "Dr Sameh Bahgat"
     },
     "credentials": {
@@ -2843,7 +2843,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Hazem Bebawi",
-      "ar": "د.حازم بيباوى",
+      "ar": "د. حازم بيباوى",
       "fr": "Dr Hazem Bebawi"
     },
     "credentials": {
@@ -2957,7 +2957,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/182.webp",
     "heading": {
       "en": "Dr. Adel Mohamed Zaki",
-      "ar": "د.عادل محمد زكى",
+      "ar": "د. عادل محمد زكي",
       "fr": "Dr Adel Mohamed Zaki"
     },
     "credentials": {
@@ -3073,7 +3073,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/196.webp",
     "heading": {
       "en": "Dr. Maged Zekry",
-      "ar": "د.ماجد ذكرى",
+      "ar": "د. ماجد ذكرى",
       "fr": "Dr Maged Zekry"
     },
     "credentials": {
@@ -3191,7 +3191,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Wahid Doss",
-      "ar": "د.وحيد دوس",
+      "ar": "د. وحيد دوس",
       "fr": "Dr Wahid Doss"
     },
     "credentials": {
@@ -3311,7 +3311,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/200.webp",
     "heading": {
       "en": "Dr. Antoine Halibian",
-      "ar": "د.انطون هالبيان",
+      "ar": "د. أنطون هالبيان",
       "fr": "Dr Antoine Halibian"
     },
     "credentials": {
@@ -3459,7 +3459,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/201.webp",
     "heading": {
       "en": "Dr. Nessim Guirguis",
-      "ar": "د.نسيم جرجس",
+      "ar": "د. نسيم جرجس",
       "fr": "Dr Nessim Guirguis"
     },
     "credentials": {
@@ -3497,7 +3497,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Nessim Guirguis — Consultant of General, Laparoscopic & Oncologic Surgery.",
-        "ar": "د.نسيم جرجس — استشاري الجراحة العامة، جراحة المناظير والأورام.",
+        "ar": "د. نسيم جرجس — استشاري الجراحة العامة، جراحة المناظير والأورام.",
         "fr": "Dr Nessim Guirguis — Consultant en Général, Laparoscopique et Oncosurgery."
       },
       "externalClinics": [],
@@ -3586,7 +3586,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/203.webp",
     "heading": {
       "en": "Dr. Hani Edward",
-      "ar": "د.هانى ادوارد",
+      "ar": "د. هاني ادوارد",
       "fr": "Dr Hani Edward"
     },
     "credentials": {
@@ -3624,7 +3624,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Hani Edward — Consultant of Internal Medicine & Nephrology.",
-        "ar": "د.هانى ادوارد — استشاري أمراض الباطنة و الكلى.",
+        "ar": "د. هاني ادوارد — استشاري أمراض الباطنة و الكلى.",
         "fr": "Dr Hani Edward — Consultant en Médecine interne et Néphrologie."
       },
       "externalClinics": [],
@@ -3683,7 +3683,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/205.webp",
     "heading": {
       "en": "Dr. Shahir Farag",
-      "ar": "د.شهير فرج",
+      "ar": "د. شهير فرج",
       "fr": "Dr Shahir Farag"
     },
     "credentials": {
@@ -3721,7 +3721,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Shahir Farag — Consultant of Pulmonology.",
-        "ar": "د.شهير فرج — استشاري الأمراض الصدرية.",
+        "ar": "د. شهير فرج — استشاري الأمراض الصدرية.",
         "fr": "Dr Shahir Farag — Consultant en Pneumologie."
       },
       "externalClinics": [],
@@ -3780,7 +3780,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/210.webp",
     "heading": {
       "en": "Dr. Maher William",
-      "ar": "د.ماهر وليم",
+      "ar": "د. ماهر وليم",
       "fr": "Dr Maher William"
     },
     "credentials": {
@@ -3818,7 +3818,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Maher William — Consultant of General, Laparoscopic & Oncologic Surgery.",
-        "ar": "د.ماهر وليم — استشاري الجراحة العامة، جراحة المناظير والأورام.",
+        "ar": "د. ماهر وليم — استشاري الجراحة العامة، جراحة المناظير والأورام.",
         "fr": "Dr Maher William — Consultant en Général, Laparoscopique et Oncosurgery."
       },
       "externalClinics": [],
@@ -3892,7 +3892,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/213.webp",
     "heading": {
       "en": "Dr. Nadia Nakhla",
-      "ar": "د.ناديه نخله",
+      "ar": "د. ناديه نخله",
       "fr": "Dr Nadia Nakhla"
     },
     "credentials": {
@@ -3930,7 +3930,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Nadia Nakhla — Consultant of Rheumatology & Rehabilitation Medicine.",
-        "ar": "د.ناديه نخله — استشاري الأمراض الروماتيزمية والتأهيل.",
+        "ar": "د. ناديه نخله — استشاري الأمراض الروماتيزمية والتأهيل.",
         "fr": "Dr Nadia Nakhla — Consultant en Rhumatologie et rééducation Médecine."
       },
       "externalClinics": [],
@@ -3989,7 +3989,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/215.webp",
     "heading": {
       "en": "Dr. Maher Helmy",
-      "ar": "د.ماهر حلمى",
+      "ar": "د. ماهر حلمي",
       "fr": "Dr Maher Helmy"
     },
     "credentials": {
@@ -4027,7 +4027,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Maher Helmy — Orthopedic & Trauma Surgeon.",
-        "ar": "د.ماهر حلمى — جراح العظام والكسور.",
+        "ar": "د. ماهر حلمي — جراح العظام والكسور.",
         "fr": "Dr Maher Helmy — Orthopédie et Traumatologie Chirurgien."
       },
       "externalClinics": [],
@@ -4101,7 +4101,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/224.webp",
     "heading": {
       "en": "Dr. Maged Leon",
-      "ar": "د.ماجد ليون",
+      "ar": "د. ماجد ليون",
       "fr": "Dr Maged Leon"
     },
     "credentials": {
@@ -4139,7 +4139,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Maged Leon — Consultant of Vascular & Endovascular Surgery.",
-        "ar": "د.ماجد ليون — استشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية.",
+        "ar": "د. ماجد ليون — استشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية.",
         "fr": "Dr Maged Leon — Consultant en Vasculaire et Endovascular Chirurgie."
       },
       "externalClinics": [],
@@ -4213,7 +4213,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/226.webp",
     "heading": {
       "en": "Dr. Sameh Bakhoum",
-      "ar": "د.سامح باخوم",
+      "ar": "د. سامح باخوم",
       "fr": "Dr Sameh Bakhoum"
     },
     "credentials": {
@@ -4342,7 +4342,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/233.webp",
     "heading": {
       "en": "Dr. Sherif Fam",
-      "ar": "د.شريف فام",
+      "ar": "د. شريف فام",
       "fr": "Dr Sherif Fam"
     },
     "credentials": {
@@ -4515,7 +4515,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/234.webp",
     "heading": {
       "en": "Dr. Adel Naguib",
-      "ar": "د.عادل نجيب",
+      "ar": "د. عادل نجيب",
       "fr": "Dr Adel Naguib"
     },
     "credentials": {
@@ -4553,7 +4553,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Adel Naguib — Consultant of Pediatrics - National Research Centre.",
-        "ar": "د.عادل نجيب — استشاري طب الأطفال - المعهد القومي للبحوث.",
+        "ar": "د. عادل نجيب — استشاري طب الأطفال - المعهد القومي للبحوث.",
         "fr": "Dr Adel Naguib — Consultant en Pédiatriques - Centre national de recherche."
       },
       "externalClinics": [],
@@ -4657,7 +4657,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/235.webp",
     "heading": {
       "en": "Dr. Emad Ramsis",
-      "ar": "د.عماد رمسيس",
+      "ar": "د. عماد رمسيس",
       "fr": "Dr Emad Ramsis"
     },
     "credentials": {
@@ -4695,7 +4695,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Emad Ramsis — Consultant of Ultrasound, Doppler and Interventional Sonography.",
-        "ar": "د.عماد رمسيس — استشاري الموجات فوق صوتية والدوبلر والأشعة التداخليه.",
+        "ar": "د. عماد رمسيس — استشاري الموجات فوق صوتية والدوبلر والأشعة التداخليه.",
         "fr": "Dr Emad Ramsis — Consultant en Échographie, Doppler et Interventionnel Sonography."
       },
       "externalClinics": [],
@@ -4784,7 +4784,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/247.webp",
     "heading": {
       "en": "Dr. Karim Nashat Abdelmalek",
-      "ar": "د.كريم نشأت عبد الملك",
+      "ar": "د. كريم نشأت عبد الملك",
       "fr": "Dr Karim Nashat Abdelmalek"
     },
     "credentials": {
@@ -4822,7 +4822,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Karim Nashat Abdelmalek — Oral & Dental Surgeon.",
-        "ar": "د.كريم نشأت عبد الملك — أخصائي جراحة الفم والأسنان.",
+        "ar": "د. كريم نشأت عبد الملك — أخصائي جراحة الفم والأسنان.",
         "fr": "Dr Karim Nashat Abdelmalek — Chirurgien bucco-dentaire."
       },
       "externalClinics": [],
@@ -4911,7 +4911,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Hani Neametalla",
-      "ar": "د.هانى نعمة الله",
+      "ar": "د. هاني نعمة الله",
       "fr": "Dr Hani Neametalla"
     },
     "credentials": {
@@ -4949,7 +4949,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Hani Neametalla — Consultant of Cardiology - Faculty of Medicine - Paris University.",
-        "ar": "د.هانى نعمة الله — استشاري أمراض القلب - كلية الطب - جامعة باريس.",
+        "ar": "د. هاني نعمة الله — استشاري أمراض القلب - كلية الطب - جامعة باريس.",
         "fr": "Dr Hani Neametalla — Consultant en Cardiologie - Faculté de médecine - Paris University."
       },
       "externalClinics": [],
@@ -5008,7 +5008,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/264.webp",
     "heading": {
       "en": "Dr. Sherif Magdy Amin",
-      "ar": "د.شريف مجدى امين",
+      "ar": "د. شريف مجدي أمين",
       "fr": "Dr Sherif Magdy Amin"
     },
     "credentials": {
@@ -5046,7 +5046,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Sherif Magdy Amin — Consultant of Otolaryngology.",
-        "ar": "د.شريف مجدى امين — استشاري جراحة الأنف والأذن والحنجرة.",
+        "ar": "د. شريف مجدي أمين — استشاري جراحة الأنف والأذن والحنجرة.",
         "fr": "Dr Sherif Magdy Amin — Consultant en ORL (Oto-rhino-laryngologie)."
       },
       "externalClinics": [],
@@ -5150,7 +5150,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/272.webp",
     "heading": {
       "en": "Dr. Ashraf Wadee Andraos",
-      "ar": "د.اشرف وديع اندراوس",
+      "ar": "د. أشرف وديع اندراوس",
       "fr": "Dr Ashraf Wadee Andraos"
     },
     "credentials": {
@@ -5264,7 +5264,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/274.webp",
     "heading": {
       "en": "Dr. Amir Anwar",
-      "ar": "د.امير انور",
+      "ar": "د. أمير أنور",
       "fr": "Dr Amir Anwar"
     },
     "credentials": {
@@ -5302,7 +5302,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Amir Anwar — Consultant of Cardiovascular Medicine.",
-        "ar": "د.امير انور — استشاري أمراض القلب والأوعية الدمويه.",
+        "ar": "د. أمير أنور — استشاري أمراض القلب والأوعية الدمويه.",
         "fr": "Dr Amir Anwar — Consultant en Médecine cardiovasculaire."
       },
       "externalClinics": [],
@@ -5391,7 +5391,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/275.webp",
     "heading": {
       "en": "Dr. Iman Fathy Iskander",
-      "ar": "د.ايمان فتحى اسكندر",
+      "ar": "د. إيمان فتحي إسكندر",
       "fr": "Dr Iman Fathy Iskander"
     },
     "credentials": {
@@ -5512,7 +5512,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/279.webp",
     "heading": {
       "en": "Dr. Abd Alsalam Mousa",
-      "ar": "د.عبد السلام موسى",
+      "ar": "د. عبد السلام موسى",
       "fr": "Dr Abd Alsalam Mousa"
     },
     "credentials": {
@@ -5550,7 +5550,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Abd Alsalam Mousa — Consultant of Oral Surgeon & Dental Implantologist.",
-        "ar": "د.عبد السلام موسى — استشاري جراحة الفم وزراعة الأسنان.",
+        "ar": "د. عبد السلام موسى — استشاري جراحة الفم وزراعة الأسنان.",
         "fr": "Dr Abd Alsalam Mousa — Consultant en Chirurgien buccal et implantologue."
       },
       "externalClinics": [],
@@ -5624,7 +5624,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/284.webp",
     "heading": {
       "en": "Dr. Atef George",
-      "ar": "د.عاطف جورج",
+      "ar": "د. عاطف جورج",
       "fr": "Dr Atef George"
     },
     "credentials": {
@@ -5662,7 +5662,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Atef George — Pulmonologist.",
-        "ar": "د.عاطف جورج — أخصائي الأمراض الصدرية.",
+        "ar": "د. عاطف جورج — أخصائي الأمراض الصدرية.",
         "fr": "Dr Atef George — Pulmonologist."
       },
       "externalClinics": [],
@@ -5766,7 +5766,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/289.webp",
     "heading": {
       "en": "Dr. Maher Tadros",
-      "ar": "د.ماهر تادرس",
+      "ar": "د. ماهر تادرس",
       "fr": "Dr Maher Tadros"
     },
     "credentials": {
@@ -5804,7 +5804,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Maher Tadros — Consultant of Pediatrics.",
-        "ar": "د.ماهر تادرس — استشاري طب الأطفال.",
+        "ar": "د. ماهر تادرس — استشاري طب الأطفال.",
         "fr": "Dr Maher Tadros — Consultant en Pédiatriques."
       },
       "externalClinics": [],
@@ -5938,7 +5938,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/295.webp",
     "heading": {
       "en": "Dr. Mohamed Medhat Elkomy",
-      "ar": "د.محمد مدحت الكومى",
+      "ar": "د. محمد مدحت الكومى",
       "fr": "Dr Mohamed Medhat Elkomy"
     },
     "credentials": {
@@ -6071,7 +6071,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/296.webp",
     "heading": {
       "en": "Dr. Adel Soultan",
-      "ar": "د.عادل سلطان",
+      "ar": "د. عادل سلطان",
       "fr": "Dr Adel Soultan"
     },
     "credentials": {
@@ -6109,7 +6109,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Adel Soultan — Consultant of Dermatology - Andrology.",
-        "ar": "د.عادل سلطان — استشاري الأمراض الجلدية، التناسلية و أمراض الذكورة.",
+        "ar": "د. عادل سلطان — استشاري الأمراض الجلدية، التناسلية و أمراض الذكورة.",
         "fr": "Dr Adel Soultan — Consultant en Dermatologie - Andrologie."
       },
       "externalClinics": [],
@@ -6198,7 +6198,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/300.webp",
     "heading": {
       "en": "Dr. Moheb Wadie Alfezy",
-      "ar": "د.محب وديع الفيزى",
+      "ar": "د. محب وديع الفيزى",
       "fr": "Dr Moheb Wadie Alfezy"
     },
     "credentials": {
@@ -6236,7 +6236,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Moheb Wadie Alfezy — Consultant of Pulmonology.",
-        "ar": "د.محب وديع الفيزى — استشاري الأمراض الصدرية.",
+        "ar": "د. محب وديع الفيزى — استشاري الأمراض الصدرية.",
         "fr": "Dr Moheb Wadie Alfezy — Consultant en Pneumologie."
       },
       "externalClinics": [],
@@ -6325,7 +6325,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/302.webp",
     "heading": {
       "en": "Dr. George Abdelfady",
-      "ar": "د.جورج عبد الفادى",
+      "ar": "د. جورج عبد الفادى",
       "fr": "Dr George Abdelfady"
     },
     "credentials": {
@@ -6488,7 +6488,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/304.webp",
     "heading": {
       "en": "Dr. Azza Adel Aziz",
-      "ar": "د.عزه عادل عزيز",
+      "ar": "د. عزه عادل عزيز",
       "fr": "Dr Azza Adel Aziz"
     },
     "credentials": {
@@ -6603,7 +6603,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/316.webp",
     "heading": {
       "en": "Dr. Mai Helaly",
-      "ar": "د.مى هلالى",
+      "ar": "د. مى هلالى",
       "fr": "Dr Mai Helaly"
     },
     "credentials": {
@@ -6707,7 +6707,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/318.webp",
     "heading": {
       "en": "Dr. Hani Lewis",
-      "ar": "د.هانى لويس",
+      "ar": "د. هاني لويس",
       "fr": "Dr Hani Lewis"
     },
     "credentials": {
@@ -6745,7 +6745,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Hani Lewis — Consultant of Neurology.",
-        "ar": "د.هانى لويس — استشاري أمراض المخ والأعصاب.",
+        "ar": "د. هاني لويس — استشاري أمراض المخ والأعصاب.",
         "fr": "Dr Hani Lewis — Consultant en Neurologie."
       },
       "externalClinics": [],
@@ -6819,7 +6819,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/319.webp",
     "heading": {
       "en": "Dr. Ramez Halim",
-      "ar": "د.رامز حليم",
+      "ar": "د. رامز حليم",
       "fr": "Dr Ramez Halim"
     },
     "credentials": {
@@ -6857,7 +6857,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Ramez Halim — Orthopedic & Trauma Surgeon.",
-        "ar": "د.رامز حليم — جراح العظام والكسور.",
+        "ar": "د. رامز حليم — جراح العظام والكسور.",
         "fr": "Dr Ramez Halim — Orthopédie et Traumatologie Chirurgien."
       },
       "externalClinics": [],
@@ -6946,7 +6946,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/322.webp",
     "heading": {
       "en": "Dr. Ihab Yacoub Elias",
-      "ar": "د.ايهاب يعقوب الياس",
+      "ar": "د. ايهاب يعقوب الياس",
       "fr": "Dr Ihab Yacoub Elias"
     },
     "credentials": {
@@ -6984,7 +6984,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Ihab Yacoub Elias — Consultant of Ophthalmology.",
-        "ar": "د.ايهاب يعقوب الياس — استشاري الرمد وجراحة العيون.",
+        "ar": "د. ايهاب يعقوب الياس — استشاري الرمد وجراحة العيون.",
         "fr": "Dr Ihab Yacoub Elias — Consultant en Ophtalmologie."
       },
       "externalClinics": [],
@@ -7103,7 +7103,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/323.webp",
     "heading": {
       "en": "Dr. Emad Ezzat Habib",
-      "ar": "د.عماد عزت حبيب",
+      "ar": "د. عماد عزت حبيب",
       "fr": "Dr Emad Ezzat Habib"
     },
     "credentials": {
@@ -7217,7 +7217,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/326.webp",
     "heading": {
       "en": "Dr. Medhat ElSahhar",
-      "ar": "د.مدحت السحار",
+      "ar": "د. مدحت السحار",
       "fr": "Dr Medhat ElSahhar"
     },
     "credentials": {
@@ -7255,7 +7255,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Medhat ElSahhar — Consultant of Gastroenterology, Hepatology & Endoscopy - Police Hospitals.",
-        "ar": "د.مدحت السحار — استشاري الجهاز الهضمى والكبد والمناظير بمستشفيات هيئه الشرطة.",
+        "ar": "د. مدحت السحار — استشاري الجهاز الهضمى والكبد والمناظير بمستشفيات هيئه الشرطة.",
         "fr": "Dr Medhat ElSahhar — Consultant en Gastro-entérologie, Hépatologie et Endoscopie - Police Hospitals."
       },
       "externalClinics": [],
@@ -7329,7 +7329,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/328.webp",
     "heading": {
       "en": "Dr. Emad Samuel Sawiris",
-      "ar": "د.عماد صموئيل ساويرس",
+      "ar": "د. عماد صموئيل ساويرس",
       "fr": "Dr Emad Samuel Sawiris"
     },
     "credentials": {
@@ -7367,7 +7367,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Emad Samuel Sawiris — Consultant of Orthopedic & Trauma Surgery and chairman of the Orthopaedic Advisiory Committee - Teaching Hospitals and Instituttes.",
-        "ar": "د.عماد صموئيل ساويرس — استشاري جراحة العظام والمفاصل ورئيس اللجنة الاستشارية لجراحة العظام - المستشفيات والمعاهد التعليمية.",
+        "ar": "د. عماد صموئيل ساويرس — استشاري جراحة العظام والمفاصل ورئيس اللجنة الاستشارية لجراحة العظام - المستشفيات والمعاهد التعليمية.",
         "fr": "Dr Emad Samuel Sawiris — Consultant en Orthopédie et Traumatologie Chirurgie et chairman de the Orthopaedic Advisiory Committee - Teaching Hospitals et Instituttes."
       },
       "externalClinics": [],
@@ -7426,7 +7426,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/341.webp",
     "heading": {
       "en": "Dr. Hoda Ishak Abou Moussa",
-      "ar": "د.هدى ابو موسى",
+      "ar": "د. هدى أبو موسى",
       "fr": "Dr Hoda Ishak Abou Moussa"
     },
     "credentials": {
@@ -7464,7 +7464,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Hoda Ishak Abou Moussa — Consultant of Audiology & vestibular Medicine - Hearing and Speech Institute.",
-        "ar": "د.هدى ابو موسى — استشاري السمعيات والطب الدهليزي - المعهد القومي للسمع والكلام.",
+        "ar": "د. هدى أبو موسى — استشاري السمعيات والطب الدهليزي - المعهد القومي للسمع والكلام.",
         "fr": "Dr Hoda Ishak Abou Moussa — Consultant en Audiologie et vestibular Médecine - Hearing et Speech Institute."
       },
       "externalClinics": [],
@@ -7538,7 +7538,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/353.webp",
     "heading": {
       "en": "Dr. Walid Fouad Elhoshy",
-      "ar": "د.وليد فؤاد الحوشى",
+      "ar": "د. وليد فؤاد الحوشى",
       "fr": "Dr Walid Fouad Elhoshy"
     },
     "credentials": {
@@ -7576,7 +7576,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Walid Fouad Elhoshy — Consultant of Neurosurgery &Spinal Surgery.",
-        "ar": "د.وليد فؤاد الحوشى — استشاري جراحة المخ و الأعصاب والعمود الفقري.",
+        "ar": "د. وليد فؤاد الحوشى — استشاري جراحة المخ و الأعصاب والعمود الفقري.",
         "fr": "Dr Walid Fouad Elhoshy — Consultant en NeChirurgie urologique &Chirurgie du rachis."
       },
       "externalClinics": [],
@@ -7650,7 +7650,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/358.webp",
     "heading": {
       "en": "Dr. Samy Mounir Asaad",
-      "ar": "د.سامى منير اسعد",
+      "ar": "د. سامي منير أسعد",
       "fr": "Dr Samy Mounir Asaad"
     },
     "credentials": {
@@ -7688,7 +7688,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Samy Mounir Asaad — Consultant of Obstetrics & Gynecology.",
-        "ar": "د.سامى منير اسعد — استشاري أمراض النساء والتوليد.",
+        "ar": "د. سامي منير أسعد — استشاري أمراض النساء والتوليد.",
         "fr": "Dr Samy Mounir Asaad — Consultant en Gynécologie-Obstétrique."
       },
       "externalClinics": [],
@@ -7777,7 +7777,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/359.webp",
     "heading": {
       "en": "Dr. Ashraf Abou Elalla",
-      "ar": "د.اشرف ابو العلا",
+      "ar": "د. أشرف أبو العلا",
       "fr": "Dr Ashraf Abou Elalla"
     },
     "credentials": {
@@ -7911,7 +7911,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/363.webp",
     "heading": {
       "en": "Dr. Magy Louis",
-      "ar": "د.ماجى لويس",
+      "ar": "د. ماجي لويس",
       "fr": "Dr Magy Louis"
     },
     "credentials": {
@@ -8015,7 +8015,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Abd Elmeguid Kassem",
-      "ar": "د.عبد المجيد قاسم",
+      "ar": "د. عبد المجيد قاسم",
       "fr": "Dr Abd Elmeguid Kassem"
     },
     "credentials": {
@@ -8119,7 +8119,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/367.webp",
     "heading": {
       "en": "Dr. Salah Abdelghany",
-      "ar": "د.صلاح عبد الغنى",
+      "ar": "د. صلاح عبد الغني",
       "fr": "Dr Salah Abdelghany"
     },
     "credentials": {
@@ -8249,7 +8249,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Dina Ahmed Morsy",
-      "ar": "د.دينا احمد مرسى",
+      "ar": "د. دينا أحمد مرسي",
       "fr": "Dr Dina Ahmed Morsy"
     },
     "credentials": {
@@ -8349,7 +8349,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/384.webp",
     "heading": {
       "en": "Dr. Samer Youssef Kalta",
-      "ar": "د.سامر يوسف قلته",
+      "ar": "د. سامر يوسف قلته",
       "fr": "Dr Samer Youssef Kalta"
     },
     "credentials": {
@@ -8387,7 +8387,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Samer Youssef Kalta — Obstetrician & Gynecologist.",
-        "ar": "د.سامر يوسف قلته — أخصائي أمراض النساء والتوليد.",
+        "ar": "د. سامر يوسف قلته — أخصائي أمراض النساء والتوليد.",
         "fr": "Dr Samer Youssef Kalta — Obstétricien et Gynécologue."
       },
       "externalClinics": [],
@@ -8476,7 +8476,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/398.webp",
     "heading": {
       "en": "Dr. Samy Albert",
-      "ar": "د.سامى البير",
+      "ar": "د. سامي البير",
       "fr": "Dr Samy Albert"
     },
     "credentials": {
@@ -8514,7 +8514,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Samy Albert — Consultant of Orthopedic & Trauma Surgery.",
-        "ar": "د.سامى البير — استشاري جراحة العظام والكسور.",
+        "ar": "د. سامي البير — استشاري جراحة العظام والكسور.",
         "fr": "Dr Samy Albert — Consultant en Orthopédie et Traumatologie Chirurgie."
       },
       "externalClinics": [],
@@ -8588,7 +8588,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/400.webp",
     "heading": {
       "en": "Dr. Emmanuel Louka",
-      "ar": "د.عمانوئيل لوقا",
+      "ar": "د. عمانوئيل لوقا",
       "fr": "Dr Emmanuel Louka"
     },
     "credentials": {
@@ -8626,7 +8626,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Emmanuel Louka — Consultant of Cardiology - National Heart Institute.",
-        "ar": "د.عمانوئيل لوقا — استشاري أمراض القلب - معهد القلب القومي.",
+        "ar": "د. عمانوئيل لوقا — استشاري أمراض القلب - معهد القلب القومي.",
         "fr": "Dr Emmanuel Louka — Consultant en Cardiologie - Institut national du cœur."
       },
       "externalClinics": [],
@@ -8700,7 +8700,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/406.webp",
     "heading": {
       "en": "Dr. Aziz Akil Youssef",
-      "ar": "د.عزيز عقيل يوسف",
+      "ar": "د. عزيز عقيل يوسف",
       "fr": "Dr Aziz Akil Youssef"
     },
     "credentials": {
@@ -8738,7 +8738,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Aziz Akil Youssef — Neurologist.",
-        "ar": "د.عزيز عقيل يوسف — أخصائي أمراض المخ والأعصاب.",
+        "ar": "د. عزيز عقيل يوسف — أخصائي أمراض المخ والأعصاب.",
         "fr": "Dr Aziz Akil Youssef — Neurologue."
       },
       "externalClinics": [],
@@ -8812,7 +8812,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/407.webp",
     "heading": {
       "en": "Dr. Sherif Ismail Mamoun",
-      "ar": "د.شريف اسماعيل مأمون",
+      "ar": "د. شريف إسماعيل مأمون",
       "fr": "Dr Sherif Ismail Mamoun"
     },
     "credentials": {
@@ -8945,7 +8945,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/417.webp",
     "heading": {
       "en": "Dr. Emad Helmy Labib",
-      "ar": "د.عماد حلمى",
+      "ar": "د. عماد حلمي",
       "fr": "Dr Emad Helmy Labib"
     },
     "credentials": {
@@ -8983,7 +8983,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Emad Helmy Labib — Consultant of Otolaryngology.",
-        "ar": "د.عماد حلمى — استشاري جراحة الأنف والأذن والحنجرة.",
+        "ar": "د. عماد حلمي — استشاري جراحة الأنف والأذن والحنجرة.",
         "fr": "Dr Emad Helmy Labib — Consultant en ORL (Oto-rhino-laryngologie)."
       },
       "externalClinics": [],
@@ -9072,7 +9072,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Amr Abdelbary",
-      "ar": "د.عمرو عبد البارى",
+      "ar": "د. عمرو عبد البارى",
       "fr": "Dr Amr Abdelbary"
     },
     "credentials": {
@@ -9110,7 +9110,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Amr Abdelbary — Lecturer of Gastroenterology, Hepatology & Endoscopy - Faculty of Medicine –Beni Suef University.",
-        "ar": "د.عمرو عبد البارى — مدرس الجهاز الهضمى والكبد والمناطير - كلية الطب – جامعة بني سويف.",
+        "ar": "د. عمرو عبد البارى — مدرس الجهاز الهضمى والكبد والمناطير - كلية الطب – جامعة بني سويف.",
         "fr": "Dr Amr Abdelbary — Maître de conférences en Gastro-entérologie, Hépatologie et Endoscopie - Faculté de médecine –Beni Suef University."
       },
       "externalClinics": [],
@@ -9184,7 +9184,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/434.webp",
     "heading": {
       "en": "Dr. Rafik William Morcos",
-      "ar": "د.رفيق وليم",
+      "ar": "د. رفيق وليم",
       "fr": "Dr Rafik William Morcos"
     },
     "credentials": {
@@ -9222,7 +9222,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Rafik William Morcos — Consultant of Cardiology.",
-        "ar": "د.رفيق وليم — استشاري أمراض القلب.",
+        "ar": "د. رفيق وليم — استشاري أمراض القلب.",
         "fr": "Dr Rafik William Morcos — Consultant en Cardiologie."
       },
       "externalClinics": [],
@@ -9296,7 +9296,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/437.webp",
     "heading": {
       "en": "Dr. Emad Youanas",
-      "ar": "د.عماد يؤنس",
+      "ar": "د. عماد يؤنس",
       "fr": "Dr Emad Youanas"
     },
     "credentials": {
@@ -9334,7 +9334,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Emad Youanas — Obstetrician & Gynecologist.",
-        "ar": "د.عماد يؤنس — أخصائي أمراض النساء والتوليد.",
+        "ar": "د. عماد يؤنس — أخصائي أمراض النساء والتوليد.",
         "fr": "Dr Emad Youanas — Obstétricien et Gynécologue."
       },
       "externalClinics": [],
@@ -9393,7 +9393,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Amin Kamal Sharobim",
-      "ar": "د.امين كمال شاروبيم",
+      "ar": "د. أمين كمال شاروبيم",
       "fr": "Dr Amin Kamal Sharobim"
     },
     "credentials": {
@@ -9431,7 +9431,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Amin Kamal Sharobim — Consultant of Dermatology.",
-        "ar": "د.امين كمال شاروبيم — استشاري الأمراض الجلدية، التناسلية.",
+        "ar": "د. أمين كمال شاروبيم — استشاري الأمراض الجلدية، التناسلية.",
         "fr": "Dr Amin Kamal Sharobim — Consultant en Dermatologie."
       },
       "externalClinics": [],
@@ -9505,7 +9505,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/451.webp",
     "heading": {
       "en": "Dr. Ashraf Ghobrial",
-      "ar": "د.اشرف غبريال",
+      "ar": "د. أشرف غبريال",
       "fr": "Dr Ashraf Ghobrial"
     },
     "credentials": {
@@ -9543,7 +9543,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Ashraf Ghobrial — General, Laparoscopic & Surgical Oncologist.",
-        "ar": "د.اشرف غبريال — جراح عام وجراح المناظير والأورام.",
+        "ar": "د. أشرف غبريال — جراح عام وجراح المناظير والأورام.",
         "fr": "Dr Ashraf Ghobrial — Général, Laparoscopique et Chirurgien oncologue."
       },
       "externalClinics": [],
@@ -9632,7 +9632,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/456.webp",
     "heading": {
       "en": "Dr. Hani Mourice Sabry",
-      "ar": "د.هانى موريس صبرى",
+      "ar": "د. هاني موريس صبرى",
       "fr": "Dr Hani Mourice Sabry"
     },
     "credentials": {
@@ -9747,7 +9747,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Mary Wadie",
-      "ar": "د.مارى وديع",
+      "ar": "د. مارى وديع",
       "fr": "Dr Mary Wadie"
     },
     "credentials": {
@@ -9866,7 +9866,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/503.webp",
     "heading": {
       "en": "Dr. Maha Farouk Youssef",
-      "ar": "د.مها فاروق يوسف",
+      "ar": "د. مها فاروق يوسف",
       "fr": "Dr Maha Farouk Youssef"
     },
     "credentials": {
@@ -10009,7 +10009,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/504.webp",
     "heading": {
       "en": "Dr. Tarek Elfar",
-      "ar": "د.طارق الفار",
+      "ar": "د. طارق الفار",
       "fr": "Dr Tarek Elfar"
     },
     "credentials": {
@@ -10139,7 +10139,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/505.webp",
     "heading": {
       "en": "Dr. Saleh Refaat Saleh",
-      "ar": "د.صالح رفعت صالح",
+      "ar": "د. صالح رفعت صالح",
       "fr": "Dr Saleh Refaat Saleh"
     },
     "credentials": {
@@ -10177,7 +10177,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Saleh Refaat Saleh — Orthopedic & Trauma Surgeon.",
-        "ar": "د.صالح رفعت صالح — جراح العظام والكسور.",
+        "ar": "د. صالح رفعت صالح — جراح العظام والكسور.",
         "fr": "Dr Saleh Refaat Saleh — Orthopédie et Traumatologie Chirurgien."
       },
       "externalClinics": [],
@@ -10266,7 +10266,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/506.webp",
     "heading": {
       "en": "Dr. Mourad Ibrahim Keliny",
-      "ar": "د.مراد ابراهيم قلينى",
+      "ar": "د. مراد إبراهيم قلينى",
       "fr": "Dr Mourad Ibrahim Keliny"
     },
     "credentials": {
@@ -10304,7 +10304,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mourad Ibrahim Keliny — General Medicine Specialist.",
-        "ar": "د.مراد ابراهيم قلينى — أخصائي باطنة عامة.",
+        "ar": "د. مراد إبراهيم قلينى — أخصائي باطنة عامة.",
         "fr": "Dr Mourad Ibrahim Keliny — Général Médecine Spécialiste."
       },
       "externalClinics": [],
@@ -10438,7 +10438,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/508.webp",
     "heading": {
       "en": "Dr. Shahira Samy",
-      "ar": "د.شهيره سامى",
+      "ar": "د. شهيره سامي",
       "fr": "Dr Shahira Samy"
     },
     "credentials": {
@@ -10476,7 +10476,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Shahira Samy — Consultant of Psychiatry.",
-        "ar": "د.شهيره سامى — استشاري الأمراض النفسية.",
+        "ar": "د. شهيره سامي — استشاري الأمراض النفسية.",
         "fr": "Dr Shahira Samy — Consultant en Psychiatrie."
       },
       "externalClinics": [],
@@ -10535,7 +10535,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/509.webp",
     "heading": {
       "en": "Dr. Osama Louis",
-      "ar": "د.اسامه لويس",
+      "ar": "د. أسامة لويس",
       "fr": "Dr Osama Louis"
     },
     "credentials": {
@@ -10573,7 +10573,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Osama Louis — Consultant of Cardiology - National Heart Institute.",
-        "ar": "د.اسامه لويس — استشاري أمراض القلب - معهد القلب القومي.",
+        "ar": "د. أسامة لويس — استشاري أمراض القلب - معهد القلب القومي.",
         "fr": "Dr Osama Louis — Consultant en Cardiologie - Institut national du cœur."
       },
       "externalClinics": [],
@@ -10662,7 +10662,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/510.webp",
     "heading": {
       "en": "Dr. Ihab Nabil Amin Hanna",
-      "ar": "د.ايهاب نبيل امين حنا",
+      "ar": "د. ايهاب نبيل أمين حنا",
       "fr": "Dr Ihab Nabil Amin Hanna"
     },
     "credentials": {
@@ -10700,7 +10700,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Ihab Nabil Amin Hanna — Consultant of Vascular & Endovascular Surgery - Dean of the Institute of Diabetes & Endocrinology.",
-        "ar": "د.ايهاب نبيل امين حنا — استشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية - عميد معهد السكر والغدد الصماء.",
+        "ar": "د. ايهاب نبيل أمين حنا — استشاري جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية - عميد معهد السكر والغدد الصماء.",
         "fr": "Dr Ihab Nabil Amin Hanna — Consultant en Vasculaire et Endovascular Chirurgie - Dean de the Institute de Diabétologie et Endocrinologie."
       },
       "externalClinics": [],
@@ -10774,7 +10774,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/511.webp",
     "heading": {
       "en": "Dr. Emad Emil Ghobrial",
-      "ar": "د.عماد اميل غبريال",
+      "ar": "د. عماد اميل غبريال",
       "fr": "Dr Emad Emil Ghobrial"
     },
     "credentials": {
@@ -10874,7 +10874,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/512.webp",
     "heading": {
       "en": "Dr. Fady Nabil Youssef Sabry",
-      "ar": "د.فادى نبيل يوسف",
+      "ar": "د. فادي نبيل يوسف",
       "fr": "Dr Fady Nabil Youssef Sabry"
     },
     "credentials": {
@@ -10912,7 +10912,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Fady Nabil Youssef Sabry — Consultant of Orthopedic & Trauma Surgery.",
-        "ar": "د.فادى نبيل يوسف — استشاري جراحة العظام والكسور.",
+        "ar": "د. فادي نبيل يوسف — استشاري جراحة العظام والكسور.",
         "fr": "Dr Fady Nabil Youssef Sabry — Consultant en Orthopédie et Traumatologie Chirurgie."
       },
       "externalClinics": [],
@@ -10986,7 +10986,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/513.webp",
     "heading": {
       "en": "Dr. Baher Atef Kaissar",
-      "ar": "د.باهر عاطف قيصر",
+      "ar": "د. باهر عاطف قيصر",
       "fr": "Dr Baher Atef Kaissar"
     },
     "credentials": {
@@ -11024,7 +11024,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Baher Atef Kaissar — Consultant of Orthopedic & Trauma Surgery.",
-        "ar": "د.باهر عاطف قيصر — استشاري جراحة العظام والكسور.",
+        "ar": "د. باهر عاطف قيصر — استشاري جراحة العظام والكسور.",
         "fr": "Dr Baher Atef Kaissar — Consultant en Orthopédie et Traumatologie Chirurgie."
       },
       "externalClinics": [],
@@ -11098,7 +11098,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/514.webp",
     "heading": {
       "en": "Dr. Nevine Ramzy Elbaroudy",
-      "ar": "د.نيفين رمزى البارودى",
+      "ar": "د. نيفين رمزي البارودى",
       "fr": "Dr Nevine Ramzy Elbaroudy"
     },
     "credentials": {
@@ -11198,7 +11198,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Mohamed Hosny",
-      "ar": "د.محمد حسني",
+      "ar": "د. محمد حسني",
       "fr": "Dr Mohamed Hosny"
     },
     "credentials": {
@@ -11316,7 +11316,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/522.webp",
     "heading": {
       "en": "Dr. Heba Kamal Sedrak",
-      "ar": "د.هبه كمال سدراك",
+      "ar": "د. هبه كمال سدراك",
       "fr": "Dr Heba Kamal Sedrak"
     },
     "credentials": {
@@ -11434,7 +11434,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Emad Mohsen Barsoum",
-      "ar": "د.عماد محسن برسوم",
+      "ar": "د. عماد محسن برسوم",
       "fr": "Dr Emad Mohsen Barsoum"
     },
     "credentials": {
@@ -11472,7 +11472,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Emad Mohsen Barsoum — Consultant of Oncology.",
-        "ar": "د.عماد محسن برسوم — استشاري علاج الأورام.",
+        "ar": "د. عماد محسن برسوم — استشاري علاج الأورام.",
         "fr": "Dr Emad Mohsen Barsoum — Consultant en Oncologie."
       },
       "externalClinics": [],
@@ -11546,7 +11546,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. George Ghaly",
-      "ar": "د.جورج غالى",
+      "ar": "د. جورج غالى",
       "fr": "Dr George Ghaly"
     },
     "credentials": {
@@ -11584,7 +11584,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. George Ghaly — Consultant of Cardiology.",
-        "ar": "د.جورج غالى — استشاري أمراض القلب.",
+        "ar": "د. جورج غالى — استشاري أمراض القلب.",
         "fr": "Dr George Ghaly — Consultant en Cardiologie."
       },
       "externalClinics": [],
@@ -11658,7 +11658,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/529.webp",
     "heading": {
       "en": "Dr. Sherif Ramzy Elbaroudy",
-      "ar": "د.شريف رمزى البارودى",
+      "ar": "د. شريف رمزي البارودى",
       "fr": "Dr Sherif Ramzy Elbaroudy"
     },
     "credentials": {
@@ -11696,7 +11696,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Sherif Ramzy Elbaroudy — Lecturer of Pediatrics & Pediatric Hepatology - Faculty of Medicine - Cairo University.",
-        "ar": "د.شريف رمزى البارودى — مدرس طب الأطفال وأمراض الكبد للأطفال - كلية الطب - جامعة القاهرة.",
+        "ar": "د. شريف رمزي البارودى — مدرس طب الأطفال وأمراض الكبد للأطفال - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Sherif Ramzy Elbaroudy — Maître de conférences en Pédiatriques et Pédiatrique Hépatologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -11785,7 +11785,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/530.webp",
     "heading": {
       "en": "Dr. Magued Adel Aziz",
-      "ar": "د.ماجد عادل عزيز",
+      "ar": "د. ماجد عادل عزيز",
       "fr": "Dr Magued Adel Aziz"
     },
     "credentials": {
@@ -11823,7 +11823,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Magued Adel Aziz — Consultant of Obstetrics & Gynecology.",
-        "ar": "د.ماجد عادل عزيز — استشاري أمراض النساء والتوليد.",
+        "ar": "د. ماجد عادل عزيز — استشاري أمراض النساء والتوليد.",
         "fr": "Dr Magued Adel Aziz — Consultant en Gynécologie-Obstétrique."
       },
       "externalClinics": [],
@@ -11927,7 +11927,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Mohamed Ahmed Hafez",
-      "ar": "د.محمد احمد حافظ",
+      "ar": "د. محمد أحمد حافظ",
       "fr": "Dr Mohamed Ahmed Hafez"
     },
     "credentials": {
@@ -11965,7 +11965,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mohamed Ahmed Hafez — Consultant of Neurosurgery.",
-        "ar": "د.محمد احمد حافظ — استشاري جراح المخ والاعصاب - دكتوراه بجامعه القاهره.",
+        "ar": "د. محمد أحمد حافظ — استشاري جراح المخ والاعصاب - دكتوراه بجامعه القاهره.",
         "fr": "Dr Mohamed Ahmed Hafez — Consultant en NeChirurgie urologique."
       },
       "externalClinics": [],
@@ -12024,7 +12024,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. George Halim Ibrahim",
-      "ar": "د.جورج حليم ابراهيم",
+      "ar": "د. جورج حليم إبراهيم",
       "fr": "Dr George Halim Ibrahim"
     },
     "credentials": {
@@ -12062,7 +12062,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. George Halim Ibrahim — Consultant of Neurosurgery.",
-        "ar": "د.جورج حليم ابراهيم — استشاري المخ والاعصاب.",
+        "ar": "د. جورج حليم إبراهيم — استشاري المخ والاعصاب.",
         "fr": "Dr George Halim Ibrahim — Consultant en NeChirurgie urologique."
       },
       "externalClinics": [],
@@ -12121,7 +12121,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/546.webp",
     "heading": {
       "en": "Dr. Ayman Maher",
-      "ar": "د.ايمن ماهر",
+      "ar": "د. أيمن ماهر",
       "fr": "Dr Ayman Maher"
     },
     "credentials": {
@@ -12159,7 +12159,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Ayman Maher — Consultant of Orthopedic & Trauma Surgery.",
-        "ar": "د.ايمن ماهر — استشاري جراحة العظام والكسور.",
+        "ar": "د. أيمن ماهر — استشاري جراحة العظام والكسور.",
         "fr": "Dr Ayman Maher — Consultant en Orthopédie et Traumatologie Chirurgie."
       },
       "externalClinics": [],
@@ -12233,7 +12233,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/547.webp",
     "heading": {
       "en": "Dr. Amir Adel Gergis",
-      "ar": "د.امير عادل",
+      "ar": "د. أمير عادل",
       "fr": "Dr Amir Adel Gergis"
     },
     "credentials": {
@@ -12271,7 +12271,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Amir Adel Gergis — Consultant of Cardiology - National Heart Institute.",
-        "ar": "د.امير عادل — استشاري أمراض القلب - معهد القلب القومي.",
+        "ar": "د. أمير عادل — استشاري أمراض القلب - معهد القلب القومي.",
         "fr": "Dr Amir Adel Gergis — Consultant en Cardiologie - Institut national du cœur."
       },
       "externalClinics": [],
@@ -12375,7 +12375,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/549.webp",
     "heading": {
       "en": "Dr. Ramy Rafik",
-      "ar": "د.رامى رفيق",
+      "ar": "د. رامي رفيق",
       "fr": "Dr Ramy Rafik"
     },
     "credentials": {
@@ -12413,7 +12413,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Ramy Rafik — Oral & Dental Surgeon.",
-        "ar": "د.رامى رفيق — أخصائي جراحة الفم والأسنان.",
+        "ar": "د. رامي رفيق — أخصائي جراحة الفم والأسنان.",
         "fr": "Dr Ramy Rafik — Chirurgien bucco-dentaire."
       },
       "externalClinics": [],
@@ -12487,7 +12487,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Karim Elmahdawy",
-      "ar": "د.كريم المهداوى",
+      "ar": "د. كريم المهداوى",
       "fr": "Dr Karim Elmahdawy"
     },
     "credentials": {
@@ -12525,7 +12525,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Karim Elmahdawy — Lecturer of Neurology - Faculty of Medicine - Cairo University.",
-        "ar": "د.كريم المهداوى — مدرس أمراض المخ والأعصاب - كلية الطب - جامعة القاهرة.",
+        "ar": "د. كريم المهداوى — مدرس أمراض المخ والأعصاب - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Karim Elmahdawy — Maître de conférences en Neurologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -12614,7 +12614,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Rafik Soliman",
-      "ar": "د.رفيق سليمان",
+      "ar": "د. رفيق سليمان",
       "fr": "Dr Rafik Soliman"
     },
     "credentials": {
@@ -12745,7 +12745,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Cheristien Ezzat",
-      "ar": "د.كريستين عزت",
+      "ar": "د. كريستين عزت",
       "fr": "Dr Cheristien Ezzat"
     },
     "credentials": {
@@ -12783,7 +12783,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Cheristien Ezzat — Internist.",
-        "ar": "د.كريستين عزت — أخصائي باطنه.",
+        "ar": "د. كريستين عزت — أخصائي باطنه.",
         "fr": "Dr Cheristien Ezzat — Internist."
       },
       "externalClinics": [],
@@ -12842,7 +12842,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Bishouy Adel Beshir",
-      "ar": "د.بيشوى عادل بشير",
+      "ar": "د. بيشوى عادل بشير",
       "fr": "Dr Bishouy Adel Beshir"
     },
     "credentials": {
@@ -12875,7 +12875,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Bishouy Adel Beshir — Physician at Al Salam Hospital — Mohandessin.",
-        "ar": "د.بيشوى عادل بشير — طبيب بمستشفى السلام — المهندسين.",
+        "ar": "د. بيشوى عادل بشير — طبيب بمستشفى السلام — المهندسين.",
         "fr": "Dr Bishouy Adel Beshir — Médecin à l’Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
@@ -12934,7 +12934,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Amir Hani Louise",
-      "ar": "د.امير هانى لويس",
+      "ar": "د. أمير هاني لويس",
       "fr": "Dr Amir Hani Louise"
     },
     "credentials": {
@@ -12972,7 +12972,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Amir Hani Louise — Consultant of Neurology.",
-        "ar": "د.امير هانى لويس — استشاري مخ واعصاب.",
+        "ar": "د. أمير هاني لويس — استشاري مخ واعصاب.",
         "fr": "Dr Amir Hani Louise — Consultant en Neurologie."
       },
       "externalClinics": [],
@@ -13031,7 +13031,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Shady Adel",
-      "ar": "د.شادى عادل",
+      "ar": "د. شادي عادل",
       "fr": "Dr Shady Adel"
     },
     "credentials": {
@@ -13069,7 +13069,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Shady Adel — Consultant of Cardiologist.",
-        "ar": "د.شادى عادل — استشاري أمراض القلب.",
+        "ar": "د. شادي عادل — استشاري أمراض القلب.",
         "fr": "Dr Shady Adel — Consultant en Cardiologue."
       },
       "externalClinics": [],
@@ -13158,7 +13158,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Dina Benyamin Azmy",
-      "ar": "د.دينا بينيامين عزمى",
+      "ar": "د. دينا بينيامين عزمي",
       "fr": "Dr Dina Benyamin Azmy"
     },
     "credentials": {
@@ -13196,7 +13196,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Dina Benyamin Azmy — Consultant of Rheumatology & Immunology.",
-        "ar": "د.دينا بينيامين عزمى — استشاري الأمراض الروماتيزميه والمناعة.",
+        "ar": "د. دينا بينيامين عزمي — استشاري الأمراض الروماتيزميه والمناعة.",
         "fr": "Dr Dina Benyamin Azmy — Consultant en Rhumatologie et Immunologie."
       },
       "externalClinics": [],
@@ -13270,7 +13270,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Ibrahim Zaky Fouad",
-      "ar": "د.إبراهيم زكى",
+      "ar": "د. إبراهيم زكي",
       "fr": "Dr Ibrahim Zaky Fouad"
     },
     "credentials": {
@@ -13303,7 +13303,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Ibrahim Zaky Fouad — Physician at Al Salam Hospital — Mohandessin.",
-        "ar": "د.إبراهيم زكى — طبيب بمستشفى السلام — المهندسين.",
+        "ar": "د. إبراهيم زكي — طبيب بمستشفى السلام — المهندسين.",
         "fr": "Dr Ibrahim Zaky Fouad — Médecin à l’Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
@@ -13362,7 +13362,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Ahmed Eltawel",
-      "ar": "د.احمد الطويل",
+      "ar": "د. أحمد الطويل",
       "fr": "Dr Ahmed Eltawel"
     },
     "credentials": {
@@ -13395,7 +13395,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Ahmed Eltawel — Physician at Al Salam Hospital — Mohandessin.",
-        "ar": "د.احمد الطويل — طبيب بمستشفى السلام — المهندسين.",
+        "ar": "د. أحمد الطويل — طبيب بمستشفى السلام — المهندسين.",
         "fr": "Dr Ahmed Eltawel — Médecin à l’Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
@@ -13454,7 +13454,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Wael Samir Makar",
-      "ar": "د.وائل سمير مقار",
+      "ar": "د. وائل سمير مقار",
       "fr": "Dr Wael Samir Makar"
     },
     "credentials": {
@@ -13487,7 +13487,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Wael Samir Makar — Physician at Al Salam Hospital — Mohandessin.",
-        "ar": "د.وائل سمير مقار — طبيب بمستشفى السلام — المهندسين.",
+        "ar": "د. وائل سمير مقار — طبيب بمستشفى السلام — المهندسين.",
         "fr": "Dr Wael Samir Makar — Médecin à l’Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
@@ -13546,7 +13546,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Joseph Michel Merhem",
-      "ar": "د.جوزيف ميشيل",
+      "ar": "د. جوزيف ميشيل",
       "fr": "Dr Joseph Michel Merhem"
     },
     "credentials": {
@@ -13579,7 +13579,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Joseph Michel Merhem — Physician at Al Salam Hospital — Mohandessin.",
-        "ar": "د.جوزيف ميشيل — طبيب بمستشفى السلام — المهندسين.",
+        "ar": "د. جوزيف ميشيل — طبيب بمستشفى السلام — المهندسين.",
         "fr": "Dr Joseph Michel Merhem — Médecin à l’Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
@@ -13730,7 +13730,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Fatma Elzahraa Ahmed",
-      "ar": "د.فاطمه الزهراء",
+      "ar": "د. فاطمه الزهراء",
       "fr": "Dr Fatma Elzahraa Ahmed"
     },
     "credentials": {
@@ -13763,7 +13763,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Fatma Elzahraa Ahmed — Physician at Al Salam Hospital — Mohandessin.",
-        "ar": "د.فاطمه الزهراء — طبيب بمستشفى السلام — المهندسين.",
+        "ar": "د. فاطمه الزهراء — طبيب بمستشفى السلام — المهندسين.",
         "fr": "Dr Fatma Elzahraa Ahmed — Médecin à l’Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
@@ -13822,7 +13822,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Sherine Mohamed Khatab",
-      "ar": "د.شيرين محمد خطاب",
+      "ar": "د. شيرين محمد خطاب",
       "fr": "Dr Sherine Mohamed Khatab"
     },
     "credentials": {
@@ -13855,7 +13855,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Sherine Mohamed Khatab — Physician at Al Salam Hospital — Mohandessin.",
-        "ar": "د.شيرين محمد خطاب — طبيب بمستشفى السلام — المهندسين.",
+        "ar": "د. شيرين محمد خطاب — طبيب بمستشفى السلام — المهندسين.",
         "fr": "Dr Sherine Mohamed Khatab — Médecin à l’Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
@@ -13914,7 +13914,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Maged Farid",
-      "ar": "د.ماجد فريد",
+      "ar": "د. ماجد فريد",
       "fr": "Dr Maged Farid"
     },
     "credentials": {
@@ -13947,7 +13947,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Maged Farid — Physician at Al Salam Hospital — Mohandessin.",
-        "ar": "د.ماجد فريد — طبيب بمستشفى السلام — المهندسين.",
+        "ar": "د. ماجد فريد — طبيب بمستشفى السلام — المهندسين.",
         "fr": "Dr Maged Farid — Médecin à l’Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
@@ -14021,7 +14021,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Marian Mina",
-      "ar": "د.ماريان مينا",
+      "ar": "د. ماريان مينا",
       "fr": "Dr Marian Mina"
     },
     "credentials": {
@@ -14059,7 +14059,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Marian Mina — Specialist of Radiology.",
-        "ar": "د.ماريان مينا — أخصائي الأشعة.",
+        "ar": "د. ماريان مينا — أخصائي الأشعة.",
         "fr": "Dr Marian Mina — Spécialiste en Radiologie et imagerie médicale."
       },
       "externalClinics": [],
@@ -14133,7 +14133,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Bassem Amin",
-      "ar": "د.باسم امين",
+      "ar": "د. باسم أمين",
       "fr": "Dr Bassem Amin"
     },
     "credentials": {
@@ -14171,7 +14171,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Bassem Amin — Consultant of Gastroenterology, Hepatology & Endoscopy.",
-        "ar": "د.باسم امين — استشاري الجهاز الهضمى والكبد والمناظير.",
+        "ar": "د. باسم أمين — استشاري الجهاز الهضمى والكبد والمناظير.",
         "fr": "Dr Bassem Amin — Consultant en Gastro-entérologie, Hépatologie et Endoscopie."
       },
       "externalClinics": [],
@@ -14230,7 +14230,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/656.webp",
     "heading": {
       "en": "Dr. Ahmed Balboul",
-      "ar": "د.احمد بلبول",
+      "ar": "د. أحمد بلبول",
       "fr": "Dr Ahmed Balboul"
     },
     "credentials": {
@@ -14268,7 +14268,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Ahmed Balboul — Lecturer of Vasscular & Endovascular Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.احمد بلبول — مدرس جراحة الاوعية الدموية وجراحة الأوعية الدموية التداخلية - كلية الطب - جامعة القاهرة.",
+        "ar": "د. أحمد بلبول — مدرس جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخلية - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Ahmed Balboul — Maître de conférences en Vasscular et Endovascular Chirurgie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -14327,7 +14327,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/658.webp",
     "heading": {
       "en": "Dr. Mina Gamil",
-      "ar": "د.مينا جميل",
+      "ar": "د. مينا جميل",
       "fr": "Dr Mina Gamil"
     },
     "credentials": {
@@ -14365,7 +14365,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mina Gamil — Lecturer of Vascular & Endovascular Surgery - Faculty of medicine - Ain Shams University.",
-        "ar": "د.مينا جميل — مدرس جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخليه - كلية الطب - جامعة عين شمس.",
+        "ar": "د. مينا جميل — مدرس جراحة الأوعية الدموية وجراحة الأوعية الدموية التداخليه - كلية الطب - جامعة عين شمس.",
         "fr": "Dr Mina Gamil — Maître de conférences en Vasculaire et Endovascular Chirurgie - Faculté de médecine — Université Ain Shams."
       },
       "externalClinics": [],
@@ -14439,7 +14439,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/659.webp",
     "heading": {
       "en": "Dr. Refaat Nashed Behman",
-      "ar": "د.رفعت ناشد بهمان",
+      "ar": "د. رفعت ناشد بهمان",
       "fr": "Dr Refaat Nashed Behman"
     },
     "credentials": {
@@ -14477,7 +14477,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Refaat Nashed Behman — Lecturer of Otolaryngology - Faculty of Medicine - Cairo University.",
-        "ar": "د.رفعت ناشد بهمان — مدرس جراحة الأنف والأذن والحنجرة - كلية الطب - جامعة القاهرة.",
+        "ar": "د. رفعت ناشد بهمان — مدرس جراحة الأنف والأذن والحنجرة - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Refaat Nashed Behman — Maître de conférences en ORL (Oto-rhino-laryngologie) - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -14566,7 +14566,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Haitham Mohamed Atef Torky",
-      "ar": "د.هيثم محمد عاطف تركى",
+      "ar": "د. هيثم محمد عاطف تركى",
       "fr": "Dr Haitham Mohamed Atef Torky"
     },
     "credentials": {
@@ -14670,7 +14670,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/664.webp",
     "heading": {
       "en": "Dr. Nader Makram Milad",
-      "ar": "د.نادر مكرم ميلاد",
+      "ar": "د. نادر مكرم ميلاد",
       "fr": "Dr Nader Makram Milad"
     },
     "credentials": {
@@ -14785,7 +14785,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Sameh Adel Aziz",
-      "ar": "د.سامح عادل عزيز",
+      "ar": "د. سامح عادل عزيز",
       "fr": "Dr Sameh Adel Aziz"
     },
     "credentials": {
@@ -14823,7 +14823,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Sameh Adel Aziz — Professor of General, Laparoscopic & Oncologic Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.سامح عادل عزيز — أستاذ الجراحة العامة، جراحة المناظير والأورام - كلية الطب - جامعة القاهرة.",
+        "ar": "د. سامح عادل عزيز — أستاذ الجراحة العامة، جراحة المناظير والأورام - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Sameh Adel Aziz — Professeur en Général, Laparoscopique et Oncosurgery - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -14882,7 +14882,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/667.webp",
     "heading": {
       "en": "Dr. Mina Mounir Rezk",
-      "ar": "د.مينا منير",
+      "ar": "د. مينا منير",
       "fr": "Dr Mina Mounir Rezk"
     },
     "credentials": {
@@ -14920,7 +14920,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mina Mounir Rezk — Lecturer of Neurosurgery & Spinal Surgery - Faculty of Medicine - Ain Shams University.",
-        "ar": "د.مينا منير — مدرس جراحة المخ والاعصاب والعمود الفقري - كلية الطب - جامعة عين شمس.",
+        "ar": "د. مينا منير — مدرس جراحة المخ والاعصاب والعمود الفقري - كلية الطب - جامعة عين شمس.",
         "fr": "Dr Mina Mounir Rezk — Maître de conférences en Neurochirurgie et Chirurgie du rachis - Faculté de médecine — Université Ain Shams."
       },
       "externalClinics": [],
@@ -15009,7 +15009,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Younan Kabara",
-      "ar": "د.يونان كباره",
+      "ar": "د. يونان كباره",
       "fr": "Dr Younan Kabara"
     },
     "credentials": {
@@ -15047,7 +15047,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Younan Kabara — Consultant of Gastroenterology, Hepatology & Endoscopy.",
-        "ar": "د.يونان كباره — استشاري الجهاز الهضمى والكبد والمناظير.",
+        "ar": "د. يونان كباره — استشاري الجهاز الهضمى والكبد والمناظير.",
         "fr": "Dr Younan Kabara — Consultant en Gastro-entérologie, Hépatologie et Endoscopie."
       },
       "externalClinics": [],
@@ -15121,7 +15121,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/674.webp",
     "heading": {
       "en": "Dr. Nehal Mahmoud Basiouny",
-      "ar": "د.نهال محمود بسيونى",
+      "ar": "د. نهال محمود بسيونى",
       "fr": "Dr Nehal Mahmoud Basiouny"
     },
     "credentials": {
@@ -15159,7 +15159,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Nehal Mahmoud Basiouny — Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University.",
-        "ar": "د.نهال محمود بسيونى — مدرس أمراض النساء والتوليد - كلية الطب - جامعة القاهرة.",
+        "ar": "د. نهال محمود بسيونى — مدرس أمراض النساء والتوليد - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Nehal Mahmoud Basiouny — Maître de conférences en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -15248,7 +15248,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/676.webp",
     "heading": {
       "en": "Dr. Mahmoud Ahmed",
-      "ar": "د.محمود احمد",
+      "ar": "د. محمود أحمد",
       "fr": "Dr Mahmoud Ahmed"
     },
     "credentials": {
@@ -15286,7 +15286,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mahmoud Ahmed — Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University.",
-        "ar": "د.محمود احمد — مدرس أمراض النساء والتوليد - كلية الطب - جامعة القاهرة.",
+        "ar": "د. محمود أحمد — مدرس أمراض النساء والتوليد - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Mahmoud Ahmed — Maître de conférences en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -15345,7 +15345,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/680.webp",
     "heading": {
       "en": "Dr. Nadia Mohamed Helmy",
-      "ar": "د.ناديه محمد حلمى",
+      "ar": "د. ناديه محمد حلمي",
       "fr": "Dr Nadia Mohamed Helmy"
     },
     "credentials": {
@@ -15383,7 +15383,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Nadia Mohamed Helmy — Lecturer of Obstetrics & Gynecology - Faculty of Medicine - Cairo University.",
-        "ar": "د.ناديه محمد حلمى — مدرس أمراض النساء والتوليد - كلية الطب - جامعه القاهرة.",
+        "ar": "د. ناديه محمد حلمي — مدرس أمراض النساء والتوليد - كلية الطب - جامعه القاهرة.",
         "fr": "Dr Nadia Mohamed Helmy — Maître de conférences en Gynécologie-Obstétrique - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -15457,7 +15457,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/683.webp",
     "heading": {
       "en": "Dr. Mina Safwat",
-      "ar": "د.مينا صفوت",
+      "ar": "د. مينا صفوت",
       "fr": "Dr Mina Safwat"
     },
     "credentials": {
@@ -15495,7 +15495,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mina Safwat — Lecturer of Urology - Faculty of Medicine - Misr University for Science and Technology.",
-        "ar": "د.مينا صفوت — مدرس جراحة المسالك البولية - كلية الطب - جامعة مصر للعلوم والتكنولوجيا.",
+        "ar": "د. مينا صفوت — مدرس جراحة المسالك البولية - كلية الطب - جامعة مصر للعلوم والتكنولوجيا.",
         "fr": "Dr Mina Safwat — Maître de conférences en Urologie - Faculté de médecine - Misr University pour Science et Technology."
       },
       "externalClinics": [],
@@ -15569,7 +15569,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Mostafa Abd ElAziz",
-      "ar": "د.مصطفى عبد العزيز",
+      "ar": "د. مصطفى عبد العزيز",
       "fr": "Dr Mostafa Abd ElAziz"
     },
     "credentials": {
@@ -15607,7 +15607,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mostafa Abd ElAziz — Lecturer of general surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.مصطفى عبد العزيز — مدرس جراحة عامة - كلية الطب - جامعة القاهرة.",
+        "ar": "د. مصطفى عبد العزيز — مدرس جراحة عامة - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Mostafa Abd ElAziz — Maître de conférences en Chirurgie générale - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -15666,7 +15666,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Kirellos Ishak",
-      "ar": "د.كيرلس اسحق شنوده",
+      "ar": "د. كيرلس إسحق شنوده",
       "fr": "Dr Kirellos Ishak"
     },
     "credentials": {
@@ -15704,7 +15704,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Kirellos Ishak — Consultant of Gastroenterology, Hepatology & Endoscopy.",
-        "ar": "د.كيرلس اسحق شنوده — استشاري الجهاز الهضمى والكبد والمناظير.",
+        "ar": "د. كيرلس إسحق شنوده — استشاري الجهاز الهضمى والكبد والمناظير.",
         "fr": "Dr Kirellos Ishak — Consultant en Gastro-entérologie, Hépatologie et Endoscopie."
       },
       "externalClinics": [],
@@ -15763,7 +15763,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/688.webp",
     "heading": {
       "en": "Dr. Emad Gergis Saleh",
-      "ar": "د.عماد جرجس",
+      "ar": "د. عماد جرجس",
       "fr": "Dr Emad Gergis Saleh"
     },
     "credentials": {
@@ -15801,7 +15801,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Emad Gergis Saleh — Professor of Anesthesiology and Pain Relief - National cancer Institute - Cairo University.",
-        "ar": "د.عماد جرجس — أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة.",
+        "ar": "د. عماد جرجس — أستاذ التخدير وعلاج الآلام المزمنة - المعهد القومي للاورام - جامعة القاهرة.",
         "fr": "Dr Emad Gergis Saleh — Professeur en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire."
       },
       "externalClinics": [],
@@ -15860,7 +15860,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Wessam Sherin",
-      "ar": "د.وسام شرين",
+      "ar": "د. وسام شرين",
       "fr": "Dr Wessam Sherin"
     },
     "credentials": {
@@ -15898,7 +15898,7 @@
     "structuredBio": {
       "summary": {
         "en": "Asst. Prof. Dr. Wessam Sherin — Assistant Professor of Neuro- and Body Interventional Radiology.",
-        "ar": "د.وسام شرين — استاد مساعد الأشعة التداخليه و قسطره المخ.",
+        "ar": "د. وسام شرين — استاد مساعد الأشعة التداخليه و قسطره المخ.",
         "fr": "Dr Wessam Sherin — Professeur assistant en Neurologie- et Body Radiologie interventionnelle."
       },
       "externalClinics": [],
@@ -15957,7 +15957,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Rafaat Mahfouz",
-      "ar": "د.رأفت محفوظ",
+      "ar": "د. رأفت محفوظ",
       "fr": "Dr Rafaat Mahfouz"
     },
     "credentials": {
@@ -15995,7 +15995,7 @@
     "structuredBio": {
       "summary": {
         "en": "Asst. Prof. Dr. Rafaat Mahfouz — Assistant Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University.",
-        "ar": "د.رأفت محفوظ — أستاذ مساعد التخدير وعلاج الالام المزمنة - المعهد القومي للأورام - جامعة القاهرة.",
+        "ar": "د. رأفت محفوظ — أستاذ مساعد التخدير وعلاج الآلام المزمنة - المعهد القومي للأورام - جامعة القاهرة.",
         "fr": "Dr Rafaat Mahfouz — Professeur assistant en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire."
       },
       "externalClinics": [],
@@ -16054,7 +16054,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/691.webp",
     "heading": {
       "en": "Dr. May Shoeib",
-      "ar": "د.مى شعيب",
+      "ar": "د. مى شعيب",
       "fr": "Dr May Shoeib"
     },
     "credentials": {
@@ -16092,7 +16092,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. May Shoeib — Lecturer & Consultant of Dermatology - Faculty of Medicine - Al-Monoufia University.",
-        "ar": "د.مى شعيب — مدرس واستشاري الأمراض الجلدية - كلية الطب - جامعة المنوفية.",
+        "ar": "د. مى شعيب — مدرس واستشاري الأمراض الجلدية - كلية الطب - جامعة المنوفية.",
         "fr": "Dr May Shoeib — Maître de conférences et Consultant en Dermatologie - Faculté de médecine - Al-Monoufia University."
       },
       "externalClinics": [],
@@ -16166,7 +16166,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Adel Said Elantably",
-      "ar": "د.عادل سعيد العنتبلى",
+      "ar": "د. عادل سعيد العنتبلى",
       "fr": "Dr Adel Said Elantably"
     },
     "credentials": {
@@ -16204,7 +16204,7 @@
     "structuredBio": {
       "summary": {
         "en": "Asst. Prof. Dr. Adel Said Elantably — Assistant Professor of Otolaryngology - Faculty of Medicine - Cairo University.",
-        "ar": "د.عادل سعيد العنتبلى — أستاذ مساعد جراحة الأنف والأذن والحنجرة - كلية الطب - جامعة القاهرة.",
+        "ar": "د. عادل سعيد العنتبلى — أستاذ مساعد جراحة الأنف والأذن والحنجرة - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Adel Said Elantably — Professeur assistant en ORL (Oto-rhino-laryngologie) - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -16278,7 +16278,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/694.webp",
     "heading": {
       "en": "Dr. Mai Mehriz",
-      "ar": "د.مى محرز",
+      "ar": "د. مى محرز",
       "fr": "Dr Mai Mehriz"
     },
     "credentials": {
@@ -16316,7 +16316,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mai Mehriz — Consultant of Gastroenterology, Hepatology & Endoscopy - Hepatology and Tropical Medicine Institute.",
-        "ar": "د.مى محرز — استشاري الجهاز الهضمى والكبد والمناظير - المعهد القومي للكبد والأمراض المتوطنه.",
+        "ar": "د. مى محرز — استشاري الجهاز الهضمى والكبد والمناظير - المعهد القومي للكبد والأمراض المتوطنه.",
         "fr": "Dr Mai Mehriz — Consultant en Gastro-entérologie, Hépatologie et Endoscopie - Hépatologie et Tropical Médecine Institute."
       },
       "externalClinics": [],
@@ -16390,7 +16390,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/695.webp",
     "heading": {
       "en": "Dr. Sandra Moussa",
-      "ar": "د.ساندرا موسى",
+      "ar": "د. ساندرا موسى",
       "fr": "Dr Sandra Moussa"
     },
     "credentials": {
@@ -16428,7 +16428,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Sandra Moussa — Pediatric Dentist Specialist.",
-        "ar": "د.ساندرا موسى — أخصائي أسنان الأطفال.",
+        "ar": "د. ساندرا موسى — أخصائي أسنان الأطفال.",
         "fr": "Dr Sandra Moussa — Pédiatrique Dentiste Spécialiste."
       },
       "externalClinics": [],
@@ -16487,7 +16487,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/696.webp",
     "heading": {
       "en": "Dr. Ayman Emil Eskander",
-      "ar": "د.ايمن اميل اسكندر",
+      "ar": "د. أيمن اميل إسكندر",
       "fr": "Dr Ayman Emil Eskander"
     },
     "credentials": {
@@ -16525,7 +16525,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Ayman Emil Eskander — Professor of Pediatrics - Consultant of Pediatric Gastroenterology & Pediatric Endoscopy - Faculty of Medicine - Cairo University.",
-        "ar": "د.ايمن اميل اسكندر — أستاذ طب الأطفال واستشاري الجهاز الهضمي و مناظير أطفال - كلية الطب - جامعة القاهرة.",
+        "ar": "د. أيمن اميل إسكندر — أستاذ طب الأطفال واستشاري الجهاز الهضمي و مناظير أطفال - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Ayman Emil Eskander — Professeur en Pédiatriques - Consultant en Pédiatrique Gastro-entérologie et Pédiatrique Endoscopie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -16584,7 +16584,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Amira Abdelaziz Hanna",
-      "ar": "د.اميره عبد العزيز حنا",
+      "ar": "د. اميره عبد العزيز حنا",
       "fr": "Dr Amira Abdelaziz Hanna"
     },
     "credentials": {
@@ -16622,7 +16622,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Amira Abdelaziz Hanna — Consultant of Child Psychiatry & Behavioral Psychiotherapy.",
-        "ar": "د.اميره عبد العزيز حنا — استشاري النفسيه وتعديل سلوك استشاري الطب النفسي وتعديل سلوك الأطفال.",
+        "ar": "د. اميره عبد العزيز حنا — استشاري النفسيه وتعديل سلوك استشاري الطب النفسي وتعديل سلوك الأطفال.",
         "fr": "Dr Amira Abdelaziz Hanna — Consultant en Enfant Psychiatrie et Behavioral Psychiotherapy."
       },
       "externalClinics": [],
@@ -16681,7 +16681,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Mina Sameh Zaki",
-      "ar": "د.مينا سامح ذكى",
+      "ar": "د. مينا سامح ذكى",
       "fr": "Dr Mina Sameh Zaki"
     },
     "credentials": {
@@ -16719,7 +16719,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mina Sameh Zaki — Lecturer of Orthopaedic Surgery & Consultant of Spinal Surgery - Faculty of Medicine - Ain Shams University.",
-        "ar": "د.مينا سامح ذكى — مدرس جراحة العظام - استشاري جراحة العمود الفقري - كلية الطب - جامعة عين شمس.",
+        "ar": "د. مينا سامح ذكى — مدرس جراحة العظام - استشاري جراحة العمود الفقري - كلية الطب - جامعة عين شمس.",
         "fr": "Dr Mina Sameh Zaki — Maître de conférences en Orthopaedic Chirurgie et Consultant en Chirurgie du rachis - Faculté de médecine — Université Ain Shams."
       },
       "externalClinics": [],
@@ -16778,7 +16778,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/701.webp",
     "heading": {
       "en": "Dr. Hossam Zarif",
-      "ar": "د.حسام ظريف",
+      "ar": "د. حسام ظريف",
       "fr": "Dr Hossam Zarif"
     },
     "credentials": {
@@ -16816,7 +16816,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Hossam Zarif — Professor of Anesthesiology and Pain Relief - National Cancer Institute - Cairo University.",
-        "ar": "د.حسام ظريف — أستاذ التخدير وعلاج الالام المزمنة - المعهد القومي للاورام - جامعة القاهرة.",
+        "ar": "د. حسام ظريف — أستاذ التخدير وعلاج الآلام المزمنة - المعهد القومي للاورام - جامعة القاهرة.",
         "fr": "Dr Hossam Zarif — Professeur en Anesthésiologie et Traitement de la douleur - Institut national du cancer - Université du Caire."
       },
       "externalClinics": [],
@@ -16875,7 +16875,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/702.webp",
     "heading": {
       "en": "Dr. Rophail Adib Yonan",
-      "ar": "د.روفائيل اديب يونان",
+      "ar": "د. روفائيل اديب يونان",
       "fr": "Dr Rophail Adib Yonan"
     },
     "credentials": {
@@ -16913,7 +16913,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Rophail Adib Yonan — EMG & Nerve Conduction Consultant.",
-        "ar": "د.روفائيل اديب يونان — استشاري رسم العضلات والاعصاب.",
+        "ar": "د. روفائيل اديب يونان — استشاري رسم العضلات والاعصاب.",
         "fr": "Dr Rophail Adib Yonan — EMG et Nerve Conduction Consultant."
       },
       "externalClinics": [],
@@ -16987,7 +16987,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/705.webp",
     "heading": {
       "en": "Dr. Christine Alfons",
-      "ar": "د.كريستين الفونس",
+      "ar": "د. كريستين الفونس",
       "fr": "Dr Christine Alfons"
     },
     "credentials": {
@@ -17025,7 +17025,7 @@
     "structuredBio": {
       "summary": {
         "en": "Asst. Prof. Dr. Christine Alfons — Assistant Professor of Internal Medicine - Faculty of Medicine - Ain Shams University.",
-        "ar": "د.كريستين الفونس — أستاذ مساعد أمراض الباطنة - كلية الطب - جامعة عين شمس.",
+        "ar": "د. كريستين الفونس — أستاذ مساعد أمراض الباطنة - كلية الطب - جامعة عين شمس.",
         "fr": "Dr Christine Alfons — Professeur assistant en Médecine interne - Faculté de médecine — Université Ain Shams."
       },
       "externalClinics": [],
@@ -17099,7 +17099,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/708.webp",
     "heading": {
       "en": "Dr. Mohamed Kenawy",
-      "ar": "د.محمد قناوى",
+      "ar": "د. محمد قناوى",
       "fr": "Dr Mohamed Kenawy"
     },
     "credentials": {
@@ -17137,7 +17137,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mohamed Kenawy — Lecturer of Pediatric Surgery -Faculty of Medicine - Cairo University.",
-        "ar": "د.محمد قناوى — مدرس جراحة أطفال - كلية الطب - جامعة القاهرة.",
+        "ar": "د. محمد قناوى — مدرس جراحة أطفال - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Mohamed Kenawy — Maître de conférences en Pédiatrique Chirurgie -Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -17211,7 +17211,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/709.webp",
     "heading": {
       "en": "Dr. Andrew Gamal Boulos",
-      "ar": "د.اندرو جمال بولس",
+      "ar": "د. اندرو جمال بولس",
       "fr": "Dr Andrew Gamal Boulos"
     },
     "credentials": {
@@ -17249,7 +17249,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Andrew Gamal Boulos — Lecturer of Orthopaedic & Consultant of Hand and Microsurgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.اندرو جمال بولس — مدرس جراحة العظام - استشاري جراحة اليد والجراحات الميكروسكوبية - كلية الطب - جامعة القاهرة.",
+        "ar": "د. اندرو جمال بولس — مدرس جراحة العظام - استشاري جراحة اليد والجراحات الميكروسكوبية - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Andrew Gamal Boulos — Maître de conférences en Orthopaedic et Consultant en Main et Microsurgery - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -17323,7 +17323,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/710.webp",
     "heading": {
       "en": "Dr. Hanaa Rady",
-      "ar": "د.هناء راضى",
+      "ar": "د. هناء راضى",
       "fr": "Dr Hanaa Rady"
     },
     "credentials": {
@@ -17361,7 +17361,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Hanaa Rady — Professor of Pediatrics - Faculty of Medicine - Cairo University.",
-        "ar": "د.هناء راضى — أستاذ طب الأطفال - كلية الطب - جامعة القاهرة.",
+        "ar": "د. هناء راضى — أستاذ طب الأطفال - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Hanaa Rady — Professeur en Pédiatriques - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -17435,7 +17435,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/712.webp",
     "heading": {
       "en": "Dr. Amany Toudary",
-      "ar": "د.امانى تودرى",
+      "ar": "د. امانى تودرى",
       "fr": "Dr Amany Toudary"
     },
     "credentials": {
@@ -17473,7 +17473,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Amany Toudary — Consultant of Pulmonology.",
-        "ar": "د.امانى تودرى — استشاري الأمراض الصدرية.",
+        "ar": "د. امانى تودرى — استشاري الأمراض الصدرية.",
         "fr": "Dr Amany Toudary — Consultant en Pneumologie."
       },
       "externalClinics": [],
@@ -17562,7 +17562,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/714.webp",
     "heading": {
       "en": "Dr. Nancy Samir Sobhy",
-      "ar": "د.نانسى سمير صبحى",
+      "ar": "د. نانسي سمير صبحي",
       "fr": "Dr Nancy Samir Sobhy"
     },
     "credentials": {
@@ -17600,7 +17600,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Nancy Samir Sobhy — Consultant of Pediatrics.",
-        "ar": "د.نانسى سمير صبحى — استشاري طب الأطفال.",
+        "ar": "د. نانسي سمير صبحي — استشاري طب الأطفال.",
         "fr": "Dr Nancy Samir Sobhy — Consultant en Pédiatriques."
       },
       "externalClinics": [],
@@ -17674,7 +17674,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Mohamed Shabana",
-      "ar": "د.محمد شبانه",
+      "ar": "د. محمد شبانه",
       "fr": "Dr Mohamed Shabana"
     },
     "credentials": {
@@ -17712,7 +17712,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Mohamed Shabana — Professor of Audiology & Vestibular Medicine - Faculty of Medicine - Cairo University.",
-        "ar": "د.محمد شبانه — أستاذ السمعيات والطب الدهليزي - كلية الطب - جامعة القاهرة.",
+        "ar": "د. محمد شبانه — أستاذ السمعيات والطب الدهليزي - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Mohamed Shabana — Professeur en Audiologie et Vestibular Médecine - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -17816,7 +17816,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Rania Hegazy",
-      "ar": "د.رانيا حجازى",
+      "ar": "د. رانيا حجازى",
       "fr": "Dr Rania Hegazy"
     },
     "credentials": {
@@ -17854,7 +17854,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Rania Hegazy — Professor of Pediatric Cardiology & Consultant of Pediatric - Faculty of Medicine - Cairo University.",
-        "ar": "د.رانيا حجازى — أستاذ طب أطفال واستشاري قلب الأطفال - كلية الطب - جامعة القاهرة.",
+        "ar": "د. رانيا حجازى — أستاذ طب أطفال واستشاري قلب الأطفال - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Rania Hegazy — Professeur en Pédiatrique Cardiologie et Consultant en Pédiatrique - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -17913,7 +17913,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/720.webp",
     "heading": {
       "en": "Dr. John Fathy",
-      "ar": "د.جون فتحى",
+      "ar": "د. جون فتحي",
       "fr": "Dr John Fathy"
     },
     "credentials": {
@@ -17951,7 +17951,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. John Fathy — Lecturer of Orthopaedic & Consultant of Pediatric Orthopedic - Faculty of Medicine - Ain Shams University.",
-        "ar": "د.جون فتحى — مدرس جراحة العظام - استشاري جراحة عظام الأطفال - كلية الطب - جامعة عين شمس.",
+        "ar": "د. جون فتحي — مدرس جراحة العظام - استشاري جراحة عظام الأطفال - كلية الطب - جامعة عين شمس.",
         "fr": "Dr John Fathy — Maître de conférences en Orthopaedic et Consultant en Pédiatrique Orthopédie - Faculté de médecine — Université Ain Shams."
       },
       "externalClinics": [],
@@ -18010,7 +18010,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/722.webp",
     "heading": {
       "en": "Dr. Mohamed Elneklawi",
-      "ar": "د.محمد النكلاوى",
+      "ar": "د. محمد النكلاوى",
       "fr": "Dr Mohamed Elneklawi"
     },
     "credentials": {
@@ -18048,7 +18048,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mohamed Elneklawi — Consultant of Gastroenterology, Hepatology & Endoscopy - Hepatology and Tropical Medicine Institute.",
-        "ar": "د.محمد النكلاوى — استشاري الجهاز الهضمى والكبد والمناظير - المعهد القومي للكبد والأمراض المتوطنه.",
+        "ar": "د. محمد النكلاوى — استشاري الجهاز الهضمى والكبد والمناظير - المعهد القومي للكبد والأمراض المتوطنه.",
         "fr": "Dr Mohamed Elneklawi — Consultant en Gastro-entérologie, Hépatologie et Endoscopie - Hépatologie et Tropical Médecine Institute."
       },
       "externalClinics": [],
@@ -18107,7 +18107,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/723.webp",
     "heading": {
       "en": "Dr. Nermin Mahfouz",
-      "ar": "د.نرمين محفوظ",
+      "ar": "د. نرمين محفوظ",
       "fr": "Dr Nermin Mahfouz"
     },
     "credentials": {
@@ -18145,7 +18145,7 @@
     "structuredBio": {
       "summary": {
         "en": "Asst. Prof. Dr. Nermin Mahfouz — Assistant Professor & Consultant of Nutrition at National Research Center.",
-        "ar": "د.نرمين محفوظ — أستاذ مساعد واستشاري تغذية - المعهد القومي للبحوث.",
+        "ar": "د. نرمين محفوظ — أستاذ مساعد واستشاري تغذية - المعهد القومي للبحوث.",
         "fr": "Dr Nermin Mahfouz — Assistant Professor et Consultant en Nutrition et diététique at Centre national de recherche."
       },
       "externalClinics": [],
@@ -18204,7 +18204,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/727.webp",
     "heading": {
       "en": "Dr. Mina Zaref Rezk Allah",
-      "ar": "د.مينا ظريف",
+      "ar": "د. مينا ظريف",
       "fr": "Dr Mina Zaref Rezk Allah"
     },
     "credentials": {
@@ -18242,7 +18242,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mina Zaref Rezk Allah — Consultant of Gastroenterology, Hepatology & Endoscopy.",
-        "ar": "د.مينا ظريف — استشاري الجهاز الهضمي والكبد والمناظير.",
+        "ar": "د. مينا ظريف — استشاري الجهاز الهضمي والكبد والمناظير.",
         "fr": "Dr Mina Zaref Rezk Allah — Consultant en Gastro-entérologie, Hépatologie et Endoscopie."
       },
       "externalClinics": [],
@@ -18301,7 +18301,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/728.webp",
     "heading": {
       "en": "Dr. Tari Magdy",
-      "ar": "د.تارى مجدى عزيز",
+      "ar": "د. تارى مجدي عزيز",
       "fr": "Dr Tari Magdy"
     },
     "credentials": {
@@ -18339,7 +18339,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Tari Magdy — Consultant of Gastroenterology.",
-        "ar": "د.تارى مجدى عزيز — استشاري الجهاز الهضمي.",
+        "ar": "د. تارى مجدي عزيز — استشاري الجهاز الهضمي.",
         "fr": "Dr Tari Magdy — Consultant en Gastro-entérologie."
       },
       "externalClinics": [],
@@ -18413,7 +18413,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/730.webp",
     "heading": {
       "en": "Dr. Rasha Abd ElKader",
-      "ar": "د.رشا عبد القادر",
+      "ar": "د. رشا عبد القادر",
       "fr": "Dr Rasha Abd ElKader"
     },
     "credentials": {
@@ -18451,7 +18451,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Rasha Abd ElKader — Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.رشا عبد القادر — أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كلية الطب جامعة القاهرة.",
+        "ar": "د. رشا عبد القادر — أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كلية الطب جامعة القاهرة.",
         "fr": "Dr Rasha Abd ElKader — Professeur en Plastic , Reconstruction , Burn et Fascio- maxillary Chirurgie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -18525,7 +18525,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Marina Nashaat",
-      "ar": "د.مارينا نشأت",
+      "ar": "د. مارينا نشأت",
       "fr": "Dr Marina Nashaat"
     },
     "credentials": {
@@ -18563,7 +18563,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Marina Nashaat — Specialist.",
-        "ar": "د.مارينا نشأت — أخصائي أشعة و الموجات فوق صوتية والدوبلر.",
+        "ar": "د. مارينا نشأت — أخصائي أشعة و الموجات فوق صوتية والدوبلر.",
         "fr": "Dr Marina Nashaat — Spécialiste."
       },
       "externalClinics": [],
@@ -18637,7 +18637,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/734.webp",
     "heading": {
       "en": "Dr. Steven Emil",
-      "ar": "د.ستيفن اميل",
+      "ar": "د. ستيفن اميل",
       "fr": "Dr Steven Emil"
     },
     "credentials": {
@@ -18675,7 +18675,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Steven Emil — Lecturer of Neurology - Faculty of Medicine - Ain Shams University.",
-        "ar": "د.ستيفن اميل — مدرس أمراض المخ والأعصاب - كلية الطب – جامعة عين شمس.",
+        "ar": "د. ستيفن اميل — مدرس أمراض المخ والأعصاب - كلية الطب – جامعة عين شمس.",
         "fr": "Dr Steven Emil — Maître de conférences en Neurologie - Faculté de médecine — Université Ain Shams."
       },
       "externalClinics": [],
@@ -18764,7 +18764,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/736.webp",
     "heading": {
       "en": "Dr. Manssa Anwar",
-      "ar": "د.منسىَ انور",
+      "ar": "د. منسىَ أنور",
       "fr": "Dr Manssa Anwar"
     },
     "credentials": {
@@ -18802,7 +18802,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Manssa Anwar — General Medicine Specialist.",
-        "ar": "د.منسىَ انور — أخصائي باطنة عامة.",
+        "ar": "د. منسىَ أنور — أخصائي باطنة عامة.",
         "fr": "Dr Manssa Anwar — Général Médecine Spécialiste."
       },
       "externalClinics": [],
@@ -18891,7 +18891,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/737.webp",
     "heading": {
       "en": "Dr. Samy Atteya",
-      "ar": "د.سامى عطيه",
+      "ar": "د. سامي عطيه",
       "fr": "Dr Samy Atteya"
     },
     "credentials": {
@@ -18929,7 +18929,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Samy Atteya — General Medicine Specialist.",
-        "ar": "د.سامى عطيه — أخصائي باطنة عامة.",
+        "ar": "د. سامي عطيه — أخصائي باطنة عامة.",
         "fr": "Dr Samy Atteya — Général Médecine Spécialiste."
       },
       "externalClinics": [],
@@ -19033,7 +19033,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/738.webp",
     "heading": {
       "en": "Dr. Asaad Mounir",
-      "ar": "د.اسعد منير",
+      "ar": "د. أسعد منير",
       "fr": "Dr Asaad Mounir"
     },
     "credentials": {
@@ -19071,7 +19071,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Asaad Mounir — General Medicine Specialist.",
-        "ar": "د.اسعد منير — أخصائي باطنة عامة.",
+        "ar": "د. أسعد منير — أخصائي باطنة عامة.",
         "fr": "Dr Asaad Mounir — Général Médecine Spécialiste."
       },
       "externalClinics": [],
@@ -19160,7 +19160,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/739.webp",
     "heading": {
       "en": "Dr. Eriny Aziz",
-      "ar": "د.ايرينى عزيز",
+      "ar": "د. ايرينى عزيز",
       "fr": "Dr Eriny Aziz"
     },
     "credentials": {
@@ -19198,7 +19198,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Eriny Aziz — General Medicine Specialist.",
-        "ar": "د.ايرينى عزيز — أخصائي باطنة عامة.",
+        "ar": "د. ايرينى عزيز — أخصائي باطنة عامة.",
         "fr": "Dr Eriny Aziz — Général Médecine Spécialiste."
       },
       "externalClinics": [],
@@ -19287,7 +19287,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/740.webp",
     "heading": {
       "en": "Dr. Fady Magdy Gamil",
-      "ar": "د.فادى مجدى جميل",
+      "ar": "د. فادي مجدي جميل",
       "fr": "Dr Fady Magdy Gamil"
     },
     "credentials": {
@@ -19325,7 +19325,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Fady Magdy Gamil — General Medicine Specialist.",
-        "ar": "د.فادى مجدى جميل — أخصائي باطنة عامة.",
+        "ar": "د. فادي مجدي جميل — أخصائي باطنة عامة.",
         "fr": "Dr Fady Magdy Gamil — Général Médecine Spécialiste."
       },
       "externalClinics": [],
@@ -19399,7 +19399,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/741.webp",
     "heading": {
       "en": "Dr. Reda Ramsis",
-      "ar": "د.رضا رمسيس",
+      "ar": "د. رضا رمسيس",
       "fr": "Dr Reda Ramsis"
     },
     "credentials": {
@@ -19437,7 +19437,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Reda Ramsis — General Medicine Specialist.",
-        "ar": "د.رضا رمسيس — أخصائي باطنة عامة.",
+        "ar": "د. رضا رمسيس — أخصائي باطنة عامة.",
         "fr": "Dr Reda Ramsis — Général Médecine Spécialiste."
       },
       "externalClinics": [],
@@ -19511,7 +19511,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/742.webp",
     "heading": {
       "en": "Dr. Samir Assad",
-      "ar": "د.سمير اسعد",
+      "ar": "د. سمير أسعد",
       "fr": "Dr Samir Assad"
     },
     "credentials": {
@@ -19549,7 +19549,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Samir Assad — General Medicine & Fever Specialist.",
-        "ar": "د.سمير اسعد — أخصائي باطنة عامة وحميات.",
+        "ar": "د. سمير أسعد — أخصائي باطنة عامة وحميات.",
         "fr": "Dr Samir Assad — Général Médecine et Fever Spécialiste."
       },
       "externalClinics": [],
@@ -19623,7 +19623,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/743.webp",
     "heading": {
       "en": "Dr. Shery Fayek SawIris",
-      "ar": "د.شيرى فايق ساويرس",
+      "ar": "د. شيرى فايق ساويرس",
       "fr": "Dr Shery Fayek SawIris"
     },
     "credentials": {
@@ -19661,7 +19661,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Shery Fayek SawIris — General Medicine Specialist.",
-        "ar": "د.شيرى فايق ساويرس — أخصائي باطنة عامة.",
+        "ar": "د. شيرى فايق ساويرس — أخصائي باطنة عامة.",
         "fr": "Dr Shery Fayek SawIris — Général Médecine Spécialiste."
       },
       "externalClinics": [],
@@ -19750,7 +19750,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Ahmed Basiouny",
-      "ar": "د.احمد بسيونى",
+      "ar": "د. أحمد بسيونى",
       "fr": "Dr Ahmed Basiouny"
     },
     "credentials": {
@@ -19788,7 +19788,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Ahmed Basiouny — Professor of Orthodonist - Faculty of Dentistry - Misr University for Science and Technology.",
-        "ar": "د.احمد بسيونى — أستاذ تقويم الأسنان - كليه طب الأسنان - جامعة مصر للعلوم والتكنولوجيا.",
+        "ar": "د. أحمد بسيونى — أستاذ تقويم الأسنان - كلية طب الأسنان - جامعة مصر للعلوم والتكنولوجيا.",
         "fr": "Dr Ahmed Basiouny — Professeur en Orthodonist - Faculté de médecine dentaire - Misr University pour Science et Technology."
       },
       "externalClinics": [],
@@ -19847,7 +19847,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/745.webp",
     "heading": {
       "en": "Dr. Mahmoud Elshennawy",
-      "ar": "د.محمود الشناوى",
+      "ar": "د. محمود الشناوى",
       "fr": "Dr Mahmoud Elshennawy"
     },
     "credentials": {
@@ -19885,7 +19885,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mahmoud Elshennawy — Ultrasound and Doppler Specialist.",
-        "ar": "د.محمود الشناوى — أخصائي أشعة و الموجات فوق صوتية والدوبلر.",
+        "ar": "د. محمود الشناوى — أخصائي أشعة و الموجات فوق صوتية والدوبلر.",
         "fr": "Dr Mahmoud Elshennawy — Spécialiste en échographie et Doppler."
       },
       "externalClinics": [],
@@ -19944,7 +19944,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/746.webp",
     "heading": {
       "en": "Dr. Magdy Khalil Ibrahim",
-      "ar": "د.مجدى خليل ابراهيم",
+      "ar": "د. مجدي خليل إبراهيم",
       "fr": "Dr Magdy Khalil Ibrahim"
     },
     "credentials": {
@@ -19982,7 +19982,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Magdy Khalil Ibrahim — Consultant of Physical Therapy.",
-        "ar": "د.مجدى خليل ابراهيم — استشاري العلاج الطبيعي.",
+        "ar": "د. مجدي خليل إبراهيم — استشاري العلاج الطبيعي.",
         "fr": "Dr Magdy Khalil Ibrahim — Consultant en Physiothérapie."
       },
       "externalClinics": [],
@@ -20071,7 +20071,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/747.webp",
     "heading": {
       "en": "Dr. Magda Kamel Ibrahim",
-      "ar": "د.ماجده كامل ابراهيم",
+      "ar": "د. ماجده كامل إبراهيم",
       "fr": "Dr Magda Kamel Ibrahim"
     },
     "credentials": {
@@ -20109,7 +20109,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Magda Kamel Ibrahim — Consultant of Physical Therapy.",
-        "ar": "د.ماجده كامل ابراهيم — استشاري العلاج الطبيعي.",
+        "ar": "د. ماجده كامل إبراهيم — استشاري العلاج الطبيعي.",
         "fr": "Dr Magda Kamel Ibrahim — Consultant en Physiothérapie."
       },
       "externalClinics": [],
@@ -20198,7 +20198,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/748.webp",
     "heading": {
       "en": "Dr. Amal Adib",
-      "ar": "د.امل اديب",
+      "ar": "د. أمل اديب",
       "fr": "Dr Amal Adib"
     },
     "credentials": {
@@ -20236,7 +20236,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Amal Adib — Consultant of Physical Therapy.",
-        "ar": "د.امل اديب — استشاري العلاج الطبيعي.",
+        "ar": "د. أمل اديب — استشاري العلاج الطبيعي.",
         "fr": "Dr Amal Adib — Consultant en Physiothérapie."
       },
       "externalClinics": [],
@@ -20325,7 +20325,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/749.webp",
     "heading": {
       "en": "Dr. Hanan Yacoub",
-      "ar": "د.حنان يعقوب",
+      "ar": "د. حنان يعقوب",
       "fr": "Dr Hanan Yacoub"
     },
     "credentials": {
@@ -20363,7 +20363,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Hanan Yacoub — Consultant of Physical Therapy.",
-        "ar": "د.حنان يعقوب — استشاري العلاج الطبيعي.",
+        "ar": "د. حنان يعقوب — استشاري العلاج الطبيعي.",
         "fr": "Dr Hanan Yacoub — Consultant en Physiothérapie."
       },
       "externalClinics": [],
@@ -20452,7 +20452,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/750.webp",
     "heading": {
       "en": "Dr. Samir Lotfy Rizk Allah",
-      "ar": "د.سمير لطفى رزق الله",
+      "ar": "د. سمير لطفى رزق الله",
       "fr": "Dr Samir Lotfy Rizk Allah"
     },
     "credentials": {
@@ -20490,7 +20490,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Samir Lotfy Rizk Allah — Consultant of Physical Therapy.",
-        "ar": "د.سمير لطفى رزق الله — استشاري العلاج الطبيعي.",
+        "ar": "د. سمير لطفى رزق الله — استشاري العلاج الطبيعي.",
         "fr": "Dr Samir Lotfy Rizk Allah — Consultant en Physiothérapie."
       },
       "externalClinics": [],
@@ -20624,7 +20624,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/751.webp",
     "heading": {
       "en": "Dr. Sameh Gaid Rizk Alaah",
-      "ar": "د.سامح جيد رزق الله",
+      "ar": "د. سامح جيد رزق الله",
       "fr": "Dr Sameh Gaid Rizk Alaah"
     },
     "credentials": {
@@ -20662,7 +20662,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Sameh Gaid Rizk Alaah — Consultant of Physical Therapy.",
-        "ar": "د.سامح جيد رزق الله — استشاري العلاج الطبيعي.",
+        "ar": "د. سامح جيد رزق الله — استشاري العلاج الطبيعي.",
         "fr": "Dr Sameh Gaid Rizk Alaah — Consultant en Physiothérapie."
       },
       "externalClinics": [],
@@ -20796,7 +20796,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/752.webp",
     "heading": {
       "en": "Dr. Fady Aziz Naguib Ghazal",
-      "ar": "د.فادى عزيز نجيب غزال",
+      "ar": "د. فادي عزيز نجيب غزال",
       "fr": "Dr Fady Aziz Naguib Ghazal"
     },
     "credentials": {
@@ -20834,7 +20834,7 @@
     "structuredBio": {
       "summary": {
         "en": "PT Fady Aziz Naguib Ghazal — Physiotherapist.",
-        "ar": "د.فادى عزيز نجيب غزال — أخصائي العلاج الطبيعي.",
+        "ar": "د. فادي عزيز نجيب غزال — أخصائي العلاج الطبيعي.",
         "fr": "Dr Fady Aziz Naguib Ghazal — Physiothérapeute."
       },
       "externalClinics": [],
@@ -20968,7 +20968,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/753.webp",
     "heading": {
       "en": "Dr. Beshouy Michel Adib",
-      "ar": "د.بيشوى ميشيل اديب",
+      "ar": "د. بيشوى ميشيل اديب",
       "fr": "Dr Beshouy Michel Adib"
     },
     "credentials": {
@@ -21006,7 +21006,7 @@
     "structuredBio": {
       "summary": {
         "en": "PT Beshouy Michel Adib — Physiotherapist.",
-        "ar": "د.بيشوى ميشيل اديب — أخصائي العلاج الطبيعي.",
+        "ar": "د. بيشوى ميشيل اديب — أخصائي العلاج الطبيعي.",
         "fr": "Dr Beshouy Michel Adib — Physiothérapeute."
       },
       "externalClinics": [],
@@ -21095,7 +21095,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Eva Magdy Botros Nakhla",
-      "ar": "د.ايفا مجدى بطرس نخله",
+      "ar": "د. ايفا مجدي بطرس نخله",
       "fr": "Dr Eva Magdy Botros Nakhla"
     },
     "credentials": {
@@ -21133,7 +21133,7 @@
     "structuredBio": {
       "summary": {
         "en": "PT Eva Magdy Botros Nakhla — Physiotherapist.",
-        "ar": "د.ايفا مجدى بطرس نخله — أخصائي العلاج الطبيعي.",
+        "ar": "د. ايفا مجدي بطرس نخله — أخصائي العلاج الطبيعي.",
         "fr": "Dr Eva Magdy Botros Nakhla — Physiothérapeute."
       },
       "externalClinics": [],
@@ -21222,7 +21222,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Joseph Adly",
-      "ar": "د.جوزيف عدلى",
+      "ar": "د. جوزيف عدلي",
       "fr": "Dr Joseph Adly"
     },
     "credentials": {
@@ -21260,7 +21260,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Joseph Adly — Cardiologist.",
-        "ar": "د.جوزيف عدلى — أخصائي أمراض القلب.",
+        "ar": "د. جوزيف عدلي — أخصائي أمراض القلب.",
         "fr": "Dr Joseph Adly — Cardiologue."
       },
       "externalClinics": [],
@@ -21349,7 +21349,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Hani Ragaei Sadek",
-      "ar": "د.هانى رجائى صادق",
+      "ar": "د. هاني رجائى صادق",
       "fr": "Dr Hani Ragaei Sadek"
     },
     "credentials": {
@@ -21387,7 +21387,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Hani Ragaei Sadek — Cardiologist.",
-        "ar": "د.هانى رجائى صادق — أخصائي أمراض القلب.",
+        "ar": "د. هاني رجائى صادق — أخصائي أمراض القلب.",
         "fr": "Dr Hani Ragaei Sadek — Cardiologue."
       },
       "externalClinics": [],
@@ -21461,7 +21461,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Mariana Victor",
-      "ar": "د.ماريانا فيكتور",
+      "ar": "د. ماريانا فيكتور",
       "fr": "Dr Mariana Victor"
     },
     "credentials": {
@@ -21499,7 +21499,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mariana Victor — Lecturer of Internal Medicine - Faculty of Medicine - Cairo university.",
-        "ar": "د.ماريانا فيكتور — مدرس أمراض الباطنة - كلية الطب - جامعة القاهرة.",
+        "ar": "د. ماريانا فيكتور — مدرس أمراض الباطنة - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Mariana Victor — Maître de conférences en Médecine interne - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -21588,7 +21588,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Magdy Elserafy",
-      "ar": "د.مجدى الصرافى",
+      "ar": "د. مجدي الصرافى",
       "fr": "Dr Magdy Elserafy"
     },
     "credentials": {
@@ -21626,7 +21626,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Magdy Elserafy — Professor of Gastroenterology, Hepatology & Endoscopy, Cairo University.",
-        "ar": "د.مجدى الصرافى — استاد الجهاز الهضمى والكبد والمناظير القصر العيني.",
+        "ar": "د. مجدي الصرافى — استاد الجهاز الهضمى والكبد والمناظير القصر العيني.",
         "fr": "Dr Magdy Elserafy — Professeur en Gastro-entérologie, Hépatologie et Endoscopie, Université du Caire."
       },
       "externalClinics": [],
@@ -21685,7 +21685,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/765.webp",
     "heading": {
       "en": "Dr. Ashraf Maher",
-      "ar": "د.اشرف ماهر",
+      "ar": "د. أشرف ماهر",
       "fr": "Dr Ashraf Maher"
     },
     "credentials": {
@@ -21723,7 +21723,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Ashraf Maher — Professor of Plastic , Reconstruction , Burn & Fascio- maxillary surgery - Faculty of Medicine - Ain Shams University.",
-        "ar": "د.اشرف ماهر — أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كلية الطب جامعه عين شمس.",
+        "ar": "د. أشرف ماهر — أستاذ جراجه التجميل وعلاج الحروق وجراحات الفك - كلية الطب جامعه عين شمس.",
         "fr": "Dr Ashraf Maher — Professeur en Plastic , Reconstruction , Burn et Fascio- maxillary Chirurgie - Faculté de médecine — Université Ain Shams."
       },
       "externalClinics": [],
@@ -21782,7 +21782,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/774.webp",
     "heading": {
       "en": "Dr. Asmaa Salah Eldin",
-      "ar": "د.اسماء صلاح الدين",
+      "ar": "د. اسماء صلاح الدين",
       "fr": "Dr Asmaa Salah Eldin"
     },
     "credentials": {
@@ -21820,7 +21820,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Asmaa Salah Eldin — Pediatric Cardiology Consultant in National Heart Institute ECAVI board member.",
-        "ar": "د.اسماء صلاح الدين — البورد الاوروبي للموجات الصوتية لعيوب القلب الخلقية زميل قلب الأطفال في معهد القلب.",
+        "ar": "د. اسماء صلاح الدين — البورد الاوروبي للموجات الصوتية لعيوب القلب الخلقية زميل قلب الأطفال في معهد القلب.",
         "fr": "Dr Asmaa Salah Eldin — Pédiatrique Cardiologie Consultant en Institut national du cœur ECAVI board member."
       },
       "externalClinics": [],
@@ -21879,7 +21879,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/775.webp",
     "heading": {
       "en": "Dr. Verina Atef",
-      "ar": "د.فيرينا عاطف",
+      "ar": "د. فيرينا عاطف",
       "fr": "Dr Verina Atef"
     },
     "credentials": {
@@ -21917,7 +21917,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Verina Atef — Oral & Dental Surgeon.",
-        "ar": "د.فيرينا عاطف — أخصائي جراحة الفم والأسنان.",
+        "ar": "د. فيرينا عاطف — أخصائي جراحة الفم والأسنان.",
         "fr": "Dr Verina Atef — Chirurgien bucco-dentaire."
       },
       "externalClinics": [],
@@ -21991,7 +21991,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/776.webp",
     "heading": {
       "en": "Dr. Osama Kuzman",
-      "ar": "د.اسامه قزمان",
+      "ar": "د. أسامة قزمان",
       "fr": "Dr Osama Kuzman"
     },
     "credentials": {
@@ -22029,7 +22029,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Osama Kuzman — Lecturer of Internal Medicine & Clinical Hematology - Faculty of Medicine - Cairo University.",
-        "ar": "د.اسامه قزمان — دكتوراه أمراض الباطنه وأمراض الدم - كلية الطب - جامعة القاهرة.",
+        "ar": "د. أسامة قزمان — دكتوراه أمراض الباطنة وأمراض الدم - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Osama Kuzman — Maître de conférences en Médecine interne et Clinique Hématologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -22103,7 +22103,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/777.webp",
     "heading": {
       "en": "Dr. Shady Charles Boushra",
-      "ar": "د.شادى شارل بشرى",
+      "ar": "د. شادي شارل بشرى",
       "fr": "Dr Shady Charles Boushra"
     },
     "credentials": {
@@ -22141,7 +22141,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Shady Charles Boushra — Consultant of Cardiology.",
-        "ar": "د.شادى شارل بشرى — استشاري أمراض القلب.",
+        "ar": "د. شادي شارل بشرى — استشاري أمراض القلب.",
         "fr": "Dr Shady Charles Boushra — Consultant en Cardiologie."
       },
       "externalClinics": [],
@@ -22215,7 +22215,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/778.webp",
     "heading": {
       "en": "Dr. Mina Talaat",
-      "ar": "د.مينا طلعت",
+      "ar": "د. مينا طلعت",
       "fr": "Dr Mina Talaat"
     },
     "credentials": {
@@ -22253,7 +22253,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mina Talaat — Consultant of Internal Medicine.",
-        "ar": "د.مينا طلعت — استشاري أمراض الباطنة.",
+        "ar": "د. مينا طلعت — استشاري أمراض الباطنة.",
         "fr": "Dr Mina Talaat — Consultant en Médecine interne."
       },
       "externalClinics": [],
@@ -22312,7 +22312,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. David Zarif",
-      "ar": "د.ديفيد ظريف",
+      "ar": "د. ديفيد ظريف",
       "fr": "Dr David Zarif"
     },
     "credentials": {
@@ -22350,7 +22350,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. David Zarif — Lecture of Cardiothoracic Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.ديفيد ظريف — مدرس جراحة الصدر والقلب - كلية الطب - جامعة القاهرة.",
+        "ar": "د. ديفيد ظريف — مدرس جراحة الصدر والقلب - كلية الطب - جامعة القاهرة.",
         "fr": "Dr David Zarif — Lecture de Cardiothoracique Chirurgie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -22409,7 +22409,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Mona Ahmed Aslan",
-      "ar": "د.منى احمد اصلان",
+      "ar": "د. منى أحمد اصلان",
       "fr": "Dr Mona Ahmed Aslan"
     },
     "credentials": {
@@ -22447,7 +22447,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mona Ahmed Aslan — Lecturer of Internal Medicine & Clinical Hematology - Faculty of Medicine - Tanta University.",
-        "ar": "د.منى احمد اصلان — دكتوراه أمراض الباطنه وأمراض الدم - كلية الطب - جامعة طنطا.",
+        "ar": "د. منى أحمد اصلان — دكتوراه أمراض الباطنة وأمراض الدم - كلية الطب - جامعة طنطا.",
         "fr": "Dr Mona Ahmed Aslan — Maître de conférences en Médecine interne et Clinique Hématologie - Faculté de médecine — Université de Tanta."
       },
       "externalClinics": [],
@@ -22506,7 +22506,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Hesham Ahmed Fathy",
-      "ar": "د.هشام احمد فتحى",
+      "ar": "د. هشام أحمد فتحي",
       "fr": "Dr Hesham Ahmed Fathy"
     },
     "credentials": {
@@ -22544,7 +22544,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Hesham Ahmed Fathy — Professor of Otolaryngology, Head & Neck Surgery - Faculty of Medicine - Cairo University.",
-        "ar": "د.هشام احمد فتحى — أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كلية الطب - جامعة القاهرة.",
+        "ar": "د. هشام أحمد فتحي — أستاذ جراحة الأنف والأذن والحنجرة، جراحة العنق - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Hesham Ahmed Fathy — Professeur en ORL (Oto-rhino-laryngologie), Chirurgie de la tête et du cou - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -22618,7 +22618,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Mai Ahmed Samir",
-      "ar": "د.مى احمد سمير",
+      "ar": "د. مى أحمد سمير",
       "fr": "Dr Mai Ahmed Samir"
     },
     "credentials": {
@@ -22656,7 +22656,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Mai Ahmed Samir — Lecturer & Consultant of Dermatology - Faculty of Medicine - Zagazig University.",
-        "ar": "د.مى احمد سمير — مدرس واستشاري الأمراض الجلدية - كلية الطب - جامعة الزقازيق.",
+        "ar": "د. مى أحمد سمير — مدرس واستشاري الأمراض الجلدية - كلية الطب - جامعة الزقازيق.",
         "fr": "Dr Mai Ahmed Samir — Maître de conférences et Consultant en Dermatologie - Faculté de médecine — Université de Zagazig."
       },
       "externalClinics": [],
@@ -22730,7 +22730,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Nehal Hamdy Elsaid",
-      "ar": "د.نهال حمدى السعيد",
+      "ar": "د. نهال حمدى السعيد",
       "fr": "Dr Nehal Hamdy Elsaid"
     },
     "credentials": {
@@ -22768,7 +22768,7 @@
     "structuredBio": {
       "summary": {
         "en": "Prof. Dr. Nehal Hamdy Elsaid — Professor of Diabetology & Endocrinology - Faculty of Medicine - Cairo University.",
-        "ar": "د.نهال حمدى السعيد — أستاذ أمراض السكر والغدد الصماء - كلية الطب - جامعة القاهرة.",
+        "ar": "د. نهال حمدى السعيد — أستاذ أمراض السكر والغدد الصماء - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Nehal Hamdy Elsaid — Professeur en Diabetology et Endocrinologie - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -22842,7 +22842,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Shady Zaki Said",
-      "ar": "د.شادى زكى سعيد",
+      "ar": "د. شادي زكي سعيد",
       "fr": "Dr Shady Zaki Said"
     },
     "credentials": {
@@ -22880,7 +22880,7 @@
     "structuredBio": {
       "summary": {
         "en": "Asst. Prof. Dr. Shady Zaki Said — Assistant Professor of Andrology - Cairo University.",
-        "ar": "د.شادى زكى سعيد — أستاذ مساعد طب وجراحة أمراض الذكورة - القصر العيني - جامعة القاهرة.",
+        "ar": "د. شادي زكي سعيد — أستاذ مساعد طب وجراحة أمراض الذكورة - القصر العيني - جامعة القاهرة.",
         "fr": "Dr Shady Zaki Said — Professeur assistant en Andrologie - Université du Caire."
       },
       "externalClinics": [],
@@ -22939,7 +22939,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Ghada Ahmed Mokhtar",
-      "ar": "د.غادة احمد مختار",
+      "ar": "د. غادة أحمد مختار",
       "fr": "Dr Ghada Ahmed Mokhtar"
     },
     "credentials": {
@@ -22977,7 +22977,7 @@
     "structuredBio": {
       "summary": {
         "en": "Asst. Prof. Dr. Ghada Ahmed Mokhtar — Assistant Professor of Rheumatology & Immunology Medicine - Faculty of Medicine - Cairo University.",
-        "ar": "د.غادة احمد مختار — أستاذ مساعد الأمراض الروماتيزمية - كلية الطب - جامعة القاهرة.",
+        "ar": "د. غادة أحمد مختار — أستاذ مساعد الأمراض الروماتيزمية - كلية الطب - جامعة القاهرة.",
         "fr": "Dr Ghada Ahmed Mokhtar — Professeur assistant en Rhumatologie et Immunologie Médecine - Faculté de médecine — Université du Caire."
       },
       "externalClinics": [],
@@ -23036,7 +23036,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Andrew Talaat Helmy",
-      "ar": "د.اندرو طلعت حلمى",
+      "ar": "د. اندرو طلعت حلمي",
       "fr": "Dr Andrew Talaat Helmy"
     },
     "credentials": {
@@ -23074,7 +23074,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Andrew Talaat Helmy — Lecturer of general surgery - Faculty of Medicine - New Giza University.",
-        "ar": "د.اندرو طلعت حلمى — مدرس جراحة عامة - كلية الطب - جامعة الجيزة الجديدة.",
+        "ar": "د. اندرو طلعت حلمي — مدرس جراحة عامة - كلية الطب - جامعة الجيزة الجديدة.",
         "fr": "Dr Andrew Talaat Helmy — Maître de conférences en Chirurgie générale - Faculté de médecine - New Giza University."
       },
       "externalClinics": [],
@@ -23148,7 +23148,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Ahmed Afan Zedan",
-      "ar": "د.احمد عفان زيدان",
+      "ar": "د. أحمد عفان زيدان",
       "fr": "Dr Ahmed Afan Zedan"
     },
     "credentials": {
@@ -23186,7 +23186,7 @@
     "structuredBio": {
       "summary": {
         "en": "Dr. Ahmed Afan Zedan — Consultant of Gastroenterology, Hepatology & Endoscopy - Hepatology and Tropical Medicine Institute.",
-        "ar": "د.احمد عفان زيدان — استشاري الجهاز الهضمى والكبد والمناظير - المعهد القومي للكبد والأمراض المتوطنه.",
+        "ar": "د. أحمد عفان زيدان — استشاري الجهاز الهضمى والكبد والمناظير - المعهد القومي للكبد والأمراض المتوطنه.",
         "fr": "Dr Ahmed Afan Zedan — Consultant en Gastro-entérologie, Hépatologie et Endoscopie - Hépatologie et Tropical Médecine Institute."
       },
       "externalClinics": [],

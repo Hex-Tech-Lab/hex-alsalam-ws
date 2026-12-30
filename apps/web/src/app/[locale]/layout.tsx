@@ -4,11 +4,11 @@ import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import {
   Alexandria,
-  Amiri,
+  Cairo,
   Fraunces,
-  IBM_Plex_Sans_Arabic,
   Inter,
   Plus_Jakarta_Sans,
+  Readex_Pro,
 } from "next/font/google";
 import { IconifyInit } from "@/components/IconifyInit";
 import { isRtlLocale, routing } from "@/i18n/routing";
@@ -24,20 +24,20 @@ const fraunces = Fraunces({
   variable: "--font-display-latin",
   weight: ["500", "600", "700"],
 });
-const ibmArabic = IBM_Plex_Sans_Arabic({
+const cairo = Cairo({
   subsets: ["arabic", "latin"],
   variable: "--font-body-ar",
   weight: ["400", "500", "600", "700"],
 });
-const alexandria = Alexandria({
+const readexPro = Readex_Pro({
   subsets: ["arabic", "latin"],
   variable: "--font-heading-ar",
   weight: ["500", "600", "700"],
 });
-const amiri = Amiri({
+const alexandria = Alexandria({
   subsets: ["arabic", "latin"],
   variable: "--font-display-ar",
-  weight: ["400", "700"],
+  weight: ["500", "600", "700"],
 });
 
 export function generateStaticParams() {
@@ -66,7 +66,7 @@ export default async function LocaleLayout({
       lang={locale}
       dir={dir}
       suppressHydrationWarning
-      className={`${inter.variable} ${plusJakarta.variable} ${fraunces.variable} ${ibmArabic.variable} ${alexandria.variable} ${amiri.variable}`}
+      className={`${inter.variable} ${plusJakarta.variable} ${fraunces.variable} ${cairo.variable} ${readexPro.variable} ${alexandria.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />

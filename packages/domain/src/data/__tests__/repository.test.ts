@@ -48,4 +48,17 @@ describe("jsonHospitalRepository", () => {
     expect(mdNode?.holderDocCd).toBe(233);
     expect(jsonHospitalRepository.getDoctorOrgPositions(233)).toHaveLength(1);
   });
+
+  it("enforces LocalizedText shape on externalClinics and consistent Dr./Arabic spacing", () => {
+    const docs = jsonHospitalRepository.listDoctors({ deepOnly: true });
+    for (const d of docs) {
+      expect(d.name.en).not.toMatch(/\b(Dr|Prof)\s+[A-Z]/);
+      expect(d.name.ar).not.toMatch(/(أ\.د|أ\.م\.د|د)\.[^\s.]/);
+      for (const cl of d.structuredBio?.externalClinics ?? []) {
+        expect(typeof cl.label).toBe("object");
+        expect(typeof cl.address).toBe("object");
+        expect(cl.label.en.length).toBeGreaterThan(0);
+      }
+    }
+  });
 });

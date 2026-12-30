@@ -424,7 +424,7 @@ export function HospitalPortal({
               <span className="h-1.5 w-1.5 rounded-full bg-teal-600 dark:bg-teal-300" />
               {labels.hero.eyebrow}
             </span>
-            <h1 className="font-display mt-5 text-4xl font-semibold leading-[1.08] tracking-tight text-slate-950 md:text-6xl dark:text-white">
+            <h1 className="font-display font-hero-ar mt-5 text-4xl font-semibold leading-[1.12] tracking-tight text-slate-950 md:text-6xl dark:text-white">
               {labels.hero.title}
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 md:text-lg dark:text-slate-300">
@@ -612,7 +612,7 @@ export function HospitalPortal({
                   </div>
                   <div className="flex flex-1 flex-col justify-between p-4">
                     <div>
-                      <h3 className="line-clamp-2 text-sm font-semibold text-slate-950 group-hover:text-teal-800 dark:text-white dark:group-hover:text-teal-300">
+                      <h3 className="font-heading line-clamp-2 text-sm font-semibold text-slate-950 group-hover:text-teal-800 dark:text-white dark:group-hover:text-teal-300">
                         {pickText(dept.title, locale)}
                       </h3>
                       {count > 0 && (
@@ -776,7 +776,7 @@ export function HospitalPortal({
                             </span>
                           )}
                         </div>
-                        <h3 className="mt-2 text-sm font-semibold text-slate-950 dark:text-white">
+                        <h3 className="font-heading mt-2 text-sm font-semibold text-slate-950 dark:text-white">
                           {pickText(doc.name, locale)}
                         </h3>
                       </div>
