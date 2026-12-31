@@ -11,6 +11,7 @@ import { copyTextSafely } from "@/lib/clipboard";
 import { submitLiveBooking } from "@/lib/alsalam-api";
 import { motionTokens, springs } from "@/lib/motion-tokens";
 import { BackToTop } from "./BackToTop";
+import { BookingStepper } from "./BookingStepper";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { DoctorMonogram } from "./DoctorMonogram";
 import { LanguageMenu } from "./LanguageMenu";
@@ -472,6 +473,8 @@ export function DoctorProfileView({
               <Icon icon="lucide:x" width={18} height={18} />
             </button>
           </div>
+
+          <BookingStepper activeStep={submitted ? 3 : 2} locale={locale} />
 
           {submitted ? (
             <div className="mt-5 space-y-4">
