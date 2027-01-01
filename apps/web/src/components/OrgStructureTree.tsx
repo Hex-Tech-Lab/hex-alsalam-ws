@@ -36,10 +36,11 @@ interface OrgCardData extends Record<string, unknown> {
 
 function OrgFlowCard({ data }: NodeProps<Node<OrgCardData>>) {
   const { node, locale, medicalDirectorLabel, viewProfileLabel } = data;
+  const isExecutiveRoot = node.level === 0 && Boolean(node.holder);
   return (
     <div
-      className={`w-[260px] rounded-2xl border p-4 shadow-xs ${
-        node.isMedicalDirector
+      className={`w-[272px] rounded-2xl border p-4 shadow-xs ${
+        node.isMedicalDirector || isExecutiveRoot
           ? "border-teal-500 bg-gradient-to-br from-teal-50 to-white dark:border-teal-400 dark:from-[#0c2b33] dark:to-[#0f1d2e]"
           : "border-slate-200 bg-white dark:border-slate-700 dark:bg-[#0f1d2e]"
       }`}
@@ -48,13 +49,19 @@ function OrgFlowCard({ data }: NodeProps<Node<OrgCardData>>) {
       <div className="flex items-start gap-2.5">
         <div
           className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg ${
-            node.isMedicalDirector
+            node.isMedicalDirector || isExecutiveRoot
               ? "bg-teal-700 text-white dark:bg-teal-400 dark:text-teal-950"
               : "bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300"
           }`}
         >
           <Icon
-            icon={node.isMedicalDirector ? "lucide:shield-check" : "lucide:building-2"}
+            icon={
+              isExecutiveRoot
+                ? "lucide:crown"
+                : node.isMedicalDirector
+                  ? "lucide:shield-check"
+                  : "lucide:building-2"
+            }
             width={18}
             height={18}
           />
@@ -74,13 +81,13 @@ function OrgFlowCard({ data }: NodeProps<Node<OrgCardData>>) {
       )}
 
       {node.holder && (
-        <div className="mt-2.5 flex items-center justify-between gap-2 border-t border-slate-200/80 pt-2.5 text-xs dark:border-slate-700">
-          <span className="truncate font-medium text-slate-800 dark:text-slate-200">
+        <div className="mt-3 border-t border-slate-200/80 pt-2.5 text-xs dark:border-slate-700">
+          <p className="font-semibold leading-snug text-slate-900 dark:text-slate-100">
             {pickText(node.holder.name, locale)}
-          </span>
+          </p>
           <Link
             href={`/doctors/${node.holder.docCd}`}
-            className="nodrag inline-flex shrink-0 items-center gap-0.5 font-semibold text-teal-700 hover:underline dark:text-teal-300"
+            className="nodrag mt-1 inline-flex items-center gap-0.5 font-semibold text-teal-700 hover:underline dark:text-teal-300"
           >
             {viewProfileLabel}
             <Icon
@@ -124,8 +131,8 @@ function buildFlowGraph(
   };
   for (const r of roots) walk(r, 0);
 
-  const COL_W = 290;
-  const ROW_H = 185;
+  const COL_W = 296;
+  const ROW_H = 205;
   for (const [depth, list] of levels.entries()) {
     const totalW = list.length * COL_W;
     list.forEach((node, idx) => {
@@ -219,13 +226,13 @@ export function OrgStructureTree({ nodes, locale, labels }: OrgStructureTreeProp
   return (
     <div>
       {/* Interactive zoom/pan diagram (desktop & tablet; print hides canvas) */}
-      <div className="hidden h-[500px] w-full overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 md:block print:hidden dark:border-slate-800 dark:bg-[#07111c]">
+      <div className="hidden h-[610px] w-full overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 md:block print:hidden dark:border-slate-800 dark:bg-[#07111c]">
         <ReactFlow
           nodes={flowNodes}
           edges={flowEdges}
           nodeTypes={NODE_TYPES}
           fitView
-          fitViewOptions={{ padding: 0.3 }}
+          fitViewOptions={{ padding: 0.18 }}
           preventScrolling={false}
           zoomOnScroll={false}
           nodesDraggable={false}
@@ -233,7 +240,7 @@ export function OrgStructureTree({ nodes, locale, labels }: OrgStructureTreeProp
           proOptions={{ hideAttribution: true }}
         >
           <Background gap={22} size={1} color="#94a3b8" className="opacity-25" />
-          <Controls showInteractive={false} />
+          <Controls position="top-right" showInteractive={false} />
         </ReactFlow>
       </div>
 

@@ -6,17 +6,17 @@
     "rankOrder": 1,
     "unit": {
       "en": "Executive Governance",
-      "ar": "الإدارة التنفيذية",
+      "ar": "مجلس الإدارة والإدارة التنفيذية",
       "fr": "Gouvernance exécutive"
     },
     "title": {
-      "en": "Board / Executive Management",
-      "ar": "مجلس الإدارة / الإدارة التنفيذية",
-      "fr": "Conseil / Direction générale"
+      "en": "General Manager & Board Member",
+      "ar": "المدير العام وعضو مجلس الإدارة",
+      "fr": "Directeur général et membre du conseil"
     },
-    "holderDocCd": null,
-    "provenance": "inferred_pending_confirmation",
-    "note": "Placeholder root node until official hospital leadership roster is verified."
+    "holderDocCd": 148,
+    "provenance": "founder_provided",
+    "note": "Dr. Emad Shenouda Naguib Samy (Doc_Cd=148) — General Manager, Board Member & Head of Radiology Department (since 1995)."
   },
   {
     "id": "medical-director",
@@ -36,13 +36,70 @@
     "holderDocCd": 233,
     "isMedicalDirector": true,
     "provenance": "founder_provided",
-    "note": "Dr. Sherif Fam (Doc_Cd=233) supplied by founder; legacy HTML lacks org-structure metadata."
+    "note": "Dr. Sherif Sobhy Fam (Doc_Cd=233) — Medical Director & Consultant of Pediatrics & Infectious Diseases."
+  },
+  {
+    "id": "board-member-renal",
+    "parentPositionId": "board-executive",
+    "level": 1,
+    "rankOrder": 2,
+    "unit": {
+      "en": "Board & Renal Unit",
+      "ar": "مجلس الإدارة ووحدة الكلى",
+      "fr": "Conseil et unité rénale"
+    },
+    "title": {
+      "en": "Board Member & Head of Renal & Dialysis Unit",
+      "ar": "عضو مجلس الإدارة ورئيس وحدة الكلى والغسيل الكلوي",
+      "fr": "Membre du conseil et chef de l'unité de néphrologie et dialyse"
+    },
+    "holderDocCd": 203,
+    "provenance": "live_site_extracted",
+    "note": "Dr. Hani Edward Yassa (Doc_Cd=203) — Board Member (since 2014) & Head of Renal & Dialysis Unit."
+  },
+  {
+    "id": "head-radiology",
+    "parentPositionId": "medical-director",
+    "level": 2,
+    "rankOrder": 1,
+    "unit": {
+      "en": "Diagnostic & Interventional Imaging",
+      "ar": "الأشعة التشخيصية والتداخلية",
+      "fr": "Imagerie diagnostique et interventionnelle"
+    },
+    "title": {
+      "en": "Head of Radiology Department",
+      "ar": "رئيس قسم الأشعة",
+      "fr": "Chef du service de radiologie"
+    },
+    "holderDocCd": 148,
+    "provenance": "live_site_extracted",
+    "note": "Dr. Emad Shenouda Naguib Samy (Doc_Cd=148) — Head of Radiology Department since 1995 (Dep_Cd=28)."
+  },
+  {
+    "id": "head-dermatology",
+    "parentPositionId": "medical-director",
+    "level": 2,
+    "rankOrder": 2,
+    "unit": {
+      "en": "Dermatology & Andrology",
+      "ar": "الأمراض الجلدية وأمراض الذكورة",
+      "fr": "Dermatologie et andrologie"
+    },
+    "title": {
+      "en": "Head of Dermatology, Venereology & Andrology",
+      "ar": "رئيس قسم الجلدية والتناسلية والذكورة",
+      "fr": "Chef du service de dermatologie et andrologie"
+    },
+    "holderDocCd": 28,
+    "provenance": "live_site_extracted",
+    "note": "Dr. Kamal Sharobim Amin (Doc_Cd=28) — Head of Dermatology, Venereology & Andrology Department (Dep_Cd=36)."
   },
   {
     "id": "head-outpatient-clinics",
     "parentPositionId": "medical-director",
     "level": 2,
-    "rankOrder": 1,
+    "rankOrder": 3,
     "unit": {
       "en": "Outpatient Clinics",
       "ar": "العيادات الخارجية",
@@ -61,7 +118,7 @@
     "id": "head-diagnostic-services",
     "parentPositionId": "medical-director",
     "level": 2,
-    "rankOrder": 2,
+    "rankOrder": 4,
     "unit": {
       "en": "Diagnostic & Support Services",
       "ar": "الخدمات التشخيصية والمساعدة",

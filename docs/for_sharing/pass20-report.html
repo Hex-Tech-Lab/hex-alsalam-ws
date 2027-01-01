@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pass 20 Report — Leadership Governance, Org Chart &amp; Bio Parity</title>
+  <style>
+    :root { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --border: #e2e8f0; --accent: #0f766e; --accent-soft: #ccfbf1; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #07111c; --card: #0f1d2e; --text: #f1f5f9; --muted: #94a3b8; --border: #1e293b; --accent: #2dd4bf; --accent-soft: #0c2b33; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; padding: 32px 20px; }
+    main { max-width: 960px; margin: 0 auto; }
+    h1 { font-size: 1.75rem; margin: 0 0 8px; }
+    h2 { font-size: 1.25rem; margin: 28px 0 10px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; margin-bottom: 16px; }
+    .badge { display: inline-block; background: var(--accent-soft); color: var(--accent); font-weight: 600; font-size: 0.78rem; padding: 3px 8px; border-radius: 6px; }
+    ul, ol { padding-left: 20px; margin: 8px 0; }
+    li { margin-bottom: 6px; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.86em; background: rgba(148,163,184,0.16); padding: 1px 5px; border-radius: 4px; }
+    table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); font-size: 0.9rem; }
+    th { background: rgba(148,163,184,0.1); font-weight: 600; }
+    .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 12px; }
+    .shots img { width: 100%; border-radius: 10px; border: 1px solid var(--border); }
+    @media (max-width: 720px) { .shots { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">PASS 20 LIVE</span>
+    <h1>Leadership Governance, Org Chart &amp; EN/AR/FR Bio Parity Overhaul</h1>
+    <div class="meta">
+      2027-01-01 (Cairo EET) · Live: <a href="https://alsalam.getvintel.com">https://alsalam.getvintel.com</a> · Pages: <code>https://207acf6c.hex-alsalam-ws.pages.dev</code> · Neon: <code>hex-alsalam / alsalam</code> · ExpanPress 100% isolated
+    </div>
+
+    <div class="card">
+      <h2>1. Honest Root Cause Analysis</h2>
+      <ol>
+        <li><code>org-structure.seed.json</code> only had 1 assigned leader (<code>233</code>); <code>board-executive</code> was left <code>null</code>, omitting <code>148</code> (General Manager, Board Member &amp; Head of Radiology), <code>203</code> (Board Member since 2014 &amp; Head of Renal Unit), and <code>28</code> (Head of Dermatology).</li>
+        <li>Earlier CV merges prepended leadership lines to <code>bioLines.en</code> only, creating <code>41/200</code> EN/AR/FR parity gaps where Arabic and French silently dropped senior titles.</li>
+        <li><code>Doc_Cd=148</code> was severely under-enriched (missing Kasr Al-Ainy, MBA, ta marbuta <code>شنودة</code>, ISR/PAARS/ESRNM/ASR, Chamber/Export Council, and radiology modality scope).</li>
+        <li><code>Doc_Cd=233</code> carried UI button text <code>"حجز موعد"</code> inside <code>bioLines.ar</code> and broken French grammar.</li>
+        <li><code>apps/api/src/seed.ts</code> used <code>.onConflictDoNothing()</code>, so stale Neon rows were never overwritten on re-seed.</li>
+        <li>Initial live screenshot inspection caught ReactFlow <code>&lt;Controls /&gt;</code> overlapping the Radiology card, truncated leader names inside <code>OrgFlowCard</code>, and title typos on <code>233</code>/<code>203</code>/<code>28</code>.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>2. Key Upgrades Shipped</h2>
+      <ul>
+        <li><strong>Org Chart (4 → 7 nodes):</strong> <code>board-executive</code> → <code>148</code>; <code>medical-director</code> → <code>233</code>; <code>board-member-renal</code> → <code>203</code>; <code>head-radiology</code> → <code>148</code>; <code>head-dermatology</code> → <code>28</code>; two structural slots remain unassigned pending confirmation.</li>
+        <li><strong><code>Doc_Cd=148</code> Full Upgrade:</strong> <code>د. عماد شنودة نجيب</code>, Kasr Al-Ainy + MBA Healthcare Management, <code>7/7/7</code> verified EN/AR/FR bioLines, placed #1 in <code>LeadershipShowcase</code>.</li>
+        <li><strong>0 Parity Gaps Across 200 Doctors:</strong> All 41 gaps fixed (34 prepend-only, 5 two-sided → <code>6/6/6</code>, <code>148</code> → <code>7/7/7</code>, <code>233</code> → <code>3/3/3</code>). Zero duplicate lines, zero UI noise.</li>
+        <li><strong>Permanent Vitest Invariants + Drizzle Upsert:</strong> Added EN/AR/FR parity, zero UI noise, and leadership/148 regression tests; upgraded <code>apps/api/src/seed.ts</code> to <code>.onConflictDoUpdate()</code>.</li>
+        <li><strong>Org Chart Visual Polish:</strong> Moved ReactFlow <code>Controls</code> to <code>top-right</code>, widened cards to <code>272px</code> with stacked untruncated names, fixed typos on <code>233</code>/<code>203</code>/<code>28</code>.</li>
+      </ul>
+    </div>
+
+    <h2>3. Verification Gates</h2>
+    <table>
+      <thead><tr><th>Check</th><th>Status</th><th>Evidence</th></tr></thead>
+      <tbody>
+        <tr><td><code>pnpm freeze:check</code></td><td>PASS</td><td>4 manifests, 36 pinned versions, 0 drifts</td></tr>
+        <tr><td><code>pnpm audit:artas</code></td><td>PASS</td><td>63 files, 0 findings</td></tr>
+        <tr><td><code>pnpm type-check</code></td><td>PASS</td><td>0 errors across workspace</td></tr>
+        <tr><td><code>pnpm lint</code></td><td>PASS</td><td>0 errors</td></tr>
+        <tr><td><code>pnpm test</code></td><td>PASS</td><td>17/17 (incl. parity + leadership invariants)</td></tr>
+        <tr><td><code>pnpm build</code></td><td>PASS</td><td>758/758 static pages in 13.2s</td></tr>
+        <tr><td>Neon <code>alsalam</code> read-back</td><td>PASS</td><td><code>org_positions: 7</code>, <code>148: 7/7/7</code>, <code>NEON_PARITY_GAPS: 0</code></td></tr>
+        <tr><td>Live Chrome DOM checks</td><td>PASS</td><td>EN/AR/FR <code>148</code>, AR <code>233</code>, EN/AR <code>#org</code>, 7 nodes, 0 errors</td></tr>
+        <tr><td>Live PICT pairwise matrix</td><td>PASS</td><td>25/25, Failures: 0, <code>scroll_restore_y=1400</code></td></tr>
+      </tbody>
+    </table>
+
+    <h2>4. Live Screenshots</h2>
+    <div class="shots">
+      <img src="pass20_live_en_148.png" alt="EN Dr. Emad Shenouda Naguib profile" />
+      <img src="pass20_live_ar_148.png" alt="AR Dr. Emad Shenouda Naguib profile" />
+      <img src="pass20_live_en_org_polished.png" alt="EN Leadership Showcase and Org Chart" />
+      <img src="pass20_live_ar_org_polished.png" alt="AR Leadership Showcase and Org Chart" />
+    </div>
+
+    <div class="card" style="margin-top: 20px;">
+      <h2>5. Open Honest Follow-Ups</h2>
+      <ul>
+        <li>22 doctors still have <code>&lt;= 1</code> line thin bios (pending verified public-source research; never fabricated).</li>
+        <li>78 insurer <code>.webp</code> logos remain hotlinked; mirroring them into <code>apps/web/public/logos/</code> will eliminate external load lag.</li>
+        <li><code>head-outpatient-clinics</code> and <code>head-diagnostic-services</code> stay unassigned until official roster confirmation.</li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>

@@ -90,7 +90,7 @@
     },
     "title": {
       "en": "Consultant of Dermatology & Andrology",
-      "ar": "استشاري الأمراض الجلدية، التناسلية و أمراض الذكورة",
+      "ar": "استشاري الأمراض الجلدية، التناسلية وأمراض الذكورة",
       "fr": "Consultant en Dermatologie et andrologie"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/28.webp",
@@ -579,13 +579,13 @@
     "docCd": 148,
     "name": {
       "en": "Dr. Emad Shenouda Naguib",
-      "ar": "د. عماد شنوده نجيب",
+      "ar": "د. عماد شنودة نجيب",
       "fr": "Dr Emad Shenouda Naguib"
     },
     "title": {
-      "en": "Consultant Radiologist - Head of Radiology Department",
-      "ar": "استشاري الأشعة - رئيس قسم الأشعة",
-      "fr": "Consultant Radiologue - Chef du service de radiologie"
+      "en": "General Manager, Board Member & Head of Radiology Department",
+      "ar": "المدير العام وعضو مجلس الإدارة ورئيس قسم الأشعة",
+      "fr": "Directeur général, membre du conseil et chef du service de radiologie"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/148.webp",
     "hasRealPhoto": true,
@@ -596,23 +596,23 @@
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MSc",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MBBCh (Kasr Al-Ainy) · MBA Healthcare Management",
+        "ar": "بكالوريوس الطب والجراحة (قصر العيني) · ماجستير إدارة الرعاية الصحية (MBA)",
+        "fr": "MBBCh (Kasr Al-Ainy) · MBA en gestion des soins de santé"
       },
       "displayPrefix": {
         "en": "Dr.",
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University (Kasr Al-Ainy)"
     }
   },
   {
@@ -1207,12 +1207,12 @@
     "docCd": 203,
     "name": {
       "en": "Dr. Hani Edward",
-      "ar": "د. هاني ادوارد",
+      "ar": "د. هاني إدوارد",
       "fr": "Dr Hani Edward"
     },
     "title": {
       "en": "Consultant of Internal Medicine & Nephrology",
-      "ar": "استشاري أمراض الباطنة و الكلى",
+      "ar": "استشاري أمراض الباطنة والكلى",
       "fr": "Consultant en Médecine interne et Néphrologie"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/203.webp",
@@ -1505,7 +1505,7 @@
       "fr": "Dr Sherif Fam"
     },
     "title": {
-      "en": "Consultant of Pediatrics & Infection Diseases",
+      "en": "Consultant of Pediatrics & Infectious Diseases",
       "ar": "استشاري الأطفال والأمراض المعدية",
       "fr": "Consultant en Pédiatriques et Infection Maladies"
     },

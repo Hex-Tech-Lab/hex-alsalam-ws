@@ -1,4 +1,5 @@
 import { neon } from "@neondatabase/serverless";
+import { sql as dsql } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/neon-http";
 import * as schema from "@hex-alsalam/domain/schema";
 import { jsonHospitalRepository } from "@hex-alsalam/domain";
@@ -75,7 +76,25 @@ for (let i = 0; i < allDoctors.length; i += 50) {
         sourceUrlAr: d.sourceUrl.ar,
       }))
     )
-    .onConflictDoNothing();
+    .onConflictDoUpdate({
+      target: schema.doctors.docCd,
+      set: {
+        nameEn: dsql`excluded.name_en`,
+        nameAr: dsql`excluded.name_ar`,
+        nameFr: dsql`excluded.name_fr`,
+        titleEn: dsql`excluded.title_en`,
+        titleAr: dsql`excluded.title_ar`,
+        titleFr: dsql`excluded.title_fr`,
+        academicRank: dsql`excluded.academic_rank`,
+        academicDegree: dsql`excluded.academic_degree`,
+        university: dsql`excluded.university`,
+        bioLinesEn: dsql`excluded.bio_lines_en`,
+        bioLinesAr: dsql`excluded.bio_lines_ar`,
+        bioLinesFr: dsql`excluded.bio_lines_fr`,
+        isDeepScraped: dsql`excluded.is_deep_scraped`,
+        updatedAt: dsql`now()`,
+      },
+    });
 }
 
 // 3. Doctor <-> Department memberships
@@ -97,7 +116,16 @@ if (cleanEdges.length) {
         provenance: e.provenance,
       }))
     )
-    .onConflictDoNothing();
+    .onConflictDoUpdate({
+      target: [schema.doctorDepartments.docCd, schema.doctorDepartments.depCd],
+      set: {
+        roleEn: dsql`excluded.role_en`,
+        roleAr: dsql`excluded.role_ar`,
+        roleFr: dsql`excluded.role_fr`,
+        isPrimary: dsql`excluded.is_primary`,
+        provenance: dsql`excluded.provenance`,
+      },
+    });
 }
 
 // 4. Org structure positions
@@ -120,9 +148,28 @@ if (positions.length) {
         holderDocCd: p.holderDocCd && validDocs.has(p.holderDocCd) ? p.holderDocCd : null,
         isMedicalDirector: Boolean(p.isMedicalDirector),
         provenance: p.provenance,
+        note: p.note ?? null,
       }))
     )
-    .onConflictDoNothing();
+    .onConflictDoUpdate({
+      target: schema.orgPositions.id,
+      set: {
+        parentPositionId: dsql`excluded.parent_position_id`,
+        level: dsql`excluded.level`,
+        rankOrder: dsql`excluded.rank_order`,
+        unitEn: dsql`excluded.unit_en`,
+        unitAr: dsql`excluded.unit_ar`,
+        unitFr: dsql`excluded.unit_fr`,
+        titleEn: dsql`excluded.title_en`,
+        titleAr: dsql`excluded.title_ar`,
+        titleFr: dsql`excluded.title_fr`,
+        holderDocCd: dsql`excluded.holder_doc_cd`,
+        isMedicalDirector: dsql`excluded.is_medical_director`,
+        provenance: dsql`excluded.provenance`,
+        note: dsql`excluded.note`,
+        updatedAt: dsql`now()`,
+      },
+    });
 }
 
 // 5. Insurance contractors (all 78)

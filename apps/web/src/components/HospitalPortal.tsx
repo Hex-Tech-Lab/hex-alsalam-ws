@@ -465,7 +465,7 @@ export function HospitalPortal({
   }, [doctors, mdSet]);
 
   const showcaseConsultants = useMemo(() => {
-    const priority = [233, 203, 328, 513, 530, 506];
+    const priority = [148, 233, 203, 28, 513, 530];
     const byId = new Map(doctors.filter((d) => d.hasRealPhoto).map((d) => [d.docCd, d]));
     const picked = priority.map((id) => byId.get(id)).filter((d): d is DoctorCardSummary => Boolean(d));
     if (picked.length >= 6) return picked.slice(0, 6);
@@ -1377,7 +1377,7 @@ export function HospitalPortal({
 
       {/* Medical Leadership & Org Structure */}
       <section id="org" className="scroll-mt-20 border-t border-slate-200 bg-white py-16 dark:border-slate-800 dark:bg-[#0b1624]">
-        <div className="mx-auto max-w-5xl px-5">
+        <div className="mx-auto max-w-6xl px-5">
           <div className="mb-8">
             <h2 className="font-heading text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl dark:text-white">
               {labels.org.title}

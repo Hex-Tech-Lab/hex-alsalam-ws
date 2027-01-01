@@ -181,11 +181,15 @@
         "International training at Institut Gustave-Roussy (Paris), AVL (Amsterdam), and Royal Marsden Hospital (London)"
       ],
       "ar": [
+        "رئيس قسم العلاج الإشعاعي سابقاً، المعهد القومي للأورام (جامعة القاهرة)",
+        "مؤسس ورئيس مجلس إدارة مركز برسوم للأورام (BOC)، الدقي",
         "علاج الأورام الإكلينيكي وتقنيات العلاج الإشعاعي الحديثة (IMRT والإشعاع الموجّه بالصور)",
         "علاج حالات سرطان الثدي وسرطان البروستاتا المتقدمة",
         "تدريب دولي في معهد غوستاف روسي (باريس) ومعهد AVL (أمستردام) ومستشفى رويال مارسدن (لندن)"
       ],
       "fr": [
+        "Ancien chef du service de radiothérapie, Institut national du cancer (Université du Caire)",
+        "Fondateur et président du Barsoum Oncology Center (BOC), Dokki",
         "Oncologie clinique et radiothérapie moderne (IMRT et radiothérapie guidée par l'image)",
         "Prise en charge avancée des cancers du sein et de la prostate",
         "Formation internationale à l'Institut Gustave-Roussy (Paris), à l'AVL (Amsterdam) et au Royal Marsden Hospital (Londres)"
@@ -585,11 +589,15 @@
         "Academic leadership and postgraduate urology fellowship training"
       ],
       "ar": [
+        "مدير مركز الملك فهد لأمراض الكلى والمسالك البولية، جامعة القاهرة",
+        "رئيس المجلس العلمي للزمالة المصرية لجراحة المسالك البولية",
         "جراحة المسالك البولية العامة وأمراض الكلى",
         "أورام المسالك البولية",
         "القيادة الأكاديمية والتدريب في الزمالة المصرية للمسالك البولية"
       ],
       "fr": [
+        "Directeur du Centre Roi Fahd d'uro-néphrologie, Université du Caire",
+        "Président du conseil scientifique du Fellowship égyptien d'urologie",
         "Urologie générale et pathologies rénales",
         "Uro-oncologie",
         "Direction académique et formation en fellowship d'urologie"
@@ -715,15 +723,20 @@
         "Consultant of Urology and Andrology, Mohandessin",
         "Adult and pediatric urology and andrology",
         "Prostate surgeries (open, transurethral resection, and laser procedures)",
-        "Urinary stone management (lithotripsy) and urinary incontinence"
+        "Urinary stone management (lithotripsy) and urinary incontinence",
+        "Hydrocele and varicocele surgery"
       ],
       "ar": [
+        "أستاذ / أستاذ متفرغ بقسم جراحة المسالك البولية والتناسلية، جامعة الزقازيق",
+        "استشاري جراحة المسالك البولية وأمراض الذكورة، المهندسين",
         "جراحة المسالك البولية والتناسلية للبالغين والأطفال",
         "جراحات البروستاتا (الجراحة المفتوحة والمنظار والليزر)",
         "علاج حصوات المسالك البولية (التفتيت) وسلس البول",
         "جراحات القيلة المائية ودوالي الخصية"
       ],
       "fr": [
+        "Professeur / professeur émérite, département d'urologie et de chirurgie génito-urinaire, Université de Zagazig",
+        "Consultant en urologie et andrologie, Mohandessin",
         "Urologie et andrologie de l'adulte et de l'enfant",
         "Chirurgies prostatiques (ouverte, résection transurétrale et laser)",
         "Traitement des calculs urinaires (lithotritie) et incontinence urinaire",
@@ -1219,15 +1232,20 @@
         "Past Chairman of Sections & Executive Board Member, World Institute of Pain (WIP)",
         "Interventional pain management",
         "Cancer pain relief and palliative care",
-        "Chronic pain treatments for adults and children"
+        "Chronic pain treatments for adults and children",
+        "Anesthesiology and intensive care"
       ],
       "ar": [
+        "رئيس ومؤسس المؤسسة المصرية لعلاج الألم التداخلي (EFIPP)",
+        "رئيس قطاعات سابق وعضو مجلس الإدارة التنفيذي بالمعهد العالمي للألم (WIP)",
         "علاج الألم التداخلي",
         "تخفيف آلام الأورام والرعاية التلطيفية",
         "علاج الألم المزمن للبالغين والأطفال",
         "التخدير والعناية المركزة"
       ],
       "fr": [
+        "Président et fondateur de l'Egyptian Foundation for Interventional Pain Practice (EFIPP)",
+        "Ancien président de sections et membre du conseil exécutif du World Institute of Pain (WIP)",
         "Traitement interventionnel de la douleur",
         "Soulagement de la douleur cancéreuse et soins palliatifs",
         "Prise en charge de la douleur chronique chez l'adulte et l'enfant",
@@ -1502,10 +1520,12 @@
         "Adult spine surgery"
       ],
       "ar": [
+        "أستاذ جراحة المخ والأعصاب والعمود الفقري، كلية الطب، جامعة القاهرة",
         "جراحة المخ والأعصاب للبالغين",
         "جراحة العمود الفقري للبالغين"
       ],
       "fr": [
+        "Professeur de neurochirurgie et de chirurgie du rachis, Faculté de médecine, Université du Caire",
         "Neurochirurgie adulte",
         "Chirurgie du rachis adulte"
       ]
@@ -1817,64 +1837,78 @@
   },
   {
     "docCd": 148,
-    "pinned": false,
+    "pinned": true,
     "hasRealPhoto": true,
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/148.webp",
     "heading": {
       "en": "Dr. Emad Shenouda Naguib",
-      "ar": "د. عماد شنوده نجيب",
+      "ar": "د. عماد شنودة نجيب",
       "fr": "Dr Emad Shenouda Naguib"
     },
     "credentials": {
       "academicRank": "consultant",
-      "academicDegree": "Unspecified",
+      "academicDegree": "MSc",
       "rankLabel": {
         "en": "Consultant",
         "ar": "استشاري",
         "fr": "Consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MBBCh (Kasr Al-Ainy) · MBA Healthcare Management",
+        "ar": "بكالوريوس الطب والجراحة (قصر العيني) · ماجستير إدارة الرعاية الصحية (MBA)",
+        "fr": "MBBCh (Kasr Al-Ainy) · MBA en gestion des soins de santé"
       },
       "displayPrefix": {
         "en": "Dr.",
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University (Kasr Al-Ainy)"
     },
     "bioLines": {
       "en": [
-        "Head of Radiology Department, General Manager & Board Member, Alsalam Hospital (Mohandessin)",
-        "Chairman & Co-Founder, YellowDotMed",
-        "Diagnostic radiology and department leadership (practicing at Alsalam Hospital since 1995)",
-        "Integrated radiology workflow and AI-driven imaging solutions (YellowDotMed)",
-        "Regional and international radiology governance (PAARS, ASR, ISR, RSNA, ESR)"
+        "General Manager, Board Member & Consultant / Head of the Radiology Department (since 1995), Al Salam Hospital — Mohandessin",
+        "Full name: Dr. Emad Shenouda Naguib Samy — oversees diagnostic and interventional radiology including X-ray, ultrasound, multi-slice CT, fluoroscopy, dental panoramic imaging, angiography, biopsies, and image-guided drainages",
+        "Education: Kasr Al-Ainy Medical School (Cairo University) and MBA in Healthcare Management",
+        "Radiology society leadership: Executive Committee Board Member, ISR (2018–2027); Secretary General, PAARS (2023–2027, formerly Assistant Secretary General); Secretary General, ESRNM (2022–2026) and ASR (2022–2026)",
+        "Honors & committees: Honorary Fellowship noted by the Egyptian Society of Interventional Radiology (Dec 2026); Member of ESR, RSNA (RCMEA Committee), and Africa Health ExCon Scientific Committee",
+        "Healthcare boards: Board Member, Chamber of Private Healthcare Providers (2006–present) and Medical Export Council (2014–present)",
+        "Chairman & Co-Founder, YellowDotMed (integrated radiology workflow and AI-driven imaging solutions)"
       ],
       "ar": [
-        "الأشعة التشخيصية وقيادة قسم الأشعة (يمارس بمستشفى السلام منذ عام 1995)",
-        "حلول سير عمل الأشعة المتكاملة وتقنيات التصوير المدعومة بالذكاء الاصطناعي (YellowDotMed)",
-        "التمثيل الإقليمي والدولي في جمعيات الأشعة (PAARS وASR وISR وRSNA وESR)"
+        "المدير العام وعضو مجلس الإدارة واستشاري ورئيس قسم الأشعة (منذ عام 1995) — مستشفى السلام بالمهندسين",
+        "الاسم الكامل: د. عماد شنودة نجيب سامي — يشرف على خدمات الأشعة التشخيصية والتداخلية شاملة الأشعة السينية والموجات فوق الصوتية والأشعة المقطعية متعددة المقاطع والتنظير التألقي وبانوراما الأسنان وقسطرة الأوعية والخزعات والتصريف الموجّه بالصور",
+        "التعليم والمؤهلات: كلية طب قصر العيني (جامعة القاهرة) وماجستير إدارة الأعمال في إدارة الرعاية الصحية (MBA)",
+        "قيادة جمعيات الأشعة: عضو اللجنة التنفيذية بالجمعية الدولية للأشعة ISR (2018–2027)؛ الأمين العام للجمعية العربية للأشعة PAARS (2023–2027، بعد منصب الأمين العام المساعد)؛ الأمين العام للجمعية المصرية للأشعة والطب النووي ESRNM (2022–2026) والجمعية الأفريقية للأشعة ASR (2022–2026)",
+        "التكريم واللجان العلمية: زمالة فخرية من الجمعية المصرية للأشعة التداخلية (ديسمبر 2026)؛ عضو الجمعية الأوروبية للأشعة ESR والجمعية الأمريكية للأشعة RSNA (لجنة RCMEA) واللجنة العلمية لمؤتمر Africa Health ExCon",
+        "مجالس قطاع الرعاية الصحية: عضو مجلس إدارة غرفة مقدمي خدمات الرعاية الصحية بالقطاع الخاص (2006–الآن) والمجلس التصديري الطبي (2014–الآن)",
+        "رئيس مجلس الإدارة والمؤسس المشارك لشركة YellowDotMed (حلول سير عمل الأشعة المتكاملة والتصوير المدعوم بالذكاء الاصطناعي)"
       ],
       "fr": [
-        "Radiologie diagnostique et direction de service (à l'hôpital Alsalam depuis 1995)",
-        "Flux de travail en radiologie intégrée et solutions d'imagerie par IA (YellowDotMed)",
-        "Gouvernance régionale et internationale en radiologie (PAARS, ASR, ISR, RSNA, ESR)"
+        "Directeur général, membre du conseil d'administration et consultant / chef du service de radiologie (depuis 1995) — Hôpital Al Salam, Mohandessin",
+        "Nom complet : Dr Emad Shenouda Naguib Samy — supervise la radiologie diagnostique et interventionnelle : radiographie, échographie, TDM multibarette, fluoroscopie, panoramique dentaire, angiographie, biopsies et drainages guidés par l'image",
+        "Formation : Faculté de médecine Kasr Al-Ainy (Université du Caire) et MBA en gestion des soins de santé",
+        "Responsabilités en sociétés de radiologie : membre du comité exécutif de l'ISR (2018–2027) ; secrétaire général de la PAARS (2023–2027, ancien secrétaire général adjoint) ; secrétaire général de l'ESRNM (2022–2026) et de l'ASR (2022–2026)",
+        "Distinctions et comités : Fellowship honoraire mentionné par la Société égyptienne de radiologie interventionnelle (décembre 2026) ; membre de l'ESR, de la RSNA (comité RCMEA) et du comité scientifique d'Africa Health ExCon",
+        "Conseils du secteur de la santé : membre du conseil de la Chambre des prestataires de soins privés (2006–présent) et du Conseil d'exportation médicale (2014–présent)",
+        "Président et cofondateur de YellowDotMed (flux de travail de radiologie intégrée et solutions d'imagerie par IA)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Emad Shenouda Naguib — Consultant Radiologist, Head of Radiology Department, and General Manager at Alsalam Hospital, Mohandessin.",
-        "ar": "د. عماد شنودة نجيب — استشاري الأشعة ورئيس قسم الأشعة والمدير العام في مستشفى السلام بالمهندسين.",
-        "fr": "Dr Emad Shenouda Naguib — Radiologue consultant, chef du service de radiologie et directeur général à l'hôpital Alsalam, Mohandessin."
+        "en": "Dr. Emad Shenouda Naguib Samy — General Manager, Board Member & Head of Radiology Department (since 1995) at Al Salam Hospital — Mohandessin; ISR Executive Committee Board Member, PAARS Secretary General, and MBA in Healthcare Management (Kasr Al-Ainy).",
+        "ar": "د. عماد شنودة نجيب سامي — المدير العام وعضو مجلس الإدارة ورئيس قسم الأشعة (منذ عام 1995) بمستشفى السلام بالمهندسين؛ عضو اللجنة التنفيذية بالجمعية الدولية للأشعة ISR والأمين العام للجمعية العربية للأشعة PAARS وماجستير إدارة الرعاية الصحية (MBA).",
+        "fr": "Dr Emad Shenouda Naguib Samy — Directeur général, membre du conseil et chef du service de radiologie (depuis 1995) à l'Hôpital Al Salam — Mohandessin ; membre exécutif de l'ISR, secrétaire général de la PAARS et titulaire d'un MBA en gestion de la santé."
       },
       "externalClinics": [],
       "languages": [
         "Arabic",
         "English"
-      ]
+      ],
+      "languageSources": {
+        "Arabic": "verified",
+        "English": "verified"
+      }
     },
     "scheduleRows": {
       "en": [],
@@ -2197,10 +2231,12 @@
         "Head and neck surgery"
       ],
       "ar": [
+        "أستاذ جراحة الأنف والأذن والحنجرة وجراحة الرأس والرقبة، كلية الطب، جامعة القاهرة",
         "أمراض وجراحة الأنف والأذن والحنجرة",
         "جراحة الرأس والرقبة"
       ],
       "fr": [
+        "Professeur d'oto-rhino-laryngologie et de chirurgie cervico-faciale, Faculté de médecine, Université du Caire",
         "Oto-rhino-laryngologie (ORL)",
         "Chirurgie de la tête et du cou"
       ]
@@ -2356,10 +2392,12 @@
         "Pediatric orthopedic surgery"
       ],
       "ar": [
+        "أستاذ / عضو هيئة تدريس أقدم بقسم جراحة العظام، قصر العيني، جامعة القاهرة",
         "جراحة العظام والكسور",
         "جراحة عظام الأطفال"
       ],
       "fr": [
+        "Professeur / enseignant senior au département d'orthopédie, Kasr Al-Ainy, Université du Caire",
         "Chirurgie orthopédique et traumatologique",
         "Chirurgie orthopédique pédiatrique"
       ]
@@ -2738,11 +2776,15 @@
         "Retinal imaging, optical coherence tomography (OCT), and corneal/medical retina research"
       ],
       "ar": [
+        "أستاذ طب وجراحة العيون، كلية الطب، جامعة القاهرة (قصر العيني)",
+        "استشاري طب وجراحة العيون وفحوصات وتصوير العين التشخيصية",
         "طب وجراحة العيون العام",
         "تصوير وفحوصات العين التشخيصية",
         "أبحاث تصوير الشبكية والتصوير المقطعي البصري (OCT) والقرنية والشبكية الطبية"
       ],
       "fr": [
+        "Professeur d'ophtalmologie, Faculté de médecine, Université du Caire (Kasr Al-Ainy)",
+        "Consultant en ophtalmologie et en imagerie/explorations ophtalmologiques",
         "Ophtalmologie générale et chirurgie oculaire",
         "Imagerie ophtalmologique et examens diagnostiques",
         "Recherche en imagerie rétinienne, OCT et rétine médicale/cornée"
@@ -2885,11 +2927,13 @@
         "Chronic and metabolic conditions (diabetes and hypertension management)"
       ],
       "ar": [
+        "أستاذ متفرغ للأمراض الباطنية، كلية الطب، جامعة بنها",
         "الأمراض الباطنية العامة",
         "أمراض الكبد",
         "الأمراض المزمنة والتمثيل الغذائي (السكري وارتفاع ضغط الدم)"
       ],
       "fr": [
+        "Professeur émérite de médecine interne, Faculté de médecine, Université de Benha",
         "Médecine interne générale",
         "Maladies du foie (hépatologie)",
         "Pathologies chroniques et métaboliques (diabète et hypertension)"
@@ -3017,10 +3061,12 @@
         "Rheumatology"
       ],
       "ar": [
+        "أستاذ الأمراض الباطنية والروماتيزم، كلية الطب، جامعة القاهرة",
         "الأمراض الباطنية",
         "أمراض الروماتيزم"
       ],
       "fr": [
+        "Professeur de médecine interne et de rhumatologie, Faculté de médecine, Université du Caire",
         "Médecine interne",
         "Rhumatologie"
       ]
@@ -3132,10 +3178,14 @@
         "Departmental academic leadership (Kasr Alainy, 2007–2008)"
       ],
       "ar": [
+        "رئيس قسم طب القلب والأوعية الدموية سابقاً، جامعة القاهرة (قصر العيني)، 2007–2008",
+        "أستاذ أمراض القلب، كلية الطب، جامعة القاهرة",
         "أمراض القلب والأوعية الدموية الإكلينيكية",
         "القيادة الأكاديمية لقسم القلب (قصر العيني، 2007–2008)"
       ],
       "fr": [
+        "Ancien chef du service de médecine cardiovasculaire, Université du Caire (Kasr Al-Ainy), 2007–2008",
+        "Professeur de cardiologie, Faculté de médecine, Université du Caire",
         "Cardiologie clinique et médecine cardiovasculaire",
         "Direction académique du service (Kasr Alainy, 2007–2008)"
       ]
@@ -3249,11 +3299,15 @@
         "Lung cancer resection and thoracic tumor surgery"
       ],
       "ar": [
+        "زميل مؤسسة كليفلاند كلينك (الولايات المتحدة الأمريكية)",
+        "رئيس قسم جراحة القلب والصدر سابقاً ورئيس وحدة جراحة الصدر، مستشفى دار الفؤاد",
         "جراحات القلب المعقدة للبالغين (قصور الشرايين التاجية وضعف عضلة القلب)",
         "جراحة الصدر للبالغين والأطفال",
         "استئصال أورام الرئة وجراحات أورام الصدر"
       ],
       "fr": [
+        "Fellow de la Cleveland Clinic Foundation (États-Unis)",
+        "Ancien chef du service de chirurgie cardiothoracique et chef de l'unité de chirurgie thoracique, Hôpital Dar Al Fouad",
         "Chirurgie cardiaque complexe de l'adulte (cardiopathie ischémique et dysfonction myocardique)",
         "Chirurgie thoracique adulte et pédiatrique",
         "Résection du cancer du poumon et chirurgie des tumeurs thoraciques"
@@ -3364,15 +3418,20 @@
         "Former Head/Dean, National Hepatology and Tropical Medicine Institute (NHTMI), Cairo (2006–2015)",
         "Hepatology and viral hepatitis control (national HCV eradication programs)",
         "Gastroenterology and therapeutic GI endoscopy",
-        "Liver transplantation program leadership"
+        "Liver transplantation program leadership",
+        "International hepatology and endoscopy memberships (EASL, AASLD, ASGE)"
       ],
       "ar": [
+        "رئيس اللجنة القومية لمكافحة الفيروسات الكبدية (NCCVH)، مصر (منذ عام 2006)",
+        "رئيس/عميد المعهد القومي لأمراض الكبد والجهاز الهضمي والأمراض المتوطنة سابقاً (NHTMI)، القاهرة (2006–2015)",
         "أمراض الكبد ومكافحة الفيروسات الكبدية (البرامج القومية للقضاء على فيروس سي)",
         "أمراض الجهاز الهضمي والمناظير العلاجية",
         "قيادة برامج زراعة الكبد",
         "عضوية الجمعيات الدولية للكبد والمناظير (EASL وAASLD وASGE)"
       ],
       "fr": [
+        "Président du Comité national de lutte contre les hépatites virales (NCCVH), Égypte (depuis 2006)",
+        "Ancien président/doyen de l'Institut national d'hépatologie et de médecine tropicale (NHTMI), Le Caire (2006–2015)",
         "Hépatologie et lutte contre les hépatites virales (programmes nationaux VHC)",
         "Gastro-entérologie et endoscopie digestive thérapeutique",
         "Direction de programme de transplantation hépatique",
@@ -3487,11 +3546,15 @@
         "Surgical laser applications"
       ],
       "ar": [
+        "زميل الكلية الدولية للجراحين (منذ عام 2010)",
+        "تدريب جراحي متقدم ضمن برنامج SAMU، فرنسا (1995)",
         "الجراحة العامة المتقدمة وجراحة المناظير الدقيقة",
         "جراحة أورام الرأس والرقبة والغدد الصماء والغدة الدرقية",
         "تطبيقات الليزر الجراحية"
       ],
       "fr": [
+        "Fellow de l'International College of Surgeons (depuis 2010)",
+        "Formation chirurgicale avancée au sein du programme SAMU, France (1995)",
         "Chirurgie générale avancée et laparoscopie mini-invasive",
         "Oncologie cervico-faciale et chirurgie endocrinienne/thyroïdienne",
         "Applications du laser chirurgical"
@@ -3744,7 +3807,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/203.webp",
     "heading": {
       "en": "Dr. Hani Edward",
-      "ar": "د. هاني ادوارد",
+      "ar": "د. هاني إدوارد",
       "fr": "Dr Hani Edward"
     },
     "credentials": {
@@ -4532,10 +4595,12 @@
         "Valvular heart interventions and echocardiography"
       ],
       "ar": [
+        "أستاذ أمراض القلب، كلية الطب، جامعة القاهرة (قصر العيني)",
         "أمراض القلب والأوعية الدموية",
         "تدخلات صمامات القلب وموجات القلب الصوتية (الإيكو)"
       ],
       "fr": [
+        "Professeur de cardiologie, Faculté de médecine, Université du Caire (Kasr Al-Ainy)",
         "Cardiologie et maladies vasculaires",
         "Interventions valvulaires cardiaques et échocardiographie"
       ]
@@ -4661,13 +4726,14 @@
         "Former Director, Imbaba Fever Hospital"
       ],
       "ar": [
-        "استشاري الأطفال والأمراض المعدية",
-        "حجز موعد"
+        "استشاري طب الأطفال والأمراض المعدية",
+        "المدير الطبي — مستشفى السلام بالمهندسين",
+        "مدير مستشفى حميات إمبابة سابقاً"
       ],
       "fr": [
-        "Consultant en Pédiatriques et Maladies infectieuses",
-        "Médical Directeur — Al Salam Hospital Mohandessin",
-        "Ancien Directeur, Imbaba Fever Hospital"
+        "Consultant en pédiatrie et maladies infectieuses",
+        "Directeur médical — Hôpital Al Salam Mohandessin",
+        "Ancien directeur de l'hôpital des fièvres d'Imbaba"
       ]
     },
     "structuredBio": {
@@ -5595,10 +5661,12 @@
         "Cardiac physiology"
       ],
       "ar": [
+        "أستاذ أمراض القلب وفسيولوجيا القلب، كلية الطب، جامعة القاهرة",
         "أمراض القلب والأوعية الدموية",
         "فسيولوجيا القلب"
       ],
       "fr": [
+        "Professeur de cardiologie et de physiologie cardiaque, Faculté de médecine, Université du Caire",
         "Maladies cardiovasculaires et cardiologie clinique",
         "Physiologie cardiaque"
       ]
@@ -5864,15 +5932,20 @@
         "Member, Egyptian Association of Neonatology (EAN)",
         "Newborn care and neonatal intensive care",
         "Respiratory distress syndrome (RDS) in neonates and neonatal resuscitation",
-        "Prevention of bilirubin encephalopathy"
+        "Prevention of bilirubin encephalopathy",
+        "General pediatrics"
       ],
       "ar": [
+        "أستاذ طب الأطفال وحديثي الولادة، كلية الطب، جامعة القاهرة (قصر العيني)",
+        "عضو الجمعية المصرية لحديثي الولادة (EAN)",
         "رعاية حديثي الولادة والعناية المركزة لحديثي الولادة",
         "متلازمة الضائقة التنفسية وإنعاش حديثي الولادة",
         "الوقاية من اعتلال الدماغ البيليروبيني (الصفراء الشديدة)",
         "طب الأطفال العام"
       ],
       "fr": [
+        "Professeure de pédiatrie et de néonatologie, Faculté de médecine, Université du Caire (Kasr Al-Ainy)",
+        "Membre de l'Association égyptienne de néonatologie (EAN)",
         "Soins aux nouveau-nés et réanimation néonatale",
         "Syndrome de détresse respiratoire néonatale (SDR) et réanimation",
         "Prévention de l'encéphalopathie bilirubinique",
@@ -6440,11 +6513,15 @@
         "Nail disorders"
       ],
       "ar": [
+        "منتسب لوحدة الصدفية بقصر العيني وشبكات البحث الدولية للصدفية",
+        "باحث منشور محكّم في الأمراض الجلدية (PubMed PMID 34409325)",
         "الأمراض الجلدية الإكلينيكية والتجميلية",
         "تشخيص وعلاج الصدفية وأبحاثها الوبائية",
         "اضطرابات وأمراض الأظافر"
       ],
       "fr": [
+        "Affilié à l'unité du psoriasis de Kasr Al-Ainy et aux réseaux internationaux de recherche sur le psoriasis",
+        "Chercheur publié dans des revues à comité de lecture en dermatologie (PubMed PMID 34409325)",
         "Dermatologie clinique et esthétique générale",
         "Diagnostic, prise en charge et épidémiologie du psoriasis",
         "Pathologies des ongles"
@@ -6870,15 +6947,20 @@
         "Board Member, Egyptian Society for Laparoscopic Surgery (ESLS); Member, Egyptian Society of Surgeons (ESS)",
         "Advanced laparoscopic and minimally invasive surgery",
         "Bariatric and metabolic surgery (sleeve gastrectomy, mini/full gastric bypass, revisional procedures)",
-        "Surgical oncology (abdominal, gastrointestinal, and tumor surgeries)"
+        "Surgical oncology (abdominal, gastrointestinal, and tumor surgeries)",
+        "General surgery (hernia repair and cholecystectomy)"
       ],
       "ar": [
+        "عضو الجمعية الأوروبية لجراحة المناظير (EAES) والاتحاد الدولي لجراحة السمنة (IFSO)",
+        "عضو مجلس إدارة الجمعية المصرية لجراحة المناظير (ESLS) وعضو جمعية الجراحين المصرية (ESS)",
         "جراحة المناظير المتقدمة والتدخل المحدود",
         "جراحات السمنة والتمثيل الغذائي (التكميم وتحويل المسار والمصغر وجراحات الإعادة)",
         "جراحة الأورام (البطن والجهاز الهضمي)",
         "الجراحة العامة (إصلاح الفتق واستئصال المرارة)"
       ],
       "fr": [
+        "Membre de l'Association européenne de chirurgie endoscopique (EAES) et de la Fédération internationale de chirurgie de l'obésité (IFSO)",
+        "Membre du conseil de la Société égyptienne de chirurgie laparoscopique (ESLS) ; membre de la Société égyptienne des chirurgiens (ESS)",
         "Chirurgie laparoscopique avancée et mini-invasive",
         "Chirurgie bariatrique et métabolique (sleeve, bypass gastrique complet/mini, chirurgies de révision)",
         "Chirurgie oncologique (abdominale, digestive et tumorale)",
@@ -7034,10 +7116,12 @@
         "Published research in speech/language development, cochlear implant auditory skills, and dysphagia screening"
       ],
       "ar": [
+        "أستاذ أمراض التخاطب والصوت واللغة، كلية الطب، جامعة القاهرة (وحدة التخاطب، قصر العيني)",
         "أمراض الصوت واللغة والنطق",
         "أبحاث منشورة في تطور النطق واللغة ومهارات السمع بعد زراعة القوقعة وفحص صعوبات البلع"
       ],
       "fr": [
+        "Professeur de phoniatrie, Faculté de médecine, Université du Caire (unité de phoniatrie, Kasr Al-Ainy)",
         "Troubles de la voix, du langage et de la parole (phoniatrie)",
         "Travaux publiés sur le développement du langage, la rééducation après implant cochléaire et le dépistage de la dysphagie"
       ]
@@ -7151,11 +7235,15 @@
         "Operations and intensive care wing leadership (NCI Hospital, Cairo University)"
       ],
       "ar": [
+        "أستاذ التخدير وعلاج الألم، المعهد القومي للأورام (NCI)، جامعة القاهرة",
+        "مدير جناح العمليات والعناية المركزة المعيّن بمستشفى المعهد القومي للأورام، جامعة القاهرة (2013-08-27)",
         "تخدير الأورام والرعاية المحيطة بالجراحة",
         "علاج الآلام المزمنة وآلام الأورام",
         "إدارة جناح العمليات والعناية المركزة بمستشفى المعهد القومي للأورام"
       ],
       "fr": [
+        "Professeur d'anesthésiologie et de traitement de la douleur, Institut national du cancer (INC), Université du Caire",
+        "Directrice nommée du bloc opératoire et de l'aile de soins intensifs, Hôpital de l'INC, Université du Caire (2013-08-27)",
         "Anesthésiologie oncologique et soins périopératoires",
         "Prise en charge de la douleur chronique et cancéreuse",
         "Direction du bloc opératoire et de l'unité de soins intensifs (INC, Université du Caire)"
@@ -7722,10 +7810,12 @@
         "Adult and pediatric tumor consultation (as listed on Dalili Medical)"
       ],
       "ar": [
+        "أستاذ الأورام والعلاج الإشعاعي، المعهد القومي للأورام (NCI)، جامعة القاهرة",
         "علاج الأورام والأشعة العلاجية",
         "استشارات أورام البالغين والأطفال (وفق دليل دليلي ميديكال)"
       ],
       "fr": [
+        "Professeur d'oncologie et de radiothérapie, Institut national du cancer (INC), Université du Caire",
         "Oncologie clinique et radiothérapie",
         "Consultation pour tumeurs de l'adulte et de l'enfant"
       ]
@@ -8516,11 +8606,15 @@
         "International peer reviewer (Journal of Urology, Journal of Endourology, Current Urology, European Journal of Surgical Oncology)"
       ],
       "ar": [
+        "أستاذ جراحة المسالك البولية، كلية الطب، جامعة القاهرة",
+        "رئيس قسم المسالك البولية وقائد فريق زراعة الكلى، مستشفى السلام الدولي (المعادي)",
         "جراحة المسالك البولية للبالغين ومناظير المسالك البولية",
         "زراعة الكلى (مستشفى السلام الدولي بالمعادي ومركز القاهرة للكلى)",
         "محكّم علمي دولي في مجلات المسالك البولية وجراحة الأورام"
       ],
       "fr": [
+        "Professeur d'urologie, Faculté de médecine, Université du Caire",
+        "Chef du service d'urologie et responsable de l'équipe de transplantation rénale, As-Salam International Hospital (Maadi)",
         "Chirurgie urologique adulte et endourologie",
         "Transplantation rénale (As-Salam International Hospital Maadi & Cairo Kidney Center)",
         "Évaluateur scientifique international en urologie et oncologie chirurgicale"
@@ -8650,11 +8744,15 @@
         "Cystic fibrosis diagnosis and multidisciplinary care (University of Michigan collaboration)"
       ],
       "ar": [
+        "أستاذ طب الأطفال وأمراض صدر الأطفال، كلية الطب، جامعة القاهرة",
+        "رئيس مناظير الشعب الهوائية للأطفال / عضو فريق أمراض الصدر (شبكة مصر للسرطان / مستشفى 57357)",
         "أمراض صدر الأطفال (الربو والتهاب الشعب الهوائية والسعال المزمن وحساسية الصدر)",
         "مناظير الشعب الهوائية التشخيصية والعلاجية للأطفال",
         "تشخيص ورعاية التليف الكيسي بالتعاون مع جامعة ميشيغان"
       ],
       "fr": [
+        "Professeur de pédiatrie et de pneumologie pédiatrique, Faculté de médecine, Université du Caire",
+        "Chef de la bronchoscopie pédiatrique / membre de l'équipe de pneumologie (Egypt Cancer Network / CCHE 57357)",
         "Pneumologie pédiatrique (asthme, bronchite, toux chronique, allergies respiratoires)",
         "Bronchoscopie pédiatrique diagnostique et thérapeutique",
         "Diagnostic et prise en charge de la mucoviscidose (collaboration avec l'Université du Michigan)"
@@ -8754,11 +8852,15 @@
         "Guest lecturer across Fez, Tunis, Khartoum, and Dar es Salaam"
       ],
       "ar": [
+        "أستاذ الأمراض الباطنية (منذ عام 2011) ورئيس وحدة مناظير الجهاز الهضمي، جامعة القاهرة (قصر العيني)",
+        "طبيب متعاون مع السفارة الألمانية بالقاهرة وطبيب معتمد لدى السفارتين السويسرية والنمساوية",
         "أمراض الجهاز الهضمي والكبد والمناظير التشخيصية والعلاجية",
         "الأمراض المعدية والتعاون الأكاديمي الدولي (طبيب مقيم بمستشفى جامعة ميونخ التقنية 1996–1998)",
         "محاضر زائر بجامعات فاس وتونس والخرطوم ودار السلام"
       ],
       "fr": [
+        "Professeur de médecine (depuis 2011) et chef de l'endoscopie digestive, Université du Caire (Kasr Al-Ainy)",
+        "Médecin collaborateur de l'ambassade d'Allemagne au Caire ; médecin de confiance des ambassades de Suisse et d'Autriche",
         "Gastro-entérologie, hépatologie et endoscopie digestive diagnostique et thérapeutique",
         "Maladies infectieuses et coopération académique internationale (résidence à la TU Munich, 1996–1998)",
         "Conférencier invité à Fès, Tunis, Khartoum et Dar es Salaam"
@@ -8862,10 +8964,12 @@
         "Burn care and facio-maxillary surgery"
       ],
       "ar": [
+        "أستاذ جراحة التجميل والترميم والحروق وجراحات الوجه والفكين، كلية الطب، جامعة القاهرة",
         "جراحة التجميل والجراحة الترميمية",
         "علاج الحروق وجراحات الفك والوجه"
       ],
       "fr": [
+        "Professeur de chirurgie plastique, reconstructrice, des brûlures et maxillo-faciale, Faculté de médecine, Université du Caire",
         "Chirurgie plastique et reconstructrice",
         "Traitement des brûlures et chirurgie maxillo-faciale"
       ]
@@ -8992,10 +9096,12 @@
         "Published research in regenerative endodontics, vital pulp therapy, dental lasers, and postoperative pain management"
       ],
       "ar": [
+        "أستاذ مساعد علاج الجذور، كلية طب الأسنان، جامعة القاهرة",
         "علاج الجذور والأقنية العصبية للأسنان",
         "أبحاث منشورة في علاج الجذور التجديدي والحفاظ على لب السن وليزر الأسنان وإدارة الألم بعد العلاج"
       ],
       "fr": [
+        "Professeure assistante d'endodontie, Faculté de médecine dentaire, Université du Caire",
         "Traitement endodontique (canaux radiculaires)",
         "Travaux de recherche sur l'endodontie régénérative, la thérapie pulpaire vitale, les lasers et la douleur postopératoire"
       ]
@@ -9624,11 +9730,13 @@
         "Breast, colorectal, hepatobiliary, head and neck, and soft-tissue sarcoma surgery"
       ],
       "ar": [
+        "أستاذ جراحة الأورام، المعهد القومي للأورام (NCI)، جامعة القاهرة",
         "جراحة أورام البالغين (عدا أورام المخ)",
         "جراحات الأورام المتقدمة بالمنظار",
         "جراحات أورام الثدي والقولون والمستقيم والكبد والقنوات المرارية والرأس والرقبة والساركوما"
       ],
       "fr": [
+        "Professeur de chirurgie oncologique, Institut national du cancer (INC), Université du Caire",
         "Chirurgie oncologique de l'adulte (hors tumeurs cérébrales)",
         "Chirurgie tumorale laparoscopique avancée",
         "Chirurgie du sein, colorectale, hépato-biliaire, tête et cou et des sarcomes des tissus mous"
@@ -10540,10 +10648,12 @@
         "Bariatric and metabolic surgery research (laparoscopic sleeve gastrectomy & one-anastomosis gastric bypass)"
       ],
       "ar": [
+        "أستاذ الجراحة العامة والمناظير وجراحة الأورام، كلية الطب، جامعة القاهرة (قصر العيني)",
         "الجراحة العامة وجراحة المناظير وجراحة الأورام",
         "أبحاث جراحات السمنة والأيض (تكميم المعدة بالمنظار وتحويل المسار المصغر)"
       ],
       "fr": [
+        "Professeur de chirurgie générale, laparoscopique et oncologique, Faculté de médecine, Université du Caire (Kasr Al-Ainy)",
         "Chirurgie générale, laparoscopique et oncologique",
         "Travaux en chirurgie bariatrique et métabolique (sleeve gastrectomie et bypass gastrique à une anastomose)"
       ]
@@ -10657,11 +10767,15 @@
         "Microvascular assessment (laser scanner, pulse wave velocity, capillaroscopy)"
       ],
       "ar": [
+        "أستاذ الروماتيزم والمناعة، كلية الطب، جامعة القاهرة (قسم الباطنة وعيادة التهاب الأوعية الدموية)",
+        "عضو الكلية الأمريكية لأمراض الروماتيزم (ACR)",
         "الذئبة الحمراء والتهاب المفاصل الروماتويدي والتهاب الأوعية الدموية وأمراض النسيج الضام المناعية",
         "فحوصات الأوعية الدموية الكبرى (الدوبلر)",
         "فحوصات الأوعية الدموية الدقيقة (المسح بالليزر وسرعة موجة النبض ومناظير الشعيرات الدموية)"
       ],
       "fr": [
+        "Professeure de rhumatologie et d'immunologie, Faculté de médecine, Université du Caire (service de médecine interne et clinique des vascularites)",
+        "Membre de l'American College of Rheumatology (ACR)",
         "Lupus érythémateux disséminé, polyarthrite rhumatoïde, vascularites et maladies auto-immunes du tissu conjonctif",
         "Explorations macrovasculaires (écho-Doppler)",
         "Explorations microvasculaires (laser scanner, vitesse d'onde de pouls, capillaroscopie)"
@@ -10775,10 +10889,14 @@
         "Diagnosis and management of blood disorders"
       ],
       "ar": [
+        "أستاذ مساعد الأمراض الباطنية وأمراض الدم الإكلينيكية، كلية الطب، جامعة القاهرة",
+        "زميل الكلية الملكية للأطباء (FRCP، المملكة المتحدة)",
         "أمراض الباطنة العامة وأمراض الدم الإكلينيكية للبالغين",
         "تشخيص وعلاج اضطرابات وأمراض الدم"
       ],
       "fr": [
+        "Professeure assistante de médecine interne et d'hématologie clinique, Faculté de médecine, Université du Caire",
+        "Fellow du Royal College of Physicians (FRCP, Royaume-Uni)",
         "Médecine interne de l'adulte et hématologie clinique",
         "Diagnostic et prise en charge des affections hématologiques"
       ]
@@ -10918,10 +11036,14 @@
         "Complex spinal surgery and spinal cord disorders"
       ],
       "ar": [
+        "أستاذ جراحة المخ والأعصاب والعمود الفقري، كلية الطب، جامعة القاهرة (قصر العيني)",
+        "مثّل جامعة القاهرة في مؤتمر جراحة المخ والأعصاب بالكويت (2012-12-13)",
         "جراحة المخ والأعصاب للبالغين",
         "جراحات العمود الفقري المعقدة واضطرابات الحبل الشوكي"
       ],
       "fr": [
+        "Professeur de neurochirurgie et de chirurgie du rachis, Faculté de médecine, Université du Caire (Kasr Al-Ainy)",
+        "A représenté l'Université du Caire à la conférence de neurochirurgie au Koweït (2012-12-13)",
         "Neurochirurgie de l'adulte et chirurgie cérébrale",
         "Chirurgie rachidienne complexe et pathologies de la moelle épinière"
       ]
@@ -11786,10 +11908,12 @@
         "Pediatric kidney diseases and nephrology care"
       ],
       "ar": [
+        "أستاذ طب الأطفال وأمراض كلى الأطفال، كلية الطب، جامعة القاهرة",
         "طب الأطفال العام",
         "أمراض كلى الأطفال والرعاية الكلوية للأطفال"
       ],
       "fr": [
+        "Professeur de pédiatrie et de néphrologie pédiatrique, Faculté de médecine, Université du Caire",
         "Pédiatrie générale",
         "Maladies rénales et néphrologie pédiatrique"
       ]
@@ -12155,10 +12279,12 @@
         "Pediatric respiratory conditions and sleep-related studies"
       ],
       "ar": [
+        "أستاذ مساعد طب الأطفال وأمراض صدر الأطفال، كلية الطب، جامعة القاهرة",
         "طب الأطفال وأمراض صدر الأطفال",
         "أمراض الجهاز التنفسي لدى الأطفال ودراسات النوم المرتبطة بها"
       ],
       "fr": [
+        "Professeure assistante de pédiatrie et de pneumologie pédiatrique, Faculté de médecine, Université du Caire",
         "Pédiatrie et pneumologie pédiatrique",
         "Affections respiratoires pédiatriques et études liées au sommeil"
       ]
@@ -12257,11 +12383,15 @@
         "Diabetic foot care"
       ],
       "ar": [
+        "أستاذ جراحة الأوعية الدموية، قصر العيني، جامعة القاهرة (منذ عام 2002)",
+        "زميل الكلية الملكية للجراحين في دبلن، أيرلندا (FRCS)",
         "العلاج الجراحي والتداخلي لأمراض الشرايين والأوردة الطرفية",
         "علاج دوالي الساقين",
         "رعاية وعلاج القدم السكري"
       ],
       "fr": [
+        "Professeur de chirurgie vasculaire, Kasr Al-Ainy, Université du Caire (depuis 2002)",
+        "Fellow du Royal College of Surgeons à Dublin, Irlande (FRCS)",
         "Prise en charge chirurgicale et endovasculaire des maladies artérielles et veineuses périphériques",
         "Traitement des varices",
         "Soins du pied diabétique"
@@ -12375,11 +12505,15 @@
         "Hormonal imbalances and endocrine care"
       ],
       "ar": [
+        "أستاذ الأمراض الباطنية والسكري والغدد الصماء، كلية طب قصر العيني، جامعة القاهرة",
+        "استشاري عيادات أواسيس (فرع الشيخ زايد)",
         "مرض السكري والإدارة طويلة الأمد لأمراض الأيض والتمثيل الغذائي",
         "اضطرابات الغدة الدرقية",
         "الاختلالات الهرمونية وأمراض الغدد الصماء"
       ],
       "fr": [
+        "Professeure de médecine interne, diabétologie et endocrinologie, Faculté de médecine Kasr Al-Ainy, Université du Caire",
+        "Consultante, Oasis Clinics (branche de Sheikh Zayed)",
         "Diabète et prise en charge au long cours des maladies métaboliques",
         "Troubles thyroïdiens",
         "Déséquilibres hormonaux et endocrinologie"
@@ -13860,11 +13994,15 @@
         "Coronary artery bypass grafting (CABG), ASD closure, and atrial tumor removal (~350 cases/year per clinic bio)"
       ],
       "ar": [
+        "أستاذ ورئيس قسم جراحة القلب والصدر، كلية الطب، جامعة المنوفية",
+        "زمالة FRCS(CTS) إنجلترا؛ تدريب في المملكة المتحدة (ساوثهامبتون، هيرفيلد، مركز إسيكس، رويال برومبتون) وزمالة في إيطاليا تحت إشراف أ.د. أنطونيو كالافيوري",
         "جراحة القلب بالتدخل الجراحي المحدود وبمساعدة المنظار",
         "إصلاح واستبدال صمامات القلب (الميترالي وثلاثي الشرفات والأورطي في حالات مختارة)",
         "جراحة توصيل الشرايين التاجية وإغلاق ثقوب الأذين وإزالة أورام الأذين (نحو 350 حالة سنويًا وفق السيرة الرسمية للعيادة)"
       ],
       "fr": [
+        "Professeur et chef du service de chirurgie cardiothoracique, Faculté de médecine, Université de Menoufia",
+        "FRCS(CTS) Angleterre ; formation au Royaume-Uni (Southampton, Harefield, Essex Cardiothoracic Centre, Royal Brompton) et fellowship en Italie sous la direction du Pr Antonio M. Calafiore",
         "Chirurgie cardiaque mini-invasive et assistée par endoscopie",
         "Réparation et remplacement valvulaire (mitral, tricuspide, aortique dans des cas sélectionnés)",
         "Pontage coronarien (CABG), fermeture de CIA et résection de tumeurs atriales (~350 cas/an selon la biographie de la clinique)"
@@ -16138,11 +16276,15 @@
         "Published randomized clinical trials in obstetrics and gynecologic surgery (ORCID 0000-0002-5372-5721)"
       ],
       "ar": [
+        "أستاذ واستشاري أمراض النساء والتوليد، كلية الطب، جامعة 6 أكتوبر",
+        "دكتوراه الطب والفلسفة (MD/PhD)، كلية الطب، جامعة القاهرة",
         "أمراض النساء والتوليد وعلاج العقم",
         "الصحة الجنسية والإنجابية",
         "تجارب سريرية محكمة منشورة في التوليد وجراحة النساء"
       ],
       "fr": [
+        "Professeur et consultant en obstétrique et gynécologie, Faculté de médecine, Université 6 Octobre",
+        "Diplômé MD & PhD, Faculté de médecine, Université du Caire",
         "Obstétrique, gynécologie et infertilité",
         "Santé sexuelle et reproductive",
         "Essais cliniques randomisés publiés en obstétrique et chirurgie gynécologique"
@@ -16240,10 +16382,12 @@
         "Surgical oncology (tumor surgery)"
       ],
       "ar": [
+        "أستاذ الجراحة العامة وجراحة المناظير وجراحة الأورام، كلية الطب، جامعة القاهرة",
         "الجراحة العامة وجراحة المناظير",
         "جراحة الأورام"
       ],
       "fr": [
+        "Professeur de chirurgie générale, laparoscopique et oncologique, Faculté de médecine, Université du Caire",
         "Chirurgie générale et laparoscopique",
         "Chirurgie oncologique (tumeurs)"
       ]

@@ -139,4 +139,50 @@ describe("jsonHospitalRepository", () => {
     expect(new Set(deepDoctors.map((d) => d.docCd)).size).toBe(deepDoctors.length);
     expect(new Set(contractors.map((c) => c.slug)).size).toBe(contractors.length);
   });
+
+  it("maintains exact EN/AR/FR bioLines parity and zero UI noise across all 200 doctors", () => {
+    const docs = jsonHospitalRepository.listDoctors({ deepOnly: true });
+    const parityOffenders: string[] = [];
+    const noiseOffenders: string[] = [];
+    const uiNoise = /(book an appointment|doctor appointments|حجز موعد|احجز موعد|prendre rendez-vous|مواعيد الطبيب)/i;
+
+    for (const d of docs) {
+      const en = d.bioLines.en ?? [];
+      const ar = d.bioLines.ar ?? [];
+      const fr = d.bioLines.fr ?? [];
+      if (en.length !== ar.length || en.length !== fr.length) {
+        parityOffenders.push(`${d.docCd}:${en.length}/${ar.length}/${fr.length}`);
+      }
+      for (const line of [...en, ...ar, ...fr]) {
+        if (uiNoise.test(line)) {
+          noiseOffenders.push(`${d.docCd}:${line}`);
+        }
+      }
+    }
+
+    expect(parityOffenders).toEqual([]);
+    expect(noiseOffenders).toEqual([]);
+  });
+
+  it("wires verified hospital leadership into org-structure.seed.json and enriches Doc_Cd=148", () => {
+    const positions = jsonHospitalRepository.listOrgPositions();
+    const byId = new Map(positions.map((p) => [p.id, p]));
+
+    expect(byId.get("board-executive")?.holderDocCd).toBe(148);
+    expect(byId.get("medical-director")?.holderDocCd).toBe(233);
+    expect(byId.get("board-member-renal")?.holderDocCd).toBe(203);
+    expect(byId.get("head-radiology")?.holderDocCd).toBe(148);
+    expect(byId.get("head-dermatology")?.holderDocCd).toBe(28);
+
+    const d148 = jsonHospitalRepository.getDoctor(148);
+    expect(d148?.name.ar).toBe("د. عماد شنودة نجيب");
+    expect(d148?.credentials?.university).toContain("Kasr Al-Ainy");
+    expect(d148?.credentials?.degreeLabel.en).toContain("MBA");
+    expect(d148?.bioLines.en.join(" ")).toContain("General Manager");
+    expect(d148?.bioLines.en.join(" ")).toContain("Board Member");
+    expect(d148?.bioLines.ar.join(" ")).toContain("المدير العام");
+    expect(d148?.bioLines.ar.join(" ")).toContain("مجلس الإدارة");
+    expect(d148?.bioLines.fr?.join(" ")).toContain("Directeur général");
+    expect(jsonHospitalRepository.getDoctorOrgPositions(148)).toHaveLength(2);
+  });
 });

@@ -619,12 +619,12 @@
     "docCd": 233,
     "depCd": 11,
     "roleInDepartment": {
-      "en": "Attending Physician",
-      "ar": "طبيب بالقسم",
-      "fr": "Médecin du service"
+      "en": "Medical Director & Consultant of Pediatrics",
+      "ar": "المدير الطبي واستشاري طب الأطفال",
+      "fr": "Directeur médical et consultant en pédiatrie"
     },
-    "isPrimary": false,
-    "provenance": "live_site_extracted"
+    "isPrimary": true,
+    "provenance": "founder_provided"
   },
   {
     "docCd": 234,
@@ -1290,11 +1290,11 @@
     "docCd": 203,
     "depCd": 23,
     "roleInDepartment": {
-      "en": "Attending Physician",
-      "ar": "طبيب بالقسم",
-      "fr": "Médecin du service"
+      "en": "Board Member & Head of Renal & Dialysis Unit",
+      "ar": "عضو مجلس الإدارة ورئيس وحدة الكلى والغسيل الكلوي",
+      "fr": "Membre du conseil et chef de l'unité de néphrologie et dialyse"
     },
-    "isPrimary": false,
+    "isPrimary": true,
     "provenance": "live_site_extracted"
   },
   {
@@ -1367,11 +1367,11 @@
     "docCd": 28,
     "depCd": 36,
     "roleInDepartment": {
-      "en": "Attending Physician",
-      "ar": "طبيب بالقسم",
-      "fr": "Médecin du service"
+      "en": "Head of Dermatology, Venereology & Andrology Department",
+      "ar": "رئيس قسم الأمراض الجلدية والتناسلية وأمراض الذكورة",
+      "fr": "Chef du service de dermatologie, vénérologie et andrologie"
     },
-    "isPrimary": false,
+    "isPrimary": true,
     "provenance": "live_site_extracted"
   },
   {
@@ -2060,12 +2060,12 @@
     "docCd": 148,
     "depCd": 28,
     "roleInDepartment": {
-      "en": "Attending Physician",
-      "ar": "طبيب بالقسم",
-      "fr": "Médecin du service"
+      "en": "General Manager, Board Member & Head of Radiology Department",
+      "ar": "المدير العام وعضو مجلس الإدارة ورئيس قسم الأشعة",
+      "fr": "Directeur général, membre du conseil et chef du service de radiologie"
     },
-    "isPrimary": false,
-    "provenance": "live_site_extracted"
+    "isPrimary": true,
+    "provenance": "founder_provided"
   },
   {
     "docCd": 746,
