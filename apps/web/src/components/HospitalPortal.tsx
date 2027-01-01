@@ -21,6 +21,7 @@ import { Link } from "@/i18n/navigation";
 import { copyTextSafely } from "@/lib/clipboard";
 import { motionTokens, springs } from "@/lib/motion-tokens";
 import { createMultilingualFuse } from "@/lib/multilingual-search";
+import { AnimatedTabs } from "./AnimatedTabs";
 import { BackToTop } from "./BackToTop";
 import { BookingLookupCard } from "./BookingLookupCard";
 import { CommandPalette } from "./CommandPalette";
@@ -28,6 +29,7 @@ import { DoctorMonogram } from "./DoctorMonogram";
 import { FastingTimer } from "./FastingTimer";
 import { HospitalCapabilitiesBento } from "./HospitalCapabilitiesBento";
 import { HospitalZoomShowcase } from "./HospitalZoomShowcase";
+import { InsuranceMarquee } from "./InsuranceMarquee";
 import { LanguageMenu } from "./LanguageMenu";
 import { LazySection } from "./LazySection";
 import { LeadershipShowcase } from "./LeadershipShowcase";
@@ -944,35 +946,14 @@ export function HospitalPortal({
           </div>
 
           <div className="flex w-full min-w-0 max-w-full flex-wrap items-center gap-3 sm:w-auto">
-            <div className="relative flex rounded-xl border border-slate-200 bg-white p-1 dark:border-slate-700 dark:bg-[#0f1d2e]">
-              {(
-                [
-                  { key: "clinic", label: `${labels.departments.tabClinics} (${clinics.length})` },
-                  { key: "service", label: `${labels.departments.tabServices} (${services.length})` },
-                ] as const
-              ).map((tab) => {
-                const active = depTab === tab.key;
-                return (
-                  <button
-                    key={tab.key}
-                    type="button"
-                    onClick={() => setDepTab(tab.key)}
-                    className={`relative min-h-9 rounded-lg px-4 text-sm font-medium ${
-                      active ? "text-white dark:text-teal-950" : "text-slate-600 hover:text-slate-950 dark:text-slate-300 dark:hover:text-white"
-                    }`}
-                  >
-                    {active && (
-                      <motion.span
-                        layoutId="depTabPill"
-                        transition={springs.snappy}
-                        className="absolute inset-0 rounded-lg bg-teal-700 dark:bg-teal-400"
-                      />
-                    )}
-                    <span className="relative z-10">{tab.label}</span>
-                  </button>
-                );
-              })}
-            </div>
+            <AnimatedTabs
+              value={depTab}
+              onChange={(id) => setDepTab(id as "clinic" | "service")}
+              items={[
+                { id: "clinic", label: `${labels.departments.tabClinics} (${clinics.length})` },
+                { id: "service", label: `${labels.departments.tabServices} (${services.length})` },
+              ]}
+            />
             <div className="flex w-full min-w-0 items-center gap-2 sm:w-auto">
               <input
                 value={depQuery}
@@ -1448,6 +1429,8 @@ export function HospitalPortal({
               </span>
             </div>
           </div>
+
+          <InsuranceMarquee contractors={contractors} locale={locale} onSelect={openContractor} />
 
           <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
             {filteredContractors.map((c, idx) => {

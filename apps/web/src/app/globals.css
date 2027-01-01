@@ -102,6 +102,19 @@ html.dark .brand-logo-wrap img {
   filter: brightness(1.12) contrast(1.08);
 }
 
+@keyframes alsalam-marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.alsalam-marquee {
+  animation: alsalam-marquee-scroll 48s linear infinite;
+}
+
 /* Crisp slightly-rounded rectangular tags (replaces clipped full-radius pills) */
 .tag-rect {
   display: inline-flex;
