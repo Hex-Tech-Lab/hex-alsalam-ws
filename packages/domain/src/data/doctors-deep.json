@@ -1092,12 +1092,12 @@
       "fr": "Dr Mounir Azmy Rizk Allah"
     },
     "credentials": {
-      "academicRank": "physician",
+      "academicRank": "consultant",
       "academicDegree": "Unspecified",
       "rankLabel": {
-        "en": "Physician",
-        "ar": "طبيب",
-        "fr": "Médecin"
+        "en": "Consultant",
+        "ar": "استشاري",
+        "fr": "Consultant"
       },
       "degreeLabel": {
         "en": "Medical Degree",
@@ -6186,22 +6186,39 @@
     },
     "bioLines": {
       "en": [
-        "Specialist in Pulmonology & Respiratory Diseases — Al Salam Hospital, Mohandessin"
+        "Specialist in Pulmonology & Respiratory Diseases — Al Salam Hospital, Mohandessin",
+        "Clinical focus: chronic respiratory diseases, bronchial asthma, chest allergies, and sleep-related breathing disorders"
       ],
       "ar": [
-        "أخصائي الأمراض الصدرية — مستشفى السلام بالمهندسين"
+        "أخصائي الأمراض الصدرية والجهاز التنفسي — مستشفى السلام، المهندسين",
+        "مجالات التخصص: أمراض الجهاز التنفسي المزمنة، الربو الشعبي، حساسية الصدر، واضطرابات التنفس أثناء النوم"
       ],
       "fr": [
-        "Spécialiste en pneumologie — Hôpital Al Salam, Mohandessin"
+        "Spécialiste en pneumologie et maladies respiratoires — Hôpital Al Salam, Mohandessin",
+        "Domaines cliniques : pathologies respiratoires chroniques, asthme bronchique, allergies et troubles respiratoires du sommeil"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Atef George — Specialist in Pulmonology & Respiratory Diseases at Al Salam Hospital — Mohandessin.",
-        "ar": "د. عاطف جورج — أخصائي الأمراض الصدرية بمستشفى السلام بالمهندسين.",
-        "fr": "Dr Atef George — Spécialiste en pneumologie à l'Hôpital Al Salam — Mohandessin."
+        "en": "Dr. Atef George — Pulmonology & Respiratory Diseases Specialist at Al Salam Hospital (Mohandessin) and Helmiyet El-Zaytoun.",
+        "ar": "د. عاطف جورج — أخصائي الأمراض الصدرية بمستشفى السلام بالمهندسين وحلمية الزيتون.",
+        "fr": "Dr Atef George — spécialiste en pneumologie à l'Hôpital Al Salam (Mohandessin) et à Helmiyet El-Zaytoun."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Helmiyet El-Zaytoun",
+            "ar": "العيادة الخاصة — حلمية الزيتون",
+            "fr": "Cabinet privé — Helmiyet El-Zaytoun"
+          },
+          "address": {
+            "en": "74B Selim El-Awal St., Helmiyet El-Zaytoun, Cairo",
+            "ar": "74 ب شارع سليم الأول، حلمية الزيتون، القاهرة",
+            "fr": "74B rue Selim El-Awal, Helmiyet El-Zaytoun, Le Caire"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
         "Arabic",
         "English"
@@ -13724,27 +13741,46 @@
     },
     "bioLines": {
       "en": [
-        "Oral & Dental Surgeon — Dental Clinics Department, Al Salam Hospital, Mohandessin"
+        "Full name: Dr. Ramy Rafik Ramses — Oral & Dental Surgeon, Dental Clinics Department, Al Salam Hospital, Mohandessin",
+        "Clinical focus: dental implants, cosmetic dentistry (veneers, Hollywood smile, whitening), root canal treatment, prosthodontics, orthodontics, and oral surgery"
       ],
       "ar": [
-        "أخصائي جراحة الفم والأسنان — قسم عيادات الأسنان بمستشفى السلام بالمهندسين"
+        "الاسم الكامل: د. رامي رفيق رمسيس — أخصائي جراحة الفم والأسنان بعيادات الأسنان في مستشفى السلام بالمهندسين",
+        "مجالات التخصص: زراعة الأسنان، تجميل الأسنان والفينير وتبييض الأسنان، علاج الجذور، التركيبات، تقويم الأسنان، وجراحات الفم"
       ],
       "fr": [
-        "Chirurgien buccal et dentaire — Service des cliniques dentaires, Hôpital Al Salam, Mohandessin"
+        "Nom complet : Dr Ramy Rafik Ramses — chirurgien bucco-dentaire, service dentaire de l'Hôpital Al Salam, Mohandessin",
+        "Domaines cliniques : implantologie, dentisterie esthétique (facettes, blanchiment), endodontie, prothèses, orthodontie et chirurgie buccale"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Ramy Rafik — Oral & Dental Surgeon at Al Salam Hospital — Mohandessin.",
-        "ar": "د. رامي رفيق — أخصائي جراحة الفم والأسنان بمستشفى السلام بالمهندسين.",
-        "fr": "Dr Ramy Rafik — Chirurgien buccal et dentaire à l'Hôpital Al Salam — Mohandessin."
+        "en": "Dr. Ramy Rafik Ramses — Oral & Dental Surgeon at Al Salam Hospital (Mohandessin) and Roxy, Heliopolis.",
+        "ar": "د. رامي رفيق رمسيس — أخصائي جراحة الفم والأسنان بمستشفى السلام بالمهندسين وروكسي بمصر الجديدة.",
+        "fr": "Dr Ramy Rafik Ramses — chirurgien bucco-dentaire à l'Hôpital Al Salam (Mohandessin) et à Roxy, Héliopolis."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Roxy, Heliopolis",
+            "ar": "العيادة الخاصة — روكسي، مصر الجديدة",
+            "fr": "Cabinet privé — Roxy, Héliopolis"
+          },
+          "address": {
+            "en": "7 Al-Ahram St., Roxy, Heliopolis, Cairo",
+            "ar": "7 شارع الأهرام، روكسي، مصر الجديدة، القاهرة",
+            "fr": "7 rue Al-Ahram, Roxy, Héliopolis, Le Caire"
+          },
+          "phone": "01288926262"
+        }
+      ],
       "languages": [
-        "Arabic"
+        "Arabic",
+        "English"
       ],
       "languageSources": {
-        "Arabic": "verified"
+        "Arabic": "verified",
+        "English": "verified"
       }
     },
     "scheduleRows": {
@@ -14246,13 +14282,16 @@
     },
     "bioLines": {
       "en": [
-        "Physician — Department of General Surgery & Oncologic Surgery, Al Salam Hospital, Mohandessin"
+        "Physician — Department of General Surgery & Oncologic Surgery, Al Salam Hospital, Mohandessin",
+        "Consultations available through Al Salam Hospital Outpatient Clinics (3 Syria St., Mohandessin; hotline 15745)"
       ],
       "ar": [
-        "طبيب — قسم الجراحة العامة وجراحة الأورام بمستشفى السلام بالمهندسين"
+        "طبيب بقسم الجراحة العامة وجراحة الأورام — مستشفى السلام، المهندسين",
+        "متاح بالعيادات الخارجية بمستشفى السلام (3 شارع سوريا، المهندسين؛ الخط الساخن 15745)"
       ],
       "fr": [
-        "Médecin — Service de chirurgie générale et oncologique, Hôpital Al Salam, Mohandessin"
+        "Médecin — service de chirurgie générale et oncologique, Hôpital Al Salam, Mohandessin",
+        "Consultations aux cliniques externes de l'Hôpital Al Salam (3 rue Syria, Mohandessin ; ligne 15745)"
       ]
     },
     "structuredBio": {
@@ -14814,48 +14853,70 @@
       "fr": "Dr Ahmed Eltawel"
     },
     "credentials": {
-      "academicRank": "physician",
-      "academicDegree": "Unspecified",
+      "academicRank": "lecturer",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
-        "en": "Physician",
-        "ar": "طبيب",
-        "fr": "Médecin"
+        "en": "Lecturer & Consultant",
+        "ar": "مدرس واستشاري",
+        "fr": "Maître de conférences et consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD (Kasr Al-Ainy) · MRCOG (London)",
+        "ar": "دكتوراه قصر العيني · عضو الكلية الملكية (MRCOG، لندن)",
+        "fr": "MD / PhD (Kasr Al-Ainy) · MRCOG (Londres)"
       },
       "displayPrefix": {
         "en": "Dr.",
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University (Kasr Al-Ainy)"
     },
     "bioLines": {
       "en": [
-        "Physician — Department of Gynecology & Obstetrics, Al Salam Hospital, Mohandessin"
+        "Lecturer & Consultant of Obstetrics, Gynecology, Infertility & ICSI — Faculty of Medicine, Cairo University (Kasr Al-Ainy)",
+        "MD / PhD and MSc in Obstetrics & Gynecology (Kasr Al-Ainy); Member of the Royal College of Obstetricians and Gynaecologists (MRCOG, London)",
+        "Clinical focus: IVF/ICSI, infertility management, and gynecologic oncology surgery at Al Salam Hospital (Mohandessin) and private clinic in Sheikh Zayed (26th July Axis)"
       ],
       "ar": [
-        "طبيب — قسم أمراض النساء والتوليد بمستشفى السلام بالمهندسين"
+        "مدرس واستشاري أمراض النساء والتوليد وتأخر الإنجاب والحقن المجهري — كلية طب قصر العيني، جامعة القاهرة",
+        "حاصل على الدكتوراه والماجستير في أمراض النساء والتوليد (قصر العيني) وعضوية الكلية الملكية لأمراض النساء والتوليد بلندن (MRCOG)",
+        "مجالات التخصص: الحقن المجهري وأطفال الأنابيب، علاج تأخر الإنجاب، وجراحات الأورام النسائية بمستشفى السلام بالمهندسين والعيادة الخاصة بالشيخ زايد (محور 26 يوليو)"
       ],
       "fr": [
-        "Médecin — Service de gynécologie-obstétrique, Hôpital Al Salam, Mohandessin"
+        "Maître de conférences et consultant en obstétrique, gynécologie, fertilité et ICSI — Faculté de médecine Kasr Al-Ainy, Université du Caire",
+        "MD / PhD et MSc en obstétrique et gynécologie (Kasr Al-Ainy) ; membre du Royal College of Obstetricians and Gynaecologists (MRCOG, Londres)",
+        "Domaines cliniques : FIV/ICSI, prise en charge de l'infertilité et chirurgie oncologique gynécologique à l'Hôpital Al Salam (Mohandessin) et au cabinet privé de Sheikh Zayed (axe du 26 Juillet)"
       ]
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Ahmed Eltawel — Physician in Gynecology & Obstetrics at Al Salam Hospital — Mohandessin.",
-        "ar": "د. أحمد الطويل — طبيب بقسم أمراض النساء والتوليد بمستشفى السلام بالمهندسين.",
-        "fr": "Dr Ahmed Eltawel — Médecin en gynécologie-obstétrique à l'Hôpital Al Salam — Mohandessin."
+        "en": "Dr. Ahmed Eltawel — Lecturer & Consultant of Obstetrics, Gynecology, Infertility & ICSI (MD/PhD Kasr Al-Ainy, MRCOG London), practicing at Al Salam Hospital — Mohandessin.",
+        "ar": "د. أحمد الطويل — مدرس واستشاري أمراض النساء والتوليد وتأخر الإنجاب والحقن المجهري (دكتوراه قصر العيني، MRCOG لندن) بمستشفى السلام بالمهندسين.",
+        "fr": "Dr Ahmed Eltawel — Maître de conférences et consultant en gynécologie-obstétrique et FIV/ICSI (MD/PhD Kasr Al-Ainy, MRCOG Londres) à l'Hôpital Al Salam — Mohandessin."
       },
-      "externalClinics": [],
+      "externalClinics": [
+        {
+          "label": {
+            "en": "Private Clinic — Sheikh Zayed",
+            "ar": "العيادة الخاصة — الشيخ زايد",
+            "fr": "Cabinet privé — Sheikh Zayed"
+          },
+          "address": {
+            "en": "26th July Axis, Sheikh Zayed, Giza",
+            "ar": "محور 26 يوليو، الشيخ زايد، الجيزة",
+            "fr": "Axe du 26 Juillet, Sheikh Zayed, Gizeh"
+          },
+          "phone": ""
+        }
+      ],
       "languages": [
-        "Arabic"
+        "Arabic",
+        "English"
       ],
       "languageSources": {
-        "Arabic": "verified"
+        "Arabic": "verified",
+        "English": "verified"
       }
     },
     "scheduleRows": {
@@ -15069,13 +15130,16 @@
     },
     "bioLines": {
       "en": [
-        "Physician — Department of Psychiatry, Al Salam Hospital, Mohandessin"
+        "Physician — Department of Psychiatry, Al Salam Hospital, Mohandessin",
+        "Consultations available through Al Salam Hospital Outpatient Clinics (3 Syria St., Mohandessin; hotline 15745)"
       ],
       "ar": [
-        "طبيب — قسم الأمراض النفسية بمستشفى السلام بالمهندسين"
+        "طبيب بقسم الطب النفسي — مستشفى السلام، المهندسين",
+        "متاح بالعيادات الخارجية بمستشفى السلام (3 شارع سوريا، المهندسين؛ الخط الساخن 15745)"
       ],
       "fr": [
-        "Médecin — Service de psychiatrie, Hôpital Al Salam, Mohandessin"
+        "Médecin — service de psychiatrie, Hôpital Al Salam, Mohandessin",
+        "Consultations aux cliniques externes de l'Hôpital Al Salam (3 rue Syria, Mohandessin ; ligne 15745)"
       ]
     },
     "structuredBio": {
@@ -18571,7 +18635,7 @@
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "heading": {
       "en": "Dr. Amira Abdelaziz Hanna",
-      "ar": "د. اميره عبد العزيز حنا",
+      "ar": "د. أميرة عبد العزيز حنا",
       "fr": "Dr Amira Abdelaziz Hanna"
     },
     "credentials": {
@@ -23093,9 +23157,9 @@
     "hasRealPhoto": true,
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/751.webp",
     "heading": {
-      "en": "Dr. Sameh Gaid Rizk Alaah",
+      "en": "Dr. Sameh Gaid Rizk Allah",
       "ar": "د. سامح جيد رزق الله",
-      "fr": "Dr Sameh Gaid Rizk Alaah"
+      "fr": "Dr Sameh Gaid Rizk Allah"
     },
     "credentials": {
       "academicRank": "consultant",
@@ -23130,9 +23194,9 @@
     },
     "structuredBio": {
       "summary": {
-        "en": "Dr. Sameh Gaid Rizk Alaah — Consultant of Physical Therapy at Al Salam Hospital — Mohandessin.",
+        "en": "Dr. Sameh Gaid Rizk Allah — Consultant of Physical Therapy at Al Salam Hospital — Mohandessin.",
         "ar": "د. سامح جيد رزق الله — استشاري العلاج الطبيعي بمستشفى السلام بالمهندسين.",
-        "fr": "Dr Sameh Gaid Rizk Alaah — Consultant en physiothérapie à l'Hôpital Al Salam — Mohandessin."
+        "fr": "Dr Sameh Gaid Rizk Allah — Consultant en physiothérapie à l'Hôpital Al Salam — Mohandessin."
       },
       "externalClinics": [],
       "languages": [

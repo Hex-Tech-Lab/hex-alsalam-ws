@@ -313,9 +313,25 @@ const WhySmsDlrSchema = z.object({
   delivered_at: z.union([z.number(), z.string()]).optional(),
 });
 
+const WhySmsInboundSchema = z.object({
+  uid: z.string().min(1).optional(),
+  from: z.union([z.string(), z.number()]).optional(),
+  to: z.union([z.string(), z.number()]).optional(),
+  message: z.string().min(1).optional(),
+  body: z.string().min(1).optional(),
+  text: z.string().min(1).optional(),
+  received_at: z.union([z.number(), z.string()]).optional(),
+});
+
+/** Reachability check for WhySMS webhook setup forms. */
+app.get("/api/webhooks/whysms-dlr", (c) =>
+  c.json({ ok: true, service: "hex-alsalam-whysms-webhook", accepts: ["dlr", "inbound_sms"] })
+);
+
 /**
- * WhySMS Delivery Receipt (DLR) webhook.
- * Payload contract verified from hex-test-drive-man: { uid, to, status, delivered_at }.
+ * WhySMS Delivery Receipt (DLR) & received-message webhook.
+ * DLR payload contract (verified from hex-test-drive-man): { uid, to, status, delivered_at }.
+ * Inbound SMS payload contract: { from, to, message | body | text, received_at }.
  * Computes exact deliverySeconds from send timestamp for OTP SLA tracking.
  */
 app.post("/api/webhooks/whysms-dlr", async (c) => {
@@ -331,9 +347,31 @@ app.post("/api/webhooks/whysms-dlr", async (c) => {
   } catch {
     return c.json({ error: "Invalid JSON body" }, 400);
   }
+
+  // Handle inbound/received SMS payloads if no DLR status field is present
   const parsed = WhySmsDlrSchema.safeParse(raw);
   if (!parsed.success) {
-    return c.json({ error: "Invalid DLR payload", issues: parsed.error.issues }, 422);
+    const inbound = WhySmsInboundSchema.safeParse(raw);
+    const msgText = inbound.success ? inbound.data.message ?? inbound.data.body ?? inbound.data.text : undefined;
+    if (inbound.success && msgText) {
+      const receivedAtUtc = new Date().toISOString();
+      if (c.env.DATABASE_URL) {
+        const db = getDb(c.env);
+        await db.insert(schema.bookingAuditLog).values({
+          id: crypto.randomUUID(),
+          appointmentId: null,
+          action: "sms_inbound",
+          summary: `WhySMS inbound | ${JSON.stringify({
+            uid: inbound.data.uid ?? null,
+            from: inbound.data.from ? String(inbound.data.from).slice(-4).padStart(String(inbound.data.from).length, "*") : null,
+            length: msgText.length,
+            receivedAtUtc,
+          })}`,
+        });
+      }
+      return c.json({ ok: true, type: "inbound_sms", receivedAtUtc });
+    }
+    return c.json({ error: "Invalid DLR or inbound SMS payload", issues: parsed.error.issues }, 422);
   }
   const receivedMs = Date.now();
   const receivedAtUtc = new Date(receivedMs).toISOString();

@@ -185,7 +185,15 @@ await db
       logoUrl: c.logoUrl,
     }))
   )
-  .onConflictDoNothing();
+  .onConflictDoUpdate({
+    target: schema.contractors.slug,
+    set: {
+      nameEn: dsql`excluded.name_en`,
+      nameAr: dsql`excluded.name_ar`,
+      nameFr: dsql`excluded.name_fr`,
+      logoUrl: dsql`excluded.logo_url`,
+    },
+  });
 
 // 6. Real published doctor shifts + sample appointments
 const scheduling = seedInitialSchedulingState(allDoctors, uniqueDepts);

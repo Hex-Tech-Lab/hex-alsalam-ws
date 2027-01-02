@@ -336,7 +336,7 @@
     },
     "title": {
       "en": "General & Surgical Oncologist",
-      "ar": "استشاري الجراحة العامة و جراحة الأورام",
+      "ar": "استشاري الجراحة العامة وجراحة الأورام",
       "fr": "Chirurgien généraliste et oncologue"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/80.webp",
@@ -349,12 +349,12 @@
       "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=80"
     },
     "credentials": {
-      "academicRank": "physician",
+      "academicRank": "consultant",
       "academicDegree": "Unspecified",
       "rankLabel": {
-        "en": "Physician",
-        "ar": "طبيب",
-        "fr": "Médecin"
+        "en": "Consultant",
+        "ar": "استشاري",
+        "fr": "Consultant"
       },
       "degreeLabel": {
         "en": "Medical Degree",
@@ -1922,7 +1922,7 @@
     "title": {
       "en": "Pulmonologist",
       "ar": "أخصائي الأمراض الصدرية",
-      "fr": "Pulmonologist"
+      "fr": "Pneumologue"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/284.webp",
     "hasRealPhoto": true,
@@ -3470,7 +3470,7 @@
     "title": {
       "en": "Orthopedic & Trauma Surgeon",
       "ar": "جراح العظام والكسور",
-      "fr": "Orthopédie et Traumatologie Chirurgien"
+      "fr": "Chirurgien orthopédique et traumatologique"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/505.webp",
     "hasRealPhoto": true,
@@ -4432,9 +4432,9 @@
       "fr": "Dr Bishouy Adel Beshir"
     },
     "title": {
-      "en": "",
-      "ar": "",
-      "fr": ""
+      "en": "General & Oncologic Surgeon",
+      "ar": "طبيب الجراحة العامة وجراحة الأورام",
+      "fr": "Chirurgien généraliste et oncologue"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "hasRealPhoto": false,
@@ -4516,9 +4516,9 @@
       "fr": "Dr Shady Adel"
     },
     "title": {
-      "en": "Consultant of Cardiologist",
+      "en": "Consultant of Cardiology",
       "ar": "استشاري أمراض القلب",
-      "fr": "Consultant en Cardiologue"
+      "fr": "Consultant en cardiologie"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "hasRealPhoto": false,
@@ -4640,9 +4640,9 @@
       "fr": "Dr Ahmed Eltawel"
     },
     "title": {
-      "en": "",
-      "ar": "",
-      "fr": ""
+      "en": "Lecturer & Consultant of Obstetrics, Gynecology & IVF/ICSI",
+      "ar": "مدرس واستشاري أمراض النساء والتوليد والحقن المجهري",
+      "fr": "Maître de conférences et consultant en gynécologie-obstétrique et FIV/ICSI"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "hasRealPhoto": false,
@@ -4654,24 +4654,24 @@
       "ar": "https://www.alsalamhospital.org/Doctor_One?Lang=ar&Doc_Cd=576"
     },
     "credentials": {
-      "academicRank": "physician",
-      "academicDegree": "Unspecified",
+      "academicRank": "lecturer",
+      "academicDegree": "MD_PhD",
       "rankLabel": {
-        "en": "Physician",
-        "ar": "طبيب",
-        "fr": "Médecin"
+        "en": "Lecturer & Consultant",
+        "ar": "مدرس واستشاري",
+        "fr": "Maître de conférences et consultant"
       },
       "degreeLabel": {
-        "en": "Medical Degree",
-        "ar": "بكالوريوس الطب والجراحة",
-        "fr": "Diplôme de médecine"
+        "en": "MD / PhD (Kasr Al-Ainy) · MRCOG (London)",
+        "ar": "دكتوراه قصر العيني · عضو الكلية الملكية (MRCOG، لندن)",
+        "fr": "MD / PhD (Kasr Al-Ainy) · MRCOG (Londres)"
       },
       "displayPrefix": {
         "en": "Dr.",
         "ar": "د.",
         "fr": "Dr"
       },
-      "university": ""
+      "university": "Cairo University (Kasr Al-Ainy)"
     }
   },
   {
@@ -4724,9 +4724,9 @@
       "fr": "Dr Joseph Michel Merhem"
     },
     "title": {
-      "en": "",
-      "ar": "",
-      "fr": ""
+      "en": "Psychiatry Physician",
+      "ar": "طبيب الطب النفسي",
+      "fr": "Médecin psychiatre"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "hasRealPhoto": false,
@@ -5932,13 +5932,13 @@
     "docCd": 697,
     "name": {
       "en": "Dr. Amira Abdelaziz Hanna",
-      "ar": "د. اميره عبد العزيز حنا",
+      "ar": "د. أميرة عبد العزيز حنا",
       "fr": "Dr Amira Abdelaziz Hanna"
     },
     "title": {
-      "en": "Consultant of Child Psychiatry & Behavioral Psychiotherapy",
-      "ar": "استشاري النفسيه وتعديل سلوك استشاري الطب النفسي وتعديل سلوك الأطفال",
-      "fr": "Consultant en Enfant Psychiatrie et Behavioral Psychiotherapy"
+      "en": "Consultant of Child Psychiatry & Behavioral Psychotherapy",
+      "ar": "استشاري الطب النفسي وتعديل سلوك الأطفال",
+      "fr": "Consultant en psychiatrie de l'enfant et psychothérapie comportementale"
     },
     "imageUrl": "https://www.alsalamhospital.org/Pict/Doc/Doc_Empty1.webp",
     "hasRealPhoto": false,
@@ -7383,9 +7383,9 @@
   {
     "docCd": 751,
     "name": {
-      "en": "Dr. Sameh Gaid Rizk Alaah",
+      "en": "Dr. Sameh Gaid Rizk Allah",
       "ar": "د. سامح جيد رزق الله",
-      "fr": "Dr Sameh Gaid Rizk Alaah"
+      "fr": "Dr Sameh Gaid Rizk Allah"
     },
     "title": {
       "en": "Consultant of Physical Therapy",
